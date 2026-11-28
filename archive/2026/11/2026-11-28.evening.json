@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-28",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-11-28T19:56:28.847Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "281bb8bb65fd5bfc",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "hn-front",
+      "publishedAt": "2026-11-28T11:42:26.000Z",
+      "score": 889,
+      "author": "nolist_policy",
+      "excerpt": "889 points · 371 comments · https://news.ycombinator.com/item?id=50676672",
+      "section": "tech",
+      "rankScore": 0.887687
+    },
+    {
+      "id": "af7d406dafc80169",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "hn-front",
+      "publishedAt": "2026-11-28T17:53:02.000Z",
+      "score": 264,
+      "author": "floitsch",
+      "excerpt": "264 points · 49 comments · https://news.ycombinator.com/item?id=50680168",
+      "section": "tech",
+      "rankScore": 0.859459
+    },
+    {
+      "id": "3047e00586bd4bae",
+      "title": "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers",
+      "url": "https://orcaresist.org/index.html",
+      "source": "lobsters",
+      "publishedAt": "2026-11-28T19:03:30.000Z",
+      "author": "orcaresist.org via chobeat",
+      "excerpt": "A platform set up by former members of No Tech for Apartheid EU, where workers in tech can disclose relevant information about their companies' complicity in militarization, genocide, violation of human rights, and privacy violation of citizens. Comments",
+      "section": "tech",
+      "rankScore": 0.657902
+    },
+    {
+      "id": "517d537068fabef4",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "source": "verge",
+      "publishedAt": "2026-11-28T19:15:00.000Z",
+      "author": "Brad Bourque",
+      "excerpt": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models.",
+      "section": "tech",
+      "rankScore": 0.476173
+    },
+    {
+      "id": "67b09c4765a9c133",
+      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-11-28T07:57:00.000Z",
+      "author": "Renato Losio",
+      "excerpt": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
+      "section": "tech",
+      "rankScore": 0.384194
+    },
+    {
+      "id": "ee0cd1438e82e7cd",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "source": "ars-technica",
+      "publishedAt": "2026-11-28T12:00:20.000Z",
+      "author": "Andrew Cunningham",
+      "excerpt": "Kindles are getting costlier faster than they're getting better.",
+      "section": "tech",
+      "rankScore": 0.331284
+    },
+    {
+      "id": "3a3334467742225d",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+      "section": "ai",
+      "rankScore": 0.765249
+    },
+    {
+      "id": "0417de0758ae03e8",
+      "title": "图书作者指控英伟达做种盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "source": "solidot",
+      "publishedAt": "2026-11-28T15:37:07.000Z",
+      "excerpt": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。",
+      "section": "cn-tech",
+      "rankScore": 0.634143
+    },
+    {
+      "id": "a48324ba89bc632a",
+      "title": "AI 是如何操作电脑和浏览器的？",
+      "url": "https://www.v2ex.com/t/1260631",
+      "source": "v2ex",
+      "publishedAt": "2026-11-28T14:10:34.000Z",
+      "score": 9,
+      "author": "DejavuMoe",
+      "excerpt": "浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver + ego lite 的实践。 https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/ 另外，这次给主题实现了一个博客写完后，本地预览的时候可以直接复制渲染好的样式到微信公众号编辑器 效果演示： https://mp.weixin.qq.com/s/tpK2CjdqwC78sRWt46dU5Q 使用演示：…",
+      "section": "cn-tech",
+      "rankScore": 0.583001
+    },
+    {
+      "id": "0940c7d006d49f14",
+      "title": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
+      "url": "https://www.infoq.cn/article/FBXHYmfe2kQm7gTAu4yK?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-11-28T12:07:43.000Z",
+      "author": "王一鹏",
+      "section": "cn-tech",
+      "rankScore": 0.476779
+    },
+    {
+      "id": "b5aaac9d76524424",
+      "title": "2D 图纸转3D 预览的价值与边界平面图的2D 转 3D 功能越来越常见，但它到底解决什么问题？本文从实际使用场景出",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41ckJ1cTBQRGw3Tkk1U1NSTGloRW9RTHdWQ0tfSUM0VG1RcU5YVS1ZQjhod3k2Y3YyRmhEVmR2LWF1ZHEtWXJfUVNtTEYyYUVwVTkteA?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-11-28T16:00:32.000Z",
+      "excerpt": "2D 图纸转3D 预览的价值与边界平面图的2D 转 3D 功能越来越常见，但它到底解决什么问题？本文从实际使用场景出 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.411351
+    },
+    {
+      "id": "5cc60333398d7a7d",
+      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+      "url": "https://www.36kr.com/p/4089197345421957",
+      "source": "36kr-ai",
+      "publishedAt": "2026-11-28T09:10:20.000Z",
+      "author": "赵芮Jacklin",
+      "excerpt": "律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。 材料科学是AI4S发展较快的方向之一。过去，科学家要从大量材料组合中反复试验，寻找符合要求的新材料；如今，AI已经能够帮助预测材料性能、筛选配方、设计实验，缩短早期研发过程。 但目前，材料学AI4S正在面临的一道难题是：如何从实验室走向工业生产。 实验室里的材料进入工厂后，生产规模可能从几克变成几吨。原本的温度、原料配比等实验条件未必能直接复制。",
+      "section": "cn-tech",
+      "rankScore": 0.35308
+    },
+    {
+      "id": "282809dc7db10a58",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-28T08:08:11.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.",
+      "section": "security",
+      "rankScore": 0.362715
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
