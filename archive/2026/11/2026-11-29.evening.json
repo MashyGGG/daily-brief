@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-29",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-11-29T20:26:28.910Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "eb7235da47e4cbc4",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
+      "score": 270,
+      "author": "amaccuish",
+      "excerpt": "270 points · 112 comments · https://news.ycombinator.com/item?id=50690685",
+      "section": "tech",
+      "rankScore": 1.028315
+    },
+    {
+      "id": "9bdc3ab60f59f3bb",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "score": 524,
+      "author": "bloopernova",
+      "excerpt": "524 points · 266 comments · https://news.ycombinator.com/item?id=50686688",
+      "section": "tech",
+      "rankScore": 0.832591
+    },
+    {
+      "id": "3d9046650647ffeb",
+      "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+      "url": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+      "source": "bytebytego",
+      "publishedAt": "2026-11-29T17:26:33.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "Our biggest sale of the year is live!",
+      "section": "tech",
+      "rankScore": 0.67575
+    },
+    {
+      "id": "e34652faf335e12f",
+      "title": "A decades-old bug in Knuth's long division",
+      "url": "https://kolja.rs/algorithm-d/",
+      "source": "lobsters",
+      "publishedAt": "2026-11-29T18:48:55.000Z",
+      "author": "kolja.rs by nk_kolja",
+      "section": "tech",
+      "rankScore": 0.637202
+    },
+    {
+      "id": "e0a5e5e5035c73f7",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "verge",
+      "publishedAt": "2026-11-29T18:33:42.000Z",
+      "author": "Antonio G. Di Benedetto",
+      "excerpt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI.",
+      "section": "tech",
+      "rankScore": 0.452406
+    },
+    {
+      "id": "9d80d19e59da2744",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "source": "ars-technica",
+      "publishedAt": "2026-11-29T18:23:27.000Z",
+      "author": "Jennifer Ouellette",
+      "excerpt": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "section": "tech",
+      "rankScore": 0.448989
+    },
+    {
+      "id": "3ab90484e07cface",
+      "title": "想知道现在大学软件工程专业还教编程吗",
+      "url": "https://www.v2ex.com/t/1260719",
+      "source": "v2ex",
+      "publishedAt": "2026-11-29T08:42:38.000Z",
+      "score": 31,
+      "author": "zhddd",
+      "excerpt": "上学那会（15 年左右），学的 java 课程还是落后于工作中真实运用技术好几年的内容，不知道现在都用 ai 写了，大学课程有没有发生什么变化",
+      "section": "cn-tech",
+      "rankScore": 0.544351
+    },
+    {
+      "id": "51b1d29ac823d067",
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "source": "solidot",
+      "publishedAt": "2026-11-29T12:44:08.000Z",
+      "excerpt": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。",
+      "section": "cn-tech",
+      "rankScore": 0.527817
+    },
+    {
+      "id": "a3c85bf26d94be47",
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-11-29T11:00:00.000Z",
+      "author": "作者：Daniel Curtis",
+      "section": "cn-tech",
+      "rankScore": 0.430247
+    },
+    {
+      "id": "a217ecd3e4d54de6",
+      "title": "GitLab CI 流水线太慢？用 needs 把串行改成DAG，3 步搞定K8sMastery 新教程：GitLab",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2cElzenQ4cGJrcHAwazZreEtVYVdQM012UlZvSHRmX0lzRjFxQTBnSnFWaVlTdFFPSks3OHNtTGxvQ1VWM1dCMEhieWRfYkxTVTZQZA?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-11-29T15:58:39.000Z",
+      "excerpt": "GitLab CI 流水线太慢？用 needs 把串行改成DAG，3 步搞定K8sMastery 新教程：GitLab 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.400723
+    },
+    {
+      "id": "12b1224e33ef9273",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+      "url": "https://www.36kr.com/p/4090559552748169",
+      "source": "36kr-ai",
+      "publishedAt": "2026-11-29T08:13:37.000Z",
+      "author": "邱晓芬",
+      "excerpt": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。 自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产业资本、央国企及地方国资平台与市场化投资机构等。",
+      "section": "cn-tech",
+      "rankScore": 0.315915
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
