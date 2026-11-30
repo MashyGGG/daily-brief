@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-30",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-11-30T03:40:43.358Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "e63442d499214739",
+      "title": "菲律賓前總統杜特爾特為何在海牙受審？",
+      "url": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-11-30T00:43:34.000Z",
+      "excerpt": "這宗針對現年81歲的杜特爾特的案件，源於他發動的血腥「禁毒戰爭」，該行動導致數千人喪生。他是首位被國際刑事法院起訴的亞洲領導人——如果罪名成立，他將成為首名在該法院被定罪的前國家元首或政府首腦。",
+      "section": "news",
+      "rankScore": 0.780948
+    },
+    {
+      "id": "bcb96d94a06b20d0",
+      "title": "特朗普对华立场软化引发两党议员不满",
+      "url": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-11-30T02:31:56.000Z",
+      "author": "MICHAEL CROWLEY",
+      "excerpt": "特朗普对习近平示好和支持黄仁勋复职的举动引发两党对华鹰派的不满。民主党人抨击总统将企业利润置于国家安全之上，共和党人也可能对特朗普的对华政策发起挑战。 Kenny Holston/The New York Times",
+      "section": "news",
+      "rankScore": 0.748981
+    },
+    {
+      "id": "02d4692e1103d597",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-11-30T03:37:32.000Z",
+      "excerpt": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "section": "news",
+      "rankScore": 0.629203
+    },
+    {
+      "id": "964924d62604feb3",
+      "title": "西班牙变天了 右翼或与极右翼联合执政",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%8F%98%E5%A4%A9%E4%BA%86-%E5%8F%B3%E7%BF%BC%E6%88%96%E4%B8%8E%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%81%94%E5%90%88%E6%89%A7%E6%94%BF",
+      "source": "rfi-zh",
+      "publishedAt": "2026-11-29T22:58:44.000Z",
+      "author": "安德烈",
+      "excerpt": "西班牙执政的左翼社会党在周日举行的立法大选中败北，右翼人民党领先，与极右翼呼声党联合可在国会获得绝对多数。这似乎预示着，自佛朗格1975年逝世以来，西班牙极右翼有可能50年来首次登上国家权力舞台。而桑切斯，这位欧洲现存为数不多的左翼领导人之一，其长达八年的执政生涯即将画上句号。",
+      "section": "news",
+      "rankScore": 0.62167
+    },
+    {
+      "id": "2c14fdd97bd00272",
+      "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "source": "guardian-world",
+      "publishedAt": "2026-11-30T03:17:40.000Z",
+      "author": "Jonathan Yerushalmy",
+      "excerpt": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP)…",
+      "section": "news",
+      "rankScore": 0.554876
+    },
+    {
+      "id": "87cc0e89db32a9ec",
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-11-30T02:04:11.000Z",
+      "excerpt": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "section": "news",
+      "rankScore": 0.538547
+    },
+    {
+      "id": "0beb1e4ef0dd8e4a",
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-11-30T01:53:33.000Z",
+      "author": "Jason Horowitz and Carlos Barragán",
+      "excerpt": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
+      "section": "news",
+      "rankScore": 0.536184
+    },
+    {
+      "id": "94430925622646e5",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-11-30T03:14:50.000Z",
+      "excerpt": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+      "section": "news",
+      "rankScore": 0.484966
+    },
+    {
+      "id": "0b6c90661e3a55e5",
+      "title": "If You Want Better Men, Start With Your Sons",
+      "url": "https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-11-30T00:05:31.000Z",
+      "author": "Hope Reeves",
+      "excerpt": "I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.",
+      "section": "news",
+      "rankScore": 0.448154
+    },
+    {
+      "id": "da4f58b10dbc2de7",
+      "title": "香港举办“全球同抗艾滋病运动2026”启动礼",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qZzBHVFdsMTJsN3lOX1ZSTjJwZ3RLaWhtd1NxNGh2VlVRRW54MlZ5RkVpT1NqQk1IS1JwUEhWaFE0N1J3NjN2aVF6UFlLWnVvZnFXWDRyY3JjOWtkbzRXRi00N1dhVVQ1c0V6dlBJT1JTMzIwS2Q1ck9NaURHdw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-11-30T03:30:48.000Z",
+      "excerpt": "香港举办“全球同抗艾滋病运动2026”启动礼 香港中联办",
+      "section": "news",
+      "rankScore": 0.418346
+    },
+    {
+      "id": "2d5a4b75ce65885b",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "source": "npr-news",
+      "publishedAt": "2026-11-29T13:31:15.000Z",
+      "author": "Emily Feng",
+      "excerpt": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "section": "news",
+      "rankScore": 0.324825
+    },
+    {
+      "id": "3b6910f0969c3e80",
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "source": "un-news-en",
+      "publishedAt": "2026-11-29T12:00:00.000Z",
+      "excerpt": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+      "section": "news",
+      "rankScore": 0.263213
+    },
+    {
+      "id": "84191ec02b1a0475",
+      "title": "工信部：10月户均流量25.28GB创新高",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-11-30T03:27:10.000Z",
+      "excerpt": "中新网11月30日电 据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
+      "section": "cn-news",
+      "rankScore": 0.835481
+    },
+    {
+      "id": "dddb0eced29d0af5",
+      "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-11-30T03:31:47.000Z",
+      "excerpt": "据湖北日报消息，近日，中央批准：孙志洋同志任湖北省委委员、常委和武汉市委书记。盛阅春同志武汉市委换届时超过提名年龄界限，不再担任武汉市委书记职务。",
+      "section": "cn-news",
+      "rankScore": 0.767269
+    },
+    {
+      "id": "26e8a15fc04ed9a8",
+      "title": "A股午评：创业板指探底回升半日涨2.77%，全市场超百股涨停，半导体、物理AI、HBM等概念走强",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11UnBvbXAxTjczeExXMHR1RWlxbmpoQ0RiTmhIM0hINGZ5emNIbUNiNGdfbm1jREQydVR6WXpwOGl4TUFJNVoyeHJtUGp2TWdZN29tVW94OE8?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-11-30T03:37:27.000Z",
+      "excerpt": "A股午评：创业板指探底回升半日涨2.77%，全市场超百股涨停，半导体、物理AI、HBM等概念走强 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.629182
+    },
+    {
+      "id": "9648788176d9dd0f",
+      "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-11-30T03:18:20.000Z",
+      "excerpt": "作者：齐琦",
+      "section": "cn-news",
+      "rankScore": 0.624403
+    },
+    {
+      "id": "6af6f522a7ab4f40",
+      "title": "大学应有的模样｜大学要教学生怎么使用AI算力",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XRG83QkNDQ1Y2V2k0OGdiN0dCcnFhZDlOZzNPRmk3aENnMm0xN3V6aUkzNmQteTlyT3ZNcGVSbVdWVWdYOWRPRDg1cUtTblEwVTVpMVVtQlpZWFRnQUF6Yw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-11-30T00:56:55.000Z",
+      "excerpt": "大学应有的模样｜大学要教学生怎么使用AI算力",
+      "section": "cn-news",
+      "rankScore": 0.589049
+    },
+    {
+      "id": "66c392e05ae6d812",
+      "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52TjFpWFJfdzFjTkRSY2xOOWtlUjY2cjdPSjhaZEUwWHY2b3Y2U1NEblN0M3pxNkJiS0p5MkdmTVdkZ1VHN1huT05wbHZ1V3lKU1ZtNTI1YXh0TG5xY0pDemEtVHlnU0RVVmlxaldKNHc4TndUb3dXa0h0Y2wydw?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-11-30T03:28:55.000Z",
+      "excerpt": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章 香港中联办",
+      "section": "cn-news",
+      "rankScore": 0.557376
+    },
+    {
+      "id": "514ac887023f7636",
+      "title": "香港首名太空人返回地面",
+      "url": "https://www.cna.com.tw/news/acn/202611300028.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-11-30T02:31:06.000Z",
+      "excerpt": "（中央社記者張謙香港30日電）首名香港太空人黎家盈今天清晨與中國太空人張志遠及巴基斯坦籍太空人阿里（Muhammad Zeeshan Ali）搭乘神舟二十三號載人太空船返回地面，行政長官李家超表示祝賀。",
+      "section": "cn-news",
+      "rankScore": 0.544528
+    },
+    {
+      "id": "04b8ea7098f41b11",
+      "title": "北京太空数据中心建设取得阶段性进展 稳步推进“算力上天”",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xVkh5X0llQWJpSWl0UjFvbWJERERieDh3cnNIX0JSRzBJZW5HUFVHOG5iaE5VRkdGbm1GNWktSXFCal9yNmJjbkxQa3lrc3gxTkxPZjhPTzFKSTM0bGV0VkJpUGZGLWxpV0JKNUNPWjE?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-11-30T03:25:53.000Z",
+      "excerpt": "北京太空数据中心建设取得阶段性进展 稳步推进“算力上天” 国际科技创新中心 在轨稳定运行超四个月算力搬上700公里轨道北京科研团队将“太空服务器”送入苍穹_公告提示_首都之窗 北京市人民政府门户网站 我国发布SUICE V0.1地球大模型引擎，推动GPU、推理服务器需求升温丨大咖星选 新浪财经 北京要把“算力”搬上天！“太空机房”会是什么样？ Sohu 太空算力第一单！竟是给卫星“看病”？ 自我诊断引领新阶段 中华网",
+      "section": "cn-news",
+      "rankScore": 0.487115
+    },
+    {
+      "id": "6ca70a21585e9e44",
+      "title": "Scholars hail peace dividend from Xi-Trump-Putin meeting",
+      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3376225/scholars-hail-peace-dividend-xi-trump-putin-meeting",
+      "source": "scmp-china",
+      "publishedAt": "2026-11-30T02:37:38.000Z",
+      "author": "Josephine Ma,Orange Wang",
+      "excerpt": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines.",
+      "section": "cn-news",
+      "rankScore": 0.477733
+    },
+    {
+      "id": "acad25a8f6f9f5c4",
+      "title": "世预赛两连败后郭士强揽全责：输球由我承担",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43MW5oYjJRRzdsRVpJajBsNXlYeHMzUkZ1aUg1eVVON0FXR2xqa3BRT21WcGxNNFp1TXF4eVJoUjhNU21WM0prM0ZqMmxiVDFLaUJhV2phU3hfSUlfbUVPVVp2MDZCQl9MMWtkdEZTeTMxUjlCVTdz?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-11-30T02:20:37.000Z",
+      "excerpt": "世预赛两连败后郭士强揽全责：输球由我承担 新浪网 中国男篮世预赛以100比101不敌黎巴嫩队 出线前景告急 新浪新闻_手机新浪网 中国男篮道歉 Sohu 张镇麟接边线发球扣篮绝杀失败，中国队与黎巴嫩进入加时 虎扑 郭士强：我对输球负全部责任 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.406649
+    },
+    {
+      "id": "4fa7213a42568873",
+      "title": "适老化改造设计师：先“问诊”再“开方”",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T03:30:43.000Z",
+      "excerpt": "□ 本报记者 孙天骄",
+      "section": "cn-life",
+      "rankScore": 0.836665
+    },
+    {
+      "id": "f791977e071aa13e",
+      "title": "防蓝光眼镜能预防近视？叶黄素喷雾能护眼？……是真是假？",
+      "url": "https://www.chinanews.com.cn/life/2026/11-30/10739942.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-11-30T02:48:12.000Z",
+      "excerpt": "误区一",
+      "section": "cn-life",
+      "rankScore": 0.68541
+    },
+    {
+      "id": "20b8e54db44bc361",
+      "title": "西藏将推动设立青藏高原应对气候变化研究中心_现代西藏",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40dmdQdXBlMmRKR3lGVGJGUmRuZkhUVUNBUlpmUldONnI1eE9ZRjZIYkVMVHc0cF9KVXRURV9sWE1SZS1UQ0FpN0ozMWhfejZYNUY2cDg4UEpEMzJ5UnVBZ0xnRHZfWUFpZWc?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-11-30T03:38:52.000Z",
+      "excerpt": "西藏将推动设立青藏高原应对气候变化研究中心_现代西藏 中国西藏网",
+      "section": "cn-life",
+      "rankScore": 0.629536
+    },
+    {
+      "id": "d7832b5a553a9774",
+      "title": "物价上涨考验假日消费者 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjRfU2E4THdENTR4RjN0MUdmazlLa1l3UDI4UXA0dlVxMk1NMDFPNW1ZdkNXOTBXMzV0d2JHbU5zUDkzQ0owaDNNTGlWaWQ3aW5uYWc4T1Q0d1NMc09CMXdSaGFHYTNaUzd3MmpUTzEzTXFzdC00Ri1DU2RTSjFCaUtaZ0NVYTg0X2R0TUJR?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-11-30T03:23:01.000Z",
+      "excerpt": "物价上涨考验假日消费者 Moomoo",
+      "section": "cn-life",
+      "rankScore": 0.625574
+    },
+    {
+      "id": "830e0dd07786a7eb",
+      "title": "北京粮油市场信息周报（2026.11.21-2026.11.27）",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16dHM1R0IwWHhlWGNMM0RlY2JzWEFtNk5vbmtDbFFLT2FCTW53NHFjUUVwNjJrRDBsbEJMbV94ZlpQMGhXVW10TlNpeTZCcDJ1TWl0YU9lY3Z6OS13Qkc2Z0JwcW9JYmZfam9Tcmd3ZVZINUc5N0ZPY05mZ0o?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-11-30T03:32:38.000Z",
+      "excerpt": "北京粮油市场信息周报（2026.11.21-2026.11.27） 北京市粮食和物资储备局",
+      "section": "cn-life",
+      "rankScore": 0.558202
+    },
+    {
+      "id": "602838145dccf30e",
+      "title": "全国中成药集采执行，92个药暂停挂网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55RnFIME5JNG1TRlNQanhiQTZ3azhsT3hiUjdfU3l2QXJBczBSUUUxZ004d1NTbFpwWkpyc1NtNkRhbHBFRnNRLVlmVlRfcXJGX1VRNzYweXo5YnV5UXBVV01JRnlLVlVZR2JqNWdPVUk?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-11-30T03:18:07.000Z",
+      "excerpt": "全国中成药集采执行，92个药暂停挂网 中华网财经",
+      "section": "cn-life",
+      "rankScore": 0.485604
+    },
+    {
+      "id": "1b4721829012afa1",
+      "title": "男子忽视颈部肿块拖成癌症局部晚期 医生提醒",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91WXY0elUzSDRoX0RvSXUwN3FUd1FMckVtZXRJM3JOV3FzLVloZDNveDRCMjVEaFZoMFpzNUluQW42Mlpsd19CdlBza2QwQXVISEIxR090Ym1HNHYwekVnbmxuUlhJVFpaWTRXTkpSU0M?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-11-30T02:32:38.000Z",
+      "excerpt": "男子忽视颈部肿块拖成癌症局部晚期 医生提醒 中华网 男子脖子长出鹌鹑蛋大小肿块，不痛不痒竟是癌 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.47676
+    },
+    {
+      "id": "d229b674e0377caa",
+      "title": "纺大幼儿园开展消防安全亲子系列教育活动",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02UXNsMXkzQVlTeVdlbE10emdzOHhJYnJNRm0xTTBZclNVamNGR01JOFVlY1JmQVROb28zZER2WF93YkJqNDZ1UDFZMTlqd1Z1OEozN3QtMA?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-11-30T03:29:18.000Z",
+      "excerpt": "纺大幼儿园开展消防安全亲子系列教育活动 武汉纺织大学",
+      "section": "cn-life",
+      "rankScore": 0.418096
+    }
+  ],
+  "warnings": []
+}
