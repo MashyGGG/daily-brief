@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-30",
+  "slot": "weekly",
+  "scheduleId": "weekly",
+  "generatedAt": "2026-11-30T04:17:18.895Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 168,
+  "itemCount": 20,
+  "items": [
+    {
+      "id": "bea1f0b610ca15ed",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "source": "gh-trending",
+      "publishedAt": "2026-11-24T05:56:53.848Z",
+      "score": 397,
+      "excerpt": "Cursor plugin specification and official plugins",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "11d8963c7c0287c5",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "source": "hn-front",
+      "publishedAt": "2026-11-26T21:47:45.000Z",
+      "score": 417,
+      "author": "jlelse",
+      "excerpt": "417 points · 227 comments · https://news.ycombinator.com/item?id=50660180",
+      "section": "tech",
+      "rankScore": 1.051361
+    },
+    {
+      "id": "eb7235da47e4cbc4",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
+      "score": 270,
+      "author": "amaccuish",
+      "excerpt": "270 points · 112 comments · https://news.ycombinator.com/item?id=50690685",
+      "section": "tech",
+      "rankScore": 1.028315
+    },
+    {
+      "id": "4d0f7855db00ad30",
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "source": "gh-trending",
+      "publishedAt": "2026-11-24T22:20:40.596Z",
+      "score": 187,
+      "excerpt": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "section": "tech",
+      "rankScore": 1.02
+    },
+    {
+      "id": "a67869023bc1a466",
+      "title": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "source": "hn-front",
+      "publishedAt": "2026-11-25T17:18:26.000Z",
+      "score": 803,
+      "author": "lxhrstn",
+      "excerpt": "803 points · 332 comments · https://news.ycombinator.com/item?id=50644817",
+      "section": "tech",
+      "rankScore": 1.012109
+    },
+    {
+      "id": "f64e46c1159df215",
+      "title": "datasette-charts 0.2a0",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-24T04:24:29.000Z",
+      "excerpt": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools.",
+      "section": "ai",
+      "rankScore": 0.809195
+    },
+    {
+      "id": "c34128e496e063e7",
+      "title": "v2.1.332",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "source": "anthropic",
+      "publishedAt": "2026-11-25T01:32:14.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog…",
+      "section": "ai",
+      "rankScore": 0.805745
+    },
+    {
+      "id": "503c73cb84c6a5fe",
+      "title": "datasette-agent 0.7a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-24T03:45:57.000Z",
+      "excerpt": "Release: datasette-agent 0.7a1 I small improvement to Datasette Agent : chat sessions can open an iframe side panel, and that panel can then navigate to different pages.",
+      "section": "ai",
+      "rankScore": 0.796351
+    },
+    {
+      "id": "72d1a936faefb8b5",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "excerpt": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past…",
+      "section": "ai",
+      "rankScore": 0.772258
+    },
+    {
+      "id": "305da05d8730cc6e",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "source": "latent-space",
+      "publishedAt": "2026-11-28T03:45:59.000Z",
+      "author": "swyx .ai",
+      "excerpt": "November 27, 2026 — How frontier labs buy training data.",
+      "section": "ai",
+      "rankScore": 0.768401
+    },
+    {
+      "id": "9a8aba2045672bdd",
+      "title": "iTV – 主要面对电视端的影音方案.....",
+      "url": "https://www.v2ex.com/t/1260231",
+      "source": "v2ex",
+      "publishedAt": "2026-11-27T02:46:49.000Z",
+      "score": 14,
+      "author": "leegradyllljjjj",
+      "excerpt": "地址： http://39.108.175.141:5080/",
+      "section": "cn-tech",
+      "rankScore": 0.84917
+    },
+    {
+      "id": "ce783013f46af494",
+      "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+      "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-11-28T03:51:12.931Z",
+      "excerpt": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "7bd8ff906484063d",
+      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+      "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-11-27T04:10:08.226Z",
+      "excerpt": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "07186003f146da44",
+      "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+      "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-11-26T21:26:25.114Z",
+      "excerpt": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "40afc56873f59675",
+      "title": "美团智播——数字人直播技术创新与实践",
+      "url": "https://tech.meituan.com/2026/09/03/meituan-Digital-Human-practice.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-11-26T04:05:59.139Z",
+      "excerpt": "美团智播围绕 AI 主播「长得真→动得准→演得活→卖得好」构建了完整技术闭环：真人 1:1 复刻、换装换背景身份不跑偏；动作自然流畅，告别「木偶戏」；边说边动、音画一致；背后还有推理加速技术支撑万路并发开播，让普惠落地成为可能。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "c090cf4063ba5a0b",
+      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-26T19:39:57.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does.",
+      "section": "security",
+      "rankScore": 0.649301
+    },
+    {
+      "id": "9f4852df91045ca2",
+      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-27T16:36:11.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.",
+      "section": "security",
+      "rankScore": 0.569599
+    },
+    {
+      "id": "8e7c7058a18f30c5",
+      "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
+      "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-24T16:54:07.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus.",
+      "section": "security",
+      "rankScore": 0.544495
+    },
+    {
+      "id": "e34a680d9bf36f04",
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-26T15:13:41.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025.",
+      "section": "security",
+      "rankScore": 0.522507
+    },
+    {
+      "id": "c382abab83d5c3a1",
+      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-24T13:28:26.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication.",
+      "section": "security",
+      "rankScore": 0.44354
+    }
+  ],
+  "warnings": []
+}
