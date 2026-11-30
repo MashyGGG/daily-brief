@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-11-30T03:21:22.608Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "28bdfb9dd596bfda",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T17:02:54.000Z",
+      "score": 318,
+      "author": "madflojo",
+      "excerpt": "318 points · 83 comments · https://news.ycombinator.com/item?id=50689816",
+      "section": "tech",
+      "rankScore": 0.972665
+    },
+    {
+      "id": "4f89c448fcf35797",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T19:54:02.000Z",
+      "score": 278,
+      "author": "bifftastic",
+      "excerpt": "278 points · 211 comments · https://news.ycombinator.com/item?id=50691466",
+      "section": "tech",
+      "rankScore": 0.945003
+    },
+    {
+      "id": "c4f61ee9b4253e18",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-29T16:24:27.000Z",
+      "score": 316,
+      "author": "DeepLogin",
+      "excerpt": "316 points · 85 comments · https://news.ycombinator.com/item?id=50689389",
+      "section": "tech",
+      "rankScore": 0.917495
+    },
+    {
+      "id": "6712f7a76356b52a",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "gh-trending",
+      "publishedAt": "2026-11-30T03:21:22.608Z",
+      "score": 1221,
+      "excerpt": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "section": "tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "037161c0cd8420df",
+      "title": "Gram 3.6.1 released",
+      "url": "https://gram-editor.com/posts/release-3.6.1/",
+      "source": "lobsters",
+      "publishedAt": "2026-11-29T23:39:30.000Z",
+      "author": "gram-editor.com via FedericoSchonborn",
+      "section": "tech",
+      "rankScore": 0.622408
+    },
+    {
+      "id": "054e74ce4fd4308a",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "source": "verge",
+      "publishedAt": "2026-11-29T22:21:43.000Z",
+      "author": "Cameron Faulkner",
+      "excerpt": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then.",
+      "section": "tech",
+      "rankScore": 0.431733
+    },
+    {
+      "id": "72d1a936faefb8b5",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "excerpt": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past…",
+      "section": "ai",
+      "rankScore": 0.772258
+    },
+    {
+      "id": "e064ba2e41732256",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "section": "ai",
+      "rankScore": 0.74233
+    },
+    {
+      "id": "d6057c643a1b1d29",
+      "title": "第一次这么直观感受到国内外模型的代差：两天 vs 半小时",
+      "url": "https://www.v2ex.com/t/1260851",
+      "source": "v2ex",
+      "publishedAt": "2026-11-30T02:38:17.000Z",
+      "score": 11,
+      "author": "solitude23456",
+      "excerpt": "隔壁组同事前几天丢了个需求让我一起看下，说实话我一开始也没啥头绪。 直接找 Gemini Hydrogen 盘了一遍逻辑，挑了个改动成本最低的方案，半小时写完测通发回去了。 聊起来才知道他那两天全在用 GLM 和 DeepSeek 排查。国模不会老实说不知道 还老是一直给看似合理 但会把路走死的方案，硬生生把他拖了两天。 他是大厂算法岗，个人能力肯定比我强，绝对不存在不会写代码或者不会提问。",
+      "section": "cn-tech",
+      "rankScore": 0.773512
+    },
+    {
+      "id": "7fd651af98d84ed6",
+      "title": "谷歌连发“王炸”模型，DeepMind新帅揭秘",
+      "url": "https://www.36kr.com/p/4091651191224962",
+      "source": "36kr-ai",
+      "publishedAt": "2026-11-30T02:53:30.000Z",
+      "author": "36氪的朋友们",
+      "excerpt": "谷歌DeepMind新任掌舵人Koray Kavukcuoglu最新表示，引领AI前沿依然是该公司的“头号要务”，而在推出一系列新模型重塑其在AI竞赛中的地位后，率先实现AGI仍是这家科技巨头的“北极星”(终极目标)。 在历经此前AI模型严重落后于Anthropic与OpenAI的低谷期后，Kavukcuoglu的此番表态无疑展现出该公司正重获“底气与雄心”。今年8月，在一场管理层调整中，Koray Kavukcuoglu接替了DeepMind联合创始人Demis Hassabis，出任了Alphabet旗下该AI实验室的负责人。",
+      "section": "cn-tech",
+      "rankScore": 0.623031
+    },
+    {
+      "id": "0997aae417205fc6",
+      "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+      "url": "https://www.oschina.net/news/503905",
+      "source": "oschina",
+      "publishedAt": "2026-11-30T02:35:51.000Z",
+      "excerpt": "这个版本解决什么问题 从 v1.1.0～v1.1.4 把评测、看板、可调参、混合检索、引用归因补齐了用户接下来会问落地的话这些能力合在一起，质量线到底过没过、调参以后怎么复跑、怎么证明没退步、证据门槛会不会太严，把真命中误杀掉。以前常见问题有如下三种情况： 功能都有了，但没有一份「定版」说明，别人不知道该以哪一版...",
+      "section": "cn-tech",
+      "rankScore": 0.618618
+    },
+    {
+      "id": "6e8275c3203d1c48",
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-11-29T21:52:37.000Z",
+      "author": "四月",
+      "section": "cn-tech",
+      "rankScore": 0.608678
+    },
+    {
+      "id": "03d443adeb8ab773",
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "source": "solidot",
+      "publishedAt": "2026-11-29T12:00:22.000Z",
+      "excerpt": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。",
+      "section": "cn-tech",
+      "rankScore": 0.48858
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
