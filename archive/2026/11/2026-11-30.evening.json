@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-30",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-01T01:53:01.684Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "55b0ec35353788a9",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-30T19:15:22.000Z",
+      "score": 403,
+      "author": "theanonymousone",
+      "excerpt": "403 points · 143 comments · https://news.ycombinator.com/item?id=50704546",
+      "section": "tech",
+      "rankScore": 0.810765
+    },
+    {
+      "id": "7c28806a3686a715",
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-01T01:53:01.684Z",
+      "excerpt": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "fd1b77ce41b3cc2e",
+      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-11-30T22:51:00.000Z",
+      "author": "Mark Silvester",
+      "excerpt": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+      "section": "tech",
+      "rankScore": 0.659319
+    },
+    {
+      "id": "47410f264416cbd6",
+      "title": "alpöge x claude x riemann happened and now i'm drowning in the ocean of history",
+      "url": "https://arbustoemchamas.substack.com/p/alpoge-x-claude-x-riemann-happened",
+      "source": "lobsters",
+      "publishedAt": "2026-12-01T00:51:19.000Z",
+      "author": "arbustoemchamas.substack.com by luiz",
+      "section": "tech",
+      "rankScore": 0.653848
+    },
+    {
+      "id": "d059abbe66e6b42a",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "github-changelog",
+      "publishedAt": "2026-11-30T23:04:03.000Z",
+      "author": "Allison",
+      "excerpt": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now…",
+      "section": "tech",
+      "rankScore": 0.619534
+    },
+    {
+      "id": "64f43a0b46f6ff21",
+      "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
+      "url": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+      "source": "bytebytego",
+      "publishedAt": "2026-11-30T16:30:57.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’ll look at how the Airbnb engineering team built such a solution.",
+      "section": "tech",
+      "rankScore": 0.475578
+    },
+    {
+      "id": "4c704ed6e7ee3a74",
+      "title": "v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "source": "anthropic",
+      "publishedAt": "2026-11-30T22:30:49.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to…",
+      "section": "ai",
+      "rankScore": 0.754636
+    },
+    {
+      "id": "721bf4619f876a4e",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "huggingface",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "section": "ai",
+      "rankScore": 0.670717
+    },
+    {
+      "id": "9bd0304f96bbf363",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "source": "latent-space",
+      "publishedAt": "2026-11-30T22:02:40.000Z",
+      "author": "swyx .ai",
+      "excerpt": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "section": "ai",
+      "rankScore": 0.649335
+    },
+    {
+      "id": "982182c4b722e28d",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "simonwillison",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages.",
+      "section": "ai",
+      "rankScore": 0.636813
+    },
+    {
+      "id": "e4ffb8930cf9e9d1",
+      "title": "现在 GPT 和 Claude 中转站哪个性价比比较高一点呀？",
+      "url": "https://www.v2ex.com/t/1261119",
+      "source": "v2ex",
+      "publishedAt": "2026-12-01T00:55:18.000Z",
+      "score": 16,
+      "author": "itechnology",
+      "excerpt": "因为自己没有海外信用卡，也没有办国内支持 visa 的信用卡，就想着用用中转站。 在站里搜了下，有不少都是上半年的帖子，担心现在情况不一样了。 我希望找的中转站有几点： 1、性价比高的，如果跟原生的价格差不多，那还不如费点心搞原生 2、最好网站成立时间久一点的，那种才成立半年都不到的，我怕网站跑路 3、最好不要是个人开的小型中转站 满足这些条件的中转站，拜托大家帮忙推荐下",
+      "section": "cn-tech",
+      "rankScore": 0.845259
+    },
+    {
+      "id": "bd3fb97f1b85990c",
+      "title": "阿莫迪、奥特曼同时发长文：RSI太危险，Anthropic主动暂停6周训练",
+      "url": "https://www.36kr.com/p/4092997400904455",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-01T01:41:32.000Z",
+      "author": "字母AI",
+      "excerpt": "一天之内，Anthropic和OpenAI都提出要给AI设限，还给出了具体的办法，Anthropic更是以身作则。 阿莫迪发布长文《我们必须稳步开拓前沿领域，第二章（We Must Pace the Frontier, Part 2）》。文中披露，公司下一代模型的预训练原定11月启动，现在推迟到明年1月，至少延后六周。 阿莫迪特意说明，这次推迟不是因为出了安全事故，而是公司主动抬高了标准。如果到1月份，他对安全进展还感到不满意，那么Anthropic还会继续推迟。 同时阿莫迪还披露，Anthropic已经把数十名技术员工从强化学习、预训练和推理这些核心能力团队，调往对齐、安全、监控和防护项目。",
+      "section": "cn-tech",
+      "rankScore": 0.625074
+    },
+    {
+      "id": "a8cfba01e420646c",
+      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+      "url": "https://sspai.com/post/119840",
+      "source": "sspai",
+      "publishedAt": "2026-12-01T00:21:28.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...",
+      "section": "cn-tech",
+      "rankScore": 0.525119
+    },
+    {
+      "id": "d724c686716647b9",
+      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+      "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-11-30T18:10:11.000Z",
+      "author": "林绮蓓",
+      "section": "cn-tech",
+      "rankScore": 0.479598
+    },
+    {
+      "id": "a80a74bfb5c182c6",
+      "title": "bool-hybrid-array 的素数筛、位运算和标记位查找：用 lazy_sieve 筛到 万再把位运算逐项跑了一遍",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PZzlCMDBSQWJwNU9ZUUw4ZGoxdXRPUmxHZnVkOUJVZkFSOHhRbUI5bnpMQ1BLa1hwR3M5Yjdicy1FbmZaUU0wbUl0WU93dFk1WDk1Nw?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-11-30T23:31:10.000Z",
+      "excerpt": "bool-hybrid-array 的素数筛、位运算和标记位查找：用 lazy_sieve 筛到 万再把位运算逐项跑了一遍 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.442713
+    },
+    {
+      "id": "db241d8ebaa1cb69",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-11-30T17:53:41.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.",
+      "section": "security",
+      "rankScore": 0.471741
+    },
+    {
+      "id": "37a4557b3d82a7d3",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.",
+      "section": "security",
+      "rankScore": 0.30332
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
