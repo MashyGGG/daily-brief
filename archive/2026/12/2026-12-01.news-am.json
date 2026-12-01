@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-01",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-01T11:09:48.408Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "2b50ac57f2b3e1ce",
+      "title": "金正恩國事訪問中國：抵達北京人民大會堂畫面曝光，官媒稱與習近平舉行會談",
+      "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-01T10:26:17.000Z",
+      "excerpt": "金正恩與妻子李雪主抵達北京人民大會堂的畫面曝光，當地正為他們舉行歡迎儀式。目前我們都知道什麼？",
+      "section": "news",
+      "rankScore": 0.825492
+    },
+    {
+      "id": "f2cf5ef6c509b48f",
+      "title": "泽连斯基：美乌谈类似北约第五条安保机制，相关认识已“更明确”",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261201-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA-%E7%BE%8E%E4%B9%8C%E8%B0%88%E7%B1%BB%E4%BC%BC%E5%8C%97%E7%BA%A6%E7%AC%AC%E4%BA%94%E6%9D%A1%E5%AE%89%E4%BF%9D%E6%9C%BA%E5%88%B6%EF%BC%8C%E7%9B%B8%E5%85%B3%E8%AE%A4%E8%AF%86%E5%B7%B2-%E6%9B%B4%E5%8A%A0%E6%B8%85%E6%99%B0",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-01T10:10:14.000Z",
+      "author": "呢喃",
+      "excerpt": "综合路透社等12月1日消息，乌克兰总统弗拉基米尔·泽连斯基前一日表示，乌克兰已与美国及欧洲就外交途径结束战争的安全保障等展开了进一步的磋商。美国驻欧洲盟军最高司令、美国将军亚历克苏斯·格林克维奇当天访问基辅，与乌方代表举行了会谈，欧盟高级代表也参与了本次会议。",
+      "section": "news",
+      "rankScore": 0.683452
+    },
+    {
+      "id": "247475f865fe9026",
+      "title": "溥仪与庄士敦：紫禁城里的奇特“盟友”",
+      "url": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-01T04:48:54.000Z",
+      "author": "TESSA HULLS",
+      "excerpt": "在《中国末代皇帝》中，通过溥仪的老师庄士敦的信件和回忆录以及婉容的英语老师英格拉姆的日记，作家保罗·弗伦奇从一个新的角度重现了中国帝制历史的最后一章。 Alamy 中国末代皇帝溥仪与他的妻子婉容，摄于20世纪20年代。溥仪与自己的崇英情结有着一种复杂的关系。",
+      "section": "news",
+      "rankScore": 0.653612
+    },
+    {
+      "id": "44752616098d9194",
+      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-01T10:31:00.000Z",
+      "excerpt": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
+      "section": "news",
+      "rankScore": 0.620298
+    },
+    {
+      "id": "9ed99780f921f375",
+      "title": "Ohio teen hailed for saving life of man pinned underneath SUV",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/ohio-teen-raylan-drake-saves-man-pinned-suv",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-01T11:00:50.000Z",
+      "author": "Ramon Antonio Vargas",
+      "excerpt": "Jake Williams pays tribute to Raylan Drake, 15, and parents for intervening when vehicle rolled on to him on driveway An Ohio man says he was saved from being fatally pinned underneath a car that rolled on top of him when his teen neighbor and the boy’s parents teamed up to manually move the…",
+      "section": "news",
+      "rankScore": 0.558006
+    },
+    {
+      "id": "23a7f3774a74f2ff",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-01T10:48:01.000Z",
+      "author": "Ségolène Le Stradic",
+      "excerpt": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+      "section": "news",
+      "rankScore": 0.555158
+    },
+    {
+      "id": "16888e930aff1b5e",
+      "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-01T10:22:49.000Z",
+      "excerpt": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland.",
+      "section": "news",
+      "rankScore": 0.549558
+    },
+    {
+      "id": "0f503d91cafac532",
+      "title": "US population set to fall after Trump’s immigration crackdown",
+      "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-01T11:00:01.000Z",
+      "excerpt": "The number of people in the country has declined only once before since census records began in 1790",
+      "section": "news",
+      "rankScore": 0.488096
+    },
+    {
+      "id": "51b1961c1f1b5072",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-01T10:04:06.000Z",
+      "author": "Ezra Klein and Annie Galvin",
+      "excerpt": "The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.",
+      "section": "news",
+      "rankScore": 0.477224
+    },
+    {
+      "id": "05cec91e385f85a5",
+      "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "source": "npr-news",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "author": "Odette Yousef",
+      "excerpt": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
+      "section": "news",
+      "rankScore": 0.476426
+    },
+    {
+      "id": "cf89f3dd3d4bb423",
+      "title": "576万日元“形象费”，高市早苗把钱花在哪了？",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlRkRyalJiZTN4OERDcVZJN3U1U19iZGFRZlVYd1lBVWMzc2s1OGNGVktVVEtYVkg3cWRic3ZsZGpSWHZDNkkxcjgyeFF6LWl2VDhvTDNTSlhMdw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-01T09:54:00.000Z",
+      "excerpt": "576万日元“形象费”，高市早苗把钱花在哪了？ 上观新闻 化妆、做发型、形象包装花了576万日元，高市早苗被质疑：金额已经完全超出了工作仪容管理的范畴…… 新浪新闻_手机新浪网 收了高市的钱后，日本专家猛吹：她讲话风格很有“人情味” 凤凰网 日媒曝高市早苗涉嫌违规收受政治献金 新华网 576万日元！高市高额“形象费”遭日本网友质疑：无语！公私不分！ Sohu",
+      "section": "news",
+      "rankScore": 0.407366
+    },
+    {
+      "id": "44af003cce17ee66",
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+      "source": "un-news-en",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "excerpt": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+      "section": "news",
+      "rankScore": 0.188366
+    },
+    {
+      "id": "32f682845f922d65",
+      "title": "中国空间站第十一批科学实验样品返回 中巴合作蓝藻等交付科学家",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740792.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-01T10:10:03.000Z",
+      "excerpt": "中新网北京12月1日电 (记者 孙自法)中国空间站第十一批空间科学实验样品——涵盖生命科学类、材料类实验样品涉及26项实验项目，包括6种生命实验样品、20种材料实验样品，总重量约50.72公斤，11月30日随神舟二十三号飞船顺利返回地面。",
+      "section": "cn-news",
+      "rankScore": 0.820081
+    },
+    {
+      "id": "6d400587abc5199a",
+      "title": "四川省政府原副省长、省公安厅原厅长叶寒冰一审被判死缓",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-01T11:05:56.000Z",
+      "excerpt": "中新社北京12月1日电 (记者 张素)记者从中国最高人民法院获悉，12月1日，重庆市第五中级人民法院一审公开宣判四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰受贿案。",
+      "section": "cn-news",
+      "rankScore": 0.768816
+    },
+    {
+      "id": "ed144ecfbde17b0e",
+      "title": "今年11月北京二手房网签量环比增长超14%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740788.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-01T11:08:38.000Z",
+      "excerpt": "中新社北京12月1日电 (记者 陈杭)记者12月1日从北京市住房和城乡建设委员会获悉，今年11月，北京二手住宅网签量达1.48万套，同比增长3.9%，环比增长14.4%。1月至11月，北京二手住宅网签量达16.32万套。",
+      "section": "cn-news",
+      "rankScore": 0.629707
+    },
+    {
+      "id": "cd6abc3fbd2dec1a",
+      "title": "张雪机车喊话茅台求大客户通道，茅台酒销售公司：将全力满足需求",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRHJvdmJaeUhLOVZyR0dWUDZTcm4xQXg4dVFsdlBPN1hHMEhaNUl4SkIzUl9lS3F4OEZmQ055eTVINWQyeUxTcUVRNGFzRDFEX2lPc0Y1SE9neVVBb0pvRnc2Z1hCSzRXeldDUjlXYW1MZw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-01T10:36:17.000Z",
+      "excerpt": "张雪机车喊话茅台求大客户通道，茅台酒销售公司：将全力满足需求",
+      "section": "cn-news",
+      "rankScore": 0.621619
+    },
+    {
+      "id": "1f93cc1920154817",
+      "title": "雅迪轮值总裁体验送外卖，称一线对外卖车的反馈已带回",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TSmJ0eGVmaTRKSUl5ckoxWFNCZG1aR3IxbEJRNU1OTlhVWVBIbl9wc3ZFZW5ZZENZXzdoSzlGMzZpbFFQTE9oRHZRS2J1OTcxa2w1ZTVNN2pmS3c4MlgwZA?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-01T10:18:07.000Z",
+      "excerpt": "雅迪轮值总裁体验送外卖，称一线对外卖车的反馈已带回 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.617077
+    },
+    {
+      "id": "54b489041d1eb4ee",
+      "title": "极致暖热+大范围雨雪将集中锁定周末！",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52eDd2VEZFNzdWM1RJaVRSY2xGdGVRQXRKMTYyWlZLVm02MGJmSl9ObkJ3VTh1amwtZWF3ZC1qQVdWNXI4dHpNclpHaE05RlV5NGFmR2JKVUNMamRK?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-01T10:00:57.000Z",
+      "excerpt": "极致暖热+大范围雨雪将集中锁定周末！ 天气网 先暖后冷！4日起雨雪降温来袭 注意增减衣物 中国日报网 今早读 | 天津本周有雨雪！ ThePaper.cn “坏回暖来了”冲上热搜，全国多地超25℃，专家提醒：之后将有更剧烈的降温天气；预测：广州12月或出现3次冷空气过程 Sohu 全国平均气温第三高，暖空气正从新疆撤向南方|中央气象台|气温_新浪新闻 新浪网",
+      "section": "cn-news",
+      "rankScore": 0.544698
+    },
+    {
+      "id": "e29ee19d66eca73d",
+      "title": "中國對部分腿式機器人實施出口管制 宇樹科技股價下挫",
+      "url": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-01T09:05:36.000Z",
+      "excerpt": "（中央社台北1日電）中國商務部及海關總署昨天公布，對部分腿式機器人相關物項實施出口管制。在上海上市、研發及生產機器人的宇樹科技今天股價下跌，收盤下跌8.04%。",
+      "section": "cn-news",
+      "rankScore": 0.532398
+    },
+    {
+      "id": "8846606637c16ef0",
+      "title": "奕境汽车与宇树科技达成战略合作，共拓汽车与具身智能融合新生态",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iMnoxRnNERDF6WGxWeWZISjE5a2pfbWQxSU9vNFZYcEtwUml4b3czWVd0UDExdWgxak5RTkFZYzZydGY3QkpGSUVDMzU3Vjh3T281cFpibzRKX0c5V3Jfa3dJRXB0TV9laDE5S3pHRTFMOTNoS0RmR3ZkOFk?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-01T10:57:21.000Z",
+      "excerpt": "奕境汽车与宇树科技达成战略合作，共拓汽车与具身智能融合新生态 新华网 2026年四川省机器人产业发展大会在蓉举行30个场景发布9个项目落地- 中国日报网 China Daily 宇树把生态大会首次开到成都：带着全链条，共建具身智能“生态雨林” 凤凰网 机器人进店卖车？别只盯着导购，它其实是工厂改造的考场|奕境汽车|宇树科技|机器人_新浪新闻 新浪网 机器人扎堆上市！风口之上成都用场景资源发力 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.487578
+    },
+    {
+      "id": "1592b2a0129c365a",
+      "title": "Taiwan’s new F-16 fighters at risk because of delays in building shelters",
+      "url": "https://www.scmp.com/news/china/military/article/3376412/taiwans-new-f-16-fighters-risk-because-delays-building-shelters",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-01T10:00:18.000Z",
+      "author": "Lawrence Chung",
+      "excerpt": "Taiwan’s new US-made F-16V fighter jets may lack proper support and protection for two years because of delays in building ground facilities, a legislative watchdog has warned.",
+      "section": "cn-news",
+      "rankScore": 0.476485
+    },
+    {
+      "id": "788bfba4a8971bd3",
+      "title": "中国记协这五年",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MaHprUVZfUFI5S0tZVkU1a1F1eExHWFIweWJRdzBKRVpsZnZTZWZyMWFuOG5Fdjc2aU1fQVlERGJuSXZTckpRMDd0bENvN0Z4YmR3cFVWaHRPYTNkNTAwenZvZWtsczM5Wk44WmxCYks1WkY5OENiRzBCTFQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-01T10:52:45.000Z",
+      "excerpt": "中国记协这五年 求是",
+      "section": "cn-news",
+      "rankScore": 0.417157
+    },
+    {
+      "id": "38dccd411034df6f",
+      "title": "（八闽千姿）炭火慢煨“佛跳墙” 坛启荤香飘四海",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740784.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-01T11:07:28.000Z",
+      "excerpt": "中新社福州12月1日电 题：炭火慢煨“佛跳墙” 坛启荤香飘四海",
+      "section": "cn-life",
+      "rankScore": 0.83922
+    },
+    {
+      "id": "494075ba8427f5c3",
+      "title": "人间至味是中餐",
+      "url": "https://www.chinanews.com.cn/life/2026/12-01/10740738.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-01T08:59:27.000Z",
+      "excerpt": "联合国教科文组织第21届非遗大会",
+      "section": "cn-life",
+      "rankScore": 0.66379
+    },
+    {
+      "id": "861e8b4fc2a8a4f9",
+      "title": "国家医保局：全国已实现医保参保关系衔接“先参后停”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93X3k2MkZ6cGgyT2hCSG04bklUWGtQUS00ZjA4UFF1QnhVUl9uUHNVWnQ2M1lpdF9ld1dxUDFTcXhIR3NmRnN6U2tHU2xpczQ4YVFUQ2FHdlpXZDF4VnJybg?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-01T11:03:55.000Z",
+      "excerpt": "国家医保局：全国已实现医保参保关系衔接“先参后停” ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.628527
+    },
+    {
+      "id": "fbee58a79db0384f",
+      "title": "法学学生党支部、公管应急学生党支部开展宋锦拼贴画党日活动",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMEVPc3NRSG1SMlpQSnd4Tzl5WjFibkdTTXMwRkwwcHdldGFsX2I4cE1hcU1YUHhxRmR6bXF6MDNlRm94RjN0VVFzdU1SeUlsdkVGaldJSm1xZw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-01T10:43:23.000Z",
+      "excerpt": "法学学生党支部、公管应急学生党支部开展宋锦拼贴画党日活动 南京信息工程大学",
+      "section": "cn-life",
+      "rankScore": 0.623394
+    },
+    {
+      "id": "abffc9f4d28be83f",
+      "title": "关于2026年乐山市营运货车更新补贴审核结果的通告（11月）",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTc0tFU1FxQUZ1eFVMaVAxY1JPT2IwT1NPcEFxc1dlRFBoc2NpV0VTS0txektTLWQ4YWdOMGI5c0FqczV3eWRkXzdyVGdqa2hOcnZEai0tMnV0WThIbHRmOE0yM2dnY2lKWU54ck5nM0dHdWZ0THNr?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-01T09:19:00.000Z",
+      "excerpt": "关于2026年乐山市营运货车更新补贴审核结果的通告（11月） 乐山市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.535376
+    },
+    {
+      "id": "38dd29f0ff6a2c9a",
+      "title": "罕见！核磁片上“画”出一颗“爱心”，可这“浪漫”差点要了他的命",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3ZsWHpHYUc1NlJncVpLekRhT2d3Y2Z4cVRLWUc5NVBDZC1WMlR3S2Z3OVVuZEZ4NWJ3dG95eEN3R0NhU3JkeTdaVGxFSy1aUkZDaHU1bWFTakxGdXlicGktVVR3V2tHZ3hiaVB4V0NmUmNweElhNnVlSE5Db3dMemlWNEVoS1pnLVE?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-01T10:43:23.000Z",
+      "excerpt": "罕见！核磁片上“画”出一颗“爱心”，可这“浪漫”差点要了他的命 广州日报新花城",
+      "section": "cn-life",
+      "rankScore": 0.484862
+    },
+    {
+      "id": "b4291256c2c2085c",
+      "title": "送法进市场，守护“舌尖上的安全”！南京六合横梁司法所开展食品安全法治宣传活动",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NN2xzbFZXd2xEeDVLTEoweTNNVXBlNW82UWR1VmFaQ0pXdHZnRTdSaF9yNm1PZnhnYVRWTk1FVXJNR2pOQW5vNlgzWUxzRnM1Mk04c195SVFYME51S1p1SnFfZ1FhUkhzR0dzT3gtZDhrM2dzOFJMQTF3?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-01T10:20:00.000Z",
+      "excerpt": "送法进市场，守护“舌尖上的安全”！南京六合横梁司法所开展食品安全法治宣传活动 紫牛新闻",
+      "section": "cn-life",
+      "rankScore": 0.480315
+    },
+    {
+      "id": "ba970a8c8e1516a0",
+      "title": "2026年年度国家级中医药继续教育项目“中西医结合康复诊治新进展培训班”圆满落幕",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ud3R5V0Vxd0wzR0pWeVBJWWU3eWJjRVIzVjFzV2prVUttOXVHMjZUY3lEenQ4ZUpLbmQ1RnlWbWJnWGlUUXRKZG1RZW1DS3VyWWQ2dG9ta0JsZV9FNEI1a2dyc3dsRmxtVmtIZVpWcWU5dUlZUDk1UlpUaTE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-01T10:31:34.000Z",
+      "excerpt": "2026年年度国家级中医药继续教育项目“中西医结合康复诊治新进展培训班”圆满落幕 北京市卫生健康委员会",
+      "section": "cn-life",
+      "rankScore": 0.413627
+    }
+  ],
+  "warnings": []
+}
