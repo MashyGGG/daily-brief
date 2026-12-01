@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-01",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-01T10:45:45.695Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "90701f62ae9a0389",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "source": "hn-front",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "score": 435,
+      "author": "kartik147",
+      "excerpt": "435 points · 290 comments · https://news.ycombinator.com/item?id=50707866",
+      "section": "tech",
+      "rankScore": 0.813256
+    },
+    {
+      "id": "81b00c118f9bcf3a",
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "url": "https://adventofcve.com/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-01T09:14:30.000Z",
+      "author": "adventofcve.com by minWi",
+      "excerpt": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes,…",
+      "section": "tech",
+      "rankScore": 0.657783
+    },
+    {
+      "id": "fe0b3d36058ef898",
+      "title": "How can you trust your code when you didn’t write it?",
+      "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-01T08:40:00.000Z",
+      "author": "Phoebe Sajor",
+      "excerpt": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever…",
+      "section": "tech",
+      "rankScore": 0.631813
+    },
+    {
+      "id": "d4ba8bff59f53a96",
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "source": "verge",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "author": "Andrew Liszewski",
+      "excerpt": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse.",
+      "section": "tech",
+      "rankScore": 0.481102
+    },
+    {
+      "id": "df99b89ce9c5ae94",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "github-changelog",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "author": "Allison",
+      "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).…",
+      "section": "tech",
+      "rankScore": 0.47408
+    },
+    {
+      "id": "e236013b65fa18cd",
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "author": "Michael Redlich",
+      "excerpt": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+      "section": "tech",
+      "rankScore": 0.434252
+    },
+    {
+      "id": "c5deca971ffb10ed",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "source": "latent-space",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "author": "Latent.Space",
+      "excerpt": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "section": "ai",
+      "rankScore": 0.478451
+    },
+    {
+      "id": "bf4cfc887dc3de0b",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "huggingface",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "section": "ai",
+      "rankScore": 0.42008
+    },
+    {
+      "id": "23bd2c8ed76c9391",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "source": "latent-space",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "author": "Richard MacManus",
+      "excerpt": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "section": "ai",
+      "rankScore": 0.407684
+    },
+    {
+      "id": "63d6f7daffde85fb",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "google-ai",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "section": "ai",
+      "rankScore": 0.370622
+    },
+    {
+      "id": "9eae49b066586c2e",
+      "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
+      "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-01T10:45:45.695Z",
+      "excerpt": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "1db942af730e825a",
+      "title": "新版百团大战？",
+      "url": "https://www.v2ex.com/t/1261282",
+      "source": "v2ex",
+      "publishedAt": "2026-12-01T07:29:08.000Z",
+      "score": 12,
+      "author": "sjjgpt",
+      "excerpt": "gemini 反重力刚才全员重置，Anthropic 也跟上给 claude 付费用户发免费重置券，OpenAI 也坐不住了，也官宣再来一波全局重置。",
+      "section": "cn-tech",
+      "rankScore": 0.823843
+    },
+    {
+      "id": "3a7e4dbb2dc7cc54",
+      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+      "url": "https://www.solidot.org/story?sid=86038",
+      "source": "solidot",
+      "publishedAt": "2026-12-01T08:58:26.000Z",
+      "excerpt": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。",
+      "section": "cn-tech",
+      "rankScore": 0.737205
+    },
+    {
+      "id": "36318c730fdb48d3",
+      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+      "url": "https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-01T10:43:19.000Z",
+      "author": "凌敏",
+      "section": "cn-tech",
+      "rankScore": 0.699321
+    },
+    {
+      "id": "22f859e72d4d4e24",
+      "title": "以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓",
+      "url": "https://www.oschina.net/news/503960",
+      "source": "oschina",
+      "publishedAt": "2026-12-01T10:19:54.000Z",
+      "excerpt": "2026年11月26日，由杭州市良渚新城管理委员会指导，极新主办，水母智能、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的【放量·2026极新AIGC创新大会】在杭州良渚芯云影视基地成功举办，汇聚了从技术先驱、产业巨头到跨界创变者的全行业智慧。 会上，极新联合烯牛数据发布了《2026 AIGC行业创新榜TOP10...",
+      "section": "cn-tech",
+      "rankScore": 0.623535
+    },
+    {
+      "id": "0b5cd7816ee22dca",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-01T10:23:27.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.",
+      "section": "security",
+      "rankScore": 0.693802
+    },
+    {
+      "id": "3180bdf493a3240c",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-01T09:37:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.",
+      "section": "security",
+      "rankScore": 0.680904
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
