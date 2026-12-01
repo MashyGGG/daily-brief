@@ -1,0 +1,329 @@
+{
+  "date": "2026-11-30",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-01T00:02:03.649Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "2e508b5354623e38",
+      "title": "巴黎上诉法院判处萨科齐五年监禁 前总统上诉最高法",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E5%B7%B4%E9%BB%8E%E4%B8%8A%E8%AF%89%E6%B3%95%E9%99%A2%E5%88%A4%E5%A4%84%E8%90%A8%E7%A7%91%E9%BD%90%E4%BA%94%E5%B9%B4%E7%9B%91%E7%A6%81-%E5%89%8D%E6%80%BB%E7%BB%9F%E4%B8%8A%E8%AF%89%E6%9C%80%E9%AB%98%E6%B3%95",
+      "source": "rfi-zh",
+      "publishedAt": "2026-11-30T22:52:33.000Z",
+      "author": "安德烈",
+      "excerpt": "被控涉嫌利比亚献金案，巴黎上诉法院周一判处法国前总统萨科齐五年监禁，法院认定其犯下“共谋罪”，“削弱了法国政体”，但萨科齐当即上诉最高法院。",
+      "section": "news",
+      "rankScore": 0.664353
+    },
+    {
+      "id": "5eaa6b009ffa5198",
+      "title": "陈吉宁骤然落马 胡春华为何急于表忠",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E9%99%88%E5%90%89%E5%AE%81%E9%AA%A4%E7%84%B6%E8%90%BD%E9%A9%AC-%E8%83%A1%E6%98%A5%E5%8D%8E%E4%B8%BA%E4%BD%95%E6%80%A5%E4%BA%8E%E8%A1%A8%E5%BF%A0",
+      "source": "rfi-zh",
+      "publishedAt": "2026-11-30T22:41:59.000Z",
+      "author": "安德烈",
+      "excerpt": "中共政治局委员、上海市委书记陈吉宁落马几天之后，曾任政治局委员，现任全国政协副主席的胡春华撰文向习近平表忠：“始终忠诚核心、拥戴核心”，句式颇有文革风，有人指这是为了自保，也有分析认为这是“寒蝉效应” ，波及的远不止胡春华。",
+      "section": "news",
+      "rankScore": 0.658935
+    },
+    {
+      "id": "5636913a1c87e4e3",
+      "title": "民主党准备国会拷问黄仁勋 共和党突缩小质询范围 情报委员会遭排除",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E6%B0%91%E4%B8%BB%E5%85%9A%E5%87%86%E5%A4%87%E5%9B%BD%E4%BC%9A%E6%8B%B7%E9%97%AE%E9%BB%84%E4%BB%81%E5%8B%8B-%E5%85%B1%E5%92%8C%E5%85%9A%E7%AA%81%E7%BC%A9%E5%B0%8F%E8%B4%A8%E8%AF%A2%E8%8C%83%E5%9B%B4-%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E9%81%AD%E6%8E%92%E9%99%A4",
+      "source": "rfi-zh",
+      "publishedAt": "2026-11-30T21:53:09.000Z",
+      "author": "华盛顿特约记者 陈米亚",
+      "excerpt": "美国英伟达（Nvidia）执行长黄仁勋本周赴国会接受质询前，调查安排突然出现变化。众议院情报委员会将不再参与原定周二举行的闭门访谈，意味原本准备追问黄仁勋与涉嫌中国间谍黄乐关系的民主党首席议员海姆斯（Jim Himes），以及情报委员会共和党主席克劳福德（Rick Crawford），都无法直接参与这场质询。",
+      "section": "news",
+      "rankScore": 0.633892
+    },
+    {
+      "id": "93932e86c5182873",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-11-30T22:03:24.000Z",
+      "excerpt": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "section": "news",
+      "rankScore": 0.575233
+    },
+    {
+      "id": "22a8ddab3feeb864",
+      "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+      "source": "guardian-world",
+      "publishedAt": "2026-11-30T23:34:17.000Z",
+      "author": "Ed Pilkington",
+      "excerpt": "Trump officials move to appeal ruling in case of Nidal Hasan, convicted of killing 13 people in 2009 attack A federal judge in Kansas has ordered a halt in the pending execution of Nidal Hasan, the former US army major sentenced to death for murdering 13 people in a 2009 gun rampage, postponing…",
+      "section": "news",
+      "rankScore": 0.548604
+    },
+    {
+      "id": "98df786172e71f66",
+      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-11-30T23:28:16.000Z",
+      "author": "Adam Rasgon and Aaron Boxerman",
+      "excerpt": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+      "section": "news",
+      "rankScore": 0.546136
+    },
+    {
+      "id": "145d678042f6dafc",
+      "title": "Did Palestine just lose its staunchest supporter in Europe?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-11-30T22:22:05.000Z",
+      "excerpt": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
+      "section": "news",
+      "rankScore": 0.518984
+    },
+    {
+      "id": "f4819e8ec0f91176",
+      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
+      "url": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-11-30T14:55:33.000Z",
+      "excerpt": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
+      "section": "news",
+      "rankScore": 0.503686
+    },
+    {
+      "id": "1848deeec85b0d29",
+      "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.",
+      "url": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-11-30T23:59:11.000Z",
+      "author": "Jill Cowan and Corina Knoll",
+      "excerpt": "Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.",
+      "section": "news",
+      "rankScore": 0.488967
+    },
+    {
+      "id": "0a336ea88a5928ed",
+      "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+      "url": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-11-30T23:19:00.000Z",
+      "excerpt": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
+      "section": "news",
+      "rankScore": 0.474542
+    },
+    {
+      "id": "df34aa551a8f4cd0",
+      "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "source": "npr-news",
+      "publishedAt": "2026-11-30T22:12:15.000Z",
+      "author": "Robert Benincasa",
+      "excerpt": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+      "section": "news",
+      "rankScore": 0.450581
+    },
+    {
+      "id": "3a11031af87e560a",
+      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+      "source": "un-news-en",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "excerpt": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+      "section": "news",
+      "rankScore": 0.197827
+    },
+    {
+      "id": "54d411b889107384",
+      "title": "习言道｜对群众反映强烈的网络乱象，要敢于亮剑、重拳出击",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740358.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-11-30T23:41:33.000Z",
+      "excerpt": "12月1日出版的《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。这是习近平总书记2025年11月28日在二十届中央政治局第二十三次集体学习时的讲话。",
+      "section": "cn-news",
+      "rankScore": 0.75843
+    },
+    {
+      "id": "75764ab0ac3bc475",
+      "title": "直-20F、歼-35A、运-20B……多种硬核装备集结珠海，本届中国航展看点满满",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740364.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-11-30T23:37:46.000Z",
+      "excerpt": "11月30日，海军直-20J、直-8C舰载直升机，以及空军八一飞行表演队等多型战机先后飞抵广东珠海，将参加12月7日至13日举办的第十六届中国国际航空航天博览会(即中国航展)。",
+      "section": "cn-news",
+      "rankScore": 0.756296
+    },
+    {
+      "id": "0b9ce78dc05d451d",
+      "title": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wNnpOX0h4RTlIRWxlemZ5Z01VanBEUElIZEJLdGxFbmhaZDB3OHZzZVJwUXd6bENiWjAzOWhUTF8zWHZYTEk2VnR3QzhmVmhqUWM3YjVuTTdBUVRXZTZGSw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-11-30T23:14:00.000Z",
+      "excerpt": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
+      "section": "cn-news",
+      "rankScore": 0.607818
+    },
+    {
+      "id": "7e838363a7bb4256",
+      "title": "深圳高交会探展：炫酷之外，这些“底座”也值得细看",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TDBHVDEwWGpoN2VuV3NrenBEMFZpX0dTdHhIVzBuUV9qZ0JWakpiNDlxNG5TMGNmTGJYWFV6YUZyTjVMNFVhVWMwY2VoYzhhQnIwUlhFS2xtOFVwdXg1cw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-11-30T22:22:41.000Z",
+      "excerpt": "深圳高交会探展：炫酷之外，这些“底座”也值得细看",
+      "section": "cn-news",
+      "rankScore": 0.584133
+    },
+    {
+      "id": "ec728102539347ad",
+      "title": "‘Is it because I am a Chinese woman?’: flier questions removal from first class",
+      "url": "https://www.scmp.com/news/china/article/3376359/it-because-i-am-chinese-woman-flier-questions-removal-first-class",
+      "source": "scmp-china",
+      "publishedAt": "2026-11-30T23:51:26.000Z",
+      "author": "Nayan Seth",
+      "excerpt": "A Chinese passenger has questioned whether she was targeted over her race and nationality after American Airlines crew allegedly forced her and an Indian man out of the first-class cabin due to another passenger having a broken seat.",
+      "section": "cn-news",
+      "rankScore": 0.486185
+    },
+    {
+      "id": "47e35e4f05b65e4e",
+      "title": "四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740337.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-11-30T14:49:07.000Z",
+      "excerpt": "中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》。这是四川首次以省级地方性法规形式对蜀道进行系统性保护，形成线性文化遗产法治保护新范式。该条例将于2027年3月1日起施行。",
+      "section": "cn-news",
+      "rankScore": 0.458083
+    },
+    {
+      "id": "bae3dc6aab192567",
+      "title": "韩媒：韩国邮局网站遭黑客攻击 超73万用户信息被泄露",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740305.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-11-30T13:37:11.000Z",
+      "excerpt": "中新网11月30日电 据韩联社报道，当地时间30日，韩国科学技术信息通信部邮政事业本部表示，邮局网站遭受黑客攻击，导致73万余名用户的个人信息被泄露。",
+      "section": "cn-news",
+      "rankScore": 0.45546
+    },
+    {
+      "id": "4a14939fa84735ea",
+      "title": "以军在加沙地带南部开火，已致2死17伤",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXYVBfRlVlUk9WbzdmZGYyalNyZFZKZm5RRjhJN0x1ckIwUktVYTVDa3RIdU5tOXUxUUNPNnZfdTJuSm1Gbkh5SUh1czEtczRsZlZPcW1EekRpLUdRc0NaYWNnd3ZiYlR1?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-11-30T23:23:16.000Z",
+      "excerpt": "以军在加沙地带南部开火，已致2死17伤 中国新闻网 以军袭击无国界医生组织在加沙诊所致两名安保人员死亡，古特雷斯：感到震惊、悲痛 凤凰网 以军连续发动空袭，以防长：若哈马斯不解除武装将驱离100万加沙居民；美方施压落实停火；加沙污染严重传染病蔓延……巴以局势一文速览 Sohu 以军开火；伊朗传出爆炸声；特朗普：以色列组建新政府前不应打伊朗；美股收涨，Anthropic涨近16%丨每经早参 https://www.mrjjxw.com/ 一名联合国工作人员在以军空袭中身亡 中华军事",
+      "section": "cn-news",
+      "rankScore": 0.408063
+    },
+    {
+      "id": "e38563a7ddf3e0b1",
+      "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-11-30T14:39:43.000Z",
+      "excerpt": "中新网南宁11月30日电 (黄诗谊 林浩)11月30日，广西壮族自治区住房和城乡建设厅介绍，近日，广西壮族自治区人民政府印发《广西城市更新“十五五”规划》(以下简称《规划》)，围绕培育新动能、营造高品质生活空间、绿色低碳转型、增强安全韧性、传承八桂文化、提升治理能力等六大领域系统部署重点任务。",
+      "section": "cn-news",
+      "rankScore": 0.370457
+    },
+    {
+      "id": "ae3bd08feb1e6a7a",
+      "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+      "url": "https://www.cna.com.tw/news/acn/202611300302.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-11-30T14:04:12.000Z",
+      "excerpt": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅遊，以及金門產品能銷往大陸。",
+      "section": "cn-news",
+      "rankScore": 0.314724
+    },
+    {
+      "id": "b2114bb227d65994",
+      "title": "帮别人买高铁票 线上也能代开发票了！新规今起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740362.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T23:28:38.000Z",
+      "excerpt": "视频丨帮别人买高铁票 线上也能代开发票了！新规今起施行",
+      "section": "cn-life",
+      "rankScore": 0.819429
+    },
+    {
+      "id": "c7ad29ae8f6957fd",
+      "title": "“坏回暖”来了 最强厄尔尼诺如何影响今冬？",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740349.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T15:19:19.000Z",
+      "excerpt": "即将进入12月，按理说天气应该越来越冷，不过这两天，全国不少地区迎来气温大回暖。比如石家庄，今天15时，当地最高气温超过24℃，打破了当地11月下旬历史最高气温纪录。预计未来一周，我国大江南北的气温普遍处于较常年同期偏高的状态，而南方多地也将挑战12月最暖纪录。",
+      "section": "cn-life",
+      "rankScore": 0.518311
+    },
+    {
+      "id": "234f9113a1c915ed",
+      "title": "从“追着垃圾跑”到“管住垃圾生” 广西柳州全链条治理建筑垃圾“顽疾”",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740340.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T14:58:44.000Z",
+      "excerpt": "中新网柳州11月30日电 (林馨)“今年以来，我们实现了从‘追着垃圾跑’到‘管住垃圾生’，从‘人海巡查’到‘智慧监管’的变化，全链条治理建筑垃圾‘顽疾’。”广西柳州市柳北区综合行政执法局执法人员吴宗润日前表示。",
+      "section": "cn-life",
+      "rankScore": 0.505645
+    },
+    {
+      "id": "20c06f07762778ec",
+      "title": "哈尔滨市南岗区：冰雪季打卡百年“黄房子” 看老建筑“活起来”",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740343.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T14:58:08.000Z",
+      "excerpt": "中新网哈尔滨11月30日电(记者 刘锡菊)“紧扣以文铸魂、以旅提质、以商赋能的思路，持续推动百年历史街区品质升级、人气升温、消费增效。”30日，在哈尔滨市人民政府新闻办公室主办的“约会哈尔滨 冰雪暖世界”2026—2027年哈尔滨冰雪季系列新闻发布会(第三场)上，哈尔滨市南岗区副区长宁飞飞表示，该区在冰雪季期间，商文旅融合方面有三大创新举措，让花园街历史文化街区在冰雪季持续释放消费活力。",
+      "section": "cn-life",
+      "rankScore": 0.505275
+    },
+    {
+      "id": "8bafb921f1fddd70",
+      "title": "第五届中国研究生“双碳”创新与创意大赛落幕",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740338.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-11-30T14:55:56.000Z",
+      "excerpt": "中新网西安11月30日电 (记者 阿琳娜)第五届中国研究生“双碳”创新与创意大赛全国总决赛27日至29日在西安举行。自启动以来，大赛得到全国高校及科研院所的广泛关注和积极响应，共吸引来自全国387家研究生培养单位的5628支队伍踊跃报名，提交有效作品5107件，参赛规模再创历史新高。经初赛严格评审，共有来自全国各地的363支优秀团队、800余名参赛师生齐聚全国总决赛现场展开角逐。",
+      "section": "cn-life",
+      "rankScore": 0.503922
+    },
+    {
+      "id": "0e4bad1bf66dc401",
+      "title": "伴注意力缺陷多动障碍（ADHD）相关问题的儿童青少年强迫症状（OCS）临床特征",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBORmhhVm0tVEh3WnY4N1NQbkRsb1dVNDd2d1hkZzVHT2traU0tQmJiQldoSzF5TWFEMkxjeGU5WnhDZlVPYlZxeEp3SEMxUVRoTmhHcGo4MXBDRzY3alBVZUo0QnJMaHpjTVlCc3h3?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-11-30T23:57:59.000Z",
+      "excerpt": "伴注意力缺陷多动障碍（ADHD）相关问题的儿童青少年强迫症状（OCS）临床特征 生物通",
+      "section": "cn-life",
+      "rankScore": 0.488536
+    },
+    {
+      "id": "dc91759416bbada9",
+      "title": "受控环境农业（CEA）食品安全实践与FSMA法规认知：基于美国及加拿大124家生产经营者的跨截面调查",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FQnd4dlpwbU5oc2Y0ZXJJMklHRllHSlphZDlueThDSkxNR1JNVF9GcHlOMnctTDhpRjJxU0xsdXN0UG5ZWXlXUFo5Wlp3aDdiZ2xOQ0hSTXFPalZTSmRUNE5lVjhwcFREVVYxN1NR?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-11-30T23:57:52.000Z",
+      "excerpt": "受控环境农业（CEA）食品安全实践与FSMA法规认知：基于美国及加拿大124家生产经营者的跨截面调查 生物通",
+      "section": "cn-life",
+      "rankScore": 0.488494
+    },
+    {
+      "id": "329aa5b7abc9cc82",
+      "title": "2026年深入学习贯彻习近平生态文明思想研讨会在京举行",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wUFZnc2RxdlUydEhRVmh1WkRmZEVyY3daQmk3TWlFNjh2QmdkQUQtdkVBOFhYbzdDRGhRdWU3ajR1RzBZZHcwc2Z5UFVucGdieGdPd1VCV0Q0WXY2akNacDlwRjJaWEt0Qy11ekpsQkZOVGtSREE?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-11-30T15:41:36.000Z",
+      "excerpt": "2026年深入学习贯彻习近平生态文明思想研讨会在京举行 中华人民共和国生态环境部",
+      "section": "cn-life",
+      "rankScore": 0.354683
+    }
+  ],
+  "warnings": [
+    "source \"gn-world-zh\" failed: Error: HTTP 429",
+    "source \"jiemian\" failed: Error: HTTP 429",
+    "source \"gn-nation-zh\" failed: Error: HTTP 429",
+    "source \"gn-business-zh\" failed: Error: HTTP 429",
+    "source \"gn-minsheng\" failed: Error: HTTP 429",
+    "source \"gn-disaster\" failed: Error: HTTP 429",
+    "source \"gn-edu\" failed: Error: HTTP 429"
+  ]
+}
