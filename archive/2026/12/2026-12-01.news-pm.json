@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-01",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-02T08:54:41.175Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "bdaefe69bb3dfc65",
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-02T07:11:23.000Z",
+      "excerpt": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
+      "section": "news",
+      "rankScore": 0.776429
+    },
+    {
+      "id": "168f2329c4dc22ff",
+      "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
+      "url": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-02T04:50:00.000Z",
+      "excerpt": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
+      "section": "news",
+      "rankScore": 0.689424
+    },
+    {
+      "id": "a97fc270293ef1a5",
+      "title": "金正恩渴望被视为大国领袖，习近平满足了他的愿望",
+      "url": "https://cn.nytimes.com/asia-pacific/20261202/kim-jong-un-beijing-status-xi-nuclear/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-02T04:48:46.000Z",
+      "author": "CHOE SANG-HUN",
+      "excerpt": "金正恩一直渴望摆脱国际社会弃儿形象，试图将自己塑造为全球性大国领导人。随着平壤对中国和俄罗斯的战略价值日益增加，他似乎比以往任何时候都更接近实现这一目标。 Ahn Young-Joon/Associated Press 周二，韩国播出的电视画面中的中国领导人习近平与朝鲜领导人金正恩。金正恩在北京受到了国事访问礼遇。",
+      "section": "news",
+      "rankScore": 0.631276
+    },
+    {
+      "id": "e0082ec42962c44f",
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-02T08:23:26.000Z",
+      "excerpt": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+      "section": "news",
+      "rankScore": 0.615576
+    },
+    {
+      "id": "8ed6d2c786784dc4",
+      "title": "Judges to be required to warn juries about rape myths amid Russell Brand trial fallout",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-02T08:39:09.000Z",
+      "author": "Rajeev Syal",
+      "excerpt": "Victims’ commissioner for England and Wales hails plans, after jury was told Brand complainants ‘had not resisted’ Judges in in England and Wales will be legally required to warn juries not to be misled by rape myths during trials for sexual offences under changes planned by the government.",
+      "section": "news",
+      "rankScore": 0.553626
+    },
+    {
+      "id": "62ecdaad5623be38",
+      "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-02T08:33:54.000Z",
+      "excerpt": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
+      "section": "news",
+      "rankScore": 0.551472
+    },
+    {
+      "id": "df7dddeecbb67b22",
+      "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+      "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-02T05:21:24.000Z",
+      "author": "Elian Peltier",
+      "excerpt": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
+      "section": "news",
+      "rankScore": 0.472498
+    },
+    {
+      "id": "ae2b9e86fc9745f3",
+      "title": "Asian stocks pick up as AI demand resumes",
+      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+      "source": "ft-world",
+      "publishedAt": "2026-12-02T07:00:51.000Z",
+      "excerpt": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "section": "news",
+      "rankScore": 0.449136
+    },
+    {
+      "id": "b5f2f5b7d4bbe91c",
+      "title": "Bukele Has Outgrown El Salvador",
+      "url": "https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-02T06:06:28.000Z",
+      "author": "Will Freeman",
+      "excerpt": "El Salvador’s leader is expanding his reach.",
+      "section": "news",
+      "rankScore": 0.429613
+    },
+    {
+      "id": "4a49e3d83c0c8d22",
+      "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+      "source": "npr-news",
+      "publishedAt": "2026-12-02T05:29:32.000Z",
+      "author": "The Associated Press",
+      "excerpt": "Major League Baseball locked out its players in pursuit of a salary cap the union vows to fight, starting the sport's 10th work stoppage in a dispute that threatens opening day and the 2027 season.",
+      "section": "news",
+      "rankScore": 0.416355
+    },
+    {
+      "id": "ceeacbe67b659214",
+      "title": "金正恩访华：朝鲜正成功摆脱外交孤立，无核化目标越来越不现实",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E-%E6%9C%9D%E9%B2%9C%E6%AD%A3%E6%88%90%E5%8A%9F%E6%91%86%E8%84%B1%E5%A4%96%E4%BA%A4%E5%AD%A4%E7%AB%8B%EF%BC%8C%E6%97%A0%E6%A0%B8%E5%8C%96%E7%9B%AE%E6%A0%87%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%B8%8D%E7%8E%B0%E5%AE%9E",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-01T23:21:15.000Z",
+      "author": "阿曼亭",
+      "excerpt": "法国世界报周二就此表示，金正恩此次访华显示，中朝关系正在明显回暖。与此同时，朝鲜与俄罗斯的关系也日益密切，美国总统特朗普则不断向金正恩释放善意。种种迹象表明，朝鲜正在逐步摆脱长期以来的外交孤立，并重新成为国际政治舞台上不可忽视的力量。",
+      "section": "news",
+      "rankScore": 0.40593
+    },
+    {
+      "id": "691b90cf8cbe24a7",
+      "title": "巴基斯坦缉毒部队遭袭致6人身亡",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRmNxZ3NHeFd0S09sQUx5Wmp5cDdIVEFDR25xNkJTZFRKX3h3SlhWUjdkSFdJWmRkLS1jNEpaVjlqTnRWT0NfWlJFY3FGMnVpWFJnRk93RXVBbEctcnlpT1ByallHWDUx?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-02T07:51:50.000Z",
+      "excerpt": "巴基斯坦缉毒部队遭袭致6人身亡 中国新闻网 火箭弹未能达成目标，无人机精准补刀，巴军此次行动伤亡极低|巴基斯坦塔利班|俾路支解放军|巴军|无人机_新浪新闻 新浪网 遭武装分子伏击 巴基斯坦6名缉毒人员丧命 SWI swissinfo.ch 巴基斯坦一警察局遭袭，两名警察死亡 京报网 巴基斯坦在俾路支省开展反恐行动 击毙12名恐怖分子 中国新闻网",
+      "section": "news",
+      "rankScore": 0.400661
+    },
+    {
+      "id": "95aca6ba02b40368",
+      "title": "美国众议院通过法案 要求强制公开更多爱泼斯坦案文件",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741456.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-02T08:44:31.000Z",
+      "excerpt": "中新网12月2日电 据路透社报道，美国国会众议院12月1日以419票赞成、4票反对的结果，通过一项要求强制公开更多已故富商杰弗里·爱泼斯坦案相关文件的法案。该法案还需经参议院通过后，才能提交美国总统特朗普签署。",
+      "section": "cn-news",
+      "rankScore": 0.833742
+    },
+    {
+      "id": "02dca0bf3778fdbe",
+      "title": "中国持续深入打好长江保护修复攻坚战",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741446.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-02T08:44:35.000Z",
+      "excerpt": "中新网北京12月2日电 (记者 阮煜琳)中国长江生态环境保护取得了历史性成就，但推进长江大保护需要持续攻坚。",
+      "section": "cn-news",
+      "rankScore": 0.764301
+    },
+    {
+      "id": "05796650ed565afe",
+      "title": "住建部等九部门发文，到2030年打造一批高水平“城市治理智能体”",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBET090RVRsLXBweVBGQkgybWs0QW1ZODJZODNSUk9aV2tBSExfQ0dBeG94RWRwN2d3YTJ6UHFWaUNvdEtFVE5PTVhpUk5XV3ZFOE95aVZB?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-02T08:52:44.000Z",
+      "excerpt": "住建部等九部门发文，到2030年打造一批高水平“城市治理智能体” Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.629099
+    },
+    {
+      "id": "ec2a34a076df7c15",
+      "title": "晶采观察丨国潮国风体验热 透视文化消费新走向",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741432.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-02T08:52:15.000Z",
+      "excerpt": "百万报名，值得细看。但若仅关注数字，便容易错过热潮之中更深层的信号。近日，由中央广播电视总台央广网、云听联合主办的中华经典诵读大会(第四季)报名人数突破百万。活动全程免费、不设门槛，让诵读走近不同年龄、不同职业的群体，成为更多人可参与的日常文化体验。从一场诵读大会的百万报名，到更广阔的传统文化消费版图，热度背后是持续生长的土壤：据相关机构测算，2026年国潮相关市场规模预计达2.67万亿元，汉服产业规模约228亿元；博物馆文创连续多年成交增速超50%，线上观展群体中，18至34岁青年占比超八成。",
+      "section": "cn-news",
+      "rankScore": 0.628876
+    },
+    {
+      "id": "cafcb0044d06d663",
+      "title": "双线普法惠民生助企业 青岛筑牢农业农村法治建设屏障",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56aFRwUkRHTmhoZ1UyXzlVMlVWUG4xRzBHUjFQVFZkdmhvLWdVbU5URlNDazdoWGJTMzVhWnE2elhaMDFjbnNPc0R2d29kTGtVN2VfY3VqTDVNcUhwbjZIYQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-02T07:55:01.000Z",
+      "excerpt": "双线普法惠民生助企业 青岛筑牢农业农村法治建设屏障",
+      "section": "cn-news",
+      "rankScore": 0.60246
+    },
+    {
+      "id": "448e588856d9262e",
+      "title": "中国经济看“新”｜各显“神通”，中国游戏和动画电影走红海外市场",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnlOQlpHQXVuWjR4MmhNWEFVbE9MdkFaY2pVNWZNWDlSaUdHZkRyWTFtckNJRDg3VmNoQko1ekN0VWd3dTR1b2FVbzVuMktLc3dvUXRpUTNWek1XSlJEY2l5dkQzYjN1aG1ENE5IdGg0UFV5UlpxSkNZeTFXLUZHWU5iVVR0bUEz?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-02T07:55:30.000Z",
+      "excerpt": "中国经济看“新”｜各显“神通”，中国游戏和动画电影走红海外市场 新华网",
+      "section": "cn-news",
+      "rankScore": 0.535718
+    },
+    {
+      "id": "ebbd84c6e934beca",
+      "title": "巴西延長對中國公民免簽政策",
+      "url": "https://www.cna.com.tw/news/acn/202612020183.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-02T06:52:01.000Z",
+      "excerpt": "（中央社記者李雅雯上海2日電）巴西延長對中國公民短期免簽政策，俄羅斯表態擬將延長。中國外交部先前宣布，對49國單方面免簽政策延長至2028年12月31日，這49國也包括巴西、俄羅斯。",
+      "section": "cn-news",
+      "rankScore": 0.509674
+    },
+    {
+      "id": "c655ff8568e5702a",
+      "title": "Connectivity, not ideology, is shaping the new world order",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3376436/connectivity-not-ideology-shaping-new-world-order",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-02T08:30:08.000Z",
+      "author": "Kashif Hasan Khan",
+      "excerpt": "Emerging economies could account for more than half of global output by 2034, up from 39 per cent today, according to think tank Brics+ Thinking. This projected shift reflects a broader transformation in the international order, not only in geopolitical alignments but also in the global economy’s…",
+      "section": "cn-news",
+      "rankScore": 0.481186
+    },
+    {
+      "id": "90a89795f2181ba5",
+      "title": "21家闽企上榜“中国企业500强” 10家注册地位于福州",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xa1lDMWIzaGhSdjA5cHRkNzMzajBjQzdEa1ZTMW5FZkIyZmEyejVNMC1lUlpQMjFhdy13VDJ4bDVNSW03Q2w1OWZzb2Jmal96RVphQnpfMXRxX2tzeGdTenh4bl9Yb09Ba2JkbDc3SFpIYWlsWEh4UlVNdnlzY0E?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-02T07:13:00.000Z",
+      "excerpt": "21家闽企上榜“中国企业500强” 10家注册地位于福州 福建省工业和信息化厅 中国企业500强榜单上，江西这些老面孔有什么新变化 凤凰网江西 2026中国企业500强揭晓 国家电网蝉联榜首 小米跃升21位 新浪财经 湖北两家企业新上榜2026中国企业500强 新华网 “500强”，关键强在哪里 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.453497
+    },
+    {
+      "id": "eef3bda6231abb3c",
+      "title": "中国U17国足在本届U17世界杯上的失球球员都有谁？",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MTXNpVmNqWHpFQTBLTHItcGNEUDRBSTNsY3E1dUtZSXRWZDJfUE9BRzJHaEVvdmhvbHRwWGRlc3pKbDc0RnJZU3NvN3FpcURJVDR3UXBkWUx1ZFBVZ0gyYUc2VUJFX2xYcjA5WFptWldIQk91aXM4?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-02T07:43:40.000Z",
+      "excerpt": "中国U17国足在本届U17世界杯上的失球球员都有谁？ 新浪网 世少赛之后，中国足球的热情绪与冷思考 新华网 他们哭着告别世少赛，却让世界记住了名字 新浪新闻_手机新浪网 U17国足止步世界杯32强 年轻球员仍需更多历练 中国青年网 中国男足6战世界杯淘汰赛全败！41年0胜，进8球，丢19球 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.398148
+    },
+    {
+      "id": "01509a9bb940367c",
+      "title": "重庆完善政策体系精准帮扶就业困难人员",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741447.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-02T08:42:18.000Z",
+      "excerpt": "中新网重庆12月2日电(记者 钟旖)记者2日从重庆市人力资源和社会保障局获悉，该局联合重庆市财政局印发《关于进一步做好就业困难人员援助工作的通知》(以下简称《通知》)，从精准认定对象、完善政策支持、分类开展帮扶等方面作出系统安排，构建“及时发现、优先服务、精准帮扶、动态管理”的就业援助长效机制，帮助就业困难人员尽早就业、稳定就业。",
+      "section": "cn-life",
+      "rankScore": 0.832378
+    },
+    {
+      "id": "2d0f7374412aed84",
+      "title": "局部能见度低于50米！湖南发布大雾橙色预警",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUHNaaEV2TWx6Tk5ISHRMM2lSSktDUDhiZ1Q4REpfSHo4YjgtUGZTNGxITmZZTGpBS01zMkh1MmJ5MUdlQWFpY1FIWmZzNF9FYlVFMmY2a2w0SlhUcFln?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-02T08:37:49.000Z",
+      "excerpt": "局部能见度低于50米！湖南发布大雾橙色预警 新湖南",
+      "section": "cn-life",
+      "rankScore": 0.622214
+    },
+    {
+      "id": "e55eab0ed77ba5ab",
+      "title": "上海：乐业无碍会客厅助力残疾人就业 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlVqQmJrZzR0TURYQ2hmWW9HTEZncTA0enJpZ2lTT2l2dnZaVjBMU2FyLVdPY3Y4RXhQSjdSUS1KSlFKdUxFa3ExZ193TDJER0NyT1QyOXo4TDBqWlo5QWg0NElSc1h0Uzg2WC1pQW03WV9CNk5CWF94cnRHdmZTVDY2Q1BPaEdP?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-02T08:34:33.000Z",
+      "excerpt": "上海：乐业无碍会客厅助力残疾人就业 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.620706
+    },
+    {
+      "id": "0ade32be7d7473f4",
+      "title": "超重、肥胖的儿童青少年，能不能吃零食？",
+      "url": "https://www.chinanews.com.cn/life/2026/12-02/10741270.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-02T06:00:32.000Z",
+      "excerpt": "超重、肥胖的儿童青少年，能不能吃零食？｜健康大家谈",
+      "section": "cn-life",
+      "rankScore": 0.610691
+    },
+    {
+      "id": "3fd717b0e464fd4b",
+      "title": "习近平复信“读懂中国之友”",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OSWx5UkxlOXRneFBuY2ZBVzE1Zm40cmQwYnlJbDI1WG1QZWREZEJmMXVMVXhZcHR3ejdNcmtJSk9wSFU4TTFNWjdGUGhGMW9NVHE1bHJaX010S2RWakVqaXEtbUhvVC1mYUdQNTJfSEVSaWM?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-02T08:25:00.000Z",
+      "excerpt": "习近平复信“读懂中国之友” 外交部驻港公署",
+      "section": "cn-life",
+      "rankScore": 0.547821
+    },
+    {
+      "id": "7176c07f995f4662",
+      "title": "李子园旗下红葡萄复合果汁两次抽检不合格，使用食品添加剂被罚款 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZU5wX3VvaU90Y2xydGVtTUhqNDFVSjNteGZ3bnpHWWFITEFWQklSRXc1NDRtZ1VMdWNBU1Q4T2NyYl9OY196dzZJYnludUZPMURaUEVHWHMtYzRPS1EwN0k1RTd2SkdlRXJzVDhDek1YeVBRaEF0Z1J5ME5sWGc3SHJBZXBSbk1ZSE1jYw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-02T08:45:19.000Z",
+      "excerpt": "李子园旗下红葡萄复合果汁两次抽检不合格，使用食品添加剂被罚款 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.486637
+    },
+    {
+      "id": "63f69985691aa550",
+      "title": "柬埔寨新增艾滋病病毒感染人数实现大幅下降",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GQTFXREhmVWZvdnBHcHZlQ2lOOGFuNDFRRF96YTRIU1JDaWRWektiNmQyZG5RbWx6SjVSTXUtNXVZUEV0Tkw2MDJFZUlWU3NQQXAyZFgxWEZWQjdEeWxoS2FlTUVXM29G?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-02T06:54:59.000Z",
+      "excerpt": "柬埔寨新增艾滋病病毒感染人数实现大幅下降 中国新闻网",
+      "section": "cn-life",
+      "rankScore": 0.44703
+    },
+    {
+      "id": "ac5a187a6639f565",
+      "title": "教育部中外人文交流中心走进附属北京朝阳医院",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83VUt2RmZZc2dqLTVVVEdoUTF1MEE2TWNZUjJOLXdfMlc5aURvei1qWWFrQXJ5UGM3T1Nic1ZzTFR4Sk90VmxSYXJ6dkw5QjJYT3BiZk9LcDZKWGlycWZlazVwTmhoUVRlc2hmdkRZUWEyVFBkV3hkQkhR?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-02T08:47:46.000Z",
+      "excerpt": "教育部中外人文交流中心走进附属北京朝阳医院 首都医科大学",
+      "section": "cn-life",
+      "rankScore": 0.417871
+    }
+  ],
+  "warnings": []
+}
