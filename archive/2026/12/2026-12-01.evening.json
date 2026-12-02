@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-01",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-02T10:45:36.318Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "8cd0c38396496d69",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "hn-front",
+      "publishedAt": "2026-12-01T23:04:12.000Z",
+      "score": 1867,
+      "author": "United857",
+      "excerpt": "1867 points · 704 comments · https://news.ycombinator.com/item?id=50722317",
+      "section": "tech",
+      "rankScore": 0.769197
+    },
+    {
+      "id": "b68acb8829c103ea",
+      "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+      "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "author": "Omer Dogan",
+      "excerpt": "The mobile industry spent a decade treating serving cost as a rounding error and engagement as the metric that matters. With metered AI inference APIs, serving cost becomes dominant and latency moves outside the team's control.",
+      "section": "tech",
+      "rankScore": 0.69844
+    },
+    {
+      "id": "0b17a007202baa89",
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-02T10:35:55.000Z",
+      "author": "joshwcomeau.com via pralkarz",
+      "section": "tech",
+      "rankScore": 0.678002
+    },
+    {
+      "id": "8b5acd7f0064fc5e",
+      "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+      "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-02T05:40:00.000Z",
+      "author": "Eira May",
+      "excerpt": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\"",
+      "section": "tech",
+      "rankScore": 0.52675
+    },
+    {
+      "id": "0e2307ea2beef42a",
+      "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+      "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+      "source": "verge",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "author": "Andrew Liszewski",
+      "excerpt": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels.",
+      "section": "tech",
+      "rankScore": 0.474798
+    },
+    {
+      "id": "897f746000d23be4",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-01T21:10:28.000Z",
+      "excerpt": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…",
+      "section": "tech",
+      "rankScore": 0.311839
+    },
+    {
+      "id": "945c7f731376caa7",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining.",
+      "section": "ai",
+      "rankScore": 0.470521
+    },
+    {
+      "id": "c62a1e3f42e2a80d",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-01T23:08:10.000Z",
+      "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.",
+      "section": "ai",
+      "rankScore": 0.441464
+    },
+    {
+      "id": "22a82d49f3b587c0",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-02T00:02:51.000Z",
+      "author": "swyx .ai, Richard MacManus",
+      "excerpt": "December 1, 2026 — Amazon, the open frontier lab?",
+      "section": "ai",
+      "rankScore": 0.433319
+    },
+    {
+      "id": "c262a2050523c58c",
+      "title": "v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "source": "anthropic",
+      "publishedAt": "2026-12-01T22:12:28.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size…",
+      "section": "ai",
+      "rankScore": 0.426703
+    },
+    {
+      "id": "a5a3fd87c50978ba",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-02T10:45:36.318Z",
+      "excerpt": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "e9f6fb380a619d65",
+      "title": "在国内，怎么稳定地使用 Claude code 且不被封号，有解决方案吗 ？",
+      "url": "https://www.v2ex.com/t/1261598",
+      "source": "v2ex",
+      "publishedAt": "2026-12-02T07:16:39.000Z",
+      "score": 7,
+      "author": "rangerheart",
+      "excerpt": "我是一直使用 Codex，但是现在的 GPT-6.1 GPT-6.2 在文字输出方面太蠢了，想切换到 Claude 。 有种说法，大致的意思是，如果一个人在国内可以稳定地使用 Claude 且不被封号 ，那么这个人已经超过了 99.99% 的人了。 请教各位大佬，有稳定使用 Claude 的方案吗 ？ [租用国外的 MAC Mini ，然后远程连接] 这种方案除外。",
+      "section": "cn-tech",
+      "rankScore": 0.776698
+    },
+    {
+      "id": "caecbc1ff212ca77",
+      "title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
+      "url": "https://www.solidot.org/story?sid=86052",
+      "source": "solidot",
+      "publishedAt": "2026-12-02T09:35:02.000Z",
+      "excerpt": "欧盟哥白尼气候变化服务中心（C3S）的数据显示，11 月 1 日至 29 日全球平均地表气温比工业化前水平高 2.05℃，使该月成为首个全球平均气温较工业化前水平高出 2℃ 的月份。11 月连续 11 天气温都比工业化前水平高 2℃，其中 11 月 28 日创下比工业化前水平高 2.3℃ 的新温度异常纪录。有记录以来最热的 3 个 11 月都发生在过去 3 年，其中 2023 年 11 月是此前有记录以来最热的 11 月，当月全球平均气温比工业化前水平高 1.74℃，而今年 11 月以惊人幅度打破了纪录。",
+      "section": "cn-tech",
+      "rankScore": 0.733034
+    },
+    {
+      "id": "5b0fc20428eec35a",
+      "title": "早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！",
+      "url": "https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-02T10:39:21.000Z",
+      "author": "汪竹",
+      "section": "cn-tech",
+      "rankScore": 0.697021
+    },
+    {
+      "id": "b4a81804c93996a0",
+      "title": "现在的广告里，快没有“活人”了？",
+      "url": "https://www.36kr.com/p/4094636226844553",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-02T10:22:03.000Z",
+      "author": "慢放",
+      "excerpt": "“AI伪人”成了这个月社交媒体上最火的吐槽对象之一。 每个通勤上下班的打工人对此都深有体会。不知道从什么时候开始，地铁站、户外广告牌、灯箱上的模特图，开始整齐划一地换成“AI脸”：同样油亮的皮肤，同样弧度的笑，牙齿整齐得像一个模子倒出来的。广州体育西路站那条几十米的通道，两侧灯箱被这类广告占满，赶早班的人宁愿低着头快走。网友的评论出奇一致：“恐怖谷效应拉满”“说不上哪里不对，就是心里发毛”。 电商那边的问题更严重：四根手指的美甲图，三条腿的模特，断在半空的小臂，放大一看全是乱码的图片文字。有家标榜“手工饰品”店的海报，模特却长着三只手，有网友直言“广告都不是手工做的，产品能是吗？”",
+      "section": "cn-tech",
+      "rankScore": 0.619905
+    },
+    {
+      "id": "729b70a328a98555",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-02T06:22:12.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.",
+      "section": "security",
+      "rankScore": 0.574569
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
