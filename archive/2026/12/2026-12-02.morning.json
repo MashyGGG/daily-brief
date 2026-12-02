@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-02",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-02T17:23:21.856Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "91b373bc4d953f26",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "source": "hn-front",
+      "publishedAt": "2026-12-02T14:34:39.000Z",
+      "score": 371,
+      "author": "speckx",
+      "excerpt": "371 points · 515 comments · https://news.ycombinator.com/item?id=50729515",
+      "section": "tech",
+      "rankScore": 1.023762
+    },
+    {
+      "id": "6914eefdfc530fa4",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-02T17:23:21.856Z",
+      "score": 975,
+      "excerpt": "An agentic skills framework & software development methodology that works.",
+      "section": "tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "400c855cc6ce7ebb",
+      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-02T17:23:21.856Z",
+      "excerpt": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity,…",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "38c8d8e06fc64ea4",
+      "title": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-02T16:56:36.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "section": "tech",
+      "rankScore": 0.761822
+    },
+    {
+      "id": "f4b1a29a887e4b51",
+      "title": "How LLMs See a Picture",
+      "url": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-02T16:30:42.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’ll look at how LLMs see a picture.",
+      "section": "tech",
+      "rankScore": 0.753908
+    },
+    {
+      "id": "023ee96c7161a55a",
+      "title": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+      "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-02T14:53:00.000Z",
+      "author": "Leela Kumili",
+      "excerpt": "Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, and demand providers, using AdSpec and request extensions to keep product context out of the core marketplace.",
+      "section": "tech",
+      "rankScore": 0.7076
+    },
+    {
+      "id": "ee5301d315a1e203",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "huggingface",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "section": "ai",
+      "rankScore": 0.761256
+    },
+    {
+      "id": "c6b1fb1fbb5b1b5b",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "openai",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "section": "ai",
+      "rankScore": 0.512721
+    },
+    {
+      "id": "8e20b46ceda7fdc3",
+      "title": "Dec 2, 2026 Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "url": "https://tldr.tech/ai/2026-12-02",
+      "source": "tldr-ai",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "section": "ai",
+      "rankScore": 0.451194
+    },
+    {
+      "id": "f53d8f73a56db1ae",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-01T21:53:09.000Z",
+      "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python.",
+      "section": "ai",
+      "rankScore": 0.449929
+    },
+    {
+      "id": "bfee13175bd991cf",
+      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-02T17:23:21.856Z",
+      "excerpt": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "a2bc0f4c1c469ea0",
+      "title": "玩家在 Steam 上减少原价购买游戏",
+      "url": "https://www.solidot.org/story?sid=86058",
+      "source": "solidot",
+      "publishedAt": "2026-12-02T16:49:38.000Z",
+      "excerpt": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。",
+      "section": "cn-tech",
+      "rankScore": 0.759693
+    },
+    {
+      "id": "12a0733a870662ed",
+      "title": "高德竟然有免费的地图插件了",
+      "url": "https://www.v2ex.com/t/1261689",
+      "source": "v2ex",
+      "publishedAt": "2026-12-02T11:57:30.000Z",
+      "score": 6,
+      "author": "blacksheepQAQ",
+      "excerpt": "给别人写项目的时候用到了地图，本来自己搜了一圈发现商用的一年要起步 5 万，真的太夸张了 zzz,但是让 ai 帮忙搜了一下发现高德竟然出了个免费版本的，虽然阉割了挺多的，但是给用户扎个点画个线还比较合适， https://lbs.amap.com/api/uri-api/guide/embedded-map/embedded-route ，感觉确实挺好用，分享一下，可以拿这个可以白嫖用户地图的预算（虽然撒谎不太好，但是钱确实到手了",
+      "section": "cn-tech",
+      "rankScore": 0.728534
+    },
+    {
+      "id": "b350ee11950406cc",
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "url": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-02T17:04:31.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "section": "cn-tech",
+      "rankScore": 0.694765
+    },
+    {
+      "id": "dcedf4a888f55c0f",
+      "title": "AI办公下半场无人领跑",
+      "url": "https://www.36kr.com/p/4094808446343042",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-02T13:12:27.000Z",
+      "author": "冯大白",
+      "excerpt": "AI办公厂商想靠一个好模型长期压住对手，眼下越来越难，因为对手也能接入同一模型来服务自己的用户。能拉开差距的往往是软件怎样处理一笔信息不全的订单，有的直接删掉，有的标为“待核实”。用户改完这一笔后还得重做多少工作，也会影响产品体验。国内办公智能体的综合测评和主力工具调查，榜首已经是两款不同的产品。把完成同一道任务的订阅费、额外的调用费和经办人的返工时间都算进去，谁更划算，现有榜单还没给出答案。 11月12日， 豆包工作 把月之暗面的 Kimi K3.1 Pro加进了模型菜单。10月的SuperCLUE办公智能体评测中， 豆包工作 总分第一，月之暗面自己的 Kimi Work拿下了数据分析第一。",
+      "section": "cn-tech",
+      "rankScore": 0.567271
+    },
+    {
+      "id": "bebe2aa3363a76d2",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-02T15:30:43.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.",
+      "section": "security",
+      "rankScore": 0.668709
+    },
+    {
+      "id": "378e098eb565bed8",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.",
+      "section": "security",
+      "rankScore": 0.610177
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
