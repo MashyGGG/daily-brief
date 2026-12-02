@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-02",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-02T17:48:12.051Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "95ddcfd6b6433253",
+      "title": "BBC記者如何跟隨普京報導中美俄峰會",
+      "url": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-02T14:12:03.000Z",
+      "excerpt": "中美俄領導人的歷史性峰會究竟只是一次象徵性的合照機會，還是三人正計劃重新塑造當今的世界秩序？BBC俄羅斯編輯史蒂夫·羅森伯格跟隨普京來到深圳，向他提出這個問題，並記錄下這段旅程。",
+      "section": "news",
+      "rankScore": 0.76795
+    },
+    {
+      "id": "86c92ae729f3fb37",
+      "title": "美众议院拟于下周就禁止中国汽车法案进行投票",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261202-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BA%8E%E4%B8%8B%E5%91%A8%E5%B0%B1%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88%E8%BF%9B%E8%A1%8C%E6%8A%95%E7%A5%A8",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-02T16:45:30.000Z",
+      "author": "弗林",
+      "excerpt": "国会助手周三表示，美国众议院计划于下周通过快速通道程序，对中国汽车实施永久性禁令的法案进行表决。",
+      "section": "news",
+      "rankScore": 0.682583
+    },
+    {
+      "id": "52ad8a504948f4c0",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-02T17:43:20.000Z",
+      "excerpt": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "section": "news",
+      "rankScore": 0.628783
+    },
+    {
+      "id": "568a1502d94612a1",
+      "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-02T17:43:47.000Z",
+      "author": "Jason Horowitz",
+      "excerpt": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.",
+      "section": "news",
+      "rankScore": 0.559018
+    },
+    {
+      "id": "5dacee773b8929b7",
+      "title": "Supreme court hears oral arguments in key assault weapons case – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-02T17:39:08.000Z",
+      "author": "Shrai Popat (now) and Tom Ambrose (earlier)",
+      "excerpt": "Case centers around a challenge to state and local laws banning semiautomatic weapons such as AR-15-style rifles Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an…",
+      "section": "news",
+      "rankScore": 0.557985
+    },
+    {
+      "id": "816b52b8ecbb0113",
+      "title": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/2/witnessing-the-wounds-war-survivors-in-lebanon-and-iraq-heal-through-art?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "excerpt": "War survivors in Lebanon and Iraq find creative ways of processing their trauma through drama, art and self-expression.",
+      "section": "news",
+      "rankScore": 0.549289
+    },
+    {
+      "id": "2d734eb8ae874fdf",
+      "title": "黄仁勋接受国会议员质询，称英伟达没有违反任何法律",
+      "url": "https://cn.nytimes.com/usa/20261202/congress-jensen-huang-hearings/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-02T02:58:44.000Z",
+      "author": "CATIE EDMONDSON,DAVID McCABE,CECILIA KANG",
+      "excerpt": "议员对黄仁勋的质询持续了八个多小时。黄仁勋表示英伟达没有违法，称他不认为黄乐在与他往来期间为北京从事间谍活动，他也不曾向黄乐提供任何机密信息。 Haiyun Jiang/The New York Times 周二，英伟达首席执行官黄仁勋抵达国会，准备在议员面前闭门作证。",
+      "section": "news",
+      "rankScore": 0.498218
+    },
+    {
+      "id": "f2eb1d8e64eef8c0",
+      "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+      "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-02T17:33:41.000Z",
+      "author": "Quinn Glabicki",
+      "excerpt": "The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.",
+      "section": "news",
+      "rankScore": 0.487177
+    },
+    {
+      "id": "56dedfd22244b0aa",
+      "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
+      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-02T17:24:23.000Z",
+      "excerpt": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
+      "section": "news",
+      "rankScore": 0.485369
+    },
+    {
+      "id": "5f337661f258fe60",
+      "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+      "source": "npr-news",
+      "publishedAt": "2026-12-02T17:16:12.000Z",
+      "author": "Dave Davies",
+      "excerpt": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+      "section": "news",
+      "rankScore": 0.483778
+    },
+    {
+      "id": "c9a39c0390f98e0e",
+      "title": "英国宣布将制裁俄版“星链”研发企业",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qMnZteFh2SUFJV3pWcjJlZ2V0cDVLNWViUUJkQWxYUmhILXJ3YlBNZUxzalpSdW5zV2U1X1pzWU9EM0g5bkgtcU9hUDlyYnp6N0U0MzJERXdpTEdTRmN2bDVuaWlHR2thOVRaRFYzdm9ReGZicTdPZG1NN0dyQ0E?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-02T17:19:02.000Z",
+      "excerpt": "英国宣布将制裁俄版“星链”研发企业 新华网 英国宣布制裁五家企业 涉参与研发俄罗斯卫星网络系统 8world 乌克兰掌握俄罗斯“Rassvet”系统被用于军事目的的证据 - 伊利亚·帕夫连科 Mezha.net 英国制裁16家公司和1名个人——Meduza UA.NEWS 英国对ICS Holding、Bureau 1440和Gazprom Space Systems实施制裁 Mezha.net",
+      "section": "news",
+      "rankScore": 0.415139
+    },
+    {
+      "id": "cb65620f3b871984",
+      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "excerpt": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
+      "section": "news",
+      "rankScore": 0.361967
+    },
+    {
+      "id": "691e197db961d011",
+      "title": "中国成功发射迪迩六号、迪迩十一号空间试验器组合体",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741629.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-02T12:31:41.000Z",
+      "excerpt": "中新网北京12月2日电 (马帅莎 张艳)北京时间12月2日19时56分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭，成功将迪迩六号、迪迩十一号空间试验器组合体发射升空，组合体顺利进入预定轨道，发射任务取得圆满成功。(完)",
+      "section": "cn-news",
+      "rankScore": 0.734494
+    },
+    {
+      "id": "1a61ad88c4e9c7c9",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-02T15:38:23.000Z",
+      "excerpt": "工业和信息化部12月2日发布公示，将公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。",
+      "section": "cn-news",
+      "rankScore": 0.730334
+    },
+    {
+      "id": "029908cf41f849a4",
+      "title": "党校公开课｜助力人类减贫事业的“中国草”——林占熺教授的“种草”人生",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83SWpkSnZ1ZEgtdG9EdFlCVm83YXd5VTVIZ3R4Y1JZRlVCMXc2UkpZVUJMVlk4OVdrNk9iNHktTEZMXzdURE9icWZ4VFBvaGpFT2JlX3lkeG83TWFPM1dSeA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-02T15:38:01.000Z",
+      "excerpt": "党校公开课｜助力人类减贫事业的“中国草”——林占熺教授的“种草”人生",
+      "section": "cn-news",
+      "rankScore": 0.597454
+    },
+    {
+      "id": "79596e66b5997f85",
+      "title": "四川先进材料，在供需对接中寻找产业“咬合点”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-02T14:56:35.000Z",
+      "excerpt": "中新网眉山12月2日电 (单鹏)四川省先进材料产业链供需对接活动2日在眉山举行。会上发布的四川省先进材料产业链供需对接清单及技术成果供需清单，合计200余个条目，藏着四川先进材料产业真实的微观图景。",
+      "section": "cn-news",
+      "rankScore": 0.587096
+    },
+    {
+      "id": "4dd104daac61a330",
+      "title": "鲁比奥说俄乌冲突可能进一步外溢",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EOWNKWklxOWFZcVBLNjZoNllzaEUzN3JFYloteGxyaXhFNWlDNm9iVDd0Q2pDUC1MR0lUWnlPSkJyYW04NzZMVHFxOFpLeVdxdlZVbGhR?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-02T13:02:45.000Z",
+      "excerpt": "鲁比奥说俄乌冲突可能进一步外溢 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.558637
+    },
+    {
+      "id": "c1badda8ea410977",
+      "title": "江河奔涌向“智”行——广西水运提质升级一线见闻",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ3czQlVyRjNJei1nTURWa1gtNFVlMFB0cDB4Ykw5czhmTUprSlFGeVRPSUFvek5qS1hPRU40OHBTTHRMU0staGY1M1FuSTYtRnNya2dTYTdHa0xKNTJ6RW5TbkJjVUxVX2RuZ1J0WU1wX1dJTDhR?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-02T15:08:39.000Z",
+      "excerpt": "江河奔涌向“智”行——广西水运提质升级一线见闻 新华网 通航货运量达327万吨 平陆运河牵引广西向海扬帆 中国网 北部湾港集团召开江海联运工作调度会 统筹部署全力推动平陆运河江海联运过货量目标任务攻坚冲刺 新浪财经_金融信息服务商 广西加快布局临港适水产业 绿色船舶智造基地开工 Sohu 广西高水平打造平陆运河经济带 ——从“临江望海”迈向“通江达海” 昆明信息港",
+      "section": "cn-news",
+      "rankScore": 0.524544
+    },
+    {
+      "id": "1d591f97be3a6af0",
+      "title": "中國留學生東京推人落軌亡案新聞影片 中國社群平台下架",
+      "url": "https://www.cna.com.tw/news/acn/202612020342.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-02T15:07:54.000Z",
+      "excerpt": "（中央社台北2日電）日本東京JR馬喰町站日前發生女大學生遭中國籍男留學生推落月台身亡事件，據X平台帳號「李老師不是你老師」貼文指出，中國多家官媒報導的影片遭微信下架。",
+      "section": "cn-news",
+      "rankScore": 0.524378
+    },
+    {
+      "id": "f0d5f088d0baaa8e",
+      "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVkNTRTNLQ2dCdHdWSU45YTA1d2NZNWxkdUpQZmdZVEJjOTE2QUVSeUNHeTgwM1IwUkVSckFud2ZocHZGYWlNYjZoQnYyM2NwV2Z2bGdQYW5mTmprb3BFVElkRjBReGs1X0NNMkR5ZXBoS1pydW0zZkhQdHV3S1kxb0xZdEwxZzNDNG1KekhWSldqbEZuQ2RSTGE2dzIwbTVmcXhBanFKbE1HZ2dFRDJqN25DWGxLOFhlRjFMMnhLbWFCbzZZMGFFWnlvLXpqU3h0eGg5UlFEc1FXR2FYVTBNOXF0WkR6TFAtd2RCNnQyakptWFozbW9nU1JjMVJmVVIyNUJZcEhVTEhkcGVGOU94TEFyeXQycDd2bXRxT3hBVklTbzg3eVVpekR4SHHSAawCQVVfeXFMT0Y2Q0hFbUpGNi1aanIzM2hEUWVZdUFJa244VUF2NHpFQkw4ZzA4Qko4SnBXX01wQnQ2TkZmdUtqRlBxamUxZng0dHFwMG1oNFkwMDRGVjB5Z3ZYVnJHLUVDbl9jVkI0SDc2VTdWdGtFQldidnd0OTBsMTMxNkRzbjBNWHMyQnpsRkdIRmN2TTZqT0szM2RVWXVvaVd2SEstM08xSXNhRzRqaUdiNy1udkRRSWhiUWloRUhoMkRacDRiZXJLWW16Tk1za0xpb3ZlSFM2WXJWaGxmSTNyZlEwOTVwem9Fa3lvaVdPTUpHSUZvSjhiT2pKMTJYbksyRnNNQnpmb3cxdDBaaEdMWkN4VnFIZ0ZocFV0dWt3LUhucm01ME1TWEtfUldvSXYy?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-02T15:44:01.000Z",
+      "excerpt": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 DW.com 众院结束对黄仁勋近12小时的闭门问询，黄承认部分英伟达芯片被转运至中国 美国之音 辉达黄仁勋美国国会作证：不认为曾向黄乐泄漏感资讯 BBC 美议员披露：黄仁勋承认万斯直接致电董事会推动其复职，另有白宫人员向其索捐 凤凰网 黄仁勋，在众议院闭门听证会上说了些啥 新浪新闻_手机新浪网",
+      "section": "cn-news",
+      "rankScore": 0.465853
+    },
+    {
+      "id": "d3b7b64a54e70497",
+      "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
+      "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-02T14:28:20.000Z",
+      "author": "Liu Zhen",
+      "excerpt": "The Chinese military conducted aircraft combat-readiness patrols over the East China Sea, sending a message to Japan about “provocations”, the People’s Liberation Army said on Wednesday.",
+      "section": "cn-news",
+      "rankScore": 0.451137
+    },
+    {
+      "id": "317e8ccbb825d2a5",
+      "title": "短池游泳世锦赛：唐钱婷破世界纪录 徐嘉余破亚洲纪录",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYMlZwVDIwTlVDZ0FVbmh0VXFpcmhZbnlON1ZUMnJYVllzTUt1WGdCX1VzbjNuMkFRa1Z2QkMxUWNmNURvTVBieHhiZnVabzFoX1ZTLXR5SUdTTmJJdXE0eG9sVjN2R0FHRThQR1doVy1VelozUmY4?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-02T15:32:46.000Z",
+      "excerpt": "短池游泳世锦赛：唐钱婷破世界纪录 徐嘉余破亚洲纪录 新华网 唐钱婷打破女子100米蛙泳短池世界纪录 新华网 北京短池世锦赛：中国队获一银一铜 唐钱婷破世界纪录 Sohu 唐钱婷100米蛙泳破世界纪录，晋级短池世锦赛决赛 新京报 唐钱婷_ 新浪网",
+      "section": "cn-news",
+      "rankScore": 0.397428
+    },
+    {
+      "id": "a0a180be45227b9e",
+      "title": "冲破“无碱之痛”困局 读懂民族工业自强密码",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-02T15:36:05.000Z",
+      "excerpt": "红星照耀中国·风骨“老字号”｜冲破“无碱之痛”困局 读懂民族工业自强密码",
+      "section": "cn-life",
+      "rankScore": 0.795961
+    },
+    {
+      "id": "c3e82a9858246c98",
+      "title": "南太平洋深夜的震动，新西兰海域4.3 级地震|欧洲地中海地震中心|新西兰_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JRFlOY1NwQU5MN0tScDVKcHc0dUhSTjRTcTJtQ3FvZFFTR1Q5ZDZjbnhnRWtlNFNoZnBGWjhQYzM2Y2p5OC1tVDZnbHN5Q2NORWl1WEhWUEh3MFIwaXNoRGkwNA?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-02T17:10:00.000Z",
+      "excerpt": "南太平洋深夜的震动，新西兰海域4.3 级地震|欧洲地中海地震中心|新西兰_新浪新闻 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.62045
+    },
+    {
+      "id": "74940dffdb227927",
+      "title": "【医学部】树立正确就业观 青春建功新征程",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMWW9XNnQyVGVsWFV3UlIyZnR6WVNnLUpXMnp4c0tHZm54ZlpWNlVFMmhJS19Qc3Rsd3BQWE41cWpKa2RZTEZxRHk0YWJ4ZjA5eWs3dVBRUS0?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-02T16:40:31.000Z",
+      "excerpt": "【医学部】树立正确就业观 青春建功新征程 武汉科技大学",
+      "section": "cn-life",
+      "rankScore": 0.613079
+    },
+    {
+      "id": "8a9b5b4e9c2136cd",
+      "title": "广东公共就业服务云平台",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aUlFnWWNLeUkzMHJGdWJtZzFqYndPOFY2SVpDd0EzdzJBbmhpcWltdzhpcF9ISGRfRDBNUlJnaXVJTXB5aExSYUhpOTBNZlJUMWtQSjNBWXo3R2tPbXZPYTJSdjRTRFlBNm5xaA?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-02T16:33:35.000Z",
+      "excerpt": "广东公共就业服务云平台 广东省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.543418
+    },
+    {
+      "id": "67659a110bfd08da",
+      "title": "拍照自带高光？这类美瞳走红，眼科医生提醒→",
+      "url": "https://www.chinanews.com.cn/life/2026/12-02/10741275.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-02T05:21:22.000Z",
+      "excerpt": "最近，定轴高光美瞳在社交平台走红，这类产品自带“水光感”，通常会在瞳孔下方位置固定透出一抹高光，被网友称作“拍照神器”。然而，也有网友称，佩戴没多久就出现了头晕、视物重影的情况，甚至有人眼睛刺痛、角膜受损。",
+      "section": "cn-life",
+      "rankScore": 0.492546
+    },
+    {
+      "id": "efd08be57c4dde5d",
+      "title": "SARS-CoV-2辅助蛋白Orf6靶向MTCH1引发线粒体功能障碍并驱动神经元坏死性凋亡",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ReHhFaUVwNFM0dEo4MER1NG1aTTcyR0ZaWDBsanYzVXpfbkhOcTdUZEhHRWFQekc4OUwtUDZiWWFQdG1XTnpsdjFEcFNmQUhfSlg4X3lLU0RBUXBXeW9aRGRxZ1JlTlVYdFBF?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-02T16:11:49.000Z",
+      "excerpt": "SARS-CoV-2辅助蛋白Orf6靶向MTCH1引发线粒体功能障碍并驱动神经元坏死性凋亡 生物通",
+      "section": "cn-life",
+      "rankScore": 0.471259
+    },
+    {
+      "id": "5e5d01f250127006",
+      "title": "福特在美召回70万辆 车厢内一氧化碳或泄漏",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qYk1EZ1ZyOHdpaHFiNi1yQVlZMWR0VkFzazJfOGlXY3YyQnNXRzN6LUxvYmhSMlFocUlaZmQ0djNMWlZUTWdYaFFkcw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-02T14:44:20.000Z",
+      "excerpt": "福特在美召回70万辆 车厢内一氧化碳或泄漏 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.454248
+    },
+    {
+      "id": "c6c45431d97100ac",
+      "title": "住建部、国家发改委、中央网信办、教育部、工信部、财政部、交通运输部、应急管理部、国家数据局，联合印发 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2swZHBpQXVfRXZyZldtUHJ5bDdXYmhKemRCMm94TXNxNE80SnI0Y3dtalRYeEVISjk3OGpmNFc5Wk1UQmlvUlhxLXJFMUFpRm5XTXY4UV9hZDhuQWxHRXloRUtvcXd4dk9LVlh6clhtS1VJd0lJWmVmVDJMZjAzbzhnSXFxa19tZkdzT3dwRQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "excerpt": "住建部、国家发改委、中央网信办、教育部、工信部、财政部、交通运输部、应急管理部、国家数据局，联合印发 21财经",
+      "section": "cn-life",
+      "rankScore": 0.391967
+    }
+  ],
+  "warnings": []
+}
