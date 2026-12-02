@@ -1,0 +1,75 @@
+{
+  "publishDate": "2026-12-01",
+  "lines": {
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-01",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-01",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 30,
+      "itemIds": [
+        "a5a3fd87c50978ba",
+        "9eae49b066586c2e",
+        "1db942af730e825a",
+        "90701f62ae9a0389",
+        "e9f6fb380a619d65",
+        "8cd0c38396496d69",
+        "3a7e4dbb2dc7cc54",
+        "caecbc1ff212ca77",
+        "36318c730fdb48d3",
+        "b68acb8829c103ea",
+        "5b0fc20428eec35a",
+        "0b5cd7816ee22dca",
+        "3180bdf493a3240c",
+        "0b17a007202baa89",
+        "81b00c118f9bcf3a",
+        "fe0b3d36058ef898",
+        "22f859e72d4d4e24",
+        "b4a81804c93996a0",
+        "729b70a328a98555",
+        "8b5acd7f0064fc5e",
+        "d4ba8bff59f53a96",
+        "c5deca971ffb10ed",
+        "0e2307ea2beef42a",
+        "df99b89ce9c5ae94",
+        "945c7f731376caa7",
+        "c62a1e3f42e2a80d",
+        "e236013b65fa18cd",
+        "22a82d49f3b587c0",
+        "c262a2050523c58c",
+        "bf4cfc887dc3de0b"
+      ],
+      "contentHash": "f3f9a93b1a8bc447",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "42a9696e-9c08-8185-a1f3-e53581ec1cba",
+          "url": "https://app.notion.com/p/2026-12-01-42a9696e9c088185a1f3e53581ec1cba",
+          "contentHash": "f3f9a93b1a8bc447",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-02T11:00:09.165Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7714596044802375731",
+          "url": "https://juejin.cn/editor/drafts/7714596044802375731",
+          "contentHash": "f3f9a93b1a8bc447",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-02T11:00:09.165Z",
+          "lastError": null
+        }
+      }
+    }
+  }
+}
