@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-03",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-03T13:18:22.433Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "f106bb5f62706043",
+      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
+      "url": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-03T09:17:24.000Z",
+      "excerpt": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
+      "section": "news",
+      "rankScore": 0.691708
+    },
+    {
+      "id": "9706786f51921f8f",
+      "title": "《快报》：中国既要保持对朝影响力又想满足西方要求",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261203-%E5%BF%AB%E6%8A%A5-%E4%B8%AD%E5%9B%BD%E6%97%A2%E8%A6%81%E4%BF%9D%E6%8C%81%E5%AF%B9%E6%9C%9D%E5%BD%B1%E5%93%8D%E5%8A%9B%E5%8F%88%E6%83%B3%E6%BB%A1%E8%B6%B3%E8%A5%BF%E6%96%B9%E8%A6%81%E6%B1%82",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-03T12:55:47.000Z",
+      "author": "瑞迪",
+      "excerpt": "3日出版的法国全国性大报除了一致悼念刚刚辞世的美国投资人巴菲特，回顾总结其生平之外，都各自从不同角度报道法国朝野围绕政府预算案的僵局，以及围绕明年大选各路政治力量合纵连横的努力等话题。在国际版，《十字架报》刊登文章，分别关注也门以及伊朗国内外形势对本国年轻人的影响。《费加罗报》和《回声报》都刊登文章，关注美国特朗普的反移民政策对美国劳动力市场造成的压力。《费加罗报》也以整版篇幅，展望将在明年初走马上任的美国新国会与特朗普政府间的紧张关系。各大日报今天没有关于中国的特别报道，但法国《快报》周刊和《观点》周刊都有文章评论朝鲜领导人金正恩刚刚结束的对中国的国事访问。",
+      "section": "news",
+      "rankScore": 0.688415
+    },
+    {
+      "id": "b6605bbbba1b9d49",
+      "title": "英伟达A800据报被用于训练一中国卫星AI模型 伊朗用该卫星监视美军设施",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261203-%E8%8B%B1%E4%BC%9F%E8%BE%BEa800%E6%8D%AE%E6%8A%A5%E8%A2%AB%E7%94%A8%E4%BA%8E%E8%AE%AD%E7%BB%83%E4%B8%80%E4%B8%AD%E5%9B%BD%E5%8D%AB%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%AF%A5%E5%8D%AB%E6%98%9F%E7%9B%91%E8%A7%86%E7%BE%8E%E5%86%9B%E8%AE%BE%E6%96%BD",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-03T12:55:05.000Z",
+      "author": "弗林",
+      "excerpt": "据美国消费者新闻与商业频道（CNBC）根据其审阅的文件报导称，英伟达的人工智能芯片曾被用于训练一颗由伊朗方面拥有的中国卫星的人工智能系统，该卫星曾目标中东的美军基地。",
+      "section": "news",
+      "rankScore": 0.688056
+    },
+    {
+      "id": "980e24222d961dc9",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-03T12:24:39.000Z",
+      "excerpt": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "section": "news",
+      "rankScore": 0.605204
+    },
+    {
+      "id": "d7867ae1eb96db1f",
+      "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-03T13:03:36.000Z",
+      "author": "Shrai Popat (now) and Tom Ambrose (earlier)",
+      "excerpt": "Huang will address lawmakers after nearly 12 hours of closed-door questioning by House lawmakers on Tuesday Nvidia’s Jensen Huang to be grilled by US lawmakers Sign up for the Breaking News US email US commerce secretary Howard Lutnick will testify before the Senate ⁠Banking Committee on 17…",
+      "section": "news",
+      "rankScore": 0.553939
+    },
+    {
+      "id": "cb855ab768dee1aa",
+      "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-03T12:31:55.000Z",
+      "excerpt": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu",
+      "section": "news",
+      "rankScore": 0.540941
+    },
+    {
+      "id": "af1719cf96665929",
+      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-03T12:10:33.000Z",
+      "author": "Constant Méheut and Olha Konovalova",
+      "excerpt": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+      "section": "news",
+      "rankScore": 0.532175
+    },
+    {
+      "id": "bbded1d4f52ad8c3",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-03T13:05:53.000Z",
+      "excerpt": "Circle and other US digital asset firms down in pre-market trading",
+      "section": "news",
+      "rankScore": 0.485516
+    },
+    {
+      "id": "c449221d710435e1",
+      "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+      "source": "npr-news",
+      "publishedAt": "2026-12-03T12:24:02.000Z",
+      "author": "Brittney Melton",
+      "excerpt": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+      "section": "news",
+      "rankScore": 0.470493
+    },
+    {
+      "id": "188f37b44664a1dc",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-03T12:23:38.000Z",
+      "author": "Isabella Kwai and Ryan Mac",
+      "excerpt": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+      "section": "news",
+      "rankScore": 0.47035
+    },
+    {
+      "id": "3aac9fe1743257d0",
+      "title": "香港热到破纪录，广东霸榜全国高温榜！冷空气啥时候来？ - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLW9YWExJeVV6SURfNjQzSWs1U1ltUlQ2RERrSFBoX09acnUwOEYyLVBnYV9uU1pUWFN3NXc3MHpOVmNReDNLVTh0Rjdrcl81ME9NZUpCSklyaXk0WWw1Sms4WjY3bGQtcnFWMElXbEtRQnBSQUxXU1ViX2dVOW03X0ItSFFGYzdFMk9mSXZvaEVuay1pY1BSUGl6NlRyNHdteVhfNXZUVUU1QjhJSzFFVi05SW1JOWZCWUVnZW1SbndQelFmZk9wTTU5bGgtX1FGajV6RmhaQQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-03T12:49:28.000Z",
+      "excerpt": "香港热到破纪录，广东霸榜全国高温榜！冷空气啥时候来？ 新浪财经_金融信息服务商",
+      "section": "news",
+      "rankScore": 0.411105
+    },
+    {
+      "id": "bc5068b2a1e9ff2b",
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "excerpt": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+      "section": "news",
+      "rankScore": 0.395885
+    },
+    {
+      "id": "f5223a735b068d82",
+      "title": "奶茶大战，又要来了？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742212.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-03T11:45:27.000Z",
+      "excerpt": "中新网北京12月3日电(左雨晴) 奶茶又打“价格战”？",
+      "section": "cn-news",
+      "rankScore": 0.782816
+    },
+    {
+      "id": "db31477edf4131ee",
+      "title": "湖北襄阳：打好“碧水保卫战” 筑牢水生态安全屏障",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742271.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-03T13:11:39.000Z",
+      "excerpt": "中新网襄阳12月3日电 (张倩龙 赵月)“襄阳以流域治理为总抓手，以水环境安全为硬约束，统筹上下游、联动干支流、兼顾水岸线，全方位打响‘碧水保卫战’。”湖北省襄阳市生态环境局党组成员、副局长胡文渊3日表示。",
+      "section": "cn-news",
+      "rankScore": 0.766207
+    },
+    {
+      "id": "2c3ca2b06ca2d6bb",
+      "title": "沙河股份：刘光万辞任总经理，继续担任董事长",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PZXNHZWV5Qk1DYm5pc1JGQlltWkpCYUhoZ0N4anFTWVlUV2NXZWE2YlFDbmxodWJ1S0RjRE9KLWtJMW1vWDRjZW4wMFg0bE5aWDd6bW1kdkQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-03T13:05:49.000Z",
+      "excerpt": "沙河股份：刘光万辞任总经理，继续担任董事长 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.624204
+    },
+    {
+      "id": "ef7f334ae061fda3",
+      "title": "合肥至香港再添直飞航线 每周航班量增至8班",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742227.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-03T12:47:56.000Z",
+      "excerpt": "中新社合肥12月3日电 (记者 张强)香港快运航空有限公司3日开通合肥至香港直飞航线。至此，合肥至香港每周航班量由4班增至8班。",
+      "section": "cn-news",
+      "rankScore": 0.615951
+    },
+    {
+      "id": "54404ad9e7de369c",
+      "title": "尊宪崇法｜AI创意短视频《一张神圣的选票》",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDSjBKZ3NnLXJ3djYybHdTaFIzZWhjazdwNHI3MFhqMlV0OVVHSG9TMWlnRk5JMTVfSkxhOVJaMmhPRzNkRVNnUlExTG92ZllJOHVzSXczM2RMNHI3QnpIWA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-03T10:36:00.000Z",
+      "excerpt": "尊宪崇法｜AI创意短视频《一张神圣的选票》",
+      "section": "cn-news",
+      "rankScore": 0.555058
+    },
+    {
+      "id": "809c9487029a026f",
+      "title": "中國更新境外中企安全指南 新增地緣政治風險管理",
+      "url": "https://www.cna.com.tw/news/acn/202612030306.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-03T12:30:19.000Z",
+      "excerpt": "（中央社記者張淑伶北京3日電）中國商務部今天發布第4版「境外中資企業機構和人員安全管理指南」，其中新增「地緣政治風險防範與管理」章節，在當前的國際形勢下，給予中資企業合規審查和法律方面的建議。",
+      "section": "cn-news",
+      "rankScore": 0.540284
+    },
+    {
+      "id": "f51d6d0c281fa1ca",
+      "title": "联合国《残疾人权利公约》通过20周年纪念大会在北京举行 谌贻琴出席并讲话",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TNk1Edjg0VzRnMkpFVlZhOVB6bm1mdmNuaWtCVTJEVWVMb3hrT01fMFJ4S1lzUWh5MVpsVjY2YVpPMW1aQ2wwQXY1TV8xZnZYQ200ODF5Q2M0UHVyRjRBOXVtSml5WWRHb3Z2TmFGbGYwM2lzajZz?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-03T11:40:33.000Z",
+      "excerpt": "联合国《残疾人权利公约》通过20周年纪念大会在北京举行 谌贻琴出席并讲话 新华网 新华鲜报｜三个“深刻变化”，我国持续充分保障残疾人权利 新华网 中国残联：我国残疾人事业发生三方面深刻变化 迈上新台阶 光明网 《残疾人权利公约》通过20周年 一组数据看成就 央视网 白皮书：残疾人无障碍获取文化产品和服务更有保障 中国日报网",
+      "section": "cn-news",
+      "rankScore": 0.519867
+    },
+    {
+      "id": "e7780dad309c2d6c",
+      "title": "Chinese firm launches commercial space station to test manufacturing in orbit",
+      "url": "https://www.scmp.com/news/china/science/article/3376699/chinese-firm-launches-commercial-space-station-test-manufacturing-orbit",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-03T13:00:15.000Z",
+      "author": "Ling Xin",
+      "excerpt": "A Chinese start-up launched an uncrewed lab on Wednesday that it hopes will grow into the country’s first private space station – a cheaper, faster rival to the state-run Tiangong for testing new computer chip materials, medicines and crop seeds.",
+      "section": "cn-news",
+      "rankScore": 0.483494
+    },
+    {
+      "id": "02bce9a605a9a48e",
+      "title": "2026企业家博鳌论坛聚焦“智能经济”",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNam8yY19mUlUtSEpJc2xQVW1FV0Y1RHNSQ2hObUw5T1VxcjJ1OGx0TXdYQlp5MkpKSlBCNVdaWVhkdFhRRWVjbVliQ0ZudGhuZW5IZEh3dER1ZTExa0dDbWFmR1NzSHAwQUV5VzdlbXlSajZkQVlkX2FzUW1VYko5bzFn?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-03T12:52:36.000Z",
+      "excerpt": "2026企业家博鳌论坛聚焦“智能经济” 新华网 李仲平：院企协同 共育智能经济新动能 新华网 俞力峰：AI的主战场在三维物理世界 让机器拥有思考的力量 新华网 锚定健康中国方向 共筑消费信任基石 万和制药亮相2026中国企业家博鳌论坛 中国日报网 尚驰杜海云： 深耕文化根脉 打造有温度有故事的民族品牌 新华网",
+      "section": "cn-news",
+      "rankScore": 0.480748
+    },
+    {
+      "id": "d17b6542697f2d86",
+      "title": "朝鲜官媒：金正恩访问中国天津 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ka09YZ3FoM0JlR3JPUFpSOG9HemxRaTRqd2VEcjJZWUwwc2JjdGlVRDljVzM0b3g3LVAyVkdUbkJXWTJzdXFGeE9XTFdsdDNNRWNYRFYzY0FzRHJvdzV4V3g3bVdWblHSAWxBVV95cUxNTFl5LW5sWFVPS1NycS04cll4LUoydlpqeHk5TDExcnlqOFhONGVWZXk4VkdEU0lWaW0yaGd2MThKMVhfNlNsLWlubVVCc2Q4V2xvem5KczBESnZlck1UcmJPSDlKS0lYZ2dKUXE?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-03T12:33:45.000Z",
+      "excerpt": "朝鲜官媒：金正恩访问中国天津 BBC 习近平和彭丽媛同金正恩夫妇茶叙 人民日报 王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津 中共中央对外联络部 金正恩渴望被视为大国领袖，习近平满足了他的愿望 纽约时报中文网 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 北京市人民政府门户网站",
+      "section": "cn-news",
+      "rankScore": 0.40627
+    },
+    {
+      "id": "b8a3dff8a8c39a31",
+      "title": "山西热血青年捐献造血干细胞：能救一个人是一件幸福的事",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742272.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-03T13:13:31.000Z",
+      "excerpt": "中新网太原12月3日电 (范丽芳 张梦)12月3日，山西省定点医院造血干细胞采集室内，血细胞分离机缓缓运转。躺在采集床上的林溪(化名)看着导管中流动的血液，神情平静。几个小时采集完成后，这份造血干细胞混悬液被第一时间送往远方，为素不相识的血液病患者带去重生希望。林溪由此成为太原市第128例、山西省第377例非血缘造血干细胞捐献者。",
+      "section": "cn-life",
+      "rankScore": 0.837011
+    },
+    {
+      "id": "f688e95d089b039d",
+      "title": "先行先试！江苏新就业形态用工工会劳动法律监督有了“操作手册”",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBreDRFSVRRMm5zdjVzd3JVS1M5ZktqZThMR2V0Y1FWYmN2Wkx3WF9CRDZjcklJN3RsZGRkUDJFMUFfeXZxNms1S2lMRUdJM2otR015NmRSU21Ud0hyaTRTYlNuREhxeWxJYUtrMzZNUQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-03T13:14:00.000Z",
+      "excerpt": "先行先试！江苏新就业形态用工工会劳动法律监督有了“操作手册” 紫牛新闻",
+      "section": "cn-life",
+      "rankScore": 0.627981
+    },
+    {
+      "id": "7299078f978af66e",
+      "title": "暴雨、暴雪，要来了",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtU3M3Q3gtZE9wUGd2bTZLMDZFWmIzX211MHJDUDdPNTgwLTdEdjFsZldjSUJacmMyWXhrOTZaMEpBRUNUR1ZXSEhlZy1VUUtGMGM0ajM0RG01Y3kyNHV1OXR3b3hQLXZfZGZDMklaVDlIODQ?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-03T13:13:07.000Z",
+      "excerpt": "暴雨、暴雪，要来了 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.627574
+    },
+    {
+      "id": "7282e66fe0263455",
+      "title": "打游戏结识“男友”从未见面 女子两年转账70余万元才发现被骗",
+      "url": "https://www.chinanews.com.cn/life/2026/12-03/10742115.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-03T09:06:54.000Z",
+      "excerpt": "近日，记者从成都市公安局龙泉驿区分局获悉，该局同安派出所接市民彭女士报警，称其被一名自称经营手机店的男子以购买手机、投资黄金、补缴税费等名义骗取70余万元。",
+      "section": "cn-life",
+      "rankScore": 0.571039
+    },
+    {
+      "id": "f8cbbfe0810bb6a8",
+      "title": "2026年12月3日外交部发言人毛宁主持例行记者会",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GeVY1dkNSMm9JRGF2TGVhTUhNRExpQmtLNEdkbUdDRlc5X1pVQWRrS1lzdUFLdnU2ZFgyb0JSeE05S2NhNG94aG5wcEZtNjRyd2dTbzdSM2szeEJRQU1GYU5MR3F1N25wUmVKYl9sQ1pDM0I1?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-03T10:55:00.000Z",
+      "excerpt": "2026年12月3日外交部发言人毛宁主持例行记者会 驻巴哈马大使馆",
+      "section": "cn-life",
+      "rankScore": 0.50118
+    },
+    {
+      "id": "89809a0055536378",
+      "title": "涉有毒废气泄漏缺陷，美国福特全球召回近80万辆汽车",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ySG8xLUFuTlZYZWNnemdmY1RlazRYOFpxSTNsTnVMWjlNR1hTZnphX2UzTUsxWWR3S095N1FWNXFCcDVDdUNzeWszT1hnOU0tMm1LT1JWVERNRlF5TFpZRA?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-03T12:45:03.000Z",
+      "excerpt": "涉有毒废气泄漏缺陷，美国福特全球召回近80万辆汽车 ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.478038
+    },
+    {
+      "id": "ae146e08158ad942",
+      "title": "阿姨加倍吃感冒药治病，没过两天手脚乱动“像跳舞”，医生提醒 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXlWZGFQakJQUUJia3BjbXA1UDZjQUE0aWtRaWItcmV6cmVzUnZXQmVkSWpsSHRaN3ctaXcwb1NwY3ZSMjlEd29CVEhYaEtNVHRJOHNjN05xQUNweVkwTU1haXpzOWhFZ2hVaTdWOXNFQi1ObDczMThldGMzRnVkZzY4dGVlUE5ZNnFxNw?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-03T11:27:28.000Z",
+      "excerpt": "阿姨加倍吃感冒药治病，没过两天手脚乱动“像跳舞”，医生提醒 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.450187
+    },
+    {
+      "id": "fbe5746ce48a1099",
+      "title": "国能电科院：情系山区教育 筑梦科技未来",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IRGhicFc4UEJmd2Z5aEt6dWJSeTYzRWs1enFPMzJGOUtwTm1xck9hMWFYNVRnajJZZlVvNWwtVnFMcTVaVnV2Y21nWE9faV9qVTZ1dmJLMklTcUZKd1BYNzYyVXc5Z3BjcC1SanZJMWI?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-03T11:48:01.000Z",
+      "excerpt": "国能电科院：情系山区教育 筑梦科技未来 中国能源新闻网",
+      "section": "cn-life",
+      "rankScore": 0.392198
+    }
+  ],
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted"
+  ]
+}
