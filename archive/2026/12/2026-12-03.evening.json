@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-03",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-03T15:00:27.216Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "95868ea63ee75abd",
+      "title": "Stop It. Just Stop It",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "source": "hn-front",
+      "publishedAt": "2026-12-03T12:40:15.000Z",
+      "score": 650,
+      "author": "surprisetalk",
+      "excerpt": "650 points · 320 comments · https://news.ycombinator.com/item?id=50744748",
+      "section": "tech",
+      "rankScore": 1.074884
+    },
+    {
+      "id": "642e314290b46a84",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-03T15:00:27.216Z",
+      "score": 687,
+      "excerpt": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "section": "tech",
+      "rankScore": 1.02
+    },
+    {
+      "id": "0aa8193471bdab3f",
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+      "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-03T15:00:27.216Z",
+      "excerpt": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image…",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "bbc2819e6564c9eb",
+      "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+      "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle compute charges. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.690839
+    },
+    {
+      "id": "cc2012504f902584",
+      "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
+      "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-03T14:40:39.000Z",
+      "author": "ergaster.org via andypiper",
+      "section": "tech",
+      "rankScore": 0.673305
+    },
+    {
+      "id": "05fa1774a53d680b",
+      "title": "Flock cuts 28% of its workforce as surveillance backlash grows",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-03T14:50:20.000Z",
+      "author": "Peter Wells, Financial Times",
+      "excerpt": "Flock is realizing that mass surveillance has a PR problem.",
+      "section": "tech",
+      "rankScore": 0.486627
+    },
+    {
+      "id": "4f45f7548bd2319c",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "section": "ai",
+      "rankScore": 0.839016
+    },
+    {
+      "id": "f14b85bf6d4059ca",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-03T05:06:41.000Z",
+      "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.",
+      "section": "ai",
+      "rankScore": 0.500703
+    },
+    {
+      "id": "ae14ed64f79934bc",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "huggingface",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "section": "ai",
+      "rankScore": 0.466641
+    },
+    {
+      "id": "addc83c0185039f2",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-03T02:15:24.000Z",
+      "author": "Latent.Space",
+      "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "section": "ai",
+      "rankScore": 0.369258
+    },
+    {
+      "id": "60d35c9578caf4a2",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-03T15:00:27.216Z",
+      "excerpt": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "6fa6991c0707fff3",
+      "title": "美国男性的睾酮水平过去十年略有上升",
+      "url": "https://www.solidot.org/story?sid=86069",
+      "source": "solidot",
+      "publishedAt": "2026-12-03T13:25:53.000Z",
+      "excerpt": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健康因素后得出的。这一结果对近期部分科学家的警告提出了挑战——这些科学家警告人类正面临一场全球性的男性生殖健康危机。这一男性危机可能并不存在。",
+      "section": "cn-tech",
+      "rankScore": 0.720463
+    },
+    {
+      "id": "9c7200a214daf44a",
+      "title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+      "url": "https://www.v2ex.com/t/1261947",
+      "source": "v2ex",
+      "publishedAt": "2026-12-03T08:42:12.000Z",
+      "score": 34,
+      "author": "HughLiang",
+      "excerpt": "今天去面了一个医疗方向的全栈岗位。因为 JD 上写的是“薪资面议”，我想着去看看也行。结果聊完，试用期只给 6K。听到这个数字我确实吓一跳，大概率是看我空窗期一年半，想狠狠压价。 简单交代下背景：我 13 年开发经验，纯技术流，一直专注写代码。因为一些原因空窗了一年半。这期间没闲着，尝试过无人机培训、AI 漫剧，还独立全栈开发了几个产品（虽然暂时没怎么推广，用户不多，但全链路的坑我都自己踩了一遍）。折腾一圈发现，自己最爱的还是安安静静写代码。 现在生存压力倒不大，但周围人（尤其是家里人）对我职业未来的焦虑，让我备受压力，甚至觉得“有 6K 的班上就不错了”。",
+      "section": "cn-tech",
+      "rankScore": 0.704141
+    },
+    {
+      "id": "fce44ee59306db42",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-03T14:49:52.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "section": "cn-tech",
+      "rankScore": 0.694959
+    },
+    {
+      "id": "06fe3fe3330b87fa",
+      "title": "警惕OpenAI，成为AI产业下一个“大雷”",
+      "url": "https://www.36kr.com/p/4096443947648002",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-03T12:46:56.000Z",
+      "author": "硅基观察Pro",
+      "excerpt": "OpenAI，现在可能正在变成AI行业最大的那个“雷”。 你敢信吗？今年3月，OpenAI还是资本市场的绝对顶流，顶着8520亿美元的天价估值，一口气融了1220亿美元，直接把全球私募融资的天花板给捅穿了。 这才过去八个多月，剧本直接反转。即便主动下调估值、缩减融资规模，OpenAI最新一轮200亿美元的融资却迟迟无法完成。 原因很简单，Anthropic的抢先上市，不仅为大模型行业建立了一个公开的估值锚，也进一步压缩了OpenAI在一级市场的估值溢价空间。 一家收入规模更小、经营效率更低、现金消耗更大的公司，却依然试图获得比竞争对手更高的估值。",
+      "section": "cn-tech",
+      "rankScore": 0.572777
+    },
+    {
+      "id": "6e126c1a2c637404",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-03T14:13:09.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.",
+      "section": "security",
+      "rankScore": 0.677474
+    },
+    {
+      "id": "569b72d7f29358e4",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-03T12:34:55.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques.",
+      "section": "security",
+      "rankScore": 0.630697
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
