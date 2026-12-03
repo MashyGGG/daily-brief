@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-03T21:28:56.325Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "818ec78c89241cda",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "hn-front",
+      "publishedAt": "2026-12-03T17:32:51.000Z",
+      "score": 526,
+      "author": "magru",
+      "excerpt": "526 points · 120 comments · https://news.ycombinator.com/item?id=50749376",
+      "section": "tech",
+      "rankScore": 1.045514
+    },
+    {
+      "id": "ee9dbdb569b36f5e",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-03T21:28:56.325Z",
+      "score": 588,
+      "excerpt": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "section": "tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "bc77f4cac71b3820",
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-03T21:28:56.325Z",
+      "excerpt": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "579b3a44198e9e5d",
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-03T17:20:57.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "section": "tech",
+      "rankScore": 0.694226
+    },
+    {
+      "id": "7cea1435f4224ac6",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "excerpt": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…",
+      "section": "tech",
+      "rankScore": 0.676901
+    },
+    {
+      "id": "a3267a780445e81f",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-03T19:04:00.000Z",
+      "author": "lr0.org via dgv",
+      "section": "tech",
+      "rankScore": 0.643246
+    },
+    {
+      "id": "5b6fbc5f500801c9",
+      "title": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "source": "anthropic",
+      "publishedAt": "2026-12-03T20:16:11.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and…",
+      "section": "ai",
+      "rankScore": 0.849738
+    },
+    {
+      "id": "98d53c01eb4669e2",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "huggingface",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "section": "ai",
+      "rankScore": 0.683311
+    },
+    {
+      "id": "6166d25c382a8e3f",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "openai",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "section": "ai",
+      "rankScore": 0.677452
+    },
+    {
+      "id": "2c61a93c47603086",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "section": "ai",
+      "rankScore": 0.641961
+    },
+    {
+      "id": "bd3d83191016b808",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-03T21:28:56.325Z",
+      "excerpt": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "e14a15ff73b56f15",
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-03T18:34:15.000Z",
+      "author": "禹鑫燚",
+      "section": "cn-tech",
+      "rankScore": 0.651475
+    },
+    {
+      "id": "b9c10f336a7aa36a",
+      "title": "水熊虫如何在无水条件下存活 30 年",
+      "url": "https://www.solidot.org/story?sid=86071",
+      "source": "solidot",
+      "publishedAt": "2026-12-03T14:16:25.000Z",
+      "excerpt": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。",
+      "section": "cn-tech",
+      "rankScore": 0.63784
+    },
+    {
+      "id": "4380da4b4ed2417b",
+      "title": "Python http.server 替代品：HFS mini 化繁为简的简易服务器",
+      "url": "https://www.v2ex.com/t/1261982",
+      "source": "v2ex",
+      "publishedAt": "2026-12-03T11:18:47.000Z",
+      "score": 14,
+      "author": "v2mo",
+      "excerpt": "平时临时启动一个静态服务或局域网传文件，用 python -m http.server 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 HFS Mini ，定位就是把这件事化繁为简， 绿色单文件、开箱即用 ： 核心特点 Go 语言单文件 + 资源内嵌，零依赖跨平台, 9MB,没有 Electron 前端资源直接打包进二进制文件，无 Node.js / Python 运行时依赖，100% 离线可用。",
+      "section": "cn-tech",
+      "rankScore": 0.593175
+    },
+    {
+      "id": "ab79420fe5465c6d",
+      "title": "AI霸权主义与奥本海默情结",
+      "url": "https://www.36kr.com/p/4096444243625220",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-03T12:43:14.000Z",
+      "author": "Odaily星球日报",
+      "excerpt": "最近几天，“密码学不存在了”成了热点话题。 11 月底，Anthropic 关于密码学研究取得重大突破的消息引发恐慌，传言称 AI 已经攻破了现代密码学体系，人类互联网世界的安全基石即将崩塌，比特币也在量子攻击的叙事恐慌中短线下跌。 11 月 30 日，Anthropic 正式公布了四篇关于格密码学的研究论文。但最终公布的研成果只是在理论层面取得了新的突破，其实际攻击所需要的计算资源远远超出了现实条件，也并不直接威胁比特币目前所使用的密码学体系。",
+      "section": "cn-tech",
+      "rankScore": 0.498574
+    },
+    {
+      "id": "bac1bf4a1e3f1fcb",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-03T17:24:41.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.",
+      "section": "security",
+      "rankScore": 0.632151
+    },
+    {
+      "id": "761987bbb2949f41",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses…",
+      "section": "security",
+      "rankScore": 0.541961
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
