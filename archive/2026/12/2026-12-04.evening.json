@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-04",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-04T20:43:56.022Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "ec486835e7090c2a",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-04T20:43:56.022Z",
+      "score": 743,
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "7a82c57ec7920891",
+      "title": "Richest 0.01% of Americans now hold more than in 1929",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "source": "hn-front",
+      "publishedAt": "2026-12-04T14:37:23.000Z",
+      "score": 525,
+      "author": "afavour",
+      "excerpt": "525 points · 356 comments · https://news.ycombinator.com/item?id=50761388",
+      "section": "tech",
+      "rankScore": 0.933701
+    },
+    {
+      "id": "a18de2181f389e51",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "source": "ts-devblog",
+      "publishedAt": "2026-12-04T18:47:44.000Z",
+      "author": "Daniel Rosenwasser",
+      "excerpt": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScript 7.1 Beta, we’ve shipped a number of additions, refinements, and performance improvements.",
+      "section": "tech",
+      "rankScore": 0.709133
+    },
+    {
+      "id": "24a5d990a398228d",
+      "title": "Towards Proof of Authorship",
+      "url": "https://evancz.dev/towards-proof-of-authorship",
+      "source": "lobsters",
+      "publishedAt": "2026-12-04T20:27:31.000Z",
+      "author": "evancz.dev via lenny",
+      "section": "tech",
+      "rankScore": 0.674878
+    },
+    {
+      "id": "5aa6062b697794ae",
+      "title": "We're hiring at ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-04T16:02:11.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "We’re hiring at ByteByteGo!",
+      "section": "tech",
+      "rankScore": 0.622416
+    },
+    {
+      "id": "0bee4cc4db449e6d",
+      "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+      "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-04T14:33:00.000Z",
+      "author": "Leela Kumili",
+      "excerpt": "Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents, PolyglotPiranha structural transformations, CI repair, and independent CodeCourt validation before changes reach owning teams for…",
+      "section": "tech",
+      "rankScore": 0.562617
+    },
+    {
+      "id": "3f2aa2daeec2c5fe",
+      "title": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "anthropic",
+      "publishedAt": "2026-12-04T19:25:32.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and…",
+      "section": "ai",
+      "rankScore": 0.828333
+    },
+    {
+      "id": "e486bf0b855721d1",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-04T19:48:56.000Z",
+      "author": "Basil Chatha",
+      "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "section": "ai",
+      "rankScore": 0.74119
+    },
+    {
+      "id": "4d0958e9b45b3080",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "openai",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "section": "ai",
+      "rankScore": 0.705992
+    },
+    {
+      "id": "996e1e38f1fdf347",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "huggingface",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "section": "ai",
+      "rankScore": 0.619375
+    },
+    {
+      "id": "15e7847ece52f382",
+      "title": "Bernie Sanders 呼吁对亿万富翁征税",
+      "url": "https://www.solidot.org/story?sid=86083",
+      "source": "solidot",
+      "publishedAt": "2026-12-04T17:06:06.000Z",
+      "excerpt": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。",
+      "section": "cn-tech",
+      "rankScore": 0.655897
+    },
+    {
+      "id": "36123e58dcfbc7ec",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-04T18:11:03.000Z",
+      "author": "飞野",
+      "section": "cn-tech",
+      "rankScore": 0.627198
+    },
+    {
+      "id": "f29cfb0d9375ac84",
+      "title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+      "url": "https://www.v2ex.com/t/1262254",
+      "source": "v2ex",
+      "publishedAt": "2026-12-04T10:00:13.000Z",
+      "score": 18,
+      "author": "joey7orz",
+      "excerpt": "用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。 听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究",
+      "section": "cn-tech",
+      "rankScore": 0.594121
+    },
+    {
+      "id": "c6bd4fd9394fc32d",
+      "title": "中国AI产业，正在重新分钱",
+      "url": "https://www.36kr.com/p/4097703509219201",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-04T13:01:46.000Z",
+      "author": "奇帆商业",
+      "excerpt": "12月2日，外媒援引四名知情人士报道称，腾讯、阿里和字节跳动正在重新评估2027年的算力采购计划，考虑将原本用于英伟达芯片及海外算力服务的部分预算转向国内。 腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将英伟达相关采购及租赁预算的最多一半转向国内供应商。三家公司的最终调整规模尚未确定。 国产芯片公司自然期待这笔生意。 英伟达少赚的钱，究竟有多少能被中国企业赚走？ 几家公司的财报，已经给出了一些线索。 01、英伟达少赚的钱，谁能赚走？ 腾讯今年第三季度的财报里，有一个颇为扎眼的数字：自由现金流净流出691亿元。 当季，腾讯资本开支付款达到651亿元，同比增长225%。",
+      "section": "cn-tech",
+      "rankScore": 0.431928
+    },
+    {
+      "id": "a58090c1d35072e4",
+      "title": "代码不再是瓶颈，那真正稀缺的是什么？",
+      "url": "https://www.oschina.net/news/504073",
+      "source": "oschina",
+      "publishedAt": "2026-12-04T11:38:41.000Z",
+      "excerpt": "去年从 KubeCon 回来，bexx 脑子里装着一个点子：用 Rust 写一个 Kubernetes Gateway API 控制器，后面接一个 Rust 写的代理。性能上有余量，内存安全上有保障，是个干净的系统级问题。当时整个生态里符合 Gateway API 规范的 Rust 控制器，只有一个。 真动手的时候卡住了。Rust 的 Kubernetes 客户端库一直没能拿到持续...",
+      "section": "cn-tech",
+      "rankScore": 0.396321
+    },
+    {
+      "id": "6756b306d0a216c1",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T16:16:11.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.",
+      "section": "security",
+      "rankScore": 0.5725
+    },
+    {
+      "id": "338246615160f7b5",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T12:02:04.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.",
+      "section": "security",
+      "rankScore": 0.451492
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
