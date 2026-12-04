@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-04",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-04T11:00:03.896Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "886ed9773424852b",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-04T11:00:03.896Z",
+      "score": 966,
+      "excerpt": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "section": "tech",
+      "rankScore": 1.02
+    },
+    {
+      "id": "d90cd4e913a49553",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "hn-front",
+      "publishedAt": "2026-12-04T02:12:12.000Z",
+      "score": 737,
+      "author": "Philpax",
+      "excerpt": "737 points · 166 comments · https://news.ycombinator.com/item?id=50755448",
+      "section": "tech",
+      "rankScore": 0.957378
+    },
+    {
+      "id": "9c96e56ab2e6b761",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-04T09:57:29.000Z",
+      "excerpt": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…",
+      "section": "tech",
+      "rankScore": 0.682616
+    },
+    {
+      "id": "d2e31c15321fca70",
+      "title": "Odin Just Broke Its ABI (On Purpose)",
+      "url": "https://youtu.be/OC0j7A2hn3A",
+      "source": "lobsters",
+      "publishedAt": "2026-12-04T09:24:24.000Z",
+      "author": "youtu.be via heavyrain266",
+      "section": "tech",
+      "rankScore": 0.656591
+    },
+    {
+      "id": "44f536cbb5f5d647",
+      "title": "Making an AI agent cite a source for every claim",
+      "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-03T23:07:14.000Z",
+      "author": "Paolo Montemurro",
+      "section": "tech",
+      "rankScore": 0.476892
+    },
+    {
+      "id": "14666af6fc2c444a",
+      "title": "My wife made me build this",
+      "url": "https://changelog.com/podcast/694",
+      "source": "changelog",
+      "publishedAt": "2026-12-03T20:00:00.000Z",
+      "excerpt": "John Nunemaker's wife asked for a better sign-up tool at a cat cafe. He typed what she needed into his phone, and by the time they got home, it worked. My friend John is back. He runs almost everything through Codex now, even being on call from his phone.",
+      "section": "tech",
+      "rankScore": 0.438732
+    },
+    {
+      "id": "a686b42a9a988e11",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-04T04:47:10.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "section": "ai",
+      "rankScore": 0.656059
+    },
+    {
+      "id": "255cdd39432fb849",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-03T23:59:21.000Z",
+      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships.",
+      "section": "ai",
+      "rankScore": 0.619762
+    },
+    {
+      "id": "e2a54fc233105914",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "huggingface",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "section": "ai",
+      "rankScore": 0.58123
+    },
+    {
+      "id": "a0e7913707f99c84",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "author": "News from Google Team",
+      "excerpt": "Here are Google’s latest AI updates from November 2026",
+      "section": "ai",
+      "rankScore": 0.399982
+    },
+    {
+      "id": "ce6c3679d2d9d761",
+      "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-04T11:00:03.896Z",
+      "excerpt": "美团在 MTGR 基础上提出统一推荐基座大模型 MTFM，首次实现外卖多个主要业务的统一精排模型。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "7ba96dcd5afbffbd",
+      "title": "在金融公司上班，仿佛回到了原始人时代",
+      "url": "https://www.v2ex.com/t/1262179",
+      "source": "v2ex",
+      "publishedAt": "2026-12-04T07:07:36.000Z",
+      "score": 35,
+      "author": "x97bgt",
+      "excerpt": "入职了一家金融公司。所有的服务器都无法连接外网，软件要从本机拷贝进去（已经大家的默认操作）。如果要申请 IT 帮忙装，一是好几层的审核，二是 IT 也不大情愿。这段时间就是一直在笔记本下安装包，然后手工传进去操作。我人麻了。",
+      "section": "cn-tech",
+      "rankScore": 0.808134
+    },
+    {
+      "id": "a407133890d24c3a",
+      "title": "亚马逊限制销售 AI 玩具",
+      "url": "https://www.solidot.org/story?sid=86077",
+      "source": "solidot",
+      "publishedAt": "2026-12-04T09:31:26.000Z",
+      "excerpt": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应或内容的产品。",
+      "section": "cn-tech",
+      "rankScore": 0.742918
+    },
+    {
+      "id": "b1464344346900b4",
+      "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
+      "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-04T10:20:15.000Z",
+      "author": "高梦霞",
+      "section": "cn-tech",
+      "rankScore": 0.68894
+    },
+    {
+      "id": "623235f89c849394",
+      "title": "日推里塞满AI音乐，冒犯了谁的听歌自由？",
+      "url": "https://www.36kr.com/p/4097704433632517",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-04T10:11:47.000Z",
+      "author": "锌刻度",
+      "excerpt": "近日，流媒体平台Tidal宣布了一件事：从12月9日起，下架所有被判定为“100% AI生成”的歌曲，已上线的分批清除，规模约2900万首。触发这一决定的数字很直接：被标记为纯AI的作品中，96%在过去三个月里的播放量为零。 而就在同一时期，赵本山买下AI翻唱歌曲《慌啥子嘛》的原版版权、亲自进棚录了真人版，上线三小时点赞破百万，话题播放量破2亿次。更早些时候，AI参与制作的《过来人》在短视频平台刷了屏。该视频上线当天抖音点赞破百万，很快就全平台累计播放量破亿，转发超过二百三十万次。",
+      "section": "cn-tech",
+      "rankScore": 0.61793
+    },
+    {
+      "id": "a6215dc18d61f349",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T09:56:39.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.",
+      "section": "security",
+      "rankScore": 0.682385
+    },
+    {
+      "id": "7182b09f8618189e",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T07:26:58.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.",
+      "section": "security",
+      "rankScore": 0.640806
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
