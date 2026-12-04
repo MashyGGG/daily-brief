@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-04",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-04T11:14:00.393Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "4b4a37fa85a47eac",
+      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-04T09:57:17.000Z",
+      "excerpt": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
+      "section": "news",
+      "rankScore": 0.814426
+    },
+    {
+      "id": "dae90e48dd2b1c29",
+      "title": "数次涉港府「敏感」日子悼念被捕 李盈姿首因违反国安例下「行动限制令」被捕",
+      "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261204-%E6%95%B0%E6%AC%A1%E6%B6%89%E6%B8%AF%E5%BA%9C-%E6%95%8F%E6%84%9F-%E6%97%A5%E5%AD%90%E6%82%BC%E5%BF%B5%E8%A2%AB%E6%8D%95-%E6%9D%8E%E7%9B%88%E5%A7%BF%E9%A6%96%E5%9B%A0%E8%BF%9D%E5%8F%8D%E5%9B%BD%E5%AE%89%E4%BE%8B%E4%B8%8B-%E8%A1%8C%E5%8A%A8%E9%99%90%E5%88%B6%E4%BB%A4-%E8%A2%AB%E6%8D%95",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-04T09:38:02.000Z",
+      "author": "香港特约记者 麦燕庭",
+      "excerpt": "在《港区国安法》生效后，仍于六四纪念日和 2019年社会运动相关「敏感」日子进行悼念的社运活跃人士李盈姿，早前因涉及在港铁太子站外悼念七年前8月31日在站内发生的警民冲突事件而被国安拘捕，後获保释出外候查，但她疑因进入保释条件中禁止进入的地方而被当局以违反《维护国家安全条例》(俗称 23条)之下的「行动限制令」而再次被捕，成为首宗因涉嫌违反23条相关限制令而被捕的公开个案，预料她而对牢狱的风险甚高。",
+      "section": "news",
+      "rankScore": 0.673341
+    },
+    {
+      "id": "aea82fea20e4ff36",
+      "title": "英伟达间谍丑闻的真正警示",
+      "url": "https://cn.nytimes.com/opinion/20261204/nvidia-spy-scandal-china/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-04T04:49:22.000Z",
+      "author": "ALEX JOSKE",
+      "excerpt": "黄仁勋丑闻将中国国安部在人工智能领域挑战美国的野心置于聚光灯下。未能认清中国情报行动的规模及其优先事项已经带来了巨大后果。 Illustration by The New York Times",
+      "section": "news",
+      "rankScore": 0.652471
+    },
+    {
+      "id": "93d46098387bf4f8",
+      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-04T11:09:58.000Z",
+      "excerpt": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "section": "news",
+      "rankScore": 0.62899
+    },
+    {
+      "id": "dabdaf0ecd8d6a18",
+      "title": "Why unhappy US consumers are spending $17.5m every minute",
+      "url": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-04T11:00:42.000Z",
+      "author": "Gaya Gupta",
+      "excerpt": "The psychology of money and spending is complicated, so the reason for the gap is complex Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season.",
+      "section": "news",
+      "rankScore": 0.557043
+    },
+    {
+      "id": "5a999cbf76b3d369",
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-04T10:24:28.000Z",
+      "excerpt": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+      "section": "news",
+      "rankScore": 0.548991
+    },
+    {
+      "id": "7fcf49fb26910aba",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-04T10:02:55.000Z",
+      "author": "David Gelles",
+      "excerpt": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "section": "news",
+      "rankScore": 0.544202
+    },
+    {
+      "id": "ad4a49d0918c2e48",
+      "title": "New York companies splash out on luxury loos in office amenity boom",
+      "url": "https://www.ft.com/content/1548f9ac-ec16-4b0f-8e6f-399f0ad12016?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-04T11:00:04.000Z",
+      "excerpt": "Designers, architects and real estate executives say groups are spending large sums to upgrade restrooms",
+      "section": "news",
+      "rankScore": 0.487289
+    },
+    {
+      "id": "7122e16bbb04faea",
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+      "source": "npr-news",
+      "publishedAt": "2026-12-04T10:58:32.000Z",
+      "author": "Ari Daniel",
+      "excerpt": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+      "section": "news",
+      "rankScore": 0.486991
+    },
+    {
+      "id": "5c80ae49f1f826d5",
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-04T10:04:12.000Z",
+      "author": "Kalley Huang",
+      "excerpt": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
+      "section": "news",
+      "rankScore": 0.476427
+    },
+    {
+      "id": "8c91578c76f8a63c",
+      "title": "尹锡悦涉“无人机事件”案二审被判有期徒刑23年",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3X3lDZnlNZWc2QjJzdFh6T3BzYnF1dDZ6Qm5UWFpubk5BWTFDUTB1NmhqWkNvQ29pNFVvSUJVZkQweElKeTg3ZU8wTlVxNXFQRXRFME9uVlQ2N1pad203NzJsR01FelRLeTVkRnBVQjFnWjNDSWdFVDh5SUlJM0E?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-04T09:36:10.000Z",
+      "excerpt": "尹锡悦涉“无人机事件”案二审被判有期徒刑23年 新华网 尹锡悦涉无人机案二审被判23年 凤凰网 “紧急戒严”风波两周年，尹锡悦夫妇的刑事案件进展如何？ ThePaper.cn 涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年 Sohu “诱朝进攻”未遂，尹锡悦涉无人机案二审获刑23年 Jiemian.com",
+      "section": "news",
+      "rankScore": 0.403693
+    },
+    {
+      "id": "69f62ad233f407cc",
+      "title": "Politics",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/03/politics",
+      "source": "economist-week",
+      "publishedAt": "2026-12-03T13:57:54.000Z",
+      "section": "news",
+      "rankScore": 0.241868
+    },
+    {
+      "id": "0173e019a49bf6a4",
+      "title": "日本大阪府突发火灾 人员伤亡情况不明",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-04T08:36:19.000Z",
+      "excerpt": "中新网12月4日电 据日本广播协会(NHK)报道，当地时间4日下午，日本大阪府藤井寺市发生火灾，暂不清楚是否有人员伤亡等情况。",
+      "section": "cn-news",
+      "rankScore": 0.787437
+    },
+    {
+      "id": "8568835bd2eb3a9e",
+      "title": "湖南长沙一店铺被指虐杀犬只 官方通报：已暂停营业",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742777.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-04T08:30:31.000Z",
+      "excerpt": "中新网12月4日电 据“开福市场监督”微信公众号消息，湖南省长沙市开福区市场监督管理局12月4日发布情况通报称，12月3日晚，有群众反映一店铺存在虐杀犬只行为，开福区市场监督管理局联合有关部门和属地街道、社区第一时间赶赴现场处置。经初步核查，该犬只系居民自家饲养，由犬只主人委托该店铺进行处理。目前，该店铺已暂停营业，涉事人员已被批评教育，相关调查工作正在开展中。",
+      "section": "cn-news",
+      "rankScore": 0.785503
+    },
+    {
+      "id": "628ea44a898a5a5a",
+      "title": "青海发布知识产权保护和运用“十五五”规划",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742937.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-04T10:53:29.000Z",
+      "excerpt": "中新网西宁12月4日电(祁增蓓)青海省“开局起步‘十五五’”主题系列新闻发布会知识产权保护和运用专场4日在西宁举行，对外解读《青海省知识产权保护和运用“十五五”规划》(以下简称《规划》)，明确未来五年高原知识产权强省建设实施路径。",
+      "section": "cn-news",
+      "rankScore": 0.763729
+    },
+    {
+      "id": "213162b7c0f82a11",
+      "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-04T10:34:14.000Z",
+      "excerpt": "中新网重庆12月4日电 (记者 刘相琳)空天信息产业国际生态大会3日至4日在重庆举行。会议期间，来自国内外的专家学者及业内人士，围绕空天信息产业的发展大势、技术前沿与创新路径展开交流讨论。",
+      "section": "cn-news",
+      "rankScore": 0.620057
+    },
+    {
+      "id": "217b84f99a605ec2",
+      "title": "马斯克遭股东灵魂拷问：你说未来钱不重要，那特斯拉的股票呢",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWVHhhTl8yOVRTakN1UmFQakZ4dktyMFUyLXFEdkc0OGZhZlVsQWRSZDBRRjhVbEUxakNQa2hqcFZqVHlFQ2tfSExpbGlYWHBjQURLU2FjcXVXMjB5REQtcQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-04T10:25:35.000Z",
+      "excerpt": "马斯克遭股东灵魂拷问：你说未来钱不重要，那特斯拉的股票呢 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.617894
+    },
+    {
+      "id": "57a3530e40ebd11d",
+      "title": "河北邢台发布通告！12 月 5 日 0 时起，解除主城区工作日尾号限行",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuT2IyMVZEZFNSbFZPek4xMXRFVVh2Ri1pd0ZxVzA2QUFlejVIQVpWWVpOa19vOUg0ZmtyUDltdWczUnhBNTFCZE5kQnBWLVVER0wzajFHV1VfdVE5N3hPRw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-04T09:33:19.000Z",
+      "excerpt": "河北邢台发布通告！12 月 5 日 0 时起，解除主城区工作日尾号限行",
+      "section": "cn-news",
+      "rankScore": 0.604828
+    },
+    {
+      "id": "457ce7ea58fc2d42",
+      "title": "亞股黑色星期五 中國A股三大指數收跌",
+      "url": "https://www.cna.com.tw/news/acn/202612040222.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-04T09:27:53.000Z",
+      "excerpt": "（中央社記者李雅雯上海4日電）中國A股三大指數今天集體開高，後來漲勢收斂、由紅翻綠。A股三大指數均以下跌作收，截至收盤，上證綜指收跌1.24%、深證成指收跌3.03%、創業板指收跌4.48%。",
+      "section": "cn-news",
+      "rankScore": 0.536417
+    },
+    {
+      "id": "ddb272611c97527a",
+      "title": "China pursues ethnic unity despite ‘headwinds’ such as foreign interference: official",
+      "url": "https://www.scmp.com/news/china/politics/article/3376896/china-pursues-ethnic-unity-despite-headwinds-such-foreign-interference-official",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-04T10:09:24.000Z",
+      "author": "Caroline Lin",
+      "excerpt": "China’s top ethnic affairs official says that despite Beijing making major anti-separatist gains, the country remains challenged by mounting foreign pushback under the pretext of “ethnic issues”, complicating its efforts to secure long-term stability in border regions.",
+      "section": "cn-news",
+      "rankScore": 0.477438
+    },
+    {
+      "id": "e1993e247370f683",
+      "title": "从“陆锁国”到枢纽，中国铁路助老挝“重绘地图”",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qcEtCY3hrSURfcXpCWjJWaFBQWFUzMHZEX0ZuV0tab3JVZkFvaEZRdTBUUEx6RW92UlB6ZWx0a1lKRU1GeERvdko2cTd0cEhnSExpWUNsa2xReGZNckVzdzRxUUtaZGlSTXVZVUpjRktpVm8?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-04T10:59:00.000Z",
+      "excerpt": "从“陆锁国”到枢纽，中国铁路助老挝“重绘地图” 观察者网 一带一路故事绘丨老挝青年李小明的火车司机梦 新华网 写在中老铁路开通运营五周年之际 中国日报网 图片报道 人民日报 新华全媒头条｜大道越山河 友谊联万家——写在中老铁路开通运营五周年之际 (4) 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.417499
+    },
+    {
+      "id": "28269acacfaaff49",
+      "title": "龍尾村單位內曝光 堆滿大量工具及雜物",
+      "url": "https://hk.news.yahoo.com/%E9%BE%8D%E5%B0%BE%E6%9D%91%E5%96%AE%E4%BD%8D%E5%85%A7%E6%9B%9D%E5%85%89-%E5%A0%86%E6%BB%BF%E5%A4%A7%E9%87%8F%E5%B7%A5%E5%85%B7%E5%8F%8A%E9%9B%9C%E7%89%A9-081128503.html",
+      "source": "yahoo-hk",
+      "publishedAt": "2026-12-04T00:11:28.000Z",
+      "excerpt": "記者今午到龍尾村視察，單位窗戶貼上隔熱紙，未拉上窗簾，靠近能看到單位內的情況。單位內沒有家具、梳化等，堆滿大量工具及雜物。",
+      "section": "cn-news",
+      "rankScore": 0.361173
+    },
+    {
+      "id": "20bd6b17675aa245",
+      "title": "城市更新让古城襄阳留住文化 记住乡愁",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-04T10:42:26.000Z",
+      "excerpt": "中新网襄阳12月4日电 (张倩龙 熊丹青 付梦婕)“襄阳以持续提升群众居住品质、增强城市综合竞争力为目标，统筹推进古城保护利用、旧城更新提质、新城兴产聚人‘三区’协同发展。”湖北省襄阳市住房和城市更新局副局长周冰4日介绍。",
+      "section": "cn-life",
+      "rankScore": 0.829476
+    },
+    {
+      "id": "e13826852c090619",
+      "title": "中国航油广东公司组织新员工赴广州应急安全体验馆开展实训",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90VGNFU3kwdFVyTm9JR2k3Sk1yZjZQbjlHNC1KY1NBQ2RkbFZSNG5kVFc1NFJ2dmpvTXR1eHNCUkdEZTNfbFVCbHM4WVR2TXFkQ0pFVTc1aGczZ3U0aVhvZTN2ODRXd3hhOEZmNQ?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-04T10:46:00.000Z",
+      "excerpt": "中国航油广东公司组织新员工赴广州应急安全体验馆开展实训 中国民航网",
+      "section": "cn-life",
+      "rankScore": 0.622998
+    },
+    {
+      "id": "7ccefe5dd1a27f66",
+      "title": "你以为是“休息”，其实很耗气血的5个习惯，很多人第一个就中招",
+      "url": "https://www.chinanews.com.cn/life/2026/12-04/10742674.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-04T06:25:36.000Z",
+      "excerpt": "平时累了，你是不是总想着：“赶紧躺下歇会儿”“睡个天昏地暗补补觉”或者“刷刷视频解解乏”？",
+      "section": "cn-life",
+      "rankScore": 0.619887
+    },
+    {
+      "id": "5b96bc5da36ed300",
+      "title": "求职 出行 游景区 重庆社保卡“一卡”搞定 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmN4MFZlODZjcS01RTJsTFJjejdZRDd2WUhBZmZ6SG04Y1llYkZYd0QwaWZUZ1FxSjNPRmx0ZkdNcmJTTUJmckZZd3BaMkl2elhCUVlWX1dLQkZURS1wMGd3c1pSWGxzdzg2U0hUd3pzQTNGcjNKTDlIVm1uNlB4Y0hHTlVpVndI?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-04T10:29:00.000Z",
+      "excerpt": "求职 出行 游景区 重庆社保卡“一卡”搞定 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.618748
+    },
+    {
+      "id": "3d0d03c8f8e3789c",
+      "title": "关于颁发2026年第十二批民用核安全设备焊接人员资格证书的通知",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oWTBfLUEwU3JITHk5X0E3RUVMZkZVU0hsSkE5QTk2a0F2T1VDbUdyNy1PV09Yeml4bThfSUg4SHVLRHJTenVKVWYyc2pnVU5mblpuWUUyRWdPUDFTWVgxX25acWwta19TdWtTRVhLd1NUcGEx?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-04T10:54:37.000Z",
+      "excerpt": "关于颁发2026年第十二批民用核安全设备焊接人员资格证书的通知 中华人民共和国生态环境部",
+      "section": "cn-life",
+      "rankScore": 0.555691
+    },
+    {
+      "id": "672572149d4be46b",
+      "title": "31岁男子自测HIV阳性隐瞒7年，入院时言语含糊走路不稳，母亲当场崩溃痛哭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vOE1xNHo0blBCTzJmLWJIZUVETlJuNm5WSnJXNUN4dUNWNXZqQmdxdTNzUjFUNDlzRU9ZdEowNFBjZXFoSkxuR2dyU2pncHhyLUVxN2tKdHhmM2NoMXFDVFNib2t1aDlHdG9GWQ?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-04T11:00:08.000Z",
+      "excerpt": "31岁男子自测HIV阳性隐瞒7年，入院时言语含糊走路不稳，母亲当场崩溃痛哭 温州新闻网 31岁男子自测HIV阳性隐瞒7年，入院时言语含糊走路不稳，最终确诊重症，母亲得知病情当场崩溃痛哭；医生唏嘘：他原本是有救治机会的 Sohu 确诊感染HIV这七年：从受助者到志愿者，我看见更多病友的隐忧与期待 ThePaper.cn 男子自测HIV隐瞒7年致脑部重症 逃避治疗代价惨重 中华网 31 岁隐瞒7 年，医生唏嘘：本可以像正常人一样生活|HIV|艾滋病|进行性多灶性脑白质病_新浪新闻 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.487302
+    },
+    {
+      "id": "9d25ba2aa06395c4",
+      "title": "12月4日港股药品及生物科技行业沽空数据盘点，康方生物、药明生物、百济神州沽空金额位居行业前三-证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3VzJIRC1aVnVzejVhSUJ1MmZOaVhGcmoyX2Q3LWlIUUVFbmRBcXlqTXFFbzhkSGd2WWJQNU9iTzQ4Y0F4SUxQY0FrWjlzVXZKRDJOekhZMGJ3SmFndEE?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-04T10:34:56.000Z",
+      "excerpt": "12月4日港股药品及生物科技行业沽空数据盘点，康方生物、药明生物、百济神州沽空金额位居行业前三-证券之星 证券之星",
+      "section": "cn-life",
+      "rankScore": 0.482402
+    },
+    {
+      "id": "cade74e73b381867",
+      "title": "农夫山泉：控股股东拟向钱塘教育基金会捐赠2.5亿股公司H股 约合100亿元人民币",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiczNsUWEwMUVjYnJHLUFaSGg4dW11UEttRlgzMFNqMzdwUnJHWkNPaXBCNmN3bTdqN2YzcWZmakg0elltb3FyNmQ2UFU2VEd4TUs1dXVReVNmQ3BiOHB0dGVPUQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-04T11:11:27.000Z",
+      "excerpt": "农夫山泉：控股股东拟向钱塘教育基金会捐赠2.5亿股公司H股 约合100亿元人民币 东方财富",
+      "section": "cn-life",
+      "rankScore": 0.419574
+    }
+  ],
+  "warnings": [
+    "source \"gn-nation-zh\" failed: Error: HTTP 429",
+    "source \"gn-business-zh\" failed: Error: HTTP 429"
+  ]
+}
