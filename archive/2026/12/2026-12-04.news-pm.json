@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-04",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-04T19:41:23.857Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "4d538a9fb6ff56ad",
+      "title": "美众院情报委员会要求黄仁勋9日出席其全体成员保密听证会",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261204-%E7%BE%8E%E4%BC%97%E9%99%A2%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E8%A6%81%E6%B1%82%E9%BB%84%E4%BB%81%E5%8B%8B9%E6%97%A5%E6%8E%A5%E5%8F%97%E5%85%B6%E5%85%A8%E4%BD%93%E6%88%90%E5%91%98%E4%BF%9D%E5%AF%86%E5%90%AC%E8%AF%81",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-04T18:29:17.000Z",
+      "author": "弗林",
+      "excerpt": "据美国众议院情报委员会的一位共和党发言人透露，该委员会希望在下周由其全体成员向英伟达首席执行官黄仁勋进行质询，而非仅由委员会中的两位两党领导人出面。",
+      "section": "news",
+      "rankScore": 0.663018
+    },
+    {
+      "id": "4af3bbdb4049ae42",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-04T19:07:37.000Z",
+      "excerpt": "Trump's former national security adviser is sentenced to six months in prison.",
+      "section": "news",
+      "rankScore": 0.614409
+    },
+    {
+      "id": "872087c55d4b9b8a",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-04T19:37:56.000Z",
+      "author": "Kiran Stacey Policy editor",
+      "excerpt": "Exclusive: PM said to want more radical overhaul of regulation and to have power to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham demanded a more radical rewrite to pave the way for public ownership.",
+      "section": "news",
+      "rankScore": 0.558579
+    },
+    {
+      "id": "6dc47bd1baccfdf2",
+      "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-04T19:34:49.000Z",
+      "excerpt": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
+      "section": "news",
+      "rankScore": 0.5573
+    },
+    {
+      "id": "56d85b172e4d6b83",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-04T19:17:46.000Z",
+      "author": "Jack Nicas and Diana Karla Hernández",
+      "excerpt": "A small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.",
+      "section": "news",
+      "rankScore": 0.550305
+    },
+    {
+      "id": "c5d2a950053a05d2",
+      "title": "黃仁勳在美國聽證會上說了什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-04T11:27:05.000Z",
+      "excerpt": "輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。",
+      "section": "news",
+      "rankScore": 0.535807
+    },
+    {
+      "id": "95335eab58ddb0f6",
+      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-04T19:27:01.000Z",
+      "author": "Glenn Thrush",
+      "excerpt": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+      "section": "news",
+      "rankScore": 0.484838
+    },
+    {
+      "id": "0ed7e152c049819f",
+      "title": "India overhauls tax relief system for offshore transactions",
+      "url": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-04T18:24:24.000Z",
+      "excerpt": "Narendra Modi’s government is trying to assuage overseas investors who were alarmed about a case involving US investment firm Tiger Global",
+      "section": "news",
+      "rankScore": 0.46236
+    },
+    {
+      "id": "316cddbaedacb43e",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "source": "npr-news",
+      "publishedAt": "2026-12-04T17:42:40.000Z",
+      "author": "Ryan Lucas",
+      "excerpt": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "section": "news",
+      "rankScore": 0.447379
+    },
+    {
+      "id": "3e093bdc3b2e4f43",
+      "title": "【子午播报】2026年12月4日",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143286",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "excerpt": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，生物多样性保护、气候韧性、乡村振兴、性别平等与社会包容，这些从来不是彼此孤立的议题。在云南，它们正汇成同一条通向可持续发展的路径。",
+      "section": "news",
+      "rankScore": 0.417047
+    },
+    {
+      "id": "c5ee2710f8f27720",
+      "title": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LdjVFSmhRcEVoUk9oRUw2eWRVNFNXTnBkYlEyR2hoRUREeGRYZmxyRXlIUUhXT3BlQzI0THVGQ1FkREtVaV8zNHprMmdoSXlhR18ybFhQek11a1pkcmxfREw4dG81RlBlMG1wYjA5dzJYUVlneV9zR2ZEWUV5aEE?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-04T17:36:05.000Z",
+      "excerpt": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判 新华网",
+      "section": "news",
+      "rankScore": 0.381442
+    },
+    {
+      "id": "02379aa6993404d4",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "excerpt": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+      "section": "news",
+      "rankScore": 0.278032
+    },
+    {
+      "id": "4b9a961fe23d35b1",
+      "title": "蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743127.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-04T16:01:50.000Z",
+      "excerpt": "第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海举办。12月4日上午，空军八一飞行表演队开展全流程演练，展示编排方案与飞行动作，为珠海航展开幕提前做好准备。“旱地拔葱”、双机对头交叉......精彩动作频频上演，蓝天之下，展现国家仪仗！更多惊喜，关注央视新闻特别节目《蓝天之约》。(总台记者 伊圣楠 刘强 霍锡鹏 康晓宇 王泽亮 商明清 王天语 杨德才)",
+      "section": "cn-news",
+      "rankScore": 0.646143
+    },
+    {
+      "id": "dcf2420edc59db8b",
+      "title": "山东17岁艺考生撞脸宋威龙、张凌赫等多位明星引关注，本人回应：不是混血，绝对“妈生脸”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wd2NLZGFRZzJBMmk2bjI1ajNFemlFdXpIWUJ3WGFCYXNnUlNnOVlZSVZrbWlhSnptOVJoT0VGNGV6b2tzczVkMmlKUDJrdFh6azRCLUtiVnV4X0l3UUZqbg?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-04T17:02:00.000Z",
+      "excerpt": "山东17岁艺考生撞脸宋威龙、张凌赫等多位明星引关注，本人回应：不是混血，绝对“妈生脸”",
+      "section": "cn-news",
+      "rankScore": 0.556432
+    },
+    {
+      "id": "ae979b58a2099bf5",
+      "title": "【中国游记】中式“量体裁衣”火了！外国人为啥爱来这里做衣服？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-04T15:31:08.000Z",
+      "excerpt": "在全球知名旅游测评网站Tripadvisor(猫途鹰)发布的上海必玩榜上，一个名为“南外滩轻纺面料市场”的地方高居第二位，人气仅次于外滩，超93%的网友给这里打出满分评分。",
+      "section": "cn-news",
+      "rankScore": 0.514493
+    },
+    {
+      "id": "581634ea2afe3815",
+      "title": "国内商品期市夜盘收盘多数下跌，能源品跌幅居前",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yeGdMT25fU2oyaDlsdkxuNEIxVzRhSWlQeDNYRWl1LVZsWERiNXE3T3hUWmN4ZjhGRmJia0VrOHE1UG41YlI5UmFxYkVJOGlIcm1pT1NldzE?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-04T15:06:23.000Z",
+      "excerpt": "国内商品期市夜盘收盘多数下跌，能源品跌幅居前 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.50307
+    },
+    {
+      "id": "c0bdbfc1ccae89f1",
+      "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+      "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-04T18:42:53.000Z",
+      "author": "Zhang Tong",
+      "excerpt": "A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare “migrate immediately” warning from the US National Security Agency.",
+      "section": "cn-news",
+      "rankScore": 0.468995
+    },
+    {
+      "id": "4fd79dbf1ca2b334",
+      "title": "航展彩排军迷用9倍镜看歼-20A 空中作战链条亮相",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44YTJacm5CQlhrVmljOF9wZHlDRE9hUzdTZ1hSQ25NdmFNekh6My0xZWJtbnBKdWJSVG1Ycl95WmdDN3dGUDJUMUFLcFhlZmtkbVg5SmRxdWtya244b2JOMmNsdGFXbzliMUQ5TEJBYTc?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-04T14:53:24.000Z",
+      "excerpt": "航展彩排军迷用9倍镜看歼-20A 空中作战链条亮相 中华军事",
+      "section": "cn-news",
+      "rankScore": 0.441847
+    },
+    {
+      "id": "77911ecc697d9928",
+      "title": "出售北京工廠後 資生堂再宣布12月底上海工廠停產",
+      "url": "https://www.cna.com.tw/news/acn/202612040317.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-04T14:33:21.000Z",
+      "excerpt": "（中央社台北4日電）日本化妝品公司資生堂今天宣布，將於本月底停止中國上海子公司工廠的生產，此舉是為優化生產和物流體制，提高全球工廠的整體產能利用率，並改善成本效益。資生堂於11月還出售旗下子公司與北京工廠，調整在中國的布局。",
+      "section": "cn-news",
+      "rankScore": 0.433621
+    },
+    {
+      "id": "d69fa0b1398df7e8",
+      "title": "日经指数大跌2.70% AI及半导体板块被抛售",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbEg3NUYzelZmT3dCc0RSbVlxb3JOdHRKY1pqTlBmbGVkVDRySUZLdHJrM0tjQXlxZlYxY01EdjNRSWZqbXFFVEk4c0ZXRkdnRlNhYVg5bw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-04T16:51:34.000Z",
+      "excerpt": "日经指数大跌2.70% AI及半导体板块被抛售 共同网 日股半日跌逾350点 香港電台 财联社12月4日电，日本日经225指数下跌2%至60,368.05点。 财联社电报 日本股市收低；截至收盘日经225指数下跌2.76% 提供者 Investing.com 英为财情 Investing.com",
+      "section": "cn-news",
+      "rankScore": 0.429035
+    },
+    {
+      "id": "f3ff4ca84930d93f",
+      "title": "16个！2026年国家先进制造业集群名单公布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742773.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-04T08:00:25.000Z",
+      "excerpt": "中新网12月4日电 据“工信微报”微信公众号消息，工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。",
+      "section": "cn-news",
+      "rankScore": 0.408627
+    },
+    {
+      "id": "0b1429aeebcf345c",
+      "title": "国际乒联混团世界杯：中国队九战全胜晋级四强",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52N2tjUmhCTTZNXzVrWjcxbWV2MzF6bHVnVkNJZGkwdU81bnpsZVVvVXVKcF9oQlhJQTdEMjVrWWNfOTU5aWJXWXY5eWJ5ZGhEdVpzMWxvT0h1eEJ6MlJLMTA5RFBpUHVCN0VjYUh1TWl5NmJuMTVj?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-04T15:05:23.000Z",
+      "excerpt": "国际乒联混团世界杯：中国队九战全胜晋级四强 新华网 乒乓球——混合团体世界杯小组赛：中国队胜瑞典队 新华网 小组赛九连胜收官，孙颖莎展望半决赛：德国女线百花齐放 ThePaper.cn 王楚钦轮休也不慌，替补咬回来，这才是敢变阵的本钱|卡尔伯格|王楚钦|周启豪|林诗栋|王曼昱|国乒_新浪新闻 新浪网 第二局遭逆转，周启豪有惊无险地2-1战胜卡尔伯格 懂球帝",
+      "section": "cn-news",
+      "rankScore": 0.335073
+    },
+    {
+      "id": "944833ae2cb4a31c",
+      "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-04T16:08:16.000Z",
+      "excerpt": "11月30日，由中宣部文明创建局、中央网信办网络传播局、广电总局宣传司、文化和旅游部资源开发司、中国文联国内联络部、中国作协创作联络部、中国国家铁路集团有限公司党组宣传部联合举办的“我的铁路风景”主题宣传“家国季”活动圆满结束。活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
+      "section": "cn-life",
+      "rankScore": 0.708842
+    },
+    {
+      "id": "2b0f6c732bb6ba64",
+      "title": "美国11月非农就业岗位萎缩 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGRmN0ZLRDBDUGFGYUFwc3JRbGNKZHRCbkV5WDF4U0VFNnMtMkZ2VmNTYVBBNnVoY090WFZqTl8yQk9mZk9xWDI1RFFuR09Pa1lMdF9neTZHUFdUcVZuWEEzX1lITmpXS0tfb1Fnakhrcy1kXzhNTm1ONE1lQjBmSXBsNTBTRm5SY0JuSg?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-04T18:10:28.000Z",
+      "excerpt": "美国11月非农就业岗位萎缩 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.588032
+    },
+    {
+      "id": "68e4e0e672cf4a74",
+      "title": "暴雨中打满全场 萨利巴复出冒险过关_足球新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqX2p2bDVZQnM0dW9qenNVUDZzVHRuSHl6YWVQTTlDWUstTldXSHNpYXJCQkdDb2tKa3ByUVNLSEs0OHZYWEFqY0F2YkRoZw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-04T17:13:00.000Z",
+      "excerpt": "暴雨中打满全场 萨利巴复出冒险过关_足球新闻 懂球帝",
+      "section": "cn-life",
+      "rankScore": 0.561509
+    },
+    {
+      "id": "be5b030a8a516fc7",
+      "title": "马刺从发展联盟召回中锋里德",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tSnAyeVpkdWlPLVQtWWQwRm56OWtKRDZwN1dVamZrTWpJOV9JU1dUS2dsbmpGV0dqY3dqNTU1UEM2MHRaRURaZUFtWFVacWtaVE1DeVJkWQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-04T17:01:00.000Z",
+      "excerpt": "马刺从发展联盟召回中锋里德 懂球帝",
+      "section": "cn-life",
+      "rankScore": 0.432421
+    },
+    {
+      "id": "e17f696c3f40a37c",
+      "title": "肠道乳杆菌介导苯丙氨酸转化为苯乳酸通过抑制ERK1/2-MAPK信号减轻动脉粥样硬化",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKa3dPV0lYckVGU3Z1VDE0dG9RQzRkMDNDbGFiMWltV0pRSERWMjZpSktrV0NDbFBiR0w3ell3RGNNN2thZE1sR0l3WXpCRm5zTkp6dkg3d0RZRnB1MmRkN1FjZkhaRFhsNVota19R?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-04T16:08:10.000Z",
+      "excerpt": "肠道乳杆菌介导苯丙氨酸转化为苯乳酸通过抑制ERK1/2-MAPK信号减轻动脉粥样硬化 生物通",
+      "section": "cn-life",
+      "rankScore": 0.413456
+    },
+    {
+      "id": "f79e3f540c83be68",
+      "title": "省委常委会召开会议",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kOWI5ZldLYWNtWTliMEg4MHRFT3N1MmNNR3g2TDFVZF8wSVRhVlM4V0prVUdpU3R6RE8tMGxOMHVDTjB6cFJGQ1NTTjlXMUxqSzZKNEpmQV85VjVLTDdZQ3ZpamFsa0Vq?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-04T12:56:14.000Z",
+      "excerpt": "省委常委会召开会议 南粤清风网",
+      "section": "cn-life",
+      "rankScore": 0.393779
+    },
+    {
+      "id": "292cafe36f626e06",
+      "title": "各地各部门举办国家宪法日系列宣传教育活动",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoT29oc0pWUVdLMmVEa0hnbHk0ZFVpYzY1ODNmNTN2RHZDYjh0VUtLZkVLUEFqaWJaaTR0UzRFUkpuN2dkelF0WG1EdUFMZ2RsMlJRV0JJeXdOQnppcTZDd0x5aXByalBKSGZHU0ZFUQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-04T17:16:00.000Z",
+      "excerpt": "各地各部门举办国家宪法日系列宣传教育活动 中国网",
+      "section": "cn-life",
+      "rankScore": 0.375262
+    },
+    {
+      "id": "76af2bb46ace78ea",
+      "title": "诺奖得主丁肇中回山东 一表现获网民盛赞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EdmotY1g0b1QzS3g5d21SZDZaeWc4NFZFeGhZejYzWkVQdk5iTV8xeUhwX1FaY0ZLTDdlODF3VUVQWkNXdm5lUkdOSDByemZYSTBTLTdwbzJoVkNCQU93T3ZnM2xnZw?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-04T16:07:09.000Z",
+      "excerpt": "诺奖得主丁肇中回山东 一表现获网民盛赞 焦点新闻",
+      "section": "cn-life",
+      "rankScore": 0.295065
+    }
+  ],
+  "warnings": []
+}
