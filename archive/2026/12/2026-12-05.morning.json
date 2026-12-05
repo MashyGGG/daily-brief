@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-05",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-05T03:35:24.020Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "8ab81f72a8f0a428",
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-05T03:35:24.020Z",
+      "score": 297,
+      "section": "tech",
+      "rankScore": 1.128
+    },
+    {
+      "id": "aee5fa58f20d673e",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-04T12:37:52.000Z",
+      "score": 673,
+      "author": "DeepLogin",
+      "excerpt": "673 points · 265 comments · https://news.ycombinator.com/item?id=50759957",
+      "section": "tech",
+      "rankScore": 0.888408
+    },
+    {
+      "id": "a4af6b214d8388ed",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-05T02:27:35.000Z",
+      "author": "modulovalue.com by modulovalue",
+      "section": "tech",
+      "rankScore": 0.664133
+    },
+    {
+      "id": "00b6fbdfdd12838b",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
+      "excerpt": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…",
+      "section": "tech",
+      "rankScore": 0.617583
+    },
+    {
+      "id": "1b7dd247e8d4d083",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "verge",
+      "publishedAt": "2026-12-04T23:32:35.000Z",
+      "author": "Sean Hollister",
+      "excerpt": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees.",
+      "section": "tech",
+      "rankScore": 0.442786
+    },
+    {
+      "id": "af3cb6781303b547",
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "source": "css-tricks",
+      "publishedAt": "2026-12-04T14:58:11.000Z",
+      "author": "Daniel Schwarz",
+      "excerpt": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text!",
+      "section": "tech",
+      "rankScore": 0.440696
+    },
+    {
+      "id": "17da8d6653043c71",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-04T23:54:46.000Z",
+      "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty…",
+      "section": "ai",
+      "rankScore": 0.766455
+    },
+    {
+      "id": "46fa04c727af3792",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-04T23:34:10.000Z",
+      "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful.",
+      "section": "ai",
+      "rankScore": 0.759589
+    },
+    {
+      "id": "a84f0b20620699ee",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-04T18:24:42.000Z",
+      "author": "Latent.Space",
+      "excerpt": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "section": "ai",
+      "rankScore": 0.60173
+    },
+    {
+      "id": "71eecd598ec30d07",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-04T04:16:07.000Z",
+      "author": "Latent.Space",
+      "excerpt": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "section": "ai",
+      "rankScore": 0.342441
+    },
+    {
+      "id": "1ba473cecef14594",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "url": "https://www.36kr.com/p/4098646793979145",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-05T02:59:02.000Z",
+      "author": "量子位",
+      "excerpt": "梦瑶 发自 凹非寺量子位 | 公众号 QbitAI 炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河 CUDA ，在Github上被开源了…… 更准确说，是 英伟达、高通、博通 三家的GPU，都被一次性被开源，甚至还原生兼容。 这个名为EwokOS的项目，这两天在多个开发者社区曝出。 连带着的，还有一套名字相当贴脸开大的CUDA兼容框架：KUDA。（杀人诛心.jpg） 我顺着GitHub仓库往下一扒，发现这事儿远比想象中还要离谱…… 这事儿老哥甚至干了整整 8年 。 前后提交代码近 8000次 ，硬生生攒出了约 60万行 自研代码。",
+      "section": "cn-tech",
+      "rankScore": 0.620908
+    },
+    {
+      "id": "0f5f2a2c49f0e3f5",
+      "title": "先帝创业未半而中道崩殂",
+      "url": "https://www.v2ex.com/t/1262222",
+      "source": "v2ex",
+      "publishedAt": "2026-12-04T08:29:54.000Z",
+      "score": 16,
+      "author": "code2fun",
+      "excerpt": "技术部一直稳定用一个中转站，月付费平均 3000+这样子。 中转站换主题，发票有问题，被财务投诉，考虑到后续风险以及安全，要自建 买了个 200 的账号，自建，两个人用，发现没啥问题。周一所有人（15 个人）切过来，瞬间被拉黑，然后又买了两个号，又被拉黑了 现在新起了个 deepseek 的。。 自建中转有啥焚决么？哪里可以拿到低成本号池 还特地和运维说，你弄好了，拿出去做生意",
+      "section": "cn-tech",
+      "rankScore": 0.575053
+    },
+    {
+      "id": "6c8009348ca42d8e",
+      "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "url": "https://www.solidot.org/story?sid=86082",
+      "source": "solidot",
+      "publishedAt": "2026-12-04T15:55:49.000Z",
+      "excerpt": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。",
+      "section": "cn-tech",
+      "rankScore": 0.556238
+    },
+    {
+      "id": "59db14df9ec906ae",
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-04T17:21:24.000Z",
+      "author": "高梦霞",
+      "section": "cn-tech",
+      "rankScore": 0.529444
+    },
+    {
+      "id": "dde7d7a6538b5ee0",
+      "title": "手机用电脑的 agent：只放行 5 个方法，进度 2 秒一条",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84aWwwVHZuN001eF80QXJCMWd5a1ZqTjh4UDlBbTNMcjk2aVVFZjRIM2RmVVVKbVNTZE1mUGR3NHp1SWNpTGhaWDc5MTJPQzhNZGVHUQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-05T03:24:54.000Z",
+      "excerpt": "手机用电脑的 agent：只放行 5 个方法，进度 2 秒一条 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.487958
+    },
+    {
+      "id": "1838e2d407df4e3c",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T11:36:14.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these.",
+      "section": "security",
+      "rankScore": 0.433565
+    },
+    {
+      "id": "1fea8ca23c7a10ec",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T11:01:47.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened.",
+      "section": "security",
+      "rankScore": 0.423995
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
