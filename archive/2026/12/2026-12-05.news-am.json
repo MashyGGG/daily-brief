@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-05",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-05T03:47:41.936Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "121904e02d5fb1a5",
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-05T00:14:03.000Z",
+      "excerpt": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
+      "section": "news",
+      "rankScore": 0.768784
+    },
+    {
+      "id": "010b58601dfa9889",
+      "title": "在中国，智能手机已成消费者购买美妆产品的第一家“商店”",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261205-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%B7%B2%E6%88%90%E6%B6%88%E8%B4%B9%E8%80%85%E8%B4%AD%E4%B9%B0%E7%BE%8E%E5%A6%86%E4%BA%A7%E5%93%81%E7%9A%84%E7%AC%AC%E4%B8%80%E5%AE%B6-%E5%95%86%E5%BA%97",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T00:00:31.000Z",
+      "author": "阿曼亭",
+      "excerpt": "法国世界报周五刊出的一篇文章表示，在中国的美妆市场上，数字化已经成为推动该行业发展的核心力量。中国的美妆市场约为600亿欧元，近60%的美妆产品是通过线上渠道销售的。在这一市场中，智能手机、电子商务平台、直播带货和社交媒体深刻改变了消费者的购物习惯，也改变了美妆企业的竞争方式。",
+      "section": "news",
+      "rankScore": 0.636894
+    },
+    {
+      "id": "0fbdca20571bb1ac",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-05T02:34:15.000Z",
+      "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "section": "news",
+      "rankScore": 0.611638
+    },
+    {
+      "id": "5260add01e7e5670",
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-05T03:10:28.000Z",
+      "excerpt": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
+      "section": "news",
+      "rankScore": 0.551726
+    },
+    {
+      "id": "fa5d8f64e5ccc28f",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-05T03:03:13.000Z",
+      "author": "Julie Turkewitz",
+      "excerpt": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "section": "news",
+      "rankScore": 0.550115
+    },
+    {
+      "id": "09a3e1fe7965316f",
+      "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-05T03:01:07.000Z",
+      "author": "Robert Mackey, Shrai Popat, Lucy Campbell and Tom Ambrose",
+      "excerpt": "This blog is now closed. Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national security adviser in his first term, has…",
+      "section": "news",
+      "rankScore": 0.549648
+    },
+    {
+      "id": "bb0884d007603cab",
+      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-05T03:11:56.000Z",
+      "author": "Jonathan Swan",
+      "excerpt": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
+      "section": "news",
+      "rankScore": 0.483046
+    },
+    {
+      "id": "66de048cd983356f",
+      "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
+      "url": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-05T01:32:17.000Z",
+      "excerpt": "Shock and incredulity in Jakarta as president alleges vast conspiracy including wiretap against him",
+      "section": "news",
+      "rankScore": 0.463669
+    },
+    {
+      "id": "3164a1456bd4163a",
+      "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cbjhva2k1b3ZndTJyVzVGSEN4MkFwU3pGYW5MUzBmZ3g3X2hPaFVrbHFkamxUYTg3SFUwZW1heTBXWUxwRDYxbnRpQ0dSOWtMUGk2Y3hlcFpTRjVXd3dWc3l3V3hCSGta?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-05T03:24:30.000Z",
+      "excerpt": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应 中国新闻网 美国前总统国家安全事务助理博尔顿被判刑6个月：曾给妻女分享涉密信息 观察者网 美国前总统国家安全事务助理博尔顿获刑6个月 ThePaper.cn 特朗普称博尔顿“罪有应得” 新浪网 美国前国家安全顾问博尔顿被判六个月监禁 联合早报",
+      "section": "news",
+      "rankScore": 0.416134
+    },
+    {
+      "id": "8e5fd54390b1f246",
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+      "source": "npr-news",
+      "publishedAt": "2026-12-04T20:55:52.000Z",
+      "author": "Anastasia Tsioulcas",
+      "excerpt": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "section": "news",
+      "rankScore": 0.409922
+    },
+    {
+      "id": "0f439371c3e29760",
+      "title": "国际癌症研究机构将吸食大麻列为“可能对人类致癌”",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143309",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "excerpt": "隶属于世界卫生组织的国际癌症研究机构有关专题论文的会议近期对吸食大麻的评估结果已发表于《柳叶刀·肿瘤学》杂志。这篇综述文章介绍了国际癌症研究机构有关专题论文的第143次会议的评估结论：工作组将吸食大麻归类为“可能对人类致癌”。",
+      "section": "news",
+      "rankScore": 0.393075
+    },
+    {
+      "id": "58709c98cdc0751c",
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "excerpt": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
+      "section": "news",
+      "rankScore": 0.26205
+    },
+    {
+      "id": "01a9385ab27f1ce3",
+      "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-05T02:31:32.000Z",
+      "excerpt": "12月5日，记者从福建省宁德市相关部门获悉，福建宁德一隧道内发生车辆着火事故已致26人死亡。",
+      "section": "cn-news",
+      "rankScore": 0.814611
+    },
+    {
+      "id": "b10717d0dfadad6e",
+      "title": "云南县乡两级人大换届选举集中启动 3700余万选民参与",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743197.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-05T03:42:43.000Z",
+      "excerpt": "中新网昆明12月5日电 (罗婕)4日，记者从云南省县乡两级人大换届选举工作宣传报道通气会上获悉，该省换届选举集中于本月开展，3700余万选民参加，直接选举产生近10万名县乡两级人大代表。",
+      "section": "cn-news",
+      "rankScore": 0.768478
+    },
+    {
+      "id": "ce7491154f1a32cb",
+      "title": "中国新型CR450动车组完成设计定型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-05T03:36:31.000Z",
+      "excerpt": "中新社北京12月5日电 (记者 刘文文)记者5日从中国国家铁路集团有限公司(国铁集团)获悉，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型，标志着“CR450科技创新工程”取得决定性进展，中国在世界上率先构建起时速400公里高速列车技术体系。",
+      "section": "cn-news",
+      "rankScore": 0.627204
+    },
+    {
+      "id": "8bc51863e24ac577",
+      "title": "澎湃回声|成都新津34米人行横道绿灯增加至约42秒，但未设置安全岛",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yVjNvTDVQSXdEb2Z6WE1SSWxLVlN0dHBrOWhiYjkyX0t3TjRFQXl2YXJtM2tQajdGSS1IOXRCbEVRNzR4c2dpT1VUVjVocHY3Wk0zTXNQUmNkY2toMXdWRQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-05T03:03:01.000Z",
+      "excerpt": "澎湃回声|成都新津34米人行横道绿灯增加至约42秒，但未设置安全岛",
+      "section": "cn-news",
+      "rankScore": 0.618829
+    },
+    {
+      "id": "2d161d341c2764c9",
+      "title": "英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NQW44cjBOeHJXamJocFZJenFQSzhWam5OdEo1U0tOeG9sZjN4WU1la2YzTndFRm41MzdBZzhFNm9OY2pnMzVJN2Y3dGFpOVF5YlBxNDZpY0I?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-04T23:51:41.000Z",
+      "excerpt": "英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.570996
+    },
+    {
+      "id": "0894d9f593aed7f1",
+      "title": "強化能源安全 中國2060年能源自給率達95%",
+      "url": "https://www.cna.com.tw/news/acn/202612050065.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-05T03:03:09.000Z",
+      "excerpt": "（中央社記者李雅雯上海5日電）中國國家級智庫中國石油集團經濟技術研究院發布「2060年世界與中國能源展望報告（2026版）」。報告指出，中國2060年能源自給率將達95%；2025年能源自給率為84.4%。",
+      "section": "cn-news",
+      "rankScore": 0.5501
+    },
+    {
+      "id": "6624632c8a0f2509",
+      "title": "中国智慧交通向“更安全、更绿色、更聪明”演进",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWV9ZQXM5VmgzZGNOSGJkS0NBNG84MXN4Zmp3V2VCb2RtdlZDMllibTA1dDEzX1EwMGt1NzdPeGw5UzB0TmpjbzRpb01JclhQTmhmWHdmQ1RKaWUxbG9XSndJd2N0ZDZMNy1ZVTZfeDdqNFlaYlhBVTJ3ZGxzSm9yRDZ6UENYRUZz?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-05T02:24:48.000Z",
+      "excerpt": "中国智慧交通向“更安全、更绿色、更聪明”演进 新华网 持续三天！这场盛会在萧山举行！ 凤凰网 打造应用高地，树立示范样本——以“杭州经验”解锁甲醇电动生态新篇章 新浪财经 第八届浙江国际智慧交通产业博览会杭州开幕 人民网-图片频道 唯一获奖载人飞行器领衔，台州低空军团亮相交博会 台州新闻",
+      "section": "cn-news",
+      "rankScore": 0.541578
+    },
+    {
+      "id": "9e530a491688d5fd",
+      "title": "多名博主实测特斯拉FSD V14：车控极其丝滑但问题依旧很多",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96dHNtZl9zcmRGWDFOdHhHZXNUQ2ljTDBwN0pDV1E1XzlEeG5qWjdvUEtnVHphRk1GbmNEXzZWWWhFTTIzYUpRTnRTeWZZS2tRMnhpdG1HS0lFRndPc3dzeHAzTWNPV0hLMEUzYmZR?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-05T03:09:33.000Z",
+      "excerpt": "多名博主实测特斯拉FSD V14：车控极其丝滑但问题依旧很多 新浪网 已有车主收到特斯拉FSD推送 辅助驾驶功能限时开启 中华网 FSD 终于进中国，但是 V14 汽车之家 特斯拉FSD终入华，戴着镣铐跳舞，能拿到“大结果”吗？ news.qq.com 特斯拉FSD在华售价6.4万元！马斯克说能睡一觉就到 可它只是L2 驱动之家",
+      "section": "cn-news",
+      "rankScore": 0.482582
+    },
+    {
+      "id": "7b2fda85cd18648b",
+      "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+      "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-05T01:44:43.000Z",
+      "author": "Caroline Lin",
+      "excerpt": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, according to state broadcaster CCTV. The accident occurred at about 11.50pm inside the Jikeng Tunnel on the Shenyang-Haikou Expressway in Fuding city.",
+      "section": "cn-news",
+      "rankScore": 0.466087
+    },
+    {
+      "id": "6dc5474aa4a34f57",
+      "title": "苏翊鸣领衔中国选手晋级滑雪大跳台决赛：资格赛怎么算？两轮新赛制有何影响？",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OZHpnVmt5LU50ZU1pOHB3aU1oSUxyQXNUbFhrWFNRVGdHOTgzeTZrS0prZjdlZEw0WGtZNlJXLWxudUg4WDBxTUhrZGdCb2w1ZlE0UDJsNjdpaTdRWFVJNjNtOGxQMnpBZkVSU0NncV9aN29lakxZ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-05T03:21:37.000Z",
+      "excerpt": "苏翊鸣领衔中国选手晋级滑雪大跳台决赛：资格赛怎么算？两轮新赛制有何影响？ 新浪网 单板大跳台世界杯北京站：苏翊鸣领衔四名中国选手晋级决赛 新华网 决赛见！山西运动员苏翊鸣、金容西大跳台世界杯北京站晋级 ThePaper.cn 刘梦婷预赛头名晋级 人民网－四川频道 滑雪大跳台世界杯北京站：刘梦婷领衔，三名中国选手晋级决赛 新华网",
+      "section": "cn-news",
+      "rankScore": 0.415653
+    },
+    {
+      "id": "b08e6809a1fc2b51",
+      "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-05T03:37:45.000Z",
+      "excerpt": "中国天气网讯 中央气象台12月5日10时发布寒潮蓝色预警：",
+      "section": "cn-life",
+      "rankScore": 0.836684
+    },
+    {
+      "id": "226f3fe3aad61ae1",
+      "title": "花开早了 会对果树生长有影响吗？专家解读→",
+      "url": "https://www.chinanews.com.cn/life/2026/12-05/10743156.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-05T00:50:52.000Z",
+      "excerpt": "在本轮大范围雨雪天气过程之前，全国不少地方经历了气温大回暖，南方部分地区就有果树提前开了花。网友感慨果树出现“生物钟紊乱”的情况。农业专家提示，花开早了，对果树来说未必是好事。",
+      "section": "cn-life",
+      "rankScore": 0.65088
+    },
+    {
+      "id": "2d116065f0caaead",
+      "title": "永州一中开展寄宿生夜间逃生演练暨消防培训",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rcG13V1d5NGoyTUt2TzQ4NlVfRW1oOXcwZkVQaU42aGVtMmMtbnpRb2l3RlZld29RcGs0SXV3MGRYUHBUMGlwTHlmZS0wazRtcXFSajVVX2NQSHpPbjV0WGR3?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-05T03:27:39.000Z",
+      "excerpt": "永州一中开展寄宿生夜间逃生演练暨消防培训 红网",
+      "section": "cn-life",
+      "rankScore": 0.624988
+    },
+    {
+      "id": "8d07d835604d6603",
+      "title": "乌蒙山三年，她把青春核进每一笔民生账｜青春赴叙",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNTElmR3FxVUpOd1FNYTdNYnZPRWZTQ3BqblpwVktNZjQxMGRfUHVTa2dqakFKQ2hYRlAtX25UY1hlMHVHNVFPQ2hDcU8zbmZaamdkUlRjcHVzLXpFS3VhWWJ3?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-05T03:12:42.000Z",
+      "excerpt": "乌蒙山三年，她把青春核进每一笔民生账｜青春赴叙 四川在线",
+      "section": "cn-life",
+      "rankScore": 0.62125
+    },
+    {
+      "id": "9d67b269f1112267",
+      "title": "【海东市】平安：“四个聚焦”推动宪法宣传走深走实-政务公开",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWVJxeXQ2QVR2RXNFSGQ5NVFCR0xWeUtWSG5WaUp6enBDa3A2SzVYNl9SLVBMaFJ5WExBZFIwdmI1ZnlKZWpnTnAxVHZFd25Qbl9Gc3pfS1NHQ0pubE0zeEZjMXpIc3JScVZhMFg2Y211QQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-05T01:10:00.000Z",
+      "excerpt": "【海东市】平安：“四个聚焦”推动宪法宣传走深走实-政务公开 青海省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.524956
+    },
+    {
+      "id": "0cc6dc7c50622a02",
+      "title": "跨慢性中枢神经系统疾病共享的小胶质细胞状态在活体脑环境中较常规培养刺激更一致地被重现：一项整合转录组研究",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQUTNiMkVuLTVmSzNjeEVTck5PNzhzVmxSNEZxejdyRDg1LWtDa3ZnaU1qYTlpM1lTUTUxUXlrbk0wMW9wVGRVZkdUWGFKZjRuQjFpckJ0WG8ycFUxQlZ2amZ3NTRKaW9DOTdWNzZ3?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-05T02:37:30.000Z",
+      "excerpt": "跨慢性中枢神经系统疾病共享的小胶质细胞状态在活体脑环境中较常规培养刺激更一致地被重现：一项整合转录组研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.47635
+    },
+    {
+      "id": "6edac6ca65f6313b",
+      "title": "67批次不合格！市场监管总局最新通报 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10enVBbFNaYVQyNEp6eVRZUDUtS0toaGRPQzFYN0FhRG5kT0Nfd3ZwVEowc3BvSzVxd1h4eFVJdjRTRjA2WXYxMWJmbXdNTk14WEE?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-05T00:42:46.000Z",
+      "excerpt": "67批次不合格！市场监管总局最新通报 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.454041
+    },
+    {
+      "id": "6688f15977fe38ee",
+      "title": "教育部：推动均衡发展向学前和高中延伸",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KdEw3UTI5NFdHdDJLOWk0cVRqSGlwY3U1aFNjajhYXzI0OTAtMElnaFNyV0dwQTJfRTR4UEV5UzZMUUhscE5aT2lGNzIxV1lGaVR2OWt5YUExWHBWcjRTQ3NsLTBLNk9yTGJuOTlLTk5wbG5DMjZF?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-05T02:30:00.000Z",
+      "excerpt": "教育部：推动均衡发展向学前和高中延伸 北京市人民政府门户网站",
+      "section": "cn-life",
+      "rankScore": 0.40705
+    }
+  ],
+  "warnings": []
+}
