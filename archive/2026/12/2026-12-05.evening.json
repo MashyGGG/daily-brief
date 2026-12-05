@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-05",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-05T20:23:41.596Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 12,
+  "items": [
+    {
+      "id": "d2e01265a38e6533",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-05T20:23:41.596Z",
+      "score": 1682,
+      "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "598726f2dad8acf0",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-05T10:41:53.000Z",
+      "score": 912,
+      "author": "tornikeo",
+      "excerpt": "912 points · 410 comments · https://news.ycombinator.com/item?id=50772169",
+      "section": "tech",
+      "rankScore": 0.83481
+    },
+    {
+      "id": "8cd89954520b35f1",
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-05T20:14:36.000Z",
+      "author": "devblogs.microsoft.com via abareplace",
+      "section": "tech",
+      "rankScore": 0.678278
+    },
+    {
+      "id": "b4dc3705104977f7",
+      "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+      "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-05T16:30:58.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+      "section": "tech",
+      "rankScore": 0.648096
+    },
+    {
+      "id": "2e87d1b2af8cc3ce",
+      "title": "Fragments: December 5",
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "source": "martinfowler",
+      "publishedAt": "2026-12-05T14:40:00.000Z",
+      "author": "Martin Fowler",
+      "excerpt": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share.",
+      "section": "tech",
+      "rankScore": 0.643604
+    },
+    {
+      "id": "f9f9c1dc0da86db5",
+      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.494657
+    },
+    {
+      "id": "d22e6ead488425a3",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "openai",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "section": "ai",
+      "rankScore": 0.46804
+    },
+    {
+      "id": "cbe7419aa8a7a49f",
+      "title": "tibo 今天没发贴说重置，但是悄悄重置了",
+      "url": "https://www.v2ex.com/t/1262437",
+      "source": "v2ex",
+      "publishedAt": "2026-12-05T12:18:13.000Z",
+      "score": 13,
+      "author": "lixiang123",
+      "excerpt": "12 月到今天（5 号）已经重置三次了，这是来自 A/ 和 哈基咪的压力吗？😂",
+      "section": "cn-tech",
+      "rankScore": 0.610939
+    },
+    {
+      "id": "da20140a8bb727bf",
+      "title": "比特币币值跌至 4.1 万美元左右",
+      "url": "https://www.solidot.org/story?sid=86088",
+      "source": "solidot",
+      "publishedAt": "2026-12-05T14:02:35.000Z",
+      "excerpt": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
+      "section": "cn-tech",
+      "rankScore": 0.570371
+    },
+    {
+      "id": "a57b27c1f774c99c",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-05T11:09:13.000Z",
+      "author": "褚杏娟",
+      "section": "cn-tech",
+      "rankScore": 0.435964
+    },
+    {
+      "id": "3be4f25bde37a2d3",
+      "title": "被AI干掉了，今天lastday，估计得放好久一段寒假了，不过好在我不在三贷内，一个人还小有储蓄",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wQ1FTXzlwaldZQ3lqN0JSWEQwTzA1QVllY0NkbkVDVUYzYng2Tk5PaUs0RVJRZGdaUDQwcXZLQ1BKNkNUVV9YRHJPZmdNZFZMeUww?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-05T16:28:34.000Z",
+      "excerpt": "被AI干掉了，今天lastday，估计得放好久一段寒假了，不过好在我不在三贷内，一个人还小有储蓄 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.411624
+    },
+    {
+      "id": "a4143082ec25fd53",
+      "title": "从接纳到重拳出击，音乐流媒体平台对AI祛魅",
+      "url": "https://www.36kr.com/p/4099133673849859",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-05T11:32:07.000Z",
+      "author": "三易生活",
+      "excerpt": "此前在2023中国数字音乐产业大会上，网易CEO丁磊曾预言，“人工智能在未来1至2年内，大概率会成为音乐行业标配”。然而三年时间过去后，AI在游戏、视频领域高歌猛进，却唯独在音乐赛道几乎失去了魔力。 如今在视频、游戏、图文领域，AI用超强的降本增效能力让从业者趋之若鹜，可音乐人、流媒体平台却弃之如敝履。近日，海外音乐流媒体平台Tidal宣布，将从2026年12月9日起下架完全由AI生成的歌曲，后续也会拒绝纯AI生成歌曲上架，并预计此次会清理约2900万首歌曲。 按照Tidal方面的说法，该平台目前有大约2700万首歌曲已经被系统标记为AI生成，其中96%的AI音乐没有获得任何播放。",
+      "section": "cn-tech",
+      "rankScore": 0.402181
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
