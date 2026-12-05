@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-05",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-05T19:13:39.707Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "fffd7f764de385e4",
+      "title": "调查：中国与西欧几乎并列非洲青年海外首选",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261205-%E8%B0%83%E6%9F%A5-%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%A5%BF%E6%AC%A7%E5%87%A0%E4%B9%8E%E5%B9%B6%E5%88%97%E9%9D%9E%E6%B4%B2%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E9%A6%96%E9%80%89",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T19:07:04.000Z",
+      "author": "娜塔莎",
+      "excerpt": "根据美国顾问公司PSB Insights本周公布的一项调查，中国几乎已经与西欧并列，成为非洲年轻人出国求学和就业最向往的目的地之一。",
+      "section": "news",
+      "rankScore": 0.696618
+    },
+    {
+      "id": "e0e05aee7a6df65d",
+      "title": "德国外长瓦德富尔访问巴基斯坦和中国",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E8%AE%BF%E9%97%AE%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9B%BD",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T18:59:42.000Z",
+      "author": "柏林特约记者 丹兰",
+      "excerpt": "据德国广播电台报道：德国外长约翰·瓦德富尔（Johann Wadephul）周六启程前往巴基斯坦和中国进行访问。行前，他呼吁巴基斯坦和中国利用两国与俄罗斯保持的良好关系，推动结束乌克兰战争。",
+      "section": "news",
+      "rankScore": 0.69284
+    },
+    {
+      "id": "c980f71dece3ef23",
+      "title": "黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T18:22:16.000Z",
+      "author": "华盛顿特约记者 陈米亚",
+      "excerpt": "根据美国众议院公布的黃仁勳聽證會逐字稿，黄仁勋在长达数小时的問詢中，多次表示“不记得”或“不知道”。美国国会议员对此提出质疑，认为他作为全球领先芯片企业的负责人，却对涉及公司业务及美国国家安全的重要事项缺乏了解，并要求国会进一步加强对华芯片出口管制。",
+      "section": "news",
+      "rankScore": 0.673644
+    },
+    {
+      "id": "b6de44e56001505e",
+      "title": "欧委会将推出限制含关键原材料废金属出口等措施 减少对华依赖",
+      "url": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261205-%E6%AC%A7%E7%9B%9F%E5%B0%86%E6%8E%A8%E5%87%BA%E9%99%90%E5%88%B6%E5%90%AB%E5%85%B3%E9%94%AE%E5%8E%9F%E6%9D%90%E6%96%99%E5%BA%9F%E9%87%91%E5%B1%9E%E5%87%BA%E5%8F%A3%E7%AD%89%E6%8E%AA%E6%96%BD-%E5%87%8F%E5%B0%91%E5%AF%B9%E5%8D%8E%E4%BE%9D%E8%B5%96",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T17:54:17.000Z",
+      "author": "弗林",
+      "excerpt": "欧洲工业在关键原材料方面高度依赖中国。如今，欧盟希望利用自身的废弃物来减少依赖。",
+      "section": "news",
+      "rankScore": 0.659293
+    },
+    {
+      "id": "986653f4999883bd",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-05T19:04:15.000Z",
+      "excerpt": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "section": "news",
+      "rankScore": 0.625656
+    },
+    {
+      "id": "a99c2a84a1cdd599",
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-05T19:09:49.000Z",
+      "author": "Uwa Ede-Osifo",
+      "excerpt": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system,…",
+      "section": "news",
+      "rankScore": 0.558423
+    },
+    {
+      "id": "adbe8bdc4ddd4a55",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-05T18:50:40.000Z",
+      "author": "Zia ur-Rehman",
+      "excerpt": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
+      "section": "news",
+      "rankScore": 0.550566
+    },
+    {
+      "id": "ebe05bf64805d350",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-05T17:04:52.000Z",
+      "excerpt": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "section": "news",
+      "rankScore": 0.507161
+    },
+    {
+      "id": "43b4bdda84a9a290",
+      "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-05T18:18:56.000Z",
+      "author": "Carol Rosenberg",
+      "excerpt": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+      "section": "news",
+      "rankScore": 0.470354
+    },
+    {
+      "id": "ffc3eec34c8baced",
+      "title": "伊朗外长说伊美之间的局势仍然危险",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzBDVF9aM1Y2djNKU2Q0dFd5Zml1ZTRZc3hfbHpIMi1LT1N4ZVlNNGh4M0pvejNFcHlDeUt3NHFzRlBkdlRPZS16TXhNWS1XRDl4di1PZTRHb25nTnBDd3dEMEE3US1EWTlwV3lkcVVnYzE3NDJWWmxOcWdJeV9CdmlfMGQwMXVoWG5uR3pPV2tCN0FoLXZvby1n?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-05T17:47:46.000Z",
+      "excerpt": "伊朗外长说伊美之间的局势仍然危险 新华网客户端 伊朗外长：与美方谈判的所有渠道仍敞开 ThePaper.cn 伊朗外长卡塔尔多哈发声：美国未能迫使伊朗无条件投降|费萨尔·本·法尔罕|阿巴斯·阿拉奇|沙特阿拉伯|美国|伊朗_新浪新闻 新浪网 伊朗外交部发言人：美国等外部势力无法给地区带来真正安全 Sohu 伊朗外长称德黑兰寻求结束黎巴嫩战争——《耶路撒冷邮报》 UA.NEWS",
+      "section": "news",
+      "rankScore": 0.393571
+    },
+    {
+      "id": "27e04e63cf7e5c7f",
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "source": "npr-news",
+      "publishedAt": "2026-12-05T14:22:41.000Z",
+      "author": "Emily Jones",
+      "excerpt": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+      "section": "news",
+      "rankScore": 0.385546
+    },
+    {
+      "id": "3d6d751700517fe5",
+      "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-05T13:51:56.000Z",
+      "excerpt": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "section": "news",
+      "rankScore": 0.374508
+    },
+    {
+      "id": "0c16961ccdada4ec",
+      "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-05T12:58:36.000Z",
+      "excerpt": "中新社北京12月5日电 (记者 阮煜琳)中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好。",
+      "section": "cn-news",
+      "rankScore": 0.609193
+    },
+    {
+      "id": "d517b84912cdaf64",
+      "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-05T13:12:18.000Z",
+      "excerpt": "宪法是国家的根本法，是治国安邦的总章程。",
+      "section": "cn-news",
+      "rankScore": 0.566155
+    },
+    {
+      "id": "31a9043da0120ebe",
+      "title": "许南吉会见2026江西省医药产业创新发展大会重要嘉宾",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAweDRyaG1WQ0FCRjYxaENQLUdwNU9JTDhwZTZienhGdlVDUVh1bmptRV9LaGtSbktzam1GWVM3OV83WmZqTUVOd3ppUDJnTUFKTVNFamdWUGJIV3lPS0tsTQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-05T15:57:00.000Z",
+      "excerpt": "许南吉会见2026江西省医药产业创新发展大会重要嘉宾",
+      "section": "cn-news",
+      "rankScore": 0.539233
+    },
+    {
+      "id": "d3e5bbeb727b3e79",
+      "title": "吉坑隧道起火现场示意图",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MVXhKZS0xOE9mV3NCYkppLW9xM1liLWtUUThQNFBDTlExbkFDZ1lLNmJnMGw5NG1INkN0dEtiZUROSlVUc2J4MzJwZ1R0bV9iY0JKbGtiU2k?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-05T14:36:05.000Z",
+      "excerpt": "吉坑隧道起火现场示意图 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.501887
+    },
+    {
+      "id": "781821435d18e601",
+      "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-05T14:24:28.000Z",
+      "excerpt": "中新社郑州12月5日电 (记者 韩章云 阚力)作为2026年郑州—卢森堡“空中丝绸之路”国际合作论坛重要活动的“空中丝路”绿色与可持续发展平行论坛5日在河南郑州举办，与会的中外嘉宾围绕绿色航空、低碳物流、可持续航油、航空碳中和开展研讨，共探航空业绿色转型路径。",
+      "section": "cn-news",
+      "rankScore": 0.496525
+    },
+    {
+      "id": "b405a57b010a7d1d",
+      "title": "沈海高速隧道着火事故逃生记：有车辆浓烟中鸣笛前出，有司乘百米冲刺回奔而出",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWYm1pUXRRRi1ENDJkdmh5OW1tUlNVRWVPeGJuVGNrYXVVYWdZVHF0ZmY0QTVFUWNVd1A0UkRURzhjdXItMUlZVXVTU0ZCX2RMYTFvVHlhMm1DNXlZdldqWA?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-05T15:59:50.000Z",
+      "excerpt": "沈海高速隧道着火事故逃生记：有车辆浓烟中鸣笛前出，有司乘百米冲刺回奔而出 ThePaper.cn 沈海高速福鼎隧道着火事故最新画面，滞留车辆正在有序驶离 观察者网 货车司机跑了，大巴司机锁门逃生，40 条生命困在隧道里|半挂货车司机|大巴车司机|新华社|鲁 BC3986|沈海高速_新浪新闻 新浪网 新华视点｜沈海高速福鼎段隧道着火事故追踪 新华网 关于沈海高速公路吉坑隧道火情处置情况的通报 中国日报网",
+      "section": "cn-news",
+      "rankScore": 0.480481
+    },
+    {
+      "id": "db4656f2eb9ecf08",
+      "title": "福建高速公路隧道火燒車事故 生還者稱要求下車被司機拒絕",
+      "url": "https://www.cna.com.tw/news/acn/202612050223.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-05T14:47:02.000Z",
+      "excerpt": "（中央社台北5日電）中國福建寧德一隧道內今天凌晨發生貨車起火事故，已導致26人死亡，死者主要是貨車後的大巴（大型客車）乘客。有客車生還者表示，事發時聽到第一聲巨響後，曾要求下車，但被司機拒絕。",
+      "section": "cn-news",
+      "rankScore": 0.450614
+    },
+    {
+      "id": "aee13244655afe2b",
+      "title": "随特朗普访华后，黄仁勋在北京酒店见了黄乐；特朗普称证词内容“香艳”，一边力挺一边松口",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQR0ZSbWFfR0NEWWNuNXZQdGpyejB1R0N3c2Z2UHBoS0RJQ2VDUjZadXZaV0tsXzRDSjFQTGZmWXo2Ni1BVktYRnlTS093ZnNCaWZYczlhSVYtWi1Pa2FicDZuZV9FWGRBUWgwVEpZZ19ncXdMVTR2bnVQcEJvWV9FVk9rMUpmVkpzZ3ExQTQtZU5MQ19tdE9sU1UxcHJjamhiQTZWT1p6Q2lyUDlUTzE2WTExWHdTMllzOU1zSmNlamFrUF91UF9lcThnRFZzRVVLcmZob0UwTTVoV3ZqNnRBSk1YLTA5LWN4RGttcTZYTDllSmxuNXpKU1dCVWsxUW93UThZQVhrNkM5VGN3cDJsaUdzbWgyOV8xeFlNMGNPcEF1ZDViNHExSExVb3BhMW5LbmdEa3RUYS1uZDZwZVpvc1ByUlM5M3VJY3g3djNCN1NkUdIB0gJBVV95cUxPOFoxclNoaTN2RXJJbUhnVmdJMmtfYmxWV0NwWTM4SnhCeUg1RlQ0VGJaYkZfSE8yNlo5UWo1bVRJYXpQUEc3RElzbG1CeDFyeGEzYlVlQjg1QndfLWxqT2xKX0VXRVlzQl9HbldiZnRuV1RpR1Y1M3JUZXZ2MnNVUzlYQWw3VkhoRjBpQmt0Rmh5VVZtd3NNZGF1MFVUZEpOTy1rVllTMy1MWE1JMjBUaWJVYWZzRkFnajV6R2oxLW03MTI3QTlhcng1M3l0VUJNdkl4bjZpemtyTDFQQVdMZjJmT3lxNHBEVXVVM2VRQ0QyRG5fRElGaEVaQzM1NTlCQVFJcXZrU2RCblhMTDJQVm5lSFJUYy1UNUZiZ1Z4aGFtZXItMEFPaUtoY20xaFVzcDN1dzRfNGFOekh6NzNEWFI5N2xwbDdpWjlDaUZ2cFNVUQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-05T15:49:04.000Z",
+      "excerpt": "随特朗普访华后，黄仁勋在北京酒店见了黄乐；特朗普称证词内容“香艳”，一边力挺一边松口 DW.com 黄仁勋谈特朗普：只要他来电，我随时听候差遣 凤凰网 刚刚集体拉升！黄仁勋传出新消息 东方财富网 特朗普隔空声援“黄仁勋听证会”：若无违规，就赶紧让他回去工作！ 财联社 特朗普态度转变，称对黄仁勋的支持有限度 纽约时报中文网",
+      "section": "cn-news",
+      "rankScore": 0.416556
+    },
+    {
+      "id": "2395b89d791359bc",
+      "title": "疾风劲草演员表阵容解析：郭京飞宋茜领衔的反谍群像有哪些演员",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejQ3THRaN0p4R1NHNGpDWWh2SG5FNUNQS0JWbmpBdTV2T3YzaWtRQnpUMUdDNER2OEZzOGZuZmVEbGhKdDBuVXVZZ0l2VUhCaHloU0pCODRGa3FydlhkcmhvZV9Eb212Q3A4cGp3SERabUFEcnY4TE5vM2djUFluRw?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-05T17:02:45.000Z",
+      "excerpt": "疾风劲草演员表阵容解析：郭京飞宋茜领衔的反谍群像有哪些演员 新浪网 当代国安题材剧集《疾风劲草》：大隐于市，暗战无声丨新京报娱论 新浪新闻_手机新浪网 优酷《疾风劲草》开播，郭京飞宋茜演绎“普通人”的双面谍战 新京报 今晚开播！央视又一12集黑马剧来袭，演员阵容不错，想不火都难！ Sohu 优酷携手郑晓龙导演新作《疾风劲草》定档12月4日 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.379719
+    },
+    {
+      "id": "543e94a09ea68fca",
+      "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
+      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-05T14:00:09.000Z",
+      "author": "Gabriel Dominguez",
+      "excerpt": "China is exploring a growing range of military applications for trimarans – vessels with three hulls – as advances in autonomous navigation and uncrewed systems reshape how warships are designed, crewed and armed.",
+      "section": "cn-news",
+      "rankScore": 0.377457
+    },
+    {
+      "id": "f95242df4f4ce9bd",
+      "title": "沈海高速福鼎隧道着火事故最新消息汇总（现场视频+图片）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743543.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-05T14:51:28.000Z",
+      "excerpt": "26名遇难者均为鲁BC3986乘客，隧道内墙体大面积破损变黑，涉事客车被熏黑……沈海高速福鼎隧道着火事故最新消息汇总(现场视频+图片)",
+      "section": "cn-life",
+      "rankScore": 0.678649
+    },
+    {
+      "id": "7e144f0294655058",
+      "title": "细解民生烦忧 共守安居暖意 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXFyU1lld2lyMk00eE9rZFBDYThjRHlQY3lDbFpCUHFIWVJnWUVTT1BhdXJUT0d1Nnp3RUhERGhwckRqdlFBeFVpZHJJMk1zelVwc1FOMGN2N0tJQ3A3WmRoZjNrNUFISFQ5MDh4ZlIySkJieXNMeXNNOXJXcDFpSE5JeHg2OUFTWEZ5UQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-05T18:26:25.000Z",
+      "excerpt": "细解民生烦忧 共守安居暖意 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.608195
+    },
+    {
+      "id": "aa1fb31e5b730873",
+      "title": "中雨！大到暴雨！局地将暴跌22℃，冷暖大逆转，江西发布最新天气预报 - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzRMMlNncG1SclFnbmdrVjJDUjlWdV9La0ttN0JCVHc2LUg4eHFGS1BZa3F3UzdmZDMyWlhsZ0Y0c19YSHh3dGtSa1lYcnc1XzhORVZmaHpHMklYX1FhSWJmUlgtbFVtM2FqQlZQSjZUbW11Sm5JS01oODFFM3pScGMzUGV3TnQ2UUFDRTlaU2dfeVlmQ1BLQmo0cVd0SENWR2NzMmlkUkJsUnhzdTh3bVNZUjN4OC1zbEZZek1Rdi1pYWlnZENpUGhTUzJGTHA1SWtvS0oxS04?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-05T16:34:59.000Z",
+      "excerpt": "中雨！大到暴雨！局地将暴跌22℃，冷暖大逆转，江西发布最新天气预报 新浪财经_金融信息服务商",
+      "section": "cn-life",
+      "rankScore": 0.556764
+    },
+    {
+      "id": "48d5155379c7fb1a",
+      "title": "签署多项协议与谅解备忘录，推动阿尔及利亚药品对非洲市场出口 - وكالة الأنباء الجزائرية",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOamRDbWJuaWxYdUxlV0FqLTFyZ1dpX0ZUZTZsMWhLQmNZN213WDhqaFk1REdjdjkxLTJUaXVRSjRiN2pNSDZxbHprZDNuYjkyUHRqUVRSZlRsMnJldWFROWdiN1dSd0VZVVhRVGVPTHdSLXVfOHVMNGFvYXRjelZKVFF3X0hNUDFzWnQyOU9RM2VwTWxpN1JwWU1BRDFOd0VUREdsYlpHQVUzanE3U01BS3NNd3hjMVN5UHFiVWpSWXNUM2VRNUVlcHY0NTJQMjVlUEZOVzVhbDVkOFV2Z1B0RktwUjFXQmN4bnQ5NzRCS3A0WkNYUDdseGQtd1JIazZTWXV4UUVoeTdFZmlXWG1WUVZtS1EyaGN0YlhMVmxBU3JKVnJTYXRWSVJPQTNMZlBmU3JSY1BPTnJjeVBXMTNGN0xMVlRQTEdjb09FcDZwRDRFMjZzZjNPa055Q1NjaHN2bjRkNno3OEU1R1RTS05KVDJ2MTdpWk5wWjgwbWVxUkhWaWZMVTdqaFVWX3lEdVM0aWhESG90eDlGaFdYTnBhOE50ZGw0aXU0RGxiY3pra3FQSWg0SHhxNDc1ajJldw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-05T18:41:00.000Z",
+      "excerpt": "签署多项协议与谅解备忘录，推动阿尔及利亚药品对非洲市场出口 وكالة الأنباء الجزائرية",
+      "section": "cn-life",
+      "rankScore": 0.478275
+    },
+    {
+      "id": "04b23a5637018c8d",
+      "title": "晋城长安网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44cS1LY1JJcVRFSEppYmVXYVRZeFYtZ2xsZEt2cGE0SjNnbGE1NWw2MGJWZm1kWTV4RGF4R3VTdXJibVZiYmlueXdjX0VnRVcydFV2V1BEWkFySnBZWWN6WXJSR3R2ZnBRb1FRV0ZNZFBRelZ6dHc?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-05T13:52:52.000Z",
+      "excerpt": "晋城长安网 jinchengpeace.gov.cn",
+      "section": "cn-life",
+      "rankScore": 0.428392
+    },
+    {
+      "id": "83cdc96993c27375",
+      "title": "走向天空的边缘，也在脚下播种——以好奇心、多样性与善意培育科学之花",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zUEkzTm9Hd25Ha2o5WEVyb0JKMGhaNDJBNzdXbE1XM0dhSmZIa09DQlhqMG1aNXlZTFR6elZ5dUlkSjcxOGxobjlfXzdOVDZ6MjZiV0hoemQxVC1PRjlmQ0tWSHNNUDhwNHlv?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-05T16:02:51.000Z",
+      "excerpt": "走向天空的边缘，也在脚下播种——以好奇心、多样性与善意培育科学之花 生物通",
+      "section": "cn-life",
+      "rankScore": 0.421503
+    },
+    {
+      "id": "2a39d5c13bbcad0f",
+      "title": "大连市启动第六届“关爱明天、普法先行”青少年法治宣传教育系列活动 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLTk4NWVzc2NUbkNfblNHZEN5bWFPYVJRRkk4TjMxWnlMN1VDU3FnZTZhSzNlTzhITU1CdWktUURHSEU1aTV1UF81Sk5VX05HTFN2OWdFVTJYZXVWTUJtdGppX3RCa19WV0xhaGNaS0NpdjQwb1Azb3VweFNmWVZ6aUtMZzlLYTU4?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-05T18:58:01.000Z",
+      "excerpt": "大连市启动第六届“关爱明天、普法先行”青少年法治宣传教育系列活动 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.415186
+    },
+    {
+      "id": "31c6697f7a750299",
+      "title": "平台预警：异常！同一盒药，被卖了两次",
+      "url": "https://www.chinanews.com.cn/life/2026/12-05/10743281.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-05T06:28:32.000Z",
+      "excerpt": "北京数智赋能医保基金管理突出问题整治——",
+      "section": "cn-life",
+      "rankScore": 0.307626
+    }
+  ],
+  "warnings": []
+}
