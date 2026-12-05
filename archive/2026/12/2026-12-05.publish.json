@@ -1,0 +1,74 @@
+{
+  "publishDate": "2026-12-05",
+  "lines": {
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-05",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-05",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 29,
+      "itemIds": [
+        "d2e01265a38e6533",
+        "8ab81f72a8f0a428",
+        "aee5fa58f20d673e",
+        "598726f2dad8acf0",
+        "17da8d6653043c71",
+        "46fa04c727af3792",
+        "8cd89954520b35f1",
+        "a4af6b214d8388ed",
+        "b4dc3705104977f7",
+        "2e87d1b2af8cc3ce",
+        "1ba473cecef14594",
+        "00b6fbdfdd12838b",
+        "cbe7419aa8a7a49f",
+        "a84f0b20620699ee",
+        "0f5f2a2c49f0e3f5",
+        "da20140a8bb727bf",
+        "6c8009348ca42d8e",
+        "59db14df9ec906ae",
+        "f9f9c1dc0da86db5",
+        "dde7d7a6538b5ee0",
+        "d22e6ead488425a3",
+        "1b7dd247e8d4d083",
+        "af3cb6781303b547",
+        "a57b27c1f774c99c",
+        "1838e2d407df4e3c",
+        "1fea8ca23c7a10ec",
+        "3be4f25bde37a2d3",
+        "a4143082ec25fd53",
+        "71eecd598ec30d07"
+      ],
+      "contentHash": "08587187b359ff4b",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "42d9696e-9c08-8178-83f4-d603c359b0bb",
+          "url": "https://app.notion.com/p/2026-12-05-42d9696e9c08817883f4d603c359b0bb",
+          "contentHash": "08587187b359ff4b",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-05T20:43:44.515Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7715391159490068480",
+          "url": "https://juejin.cn/editor/drafts/7715391159490068480",
+          "contentHash": "08587187b359ff4b",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-05T20:43:44.515Z",
+          "lastError": null
+        }
+      }
+    }
+  }
+}
