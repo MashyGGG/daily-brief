@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-06",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-06T20:24:47.391Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "53a792776e270294",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-06T20:24:47.391Z",
+      "score": 2810,
+      "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "section": "tech",
+      "rankScore": 1.16
+    },
+    {
+      "id": "359631b14523d007",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hn-front",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "score": 591,
+      "author": "iamjs",
+      "excerpt": "591 points · 224 comments · https://news.ycombinator.com/item?id=50784883",
+      "section": "tech",
+      "rankScore": 1.006368
+    },
+    {
+      "id": "fcbf1252eafa530b",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-06T20:07:00.000Z",
+      "author": "Renato Losio",
+      "excerpt": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI…",
+      "section": "tech",
+      "rankScore": 0.743393
+    },
+    {
+      "id": "90d8eed3f40ba06c",
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-06T18:51:47.000Z",
+      "author": "ryelang.org by refaktor",
+      "section": "tech",
+      "rankScore": 0.639318
+    },
+    {
+      "id": "42d458642e1b8a59",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "source": "verge",
+      "publishedAt": "2026-12-06T18:25:27.000Z",
+      "author": "Terrence O’Brien",
+      "excerpt": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops.",
+      "section": "tech",
+      "rankScore": 0.45022
+    },
+    {
+      "id": "9562f29774b7b39b",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-06T17:29:12.000Z",
+      "author": "Jennifer Ouellette",
+      "excerpt": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "section": "tech",
+      "rankScore": 0.43147
+    },
+    {
+      "id": "9f9b0f0037baa7cc",
+      "title": "ESA 寻求启动自己的载人航天计划",
+      "url": "https://www.solidot.org/story?sid=86091",
+      "source": "solidot",
+      "publishedAt": "2026-12-06T16:38:01.000Z",
+      "excerpt": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。",
+      "section": "cn-tech",
+      "rankScore": 0.651214
+    },
+    {
+      "id": "ccac524d8ea7ec80",
+      "title": "tmux+vim+rust 可拉风了",
+      "url": "https://www.v2ex.com/t/1262574",
+      "source": "v2ex",
+      "publishedAt": "2026-12-06T14:04:00.000Z",
+      "score": 6,
+      "author": "for4",
+      "excerpt": "以前上面一套工具栈，觉得自己可拉风了。 现在都成笑话了。。。",
+      "section": "cn-tech",
+      "rankScore": 0.534304
+    },
+    {
+      "id": "de6a8727b8abc46d",
+      "title": "翻页翻到一半， 数据在漂",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WWVhCUlVBdjUxRkpYNjNLNzIzT1lQR3NIYWMxdFZnQUNOMUQxcExyZFhya29OOGpwRWFyRndPbENwTUlNVFpTbGRUb0lKMGZLZDJqVQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-06T17:29:46.000Z",
+      "excerpt": "翻页翻到一半， 数据在漂 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.431659
+    },
+    {
+      "id": "7e4639dc26dd0e35",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "author": "作者：Daniel Dominguez",
+      "section": "cn-tech",
+      "rankScore": 0.402481
+    },
+    {
+      "id": "18d078f27e16786a",
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "url": "https://sspai.com/post/119330",
+      "source": "sspai",
+      "publishedAt": "2026-12-06T07:16:26.000Z",
+      "author": "Morax",
+      "excerpt": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "section": "cn-tech",
+      "rankScore": 0.259674
+    }
+  ],
+  "warnings": [
+    "source \"36kr-ai\" failed: AbortError: This operation was aborted",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
