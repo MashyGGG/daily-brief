@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-06",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-06T03:10:31.245Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "2500fd5f681d6054",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-06T03:10:31.245Z",
+      "score": 964,
+      "excerpt": "The Open Standard for Generative UI",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "94813cd0f6e1fee2",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "hn-front",
+      "publishedAt": "2026-12-05T20:43:01.000Z",
+      "score": 309,
+      "author": "eatitraw",
+      "excerpt": "309 points · 207 comments · https://news.ycombinator.com/item?id=50777628",
+      "section": "tech",
+      "rankScore": 0.905832
+    },
+    {
+      "id": "598e44ebc0653822",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "source": "lobsters",
+      "publishedAt": "2026-12-05T21:54:51.000Z",
+      "author": "discourse.nixos.org via ysun",
+      "section": "tech",
+      "rankScore": 0.597006
+    },
+    {
+      "id": "8b572758e8a4f96b",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "verge",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "author": "Terrence O’Brien",
+      "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+      "section": "tech",
+      "rankScore": 0.438718
+    },
+    {
+      "id": "12e342c1f9ce9596",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-05T20:24:32.000Z",
+      "author": "Stephen Clark",
+      "excerpt": "\"China appears to have done something the United States has not done.\"",
+      "section": "tech",
+      "rankScore": 0.411058
+    },
+    {
+      "id": "670d03de7c1f2bef",
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-05T05:42:00.000Z",
+      "author": "Renato Losio",
+      "excerpt": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and…",
+      "section": "tech",
+      "rankScore": 0.367733
+    },
+    {
+      "id": "f8f2c3289a1e6a55",
+      "title": "AI倒逼全球换锁潮，没“售后”的币圈怎么办？",
+      "url": "https://www.36kr.com/p/4099223600727049",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-06T02:49:03.000Z",
+      "author": "海豚投研",
+      "excerpt": "11 月 30 日，美股网安板块突然炸锅：CloudFlare 涨 12%，派拓网络 涨 10%，CrowdStrike 涨 8%。起因是周末一条传闻： 某家 AI 实验室破解了 RSA-2048。 连马斯克都出来回了一句\"我也听几个人说过\"。 当晚Anthropic 发了四篇论文，第二天网安股就回吐了 3%。12 月 2 日，美国国家安全局（NSA）加上亚马逊、苹果、谷歌、微软、OpenAI、Anthropic 等八家巨头又一起喊话： 立刻换 “锁”。 网安吃肉，币圈炸锅，海豚君结合下列三个问题展开聊聊： 1. 锁到底被撬开了没有？ 2. 对币圈的影响？ 3. 换锁的钱，谁来赚？",
+      "section": "cn-tech",
+      "rankScore": 0.624632
+    },
+    {
+      "id": "1b4e17cb78b970b2",
+      "title": "双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
+      "url": "https://www.v2ex.com/t/1262457",
+      "source": "v2ex",
+      "publishedAt": "2026-12-05T15:05:25.000Z",
+      "score": 13,
+      "author": "fushall",
+      "excerpt": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
+      "section": "cn-tech",
+      "rankScore": 0.617474
+    },
+    {
+      "id": "ecd33cebfa0f6e58",
+      "title": "天问二号完成首次小行星采样",
+      "url": "https://www.solidot.org/story?sid=86087",
+      "source": "solidot",
+      "publishedAt": "2026-12-05T13:30:48.000Z",
+      "excerpt": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
+      "section": "cn-tech",
+      "rankScore": 0.51953
+    },
+    {
+      "id": "ff1d36a86c329cbb",
+      "title": "【第105期】轮廓分数赢了，为什么这份聚类还不能交付？> 从小白到AI 大模型开发工程师的进阶之路· AI-0327",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wT0JGdGJpRi1QRWZmSzZsY2ItYnZkbDdHMVpoR0hKVE1EZkg1eTY5N1NLc1pwNWpPVjhVRElRRGZWZFdPeHBRQzBNUXRPcV94ZFFRbw?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-05T23:40:46.000Z",
+      "excerpt": "【第105期】轮廓分数赢了，为什么这份聚类还不能交付？> 从小白到AI 大模型开发工程师的进阶之路· AI-0327 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.449214
+    },
+    {
+      "id": "a333fcd6093893ce",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "author": "Ritesh Modi",
+      "section": "cn-tech",
+      "rankScore": 0.430411
+    },
+    {
+      "id": "8fb48bab79e96701",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-05T05:55:22.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.",
+      "section": "security",
+      "rankScore": 0.345791
+    },
+    {
+      "id": "98b5fa8ac6eb0ca7",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-05T05:51:09.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December…",
+      "section": "security",
+      "rankScore": 0.344619
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
