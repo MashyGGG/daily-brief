@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-06",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-06T03:27:43.213Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "8415cb1c916bcd0f",
+      "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
+      "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-06T02:18:53.000Z",
+      "excerpt": "數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？",
+      "section": "news",
+      "rankScore": 0.817054
+    },
+    {
+      "id": "30bf32abc2c68b7f",
+      "title": "胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T20:53:41.000Z",
+      "author": "法广",
+      "excerpt": "周六，尼达尔·哈桑（Nidal Hasan）被执行死刑，他因2009年在德克萨斯州胡德堡枪杀13人而被定罪。这是美军65年来首次处决士兵。此前，这位前军事精神病学家向美国最高法院提出的上诉被驳回。",
+      "section": "news",
+      "rankScore": 0.590545
+    },
+    {
+      "id": "7d90f5166ca70552",
+      "title": "特朗普：不赴美设厂企业恐面临300%的关税",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%AE%BE%E5%8E%82%E4%BC%81%E4%B8%9A%E6%81%90%E9%9D%A2%E4%B8%B4300-%E7%9A%84%E5%85%B3%E7%A8%8E",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T20:49:08.000Z",
+      "author": "法广",
+      "excerpt": "美国总统特朗普威胁称，将对未在美国建厂却向美国销售产品的外国公司征收高达300%的关税。",
+      "section": "news",
+      "rankScore": 0.589281
+    },
+    {
+      "id": "e9a75f2793c0b894",
+      "title": "巴基斯坦向澳大利亚和南非表示哀悼",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%90%91%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%92%8C%E5%8D%97%E9%9D%9E%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-05T20:46:55.000Z",
+      "author": "法广",
+      "excerpt": "巴基斯坦总理夏巴兹·谢里夫周六就该国西南部一处矿场发生的袭击和劫持事件向澳大利亚和南非表示慰问，该事件造成三名外国公民死亡，一名澳大利亚人；两名南非人。巴基斯坦俾路支省一个采矿项目场地12月5日遭受恐怖袭击，造成最少5人死亡、14人受伤，包括外国人在内约20名人质被胁持。分离主义组织“俾路支解放阵线”（BLF）承认责任。",
+      "section": "news",
+      "rankScore": 0.588666
+    },
+    {
+      "id": "c1ba78e39b29632b",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-05T22:59:01.000Z",
+      "excerpt": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "section": "news",
+      "rankScore": 0.562824
+    },
+    {
+      "id": "b8733e335e2928cf",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-06T02:28:16.000Z",
+      "excerpt": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+      "section": "news",
+      "rankScore": 0.546788
+    },
+    {
+      "id": "215c3aa7c0a4c006",
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-06T02:05:51.000Z",
+      "author": "Ben Smee",
+      "excerpt": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near…",
+      "section": "news",
+      "rankScore": 0.541807
+    },
+    {
+      "id": "34c45e8e05cfb104",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-05T23:31:49.000Z",
+      "author": "Michael Schwirtz and Adam Goldman",
+      "excerpt": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "section": "news",
+      "rankScore": 0.507577
+    },
+    {
+      "id": "836b199203673bd9",
+      "title": "Man Dies A Week After Subway Attack, Family Says",
+      "url": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-06T02:39:28.000Z",
+      "author": "Miles G. Cohen",
+      "excerpt": "The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+      "section": "news",
+      "rankScore": 0.480617
+    },
+    {
+      "id": "4a2c173c59d2f1e2",
+      "title": "Venezuelan opposition leader Machado targeted by violent protesters",
+      "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
+      "source": "ft-world",
+      "publishedAt": "2026-12-06T00:49:53.000Z",
+      "excerpt": "Government supporters pelt motorcade with stones and throw projectiles in church as formerly exiled leader pushes for elections",
+      "section": "news",
+      "rankScore": 0.459309
+    },
+    {
+      "id": "b90f9344274bc420",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+      "source": "npr-news",
+      "publishedAt": "2026-12-06T00:28:49.000Z",
+      "author": "Chandelis Duster",
+      "excerpt": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+      "section": "news",
+      "rankScore": 0.455213
+    },
+    {
+      "id": "d5391aaf12403ada",
+      "title": "特朗普儿媳称赞新任白宫新闻秘书：他知道如何在压力下发挥",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFV3MktTZHNnRVgtRXpraEo5RTE3SnNmWERobDB4Uk05WkpFRkN5N2J6dndadDI3NXlxVERlU3VzSnBfVjNoUGxNcENVel9Kb0FycXBhZkFwYWI3dlhwWlk0VTJGa19wS0xoX2VZeHAwemc?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-06T02:22:00.000Z",
+      "excerpt": "特朗普儿媳称赞新任白宫新闻秘书：他知道如何在压力下发挥 观察者网 特朗普任命新白宫新闻秘书，华尔兹曾是国会对华强硬派议员 美国之音 特朗普宣布一个“突发消息” 凤凰网 特朗普宣布美国常驻联合国代表出任白宫新闻秘书，此前其因卷入打击也门胡塞武装“群聊门”泄密事件，备受争议 新浪财经_金融信息服务商 曾卷入群聊泄密门的华尔兹补缺白宫新闻秘书，该职已空缺50天 ThePaper.cn",
+      "section": "news",
+      "rankScore": 0.409047
+    },
+    {
+      "id": "4c762627c0fa55aa",
+      "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-06T02:51:43.000Z",
+      "excerpt": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
+      "section": "cn-news",
+      "rankScore": 0.827999
+    },
+    {
+      "id": "455530fb23e65158",
+      "title": "学习手记｜维护宪法权威弘扬宪法精神",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-06T03:22:11.000Z",
+      "excerpt": "12月4日是第十三个国家宪法日。连日来，各地干部群众通过多种形式在“宪法宣传周”活动中学习宪法知识、弘扬宪法精神、坚定宪法自信。",
+      "section": "cn-news",
+      "rankScore": 0.768308
+    },
+    {
+      "id": "61a71986ea1eddc2",
+      "title": "二手平台卖闲置要交税？官方给说法了！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-06T03:19:19.000Z",
+      "excerpt": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，难不成还要掏一笔税钱？",
+      "section": "cn-news",
+      "rankScore": 0.627899
+    },
+    {
+      "id": "a990af168ad4d41f",
+      "title": "填补重度失能人员长期照护保障空白 我市长期护理保险制度12月1日施行",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DQXBLT3FsN1Rjc2IyTE13M2laOWllM1BQN2hUM2NVVHpsMjZCNHVtZ0U0ekt3dFlKRWx4M3BqZXItWlloZ3htVmw2cnd3LTdvRkJOaWlRSGFrMnFtTks3SQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-06T02:45:00.000Z",
+      "excerpt": "填补重度失能人员长期照护保障空白 我市长期护理保险制度12月1日施行",
+      "section": "cn-news",
+      "rankScore": 0.61932
+    },
+    {
+      "id": "2cb98aaba3cfa143",
+      "title": "受雨雪雾天气影响，多地国省干线实施封闭管控",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44UlFVZldHMGNLWmRqMDJ4SjRHWHRhSVpKZkFXNVlqS3J5dFJRV2lvSkZDM3BFaFRBM0hBR3FrNGNuUGRyVjJCanZDTXAyQ2FqVzVqQllR?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-06T02:30:20.000Z",
+      "excerpt": "受雨雪雾天气影响，多地国省干线实施封闭管控 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.615653
+    },
+    {
+      "id": "4522ef052c070867",
+      "title": "我国首次完成海拔3000米以上交流特高压带电作业",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xTkNVMXlBTVd5MEJBWUxFLWxrWF9hY0dzVHlCbEJzNjU4VE96TmoxaXhDeGtFU2syYVlrXzMxNk5GWVRoeTFrTGxVcFpmdk1jd0VfV3JNdWM4NVNneHI3am5sRDZpLTRSV0wyMVl5Vm5MdjNpRGxEOF9hQXM?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-06T03:00:35.000Z",
+      "excerpt": "我国首次完成海拔3000米以上交流特高压带电作业 求是",
+      "section": "cn-news",
+      "rankScore": 0.55397
+    },
+    {
+      "id": "d7dcc23901975f15",
+      "title": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbTNWMm84cmNMblFCNjFFTlRLQk9oZXFPOGRQNWxZT3dvNHB5V2Ixc3JkeDdSUVZVUzQ1R3p2Zmd2aEdkQ2hSbXBEVF9fanFoeTVzNWVVRDJJREI4MmR0QWVpbEV6b0s3Ri1ZTDM1OTJJRTNZVDZKdWlFUG0?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-06T03:00:35.000Z",
+      "excerpt": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家 求是",
+      "section": "cn-news",
+      "rankScore": 0.484723
+    },
+    {
+      "id": "9f4fdebb19dc6860",
+      "title": "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
+      "url": "https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-06T02:00:11.000Z",
+      "author": "Lawrence Chung",
+      "excerpt": "The chairwoman of Taiwan’s main opposition Kuomintang (KMT) faces an urgent task to address structural weaknesses following the party’s defeat in last month’s local elections, even as she resists mounting calls to step down.",
+      "section": "cn-news",
+      "rankScore": 0.472979
+    },
+    {
+      "id": "1e651507a3cf2444",
+      "title": "安东尼奥出任中国U21男足主教练，西班牙教头能否带05年龄段再闯奥运预选赛？",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFZlhrRndJNWxicHVwSWVBblRpUzBxNlRHaE9kc2NicjNHVWlKNUJaWnM0cjF1aXJPTlhPb2ZDQnFTTGhMLXVWaTRGSG9XeTg1SWRyVHBKZ1huUTNUTEdndGpUb0lyaW1fdEJpWUhMM04yU29Cd2Z3?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-06T02:58:01.000Z",
+      "excerpt": "安东尼奥出任中国U21男足主教练，西班牙教头能否带05年龄段再闯奥运预选赛？ 新浪网 安东尼奥挂帅国奥：进军奥运不应成为唯一指标，希望能执教国足 手机网易网 安东尼奥出任U21国家队主教练 Sohu 记者：奥运会往后只会越来越难，足协为何不考虑集中建设国家队？ Sohu",
+      "section": "cn-news",
+      "rankScore": 0.415049
+    },
+    {
+      "id": "6eba36b9b0f3eaff",
+      "title": "長沙灣店舖疑排隊爭執爆衝突 69歲婦遭陌生漢施襲受傷",
+      "url": "https://hk.news.yahoo.com/%E9%95%B7%E6%B2%99%E7%81%A3%E5%BA%97%E8%88%96%E7%96%91%E6%8E%92%E9%9A%8A%E7%88%AD%E5%9F%B7%E7%88%86%E8%A1%9D%E7%AA%81-69%E6%AD%B2%E5%A9%A6%E9%81%AD%E9%99%8C%E7%94%9F%E6%BC%A2%E6%96%BD%E8%A5%B2%E5%8F%97%E5%82%B7-021507189.html",
+      "source": "yahoo-hk",
+      "publishedAt": "2026-12-05T18:15:07.000Z",
+      "excerpt": "長沙灣發生店舖傷人案。昨日(5日)晚上8時許，一名69歲姓鍾女子在元州街324A號一間店舖內，懷疑因排隊問題與一名素未謀面的中年男顧客發生爭執。期間該名男子突然情緒激動，以罐裝啤酒襲擊鍾婦，得手後隨即逃去無蹤。鍾婦遇襲後頭部、手部及腰部受傷，幸仍保持清醒，由救護車送往明愛醫院治理。警方接報到場經初步調查後，將案件列作「襲擊致造成身體傷害」，並由深水埗警區刑事調查隊第九隊跟進，追緝涉案在逃的中年男子。",
+      "section": "cn-news",
+      "rankScore": 0.382549
+    },
+    {
+      "id": "16f68f149b55cf47",
+      "title": "海南“点亮自贸港”文艺志愿服务首年覆盖865个村（社区）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743625.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-06T03:24:49.000Z",
+      "excerpt": "中新网海口12月6日电 (记者 张茜翼)从年初的第1场，到年末的第860多场，一场场文艺志愿服务像星火落进海南乡村。",
+      "section": "cn-life",
+      "rankScore": 0.839032
+    },
+    {
+      "id": "1eb9da4302a0ad8b",
+      "title": "冬季寒冷 取暖谨防低温烫伤",
+      "url": "https://www.chinanews.com.cn/life/2026/12-06/10743609.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-06T02:19:41.000Z",
+      "excerpt": "朝“问”健康丨冬季寒冷 取暖谨防低温烫伤",
+      "section": "cn-life",
+      "rankScore": 0.681101
+    },
+    {
+      "id": "bb347bb9e0d15d94",
+      "title": "四预警齐发！北方降雪进入最强时段 安徽江苏警惕局地强对流天气 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaFFyVzZVNm83Rjdna2FRUkxneDJiSFdzZU1vTXFxaWI2VjF6cTlZMjlyQk5uYUZRNjltQTk4MXlsMGpSOFU5bjlyYkdLV19GQi1tYXdkLU9fZkhiTXNNNGExWHp1eGg4LWNTUXRaVTdRLTRKcUF2TlNwenpNdkNmeGN5QVJIUUlnVmFrQw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-06T03:21:27.000Z",
+      "excerpt": "四预警齐发！北方降雪进入最强时段 安徽江苏警惕局地强对流天气 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.628432
+    },
+    {
+      "id": "14a2a1806e77a4fd",
+      "title": "聚焦教育民生痛点 抓实信访专项整治——青荷学校项目建设推动民生类信访矛盾源头化解",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GN3pXUlZua0xRQUFZWC1NMzUyVDc0UGpPNWxUNWFUeG50VlhVUXFpN3pQdURubnNnazBwVWtzSjNIR2JPYUlYXy1udVRfNGNnTXVSRUZNZFNNU2I0LXRN?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-06T02:48:32.000Z",
+      "excerpt": "聚焦教育民生痛点 抓实信访专项整治——青荷学校项目建设推动民生类信访矛盾源头化解 九江新闻网",
+      "section": "cn-life",
+      "rankScore": 0.620203
+    },
+    {
+      "id": "c32506cd7ba4f3e2",
+      "title": "2026年度雄安新区志愿服务项目交流集中展示活动举办",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KR3lfaUU1YnN3UVpNcHRSMTFsZTgzM3p0UEYyRVZ0VnRTT3VTUGgyLUdJMUZNTGktd0FpVkNjSDYwa1JId3RCZTFBYXowSnZMU1NRcENhWDFfVkJOQUNWNXEyT29nNmRBSjRxWUJVODdZaV9jM0dvQl85WFh4ZUk?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-06T03:10:52.000Z",
+      "excerpt": "2026年度雄安新区志愿服务项目交流集中展示活动举办 中国雄安官网",
+      "section": "cn-life",
+      "rankScore": 0.556255
+    },
+    {
+      "id": "a50a3404c44dfec3",
+      "title": "凯迪拉克辟谣虚假召回短信 - DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZFJOQ0ctMDNTTF9vZmhWQlZvUDJHbzZwSUQ5WGRabXdKSG52T056VXhPSkpTbjd1SFhHcnotZmlQLVIyRDNnWS1XR19WejJGS1NmMGhHdG1UaDBBWkE?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-06T03:07:03.000Z",
+      "excerpt": "凯迪拉克辟谣虚假召回短信 DoNews",
+      "section": "cn-life",
+      "rankScore": 0.485981
+    },
+    {
+      "id": "4657df29b7c983b5",
+      "title": "夜间激素突增可能掩盖可治性高血压病因，便携24小时监测或助早诊 ｜#科学资讯# #内分泌# #高血压诊断# - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWhSdGM0dTNVeWN3d3Z6MElQcG9mVE8wa2hzRVhyT0hvS0tjazIyOHI2VF9lSFZtcDJKVUZfYlRpQmw5cU9RbXkyaHJrbXVYYXB6clF3TlZvRDVKWXRTaHBjZlh1Z2E3SUIwNXRxYllfM3ROVzhyLU11MHdrc3FuY3N6Rk45ZFhBSFNtdQ?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-06T01:05:07.000Z",
+      "excerpt": "夜间激素突增可能掩盖可治性高血压病因，便携24小时监测或助早诊 ｜#科学资讯# #内分泌# #高血压诊断# Sohu",
+      "section": "cn-life",
+      "rankScore": 0.462272
+    },
+    {
+      "id": "51b22097719bbe13",
+      "title": "提醒！个税继续教育扣除填报有讲究，不是所有证书都能申报",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80YU91YnB6RE81NUh0dkU0WFlhTlFYaUFDelhGMFlGalFvdEt4UUVIVWxlUnoycl94SzY5N0tIRmMyWE9STUZVcG1aRER4OHVQd0lraXhKVQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-06T03:21:04.000Z",
+      "excerpt": "提醒！个税继续教育扣除填报有讲究，不是所有证书都能申报 大河财立方",
+      "section": "cn-life",
+      "rankScore": 0.418891
+    }
+  ],
+  "warnings": []
+}
