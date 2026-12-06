@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-06",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-06T19:14:58.298Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "fb3625afa99f89e1",
+      "title": "以色列组阁期限将至 艾森科特进入倒数冲刺",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261206-%E4%BB%A5%E8%89%B2%E5%88%97%E7%BB%84%E9%98%81%E6%9C%9F%E9%99%90%E5%B0%86%E8%87%B3-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E8%BF%9B%E5%85%A5%E5%80%92%E6%95%B0%E5%86%B2%E5%88%BA",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-06T19:11:16.000Z",
+      "author": "娜塔莎",
+      "excerpt": "法新社及美联社报道，以色列前军方总参谋长艾森科特星期日须决定，是否已成功筹组新政府，抑或要求总统再给予两星期时间，继续与潜在执政伙伴谈判。",
+      "section": "news",
+      "rankScore": 0.6981
+    },
+    {
+      "id": "1488f75619e1ebc1",
+      "title": "纽约民众布鲁克林大桥游行 声援遭青少年殴打致死华裔厨师",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261206-%E7%BA%BD%E7%BA%A6%E6%B0%91%E4%BC%97%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%E5%A4%A7%E6%A1%A5%E6%B8%B8%E8%A1%8C-%E5%A3%B0%E6%8F%B4%E9%81%AD%E9%9D%92%E5%B0%91%E5%B9%B4%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-06T18:57:42.000Z",
+      "author": "华盛顿特约记者 陈米亚",
+      "excerpt": "美国纽约市政界人士、社区领袖及数以千计民众，周六走上布鲁克林大桥（Brooklyn Bridge），为一名遭多名青少年在地铁列车上袭击、伤重不治的华裔厨师梁杰财（Liang Jie Cai，英文名Jacky）请愿，要求当局彻查案件、追究涉案者责任，并调查事件是否涉及仇恨犯罪。事件引发华人及亚裔社区强烈不满，也重新掀起纽约公共交通安全、移民保障及青少年暴力问题的讨论。",
+      "section": "news",
+      "rankScore": 0.691143
+    },
+    {
+      "id": "30d6ca154abe4868",
+      "title": "前大众CEO迪斯揭开中国汽车奇迹的另一面：“产能过剩100%”",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261206-%E5%89%8D%E5%A4%A7%E4%BC%97ceo%E8%BF%AA%E6%96%AF%E6%8F%AD%E5%BC%80%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A5%87%E8%BF%B9%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2-%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9100",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-06T18:19:54.000Z",
+      "author": "柏林特约记者 丹兰",
+      "excerpt": "面对中国车企在欧洲市场的快速扩张与激烈价格战，大众汽车集团前CEO、现任英飞凌监事会主席赫伯特·迪斯（Herbert Diess）近日在接受《法兰克福评论报》所属媒体Ippen Media采访时表示，欧洲无需对中国车企的竞争力过度恐慌——许多中国制造商实际上并不赚钱，甚至已处于倒闭边缘。",
+      "section": "news",
+      "rankScore": 0.671758
+    },
+    {
+      "id": "8fbfaee8e474f807",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-06T18:02:44.000Z",
+      "excerpt": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "section": "news",
+      "rankScore": 0.596659
+    },
+    {
+      "id": "cab6e4fc0a2036fa",
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-06T18:48:24.000Z",
+      "excerpt": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+      "section": "news",
+      "rankScore": 0.549099
+    },
+    {
+      "id": "4e58f20c13b67b98",
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-06T18:36:15.000Z",
+      "author": "Jessica Glenza",
+      "excerpt": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiring Chuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming…",
+      "section": "news",
+      "rankScore": 0.544114
+    },
+    {
+      "id": "135d7b8d20446d6d",
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-06T16:46:39.000Z",
+      "author": "Raymond Zhong",
+      "excerpt": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "section": "news",
+      "rankScore": 0.49915
+    },
+    {
+      "id": "e99f36495e3da20b",
+      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-06T18:26:27.000Z",
+      "author": "Peter Baker",
+      "excerpt": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
+      "section": "news",
+      "rankScore": 0.472582
+    },
+    {
+      "id": "2261930874fea848",
+      "title": "Le Pen seeks alliance with Meloni to give ‘new direction’ to EU",
+      "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-06T17:25:18.000Z",
+      "excerpt": "Far-right French presidential frontrunner and Italian premier aim to find common ground amid a rising conservative tide",
+      "section": "news",
+      "rankScore": 0.450631
+    },
+    {
+      "id": "0b3f797c7c46a5b7",
+      "title": "日本獨自用餐的藝術 為何值得一個人細細品味？",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-06T08:38:09.000Z",
+      "excerpt": "日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。",
+      "section": "news",
+      "rankScore": 0.44811
+    },
+    {
+      "id": "0f42aa138c683df0",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "source": "npr-news",
+      "publishedAt": "2026-12-06T17:13:38.000Z",
+      "author": "The Associated Press",
+      "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "section": "news",
+      "rankScore": 0.446443
+    },
+    {
+      "id": "210632d1ae93ddc2",
+      "title": "沙特民防总局：利雅得一办公楼遭胡塞武装无人机袭击",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3lxSGk4RnNlUGVjd2Vfd2lfd0MxcUw4dDB5bnVOcWxtQzhCelQ0Z1RzTmVwY2ExVjRfdWxzMFlpT19HckNlczhHOWVpWWJNdVlnVnBSWTRvd1FQbzgxZ1hkem5tNXh4ZGNrWkZoNkcyRENocEJuRExESVlSc1ZWd2ZOanFVVnV3ZDl1MFZrenR1RUJKaHl3dzNR?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-06T18:28:34.000Z",
+      "excerpt": "沙特民防总局：利雅得一办公楼遭胡塞武装无人机袭击 新华网客户端 沙特主导联军称沙特首都一办公楼遭袭 新华网 目击者称沙特首都的费萨利亚塔遭袭 新浪网 沙特民防部门称利雅得一办公楼遭胡塞武装无人机袭击 Sohu 目击者：沙乌地首都利雅德传出爆炸声 SWI swissinfo.ch",
+      "section": "news",
+      "rankScore": 0.405722
+    },
+    {
+      "id": "ef50e88bc7bca2cb",
+      "title": "中国官方发布首批商业航天公共试验与中试验证平台目录",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-06T14:49:58.000Z",
+      "excerpt": "中新社北京12月6日电 (记者 马帅莎)据中国国家航天局12月6日消息，首批商业航天公共试验与中试验证平台目录当天发布。",
+      "section": "cn-news",
+      "rankScore": 0.62051
+    },
+    {
+      "id": "eac771a8b522e54a",
+      "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743907.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-06T13:08:26.000Z",
+      "excerpt": "当地时间12月6日，总台记者获悉，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行。大会选举梅德韦杰夫连任统一俄罗斯党主席。(总台记者 郝薇)",
+      "section": "cn-news",
+      "rankScore": 0.614438
+    },
+    {
+      "id": "56d3b2f0f44b1640",
+      "title": "已出现较强降雪！天津暴雪预警升级",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oWC1lRk83ZzFzRUJzYW9SOGRjZkxYZm0tS0pMeG1ZcHJkS0tEZVdGanBxbUFwYzZsa0FxUkRvNEJHQTdLV211Sk05akFpemhvVG9XbXRzbTFVbWhkZDlaUQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-06T16:12:00.000Z",
+      "excerpt": "已出现较强降雪！天津暴雪预警升级",
+      "section": "cn-news",
+      "rankScore": 0.545552
+    },
+    {
+      "id": "00c9b6b653c6bd0c",
+      "title": "当中国式直播带货走进巴西",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743915.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-06T14:34:27.000Z",
+      "excerpt": "中新网圣保罗12月6日电(记者林春茵)5日至6日在巴西圣保罗举行的巴西首届华人电商生态展上，直播，无处不在。",
+      "section": "cn-news",
+      "rankScore": 0.500528
+    },
+    {
+      "id": "331618762ab6c4bb",
+      "title": "【财富周刊】多家银行宣布大额存单“上新”，瑞银下调2026年年底黄金目标价",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRR2puX3hZSnRMdjNnOTJYdFpSa1BXWWRmVFQyZ1V4bFJIaEFNT0R1NHoxM3F4M2h3Um9RNWIwLTFfdW1uWXYxN3QyRlhuNmZiWldQTnFtMzM?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-06T14:04:44.000Z",
+      "excerpt": "【财富周刊】多家银行宣布大额存单“上新”，瑞银下调2026年年底黄金目标价 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.486813
+    },
+    {
+      "id": "2243d6f8c1ca5df7",
+      "title": "沈海高速福鼎段隧道着火事故追踪，客车部分生还者表示：驾驶员未在起始阶段打开车门让乘客及时逃离",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RTBjTVJmbnZZc1FzbnFaRjQ0ZkVlcjhQdnA5STJhaDBpeWNEc1psVEg1c01FZmxLS2xfQWlRamRNYlhqVjVpQnVmRktVeGp6V0EwVUtCRXVWSnNrV3FwSURrTUJzQQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-06T15:14:00.000Z",
+      "excerpt": "沈海高速福鼎段隧道着火事故追踪，客车部分生还者表示：驾驶员未在起始阶段打开车门让乘客及时逃离 每日经济新闻 隧道火灾距逃生通道仅65米，涉事巴士公司一年半已被罚29次(含视频) 财新 车载编织袋起火燃烧 烟雾蔓延加剧伤害 新浪财经 货车是否应将着火挂车拖出隧道？客车司机是否应先疏散？追问沈海高速隧道事故的三个关键时间点 凤凰网 福建宁德市委书记：全力配合做好事故调查，尽快查清直接原因 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.46114
+    },
+    {
+      "id": "0c7efe41a96cec0c",
+      "title": "陸股公司大股東占用資金近千億元 中國官方令歸還",
+      "url": "https://www.cna.com.tw/news/acn/202612060193.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-06T15:12:38.000Z",
+      "excerpt": "（中央社台北6日電）中國證監會今天公布「有關部門負責人就公司治理專項行動進展情況答記者問」，其中揭露公司大股東違規占用資金問題，僅這半年多被要求追回金額就超過人民幣196億元（新台幣972億元）。",
+      "section": "cn-news",
+      "rankScore": 0.460579
+    },
+    {
+      "id": "dc726f8c5f6bd7d9",
+      "title": "精准执法夯实资本市场“三公”根基",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NYk5OMVh5c3FhODFlcGVlNElrWXBZX29fbkpJdzdobnRtcHNsWTF2Q1BDdFhyQ3RBYk90dUNUNXZhMlF2bDdpT3BHcUFPdXgyeUZCNThuS19pRjdaRHdMZjBLUFM0QQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-06T17:38:29.000Z",
+      "excerpt": "精准执法夯实资本市场“三公”根基 东方财富网 周末要闻汇总：事关内幕交易，证监会公开征求意见；上海徐家汇气温今再创新百年纪录 财联社 打击“老鼠仓”！证监会拟统一认定与裁量尺度，趋同交易成交2亿元以上从重处罚 央视网 内幕交易、“老鼠仓”处罚规则征求意见 量化裁量标准，提升执法一致性 同花顺财经 内幕交易怎么罚？证监会拟出新规 最高可罚十倍罚款 凤凰网财经",
+      "section": "cn-news",
+      "rankScore": 0.455363
+    },
+    {
+      "id": "07ba06dc0eea506a",
+      "title": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
+      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-06T14:00:10.000Z",
+      "author": "Liu Zhen",
+      "excerpt": "Beijing’s recently upgraded Dongfeng-17 (DF-17) hypersonic missile could easily reduce the missile defence networks of the United States and Japan across the first island chain “to ashes”, according to a recent analysis.",
+      "section": "cn-news",
+      "rankScore": 0.376993
+    },
+    {
+      "id": "d7982b4560da6332",
+      "title": "武大靖谈中国队征战短道速滑世巡赛北京站：有惊喜也有意外",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JSW9oRGMwNlVBT0JlcGZJMnFVVElvTEh0X2RKclNPMkZ5bkFkU0xra1hEOG4xMVBJdlZZTVpLU3JfYm16eUxtbnVwbmFCSU5zZGJ5dXJVdmNNcWoteVZRN0cxbWRQN1U4?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-06T14:54:52.000Z",
+      "excerpt": "武大靖谈中国队征战短道速滑世巡赛北京站：有惊喜也有意外 中国新闻网",
+      "section": "cn-news",
+      "rankScore": 0.339968
+    },
+    {
+      "id": "dda383be507b2ca1",
+      "title": "新疆有“面”！它们是中餐申遗的一员",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743945.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-06T15:23:24.000Z",
+      "excerpt": "石榴云/新疆日报记者 银璐",
+      "section": "cn-life",
+      "rankScore": 0.697494
+    },
+    {
+      "id": "22286b61930abc6b",
+      "title": "争当“优等生” 一线看变化 | 黄冈：做强劳务品牌 织密就业服务网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40eU5GbF81S0tyZTR4Y0pRckg4OFVwZkZTczFWX3ZDWkxZNklqZnBPeDVaOExNQTdjWlluVklWSEk1Z040YThVMC1NYmlXeEs3TWVmLUdJdzJNNXZlUnhNT2FTc0k?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-06T15:16:00.000Z",
+      "excerpt": "争当“优等生” 一线看变化 | 黄冈：做强劳务品牌 织密就业服务网 三峡宜昌网",
+      "section": "cn-life",
+      "rankScore": 0.519705
+    },
+    {
+      "id": "ebb94acef34feb97",
+      "title": "强对流黄色预警！武汉部分街道将出现强降水、雷暴大风等强对流天气，阵风7-8级，局地可能有小冰雹，请注意防范",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3a3FSUG90cFNyXzYxcUY4dzd2c0hFbnIxR0hfakxEeUpFQ1VkOGpNM0N0a0NhbFRGOW0xX3BqbmZqNHhwblhnRnlVVVdqZ3VMcnZBSk9lZlV1elI5NmpzTW5n?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-06T14:46:00.000Z",
+      "excerpt": "强对流黄色预警！武汉部分街道将出现强降水、雷暴大风等强对流天气，阵风7-8级，局地可能有小冰雹，请注意防范 长江网",
+      "section": "cn-life",
+      "rankScore": 0.505859
+    },
+    {
+      "id": "f03323316de36e98",
+      "title": "2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzJCbjAyU0drcEU2aHhSdkpRX1dmTVpKdEhPT3pjNG0zb3VpWnhmeGs3Si00SHRxOFRROEhiM1RuNTdDaU1ZRDlRY2NiMGpUNUg5em1jZDFSYWNWdExSSHlRUUVVRnVkb0FGVlNwdDA0Qjlad2ptalIyQ1I3Ql9SWA?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-06T15:26:44.000Z",
+      "excerpt": "2026-2027赛季中国男子篮球职业联赛 北京控股VS四川锦城 北京市人民政府门户网站",
+      "section": "cn-life",
+      "rankScore": 0.466364
+    },
+    {
+      "id": "09e4bc18848a7e13",
+      "title": "患者来源肿瘤类器官离常规肿瘤学实践有多远？——临床有效性、临床效用与实施准备度的范围综述",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxaGRNcnY3UTVUSEU2TVkyNHJXSnZOcVZYWlN6bUw5VE5qcXMwX3UzNDU3RWdXSmdGVl9BdVhvVWNHczFPaFFDelpPNHlwbzZOQzI4VjVkaGV4QWt2bG1EYVAxUGI3SFQ0NmxOdWRB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-06T14:53:48.000Z",
+      "excerpt": "患者来源肿瘤类器官离常规肿瘤学实践有多远？——临床有效性、临床效用与实施准备度的范围综述 生物通 肿瘤模型显示出与临床试验相似的药物反应——News-Medical UA.NEWS",
+      "section": "cn-life",
+      "rankScore": 0.396246
+    },
+    {
+      "id": "1b0fdff8598ea31a",
+      "title": "芬克尔和埃芬博格反对拜仁召回莱万_足球新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QOUhrVVRic0NOZk5SRVF0OTQxbHBha3pVcG0wOEMtbW5OSWEyYXNtc3lzSEQtLUt3Q1BpMUNwOEJTeGI0cUdlclVSa1lYQQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-06T14:20:00.000Z",
+      "excerpt": "芬克尔和埃芬博格反对拜仁召回莱万_足球新闻 懂球帝",
+      "section": "cn-life",
+      "rankScore": 0.384113
+    },
+    {
+      "id": "c769bfbcb87c6de9",
+      "title": "首都教育：首都大学生阅读“成绩单”来了！这些同学获奖——",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iVkVGWHFOdklfS2otUjg0eUxqNy1uRGZWQ21yNl8tQ08wVUUwYWVUMmlSZ3JCVkZyWkZkcGZKWDNlSWRONEl1TEdUV1B0Mk1fZG1wdG1uaDlYZTRfbTRMamVNVjNrNEpWcW5nbUpuSDY3Tld3?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-06T15:54:32.000Z",
+      "excerpt": "首都教育：首都大学生阅读“成绩单”来了！这些同学获奖—",
+      "section": "cn-life",
+      "rankScore": 0.358327
+    },
+    {
+      "id": "1a3075f6dd08fc63",
+      "title": "卡了全世界整整 20 年！这颗“硬钉子”，被中国团队拔掉了",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZY3hzMmNnZkRtbTNTcmNsaG1TaUJJUkpaRmdhdkRxcHVCZzhYeS1RNTBlcHktZ01WRVNxcFlTdkZ5WEVLZEJJdURtTnJXV2d1TVUwNk9YcXNvbGc?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-06T11:01:55.000Z",
+      "excerpt": "卡了全世界整整 20 年！这颗“硬钉子”，被中国团队拔掉了 风闻",
+      "section": "cn-life",
+      "rankScore": 0.223576
+    }
+  ],
+  "warnings": []
+}
