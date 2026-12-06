@@ -1,0 +1,69 @@
+{
+  "publishDate": "2026-12-06",
+  "lines": {
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-06",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-06",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 24,
+      "itemIds": [
+        "53a792776e270294",
+        "2500fd5f681d6054",
+        "359631b14523d007",
+        "94813cd0f6e1fee2",
+        "fcbf1252eafa530b",
+        "9f9b0f0037baa7cc",
+        "90d8eed3f40ba06c",
+        "f8f2c3289a1e6a55",
+        "1b4e17cb78b970b2",
+        "598e44ebc0653822",
+        "ccac524d8ea7ec80",
+        "ecd33cebfa0f6e58",
+        "42d458642e1b8a59",
+        "ff1d36a86c329cbb",
+        "8b572758e8a4f96b",
+        "de6a8727b8abc46d",
+        "9562f29774b7b39b",
+        "a333fcd6093893ce",
+        "12e342c1f9ce9596",
+        "7e4639dc26dd0e35",
+        "670d03de7c1f2bef",
+        "8fb48bab79e96701",
+        "98b5fa8ac6eb0ca7",
+        "18d078f27e16786a"
+      ],
+      "contentHash": "16ba98134538152f",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "42e9696e-9c08-819f-aaf1-cc1430c7d1dd",
+          "url": "https://app.notion.com/p/2026-12-06-42e9696e9c08819faaf1cc1430c7d1dd",
+          "contentHash": "16ba98134538152f",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-06T20:44:59.316Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7715764755038076928",
+          "url": "https://juejin.cn/editor/drafts/7715764755038076928",
+          "contentHash": "16ba98134538152f",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-06T20:44:59.316Z",
+          "lastError": null
+        }
+      }
+    }
+  }
+}
