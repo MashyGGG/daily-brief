@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-07",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-07T22:49:30.194Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "7777b21dadb22663",
+      "title": "Autodesk opposes ‘Google Flow’ trade mark for AI filmmaking - Lawyerly",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXRld0Vub1dSYmk0cUVuYVBycVBuSWNjcVZPTWJSUS1FdHVCSl8xSDlvVGlvUF9UMzhzcFFtSHZOSFg0bEhvaWJXSUJxcGg2cnZzTzJVdnV2b1dpRkdXdXNWZlU5S01uMUJ5NWtydFA2RWY3VU5McGQ1S1JfNHZrcXJLa0E3VjlzazZUNHdYMjhkdVhLU2c?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-07T21:39:29.000Z",
+      "excerpt": "Autodesk opposes ‘Google Flow’ trade mark for AI filmmaking Lawyerly",
+      "section": "drama-news",
+      "rankScore": 0.690275,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "bb61f2dd55d1a278",
+      "title": "Artlist launches in India with AI filmmaking and brand campaigns - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUctTmZpaWtTam5jZ0tQMERCaV8xNXJCYW9zU0p6d1h6eDBMbXBKaWtxWDJDS083TnZ4bTM0SXZRbXpnZWZnaWtzS0xNZGJxUjA3SDlhUXliRmoyV2ZJejNiUjBKRVU2a01UV1ZPb3h4aVV1VVBEVFZXeURGLXlOTzRsczZ5QmVZQmh3dXR6VjVlazZyNjFlRUVIaWFVLWhzUkRz?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-07T07:45:59.000Z",
+      "excerpt": "Artlist launches in India with AI filmmaking and brand campaigns Indian Television Dot Com",
+      "section": "drama-news",
+      "rankScore": 0.574511,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "0061b58d30389e58",
+      "title": "均富资本2亿美元收购起点，切入AI短剧出海与绘本IP两大赛道 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm5PaG9JVG41aW9hUm5tbWYyZ19YTG01VzFsOHNHcF9YbW92bm4yVm8xdlpVZUpjOFBFUklqRXdaWVRMbENscVVNWDc2ZnhiYzRmRTNfUm5sM045cVdMdndJWkxDWjdGT2N6eWs2V1lyQmlUZVpIbHFrQXlxYjgzNjFOMzdEbkc1?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-07T06:52:16.000Z",
+      "excerpt": "均富资本2亿美元收购起点，切入AI短剧出海与绘本IP两大赛道 Sohu",
+      "section": "drama-news",
+      "rankScore": 0.56705,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "70c4dc7707d42b0e",
+      "title": "屏鉴|AI漫剧“一键流”跑通,一部剧成本压到每分钟30元",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Hc0t2SDNSNEpQRjItMVBvQXFZRlJORE96SXlvaE92MEJSb1IxTWhNS3R0SHdlZk40SU5GYldjTEpWNjRGc0lVVko2VUZEbHRzLUNXdjlOeWQteU1uVW1XV2RyTDFtYU8ybTc0?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-07T04:34:00.000Z",
+      "excerpt": "屏鉴|AI漫剧“一键流”跑通,一部剧成本压到每分钟30元 流媒体网",
+      "section": "drama-news",
+      "rankScore": 0.547847,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "e0293339a3b8be22",
+      "title": "“温故知鲜” 温州美食AI短剧全球大赛 七万元奖金等你来盘！",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ramE3Rk80OFVqMmtubjN5LWVXOVlkM0ozRjRDMmIxYU1KUEJDS2JaZHVxSVBtNXROUnlqbnFQYUJZdW9ON2VGT1NHUWw5cklKTDVDQkdjeWJIQ2ZYYl9ISndXUWFtbXR1WjFNRw?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-07T02:34:39.000Z",
+      "excerpt": "“温故知鲜” 温州美食AI短剧全球大赛 七万元奖金等你来盘！ 温州新闻网",
+      "section": "drama-news",
+      "rankScore": 0.53127,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "00cc53daa8665375",
+      "title": "AI影视长片进入生产验证期：10万个生成镜头与可灵商业化考题 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVVlYXVGNkFfOWJYNjhLeG9Ja1huZHpXYUNpUTNPYlpncTg5Tzhra1JsWmxvZ2JCV21LSmREYnJjaVk3b3Q4bW91clhwN205VVNEb1p1RFVDYnA2VEtWazVKRjhqaHZtdmF5WGUwTjJBOXdwblEyaUhEdjhCVkgyVHJiQkw5a2xKN0JmREtjcw?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-07T06:20:03.000Z",
+      "excerpt": "AI影视长片进入生产验证期：10万个生成镜头与可灵商业化考题 21财经",
+      "section": "drama-news",
+      "rankScore": 0.3656744,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "b2ddc91f7b5d8c68",
+      "title": "Zhiqiu Lin’s Moodio pitch: Teach AI filmmaking, not just footage - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB4SHF3Y0E4Rk9nNzhNZlZBZVRHYmt0VjZYeGt2RHZMYnQ0NGZ0NXlYYkU2a2laLVpSRUZJTDBFWXNmQQ?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-06T03:02:31.000Z",
+      "excerpt": "Zhiqiu Lin’s Moodio pitch: Teach AI filmmaking, not just footage Digg",
+      "section": "drama-news",
+      "rankScore": 0.335141,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "5728a128479f738f",
+      "title": "AI短剧98.7%创作者亏损 投流费占流水80%至90%",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92cHhwQ0h5NUVZTUQ5MFdwRE1ZenlvdHZkdmFvUHBXTXI5N3J2ZGNlYWVGeGtsaXVxNDhURmF2VmFVVWlZeGVUVEFkXzQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-06T13:00:39.000Z",
+      "excerpt": "AI短剧98.7%创作者亏损 投流费占流水80%至90% 凤凰网",
+      "section": "drama-news",
+      "rankScore": 0.27183975,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "5dfe837a166c74fa",
+      "title": "v0.47.4",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-07T21:26:18.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.47.4",
+      "section": "drama-tools",
+      "rankScore": 0.9844744,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "6fc4364da8e6e680",
+      "title": "即梦开放接入第三方AI模型 一站式创作无需跨平台切换",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16Nko4ak9DQ3FlcF9pQjdCc3dOVS1QMmlza2d1blk2QnJleGx1UnQ5ZTJNNzRJX24zUnBxT1V1dGFac0pudDZ1clcyamZMdFhxU1ZHZmdB?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-07T16:19:53.000Z",
+      "excerpt": "即梦开放接入第三方AI模型 一站式创作无需跨平台切换 微博",
+      "section": "drama-tools",
+      "rankScore": 0.645886,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 8/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
