@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-07",
+  "slot": "weekly",
+  "scheduleId": "weekly",
+  "generatedAt": "2026-12-07T04:18:53.893Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 168,
+  "itemCount": 20,
+  "items": [
+    {
+      "id": "d2e01265a38e6533",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-05T20:23:41.596Z",
+      "score": 1682,
+      "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "53a792776e270294",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-06T20:24:47.391Z",
+      "score": 2810,
+      "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "section": "tech",
+      "rankScore": 1.16
+    },
+    {
+      "id": "46163cf22aeaa5a2",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-07T03:21:37.843Z",
+      "score": 1170,
+      "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "ec486835e7090c2a",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-04T20:43:56.022Z",
+      "score": 743,
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "8ab81f72a8f0a428",
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-05T03:35:24.020Z",
+      "score": 297,
+      "section": "tech",
+      "rankScore": 1.128
+    },
+    {
+      "id": "5b6fbc5f500801c9",
+      "title": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "source": "anthropic",
+      "publishedAt": "2026-12-03T20:16:11.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and…",
+      "section": "ai",
+      "rankScore": 0.849738
+    },
+    {
+      "id": "4f45f7548bd2319c",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "section": "ai",
+      "rankScore": 0.839016
+    },
+    {
+      "id": "3f2aa2daeec2c5fe",
+      "title": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "anthropic",
+      "publishedAt": "2026-12-04T19:25:32.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and…",
+      "section": "ai",
+      "rankScore": 0.828333
+    },
+    {
+      "id": "17da8d6653043c71",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-04T23:54:46.000Z",
+      "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty…",
+      "section": "ai",
+      "rankScore": 0.766455
+    },
+    {
+      "id": "ee5301d315a1e203",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "huggingface",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "section": "ai",
+      "rankScore": 0.761256
+    },
+    {
+      "id": "9f798fbbe86f0e4c",
+      "title": "备案怎么这么折腾？",
+      "url": "https://www.v2ex.com/t/1262638",
+      "source": "v2ex",
+      "publishedAt": "2026-12-07T01:51:44.000Z",
+      "score": 15,
+      "author": "6167",
+      "excerpt": "在公安部的“互联网+政务服务”平台上备案，怎么老是人脸识别不了，这个“一网通办”App 做的怎么这么垃圾？谁有经验怎么解决的？",
+      "section": "cn-tech",
+      "rankScore": 0.847526
+    },
+    {
+      "id": "ce6c3679d2d9d761",
+      "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
+      "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-04T11:00:03.896Z",
+      "excerpt": "美团在 MTGR 基础上提出统一推荐基座大模型 MTFM，首次实现外卖多个主要业务的统一精排模型。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "bd3d83191016b808",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-03T21:28:56.325Z",
+      "excerpt": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "60d35c9578caf4a2",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-03T15:00:27.216Z",
+      "excerpt": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "bfee13175bd991cf",
+      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-02T17:23:21.856Z",
+      "excerpt": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "0b5cd7816ee22dca",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-01T10:23:27.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.",
+      "section": "security",
+      "rankScore": 0.693802
+    },
+    {
+      "id": "a6215dc18d61f349",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-04T09:56:39.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.",
+      "section": "security",
+      "rankScore": 0.682385
+    },
+    {
+      "id": "3180bdf493a3240c",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-01T09:37:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.",
+      "section": "security",
+      "rankScore": 0.680904
+    },
+    {
+      "id": "6e126c1a2c637404",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-03T14:13:09.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.",
+      "section": "security",
+      "rankScore": 0.677474
+    },
+    {
+      "id": "bebe2aa3363a76d2",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-02T15:30:43.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.",
+      "section": "security",
+      "rankScore": 0.668709
+    }
+  ],
+  "warnings": []
+}
