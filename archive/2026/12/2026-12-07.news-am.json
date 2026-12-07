@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-07",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-07T03:46:23.128Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "73ac11126257b846",
+      "title": "伊朗宣布女性可騎摩托車，但須戴頭巾",
+      "url": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-07T03:44:40.000Z",
+      "excerpt": "伊朗允許女性申請摩托車駕照——但需滿足警方規定的條件，包含披上頭巾才能上路。",
+      "section": "news",
+      "rankScore": 0.839427
+    },
+    {
+      "id": "55dbc404f5db775f",
+      "title": "华裔厨师在纽约地铁被殴打致死：目前我们所知的",
+      "url": "https://cn.nytimes.com/usa/20261207/brooklyn-subway-attack-what-we-know/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-07T02:48:04.000Z",
+      "author": "JIN YU YOUNG",
+      "excerpt": "这位42岁的中国移民在下班回家途中遭到三名青少年袭击后不治身亡。检方称迄今未发现有证据表明事件是出于反亚裔偏见，警方表示此案目前未作为仇恨犯罪进行调查。 Ryan Murphy/Getty Images 示威者声援42岁的餐馆员工梁杰财（英文名杰基）。据警方称，他在地铁遇袭后于周五去世。",
+      "section": "news",
+      "rankScore": 0.75218
+    },
+    {
+      "id": "53e21eacc543b46c",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-07T03:29:55.000Z",
+      "excerpt": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "section": "news",
+      "rankScore": 0.625883
+    },
+    {
+      "id": "e61e426f0f0922aa",
+      "title": "黄仁勋丑闻案预示中美间谍战越演越烈",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261206-%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%91%E9%97%BB%E6%A1%88%E9%A2%84%E7%A4%BA%E4%B8%AD%E7%BE%8E%E9%97%B4%E8%B0%8D%E6%88%98%E8%B6%8A%E6%BC%94%E8%B6%8A%E7%83%88",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-06T21:12:29.000Z",
+      "author": "法广",
+      "excerpt": "一边是美国中央情报局（CIA），另一边是中国的国安部……世界两大强国正密切关注着对方。双方的优先事项却截然不同：一方试图揭开中国共产党的神秘面纱，另一方则力图在科技领域迎头赶上。",
+      "section": "news",
+      "rankScore": 0.590583
+    },
+    {
+      "id": "dada1f49f589f4dd",
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-07T03:24:48.000Z",
+      "excerpt": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+      "section": "news",
+      "rankScore": 0.555203
+    },
+    {
+      "id": "63b4b3b6dfbdbd61",
+      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+      "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-07T01:44:22.000Z",
+      "author": "Anatoly Kurmanaev and Tyler Pager",
+      "excerpt": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+      "section": "news",
+      "rankScore": 0.532885
+    },
+    {
+      "id": "e2d13530326bc998",
+      "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+      "url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-07T01:30:55.000Z",
+      "author": "Sian Cain",
+      "excerpt": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol Creme Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love…",
+      "section": "news",
+      "rankScore": 0.529896
+    },
+    {
+      "id": "408f8dfe1d8a2f2b",
+      "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears",
+      "url": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-07T02:52:13.000Z",
+      "author": "Miles G. Cohen and Chelsia Rose Marcius",
+      "excerpt": "Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.",
+      "section": "news",
+      "rankScore": 0.479467
+    },
+    {
+      "id": "0d80ac16bfc7ceaa",
+      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+      "url": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-07T01:40:27.000Z",
+      "excerpt": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
+      "section": "news",
+      "rankScore": 0.465513
+    },
+    {
+      "id": "f47985750e69c861",
+      "title": "美国参议院民主党领袖舒默宣布不再寻求2028年连任",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZ1BDOTQ4R3kzT3VaWnRnbUhGUE5aOWx0RTQzNnF5VlFwVTZRbm93UWg4V1dSWG5td2s2ZVlaTEhnQWRodkx2dXVKSlpZNWhROWwxUE9ia0ZTaXJWZ1hqVDhST2p2OHNi?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-07T03:16:19.000Z",
+      "excerpt": "美国参议院民主党领袖舒默宣布不再寻求2028年连任 中国新闻网 美国参议院民主党领袖舒默宣布将于2028年退休 央视网 查克•舒默宣布不再寻求连任 RFI 美参院民主党领袖舒默计划在2028年退休 联合早报 燕之屋：任命罗棋为副总经理 东方财富网",
+      "section": "news",
+      "rankScore": 0.414989
+    },
+    {
+      "id": "456a9bd20bfa7c4b",
+      "title": "刚果（金）东部冲突升级，两名援助人员遇害冲击埃博拉防控",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143316",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "excerpt": "世界卫生组织周日表示，在刚果民主共和国（刚果（金））东部暴力事件激增的背景下，两名为世卫组织运输抗疫物资的司机在周六深夜遭武装人员袭击身亡，这阻碍了针对本迪布焦型埃博拉疫情的应对工作。",
+      "section": "news",
+      "rankScore": 0.393404
+    },
+    {
+      "id": "28de29acc83a8bef",
+      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+      "source": "npr-news",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "author": "Jonathan Lambert",
+      "excerpt": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+      "section": "news",
+      "rankScore": 0.305981
+    },
+    {
+      "id": "29bfff5f6275c05e",
+      "title": "“南菜北运”启动，今冬买菜贵不贵？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744098.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-07T03:29:05.000Z",
+      "excerpt": "农业农村部最新发布，11月份，全国“菜篮子”指数为111.42，环比下降1.52个点，同比下降19.6个点。11月中旬，全国蔬菜在田面积9900多万亩，蔬菜供应充足，11月份全国蔬菜价格环比小幅下降。",
+      "section": "cn-news",
+      "rankScore": 0.834233
+    },
+    {
+      "id": "0274d5319d6cb622",
+      "title": "中国航展三十载 与珠海彼此成就",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744090.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-07T03:25:27.000Z",
+      "excerpt": "1996年深秋，第一届中国航展在珠海金湾的一片滩涂上开幕。三十年后的今天，第十六届中国航展如约启幕。首次以“一展三区”布局铺开，主展区、莲洲无人装备展示区、高栏港海上装备展示区连成一片，近50个国家和地区、1100余家企业在这里同台。",
+      "section": "cn-news",
+      "rankScore": 0.763603
+    },
+    {
+      "id": "b67b60e626ba1ff0",
+      "title": "跨越山海谋合作 海南陵水携手陕西西安共拓发展空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744101.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-07T03:41:18.000Z",
+      "excerpt": "中新网西安12月7日电 (记者 李一璠)“从长安到陵水，跨越的是千山万水，拉近的是合作距离。”海南省陵水黎族自治县副县长周小青6日在陕西西安表示。",
+      "section": "cn-news",
+      "rankScore": 0.628729
+    },
+    {
+      "id": "863d0cb06ee72eb9",
+      "title": "纽约爆发万人游行抗议暴力，为遇害华人厨师讨公道，特朗普：准备好帮纽约摆脱犯罪，只等市长打电话就立即行动",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVUg0OWVfeW1pVlozZEZNNEl3a1RUNWZPRDh0eFViRmVxZEtiWnRZQ25rZ3l2SUJCc09EOUVZLUpBYkdFRkNzQ3JhN290eVBoeWhKQmJNTlN4WWZwUXljRQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-07T03:26:08.000Z",
+      "excerpt": "纽约爆发万人游行抗议暴力，为遇害华人厨师讨公道，特朗普：准备好帮纽约摆脱犯罪，只等市长打电话就立即行动 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.624937
+    },
+    {
+      "id": "345ff10025585793",
+      "title": "法检联动助成长 宪法宣誓润童心",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUEZsVjkwdl8wM0o3ejJ1TUhvUC1fVFNfUlI5dndaSmtSRDZnXy1xMTl3YmNkV2o1dGJIOTNjZlpoVlkyYmRZa2hUUHA4MktLT3NtOHFSdFdVVnlwcUJPOQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-07T02:55:28.000Z",
+      "excerpt": "法检联动助成长 宪法宣誓润童心",
+      "section": "cn-news",
+      "rankScore": 0.61727
+    },
+    {
+      "id": "36158449581b0dce",
+      "title": "373款海南热带农产品集中亮相第29届冬交会海垦供应链公司与远方好物签署战略合作协议",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WQUl2VjZnMWdmT2ppazRBb01FUlNnLS1NcW50SnBTQWp0M0F1RnpGMDZLalJUU1J4MEN4WWI0YUtoTlFKOVFfQ2J3ZkNnUnhDSHYxU0xXNTJmQWo1Q3doNWVUQlAyVFlmZDdEOGs0TUhNV1lnSnhUNnRlWHc?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-07T02:50:27.000Z",
+      "excerpt": "373款海南热带农产品集中亮相第29届冬交会海垦供应链公司与远方好物签署战略合作协议 新华网 冬交会上，东方展馆里的“新”与“鲜” Sohu 农产品也能这么玩！2026年海南冬交会海垦馆“鲜”风尚创意秀 凤凰网 冯飞到第29届冬交会现场巡馆 ThePaper.cn 海南保亭三道黎族文旅科技小院非遗数字体验装置亮相冬交会",
+      "section": "cn-news",
+      "rankScore": 0.54757
+    },
+    {
+      "id": "492d8d805186fb20",
+      "title": "立委赴中納管 陸委會盼兩岸條例修法盡速付委審查",
+      "url": "https://www.cna.com.tw/news/acn/202612070034.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-07T02:11:08.000Z",
+      "excerpt": "（中央社記者呂佳蓉台北7日電）國民黨金門縣長當選人陳玉珍選後赴中，外界質疑其在就職前利用立委身分規避審查機制。陸委會主委邱垂正今天表示，希望立法院及立法委員能早日讓陸委會兩岸條例最新的修法能有付委審查的機會，任何兩岸交流都必須考量國家安全、國際視聽及社會觀感。",
+      "section": "cn-news",
+      "rankScore": 0.538833
+    },
+    {
+      "id": "c0ed4991088c076c",
+      "title": "China sends mice into orbit for world-first wireless brain experiment",
+      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-07T03:00:10.000Z",
+      "author": "Chao Kong",
+      "excerpt": "China has sent four mice into orbit – two carrying wireless brain implants – in what researchers describe as the world’s first experiment to record brain activity wirelessly from animals in space.",
+      "section": "cn-news",
+      "rankScore": 0.481013
+    },
+    {
+      "id": "4c38ba775a2c76f6",
+      "title": "美国证券交易所启动每日23小时交易模式",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00UmstU0dLUGd1Z1EzdnFPRERWNUhSNjYyN2Uxem5aVmVPbGwwbzNrUjRBekhCcFp6M2pqbTVKUWxDTHhESllVX2RaRzU4am9pcnNkWXBUS2pYaGh1aEtnVDVmMmRhMW1Z?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-07T02:37:18.000Z",
+      "excerpt": "美国证券交易所启动每日23小时交易模式 央广网 美国证券交易所开启“23/5”交易模式 央视网 股民要“睡不好觉了”？美股今起开启“通宵”模式，与A股重合3.5小时 新浪财经_金融信息服务商 剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解 ThePaper.cn 投资界24h | 今天起，美股开始通宵了；MiniMax闫俊杰登台分享；江苏70亿并购基金成立 投资界",
+      "section": "cn-news",
+      "rankScore": 0.476567
+    },
+    {
+      "id": "b8d5d37476f1f853",
+      "title": "中国航展飞行表演精彩纷呈",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTFNvaUg5eGZobXFleFBfTzg5RXhmNzZxanJWbks0WFg5djZGR013bzZ0cTBlRWlxcWtfdTFWeWhEcjFGVzBTQzNVek5EeE4wVjh5bDMyUERfcE5vWVdIVGVBRlY3V0tXYXJJTFUyeWI2Y1BTTnlOeE01Y05wams?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-07T03:31:13.000Z",
+      "excerpt": "中国航展飞行表演精彩纷呈 新华网 新华社快讯：第十六届中国国际航空航天博览会在广东珠海开幕 新华网 珠海航展30年，这些“首次”你还记得吗 凤凰网 蓝天上的答卷 新浪财经 视频丨中国航展今日开幕，“首秀”打卡指南来了 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.417472
+    },
+    {
+      "id": "b56dcb6067aff5cc",
+      "title": "雨雪来袭 太原铁警闻雪而动守护旅客平安出行路",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744100.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-07T03:37:40.000Z",
+      "excerpt": "中新网太原12月7日电 (李庭耀 李小朋)12月6日，山西省太原市迎来雨雪降温天气，车站广场、进出通道、站台台阶出现大面积湿滑、积霜现象。为有效防范化解雨雪天气各类安全风险，太原铁路公安局太原公安处太原站派出所(下称“太原站派出所”)迅速启动恶劣天气应急预案，第一时间优化勤务部署、加密重点区域巡逻频次、强化站区现场秩序管控，保障辖区治安平稳有序、旅客出行安全畅通。",
+      "section": "cn-life",
+      "rankScore": 0.837094
+    },
+    {
+      "id": "307af50a6fcc78d5",
+      "title": "寒潮降雪之下 首都电力人全力保暖保供",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kNDUtb3dUN3BFR00wcy0zRHpPckRlSE5vbHIxMnA1NHlzTmljUE80NGUxOUZDeEVwcWpwRjNLUnNGWEdYSmtCdVVPLVNPVW02LXZEcW9XeDFheVdwZUU3dW1IeFpzZ2xxaGdSY2FXQlhQTVJYQ0JjOA?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-07T03:41:45.000Z",
+      "excerpt": "寒潮降雪之下 首都电力人全力保暖保供 中国能源新闻网",
+      "section": "cn-life",
+      "rankScore": 0.628841
+    },
+    {
+      "id": "99c03bca919d69b7",
+      "title": "51社保荣膺盛世三人行2026卓越人力资源服务机构",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldTEzZkpTMThSTU5tYnhoa1pGRk9jQ211Y3dYWXN4VUpMQ3o4V085dURSMndlMDgxZS0yUUtWZFIxVmpnRlo1aGl6bGZPemNDUGw4SmtZUDlUQmg2NVVhZWhmSGRtMXZoSlVjVw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-07T03:34:28.000Z",
+      "excerpt": "51社保荣膺盛世三人行2026卓越人力资源服务机构 中华网",
+      "section": "cn-life",
+      "rankScore": 0.62702
+    },
+    {
+      "id": "701ed5c9846efe6f",
+      "title": "北京市文物局关于十方普觉寺建设控制地带内实施香山社区服务综合体项目的告知函",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFZLOGNpWHY4dERvVWVCeHg5eWtnX3p4b3ZzMS02WVp2NklySXFhQVRuM1BRRzJhdFZISXpSdEJ1NGFoREN2S1lrS2k2ZVFIbEExNjMtUHlna1VSS0NCcWppQVJ1NXBqTUt5bTE2UTZLMnR1allIS1F1V01neUdLR2QyR1NaTDJuT1Br?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-07T03:23:38.000Z",
+      "excerpt": "北京市文物局关于十方普觉寺建设控制地带内实施香山社区服务综合体项目的告知函 北京市文物局",
+      "section": "cn-life",
+      "rankScore": 0.554944
+    },
+    {
+      "id": "5cbe5c98086cc802",
+      "title": "血蛋白竟成转移“帮凶”！JTH 揭秘三阴性乳腺癌扩散新机制，阻断 VWF 肺转移直降 4.6 倍",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQW9NMXR5VVhPaE9jdVJNUmIyQWROSVl0R1RQZTlQcHVTUDJxaUFoSDJ4MWhXOEItTUw0REVaLUJFVEYzNzVmUFF2c3NlSzJtSk9NM2lGNW5QN01v?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-07T03:30:00.000Z",
+      "excerpt": "血蛋白竟成转移“帮凶”！JTH 揭秘三阴性乳腺癌扩散新机制，阻断 VWF 肺转移直降 4.6 倍 生物谷",
+      "section": "cn-life",
+      "rankScore": 0.486814
+    },
+    {
+      "id": "8e79724fec9356a1",
+      "title": "美国驳回因加速问题要求召回220万辆特斯拉汽车的请愿",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pb1d1UVE0bHVRQndVTnpwVWxsMFk0c09sbHpBdHJTeGNhNF9lbnNCZ0xYNEVOaEtwSUowU2MzTUd2OUt1cDBtUzlUNDlxTDJrcGVQVWRjcE5wc2s?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-07T03:05:09.000Z",
+      "excerpt": "美国驳回因加速问题要求召回220万辆特斯拉汽车的请愿 汽车之家",
+      "section": "cn-life",
+      "rankScore": 0.481982
+    },
+    {
+      "id": "a4faaa2eb62f8d60",
+      "title": "2026年国家宪法日教育系统“宪法晨读”活动举办",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uZ3hnN2s2Wi11eW5RR1Fsa2pJMVpoLTlrWlU3S3NuWjY3ZUdHNnN0SEpBeVdheWhqc3N6WkVoVXdudVZacGhJUEdxSmRGNmo3cnlTU1N1S1JfZw?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-07T03:23:19.000Z",
+      "excerpt": "2026年国家宪法日教育系统“宪法晨读”活动举办 北外新闻网",
+      "section": "cn-life",
+      "rankScore": 0.416155
+    },
+    {
+      "id": "1fd19f1ce6da1ce9",
+      "title": "美国科学家盛赞中国天问二号小行星采样：技术水平令人惊叹！",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iUVZyMHBEZ1JoWURZUWd1VmFhX1FiUU1lWHRBMk1mU1B5NTQzY2pBZ0hneER3V0U0UExXcHZFamF1QmNxZGVlQ1Y4SkVpTUdCSFNFSm1aek8?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-07T01:32:00.000Z",
+      "excerpt": "美国科学家盛赞中国天问二号小行星采样：技术水平令人惊叹！ 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.331335
+    }
+  ],
+  "warnings": []
+}
