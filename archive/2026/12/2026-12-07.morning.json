@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-07T03:21:37.843Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "46163cf22aeaa5a2",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-07T03:21:37.843Z",
+      "score": 1170,
+      "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "83846f35b51d9b82",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "hn-front",
+      "publishedAt": "2026-12-06T20:21:36.000Z",
+      "score": 497,
+      "author": "cdrnsf",
+      "excerpt": "497 points · 298 comments · https://news.ycombinator.com/item?id=50787332",
+      "section": "tech",
+      "rankScore": 0.94749
+    },
+    {
+      "id": "8aec90d20cff9601",
+      "title": "Avent of TinyGo: //go:inline",
+      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+      "source": "lobsters",
+      "publishedAt": "2026-12-07T02:04:23.000Z",
+      "author": "dave.cheney.net via carlana",
+      "section": "tech",
+      "rankScore": 0.661579
+    },
+    {
+      "id": "2475cc99452e32b1",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "verge",
+      "publishedAt": "2026-12-07T01:05:21.000Z",
+      "author": "Terrence O’Brien",
+      "excerpt": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
+      "section": "tech",
+      "rankScore": 0.463501
+    },
+    {
+      "id": "d7d42b7f63f7e2fa",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-06T05:30:00.000Z",
+      "author": "Steef-Jan Wiggers",
+      "excerpt": "At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview.",
+      "section": "tech",
+      "rankScore": 0.360832
+    },
+    {
+      "id": "332b4b70e63d8d0e",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "author": "Kyle Orland",
+      "excerpt": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "section": "tech",
+      "rankScore": 0.313847
+    },
+    {
+      "id": "2f9e7c796744da56",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.",
+      "section": "ai",
+      "rankScore": 0.726284
+    },
+    {
+      "id": "19855156c501be6f",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "author": "Latent.Space",
+      "excerpt": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "section": "ai",
+      "rankScore": 0.371368
+    },
+    {
+      "id": "9f798fbbe86f0e4c",
+      "title": "备案怎么这么折腾？",
+      "url": "https://www.v2ex.com/t/1262638",
+      "source": "v2ex",
+      "publishedAt": "2026-12-07T01:51:44.000Z",
+      "score": 15,
+      "author": "6167",
+      "excerpt": "在公安部的“互联网+政务服务”平台上备案，怎么老是人脸识别不了，这个“一网通办”App 做的怎么这么垃圾？谁有经验怎么解决的？",
+      "section": "cn-tech",
+      "rankScore": 0.847526
+    },
+    {
+      "id": "6c226d4d876eea89",
+      "title": "大厂扎堆给校园送AI积分：一场用户信任与习惯的预演？",
+      "url": "https://www.36kr.com/p/4101581747405825",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-07T03:18:09.000Z",
+      "author": "新莓",
+      "section": "cn-tech",
+      "rankScore": 0.62913
+    },
+    {
+      "id": "f5994403045635d3",
+      "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
+      "url": "https://www.oschina.net/news/504101",
+      "source": "oschina",
+      "publishedAt": "2026-12-07T02:57:09.000Z",
+      "excerpt": ":book: 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。 引入依赖、声明一个...",
+      "section": "cn-tech",
+      "rankScore": 0.62388
+    },
+    {
+      "id": "e958b8885eff8d6f",
+      "title": "考古学家称发现亚历山大大帝的陵墓",
+      "url": "https://www.solidot.org/story?sid=86090",
+      "source": "solidot",
+      "publishedAt": "2026-12-06T16:00:58.000Z",
+      "excerpt": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Soma​​ 的一部分。",
+      "section": "cn-tech",
+      "rankScore": 0.562019
+    },
+    {
+      "id": "2f0d7b2d76802c79",
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "url": "https://sspai.com/post/120108",
+      "source": "sspai",
+      "publishedAt": "2026-12-06T23:28:19.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章",
+      "section": "cn-tech",
+      "rankScore": 0.508152
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
