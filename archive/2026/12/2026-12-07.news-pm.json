@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-07",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-08T00:28:17.528Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "242d73668cab95cc",
+      "title": "黄仁勋事件揭示了中国情报工作的重点",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261207-%E4%BB%8E%E9%BB%84%E4%BB%81%E5%8B%8B%E4%BA%8B%E4%BB%B6%E7%9C%8B%E4%B8%AD%E5%9B%BD%E6%83%85%E6%8A%A5%E5%B7%A5%E4%BD%9C%E7%9A%84%E9%87%8D%E7%82%B9",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-07T23:50:24.000Z",
+      "author": "阿曼亭",
+      "excerpt": "从黄仁勋事件可以看出，中美两国之间的情报较量日益激烈。虽然中美双方都在密切、持续地监视对方，但是，双方情报工作的重点和目标存在明显的差异：美国主要希望了解中国共产党的决策过程、政治意图和军事战略；中国则更加重视获取先进技术、突破美国的技术封锁，并通过情报活动维护国家安全和政治稳定。",
+      "section": "news",
+      "rankScore": 0.680568
+    },
+    {
+      "id": "f57341a5fe806290",
+      "title": "缅甸种族灭绝事件：联合国呼吁“打破有罪不罚的恶性循环”",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261207-%E7%BC%85%E7%94%B8%E7%A7%8D%E6%97%8F%E7%81%AD%E7%BB%9D%E4%BA%8B%E4%BB%B6-%E8%81%94%E5%90%88%E5%9B%BD%E5%91%BC%E5%90%81-%E6%89%93%E7%A0%B4%E6%9C%89%E7%BD%AA%E4%B8%8D%E7%BD%9A%E7%9A%84%E6%81%B6%E6%80%A7%E5%BE%AA%E7%8E%AF",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-07T23:44:51.000Z",
+      "author": "阿曼亭",
+      "excerpt": "在联合国国际法院（ICJ）作出判决，认定缅甸对罗兴亚人实施了种族灭绝后，联合国人权事务高级专员周一呼吁缅甸“打破有罪不罚的恶性循环”。",
+      "section": "news",
+      "rankScore": 0.677722
+    },
+    {
+      "id": "11cbd8baf76133d6",
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-08T00:01:44.000Z",
+      "author": "Pippa Neill Environment reporter",
+      "excerpt": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was…",
+      "section": "news",
+      "rankScore": 0.549104
+    },
+    {
+      "id": "2c38bc77ff61a36d",
+      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Iran's top diplomat calls for a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
+      "section": "news",
+      "rankScore": 0.548393
+    },
+    {
+      "id": "ed3269c9c339c56e",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-07T21:16:30.000Z",
+      "excerpt": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "section": "news",
+      "rankScore": 0.541481
+    },
+    {
+      "id": "0294301fe008d53a",
+      "title": "Low Back Pain Hits Women Harder Than Men. But Why?",
+      "url": "https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-08T00:11:26.000Z",
+      "author": "Nina Agrawal",
+      "excerpt": "A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.",
+      "section": "news",
+      "rankScore": 0.483948
+    },
+    {
+      "id": "b561c48ee9e34f9d",
+      "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
+      "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-08T00:01:05.000Z",
+      "excerpt": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed",
+      "section": "news",
+      "rankScore": 0.480233
+    },
+    {
+      "id": "e9c89258a383563a",
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "source": "npr-news",
+      "publishedAt": "2026-12-07T22:59:54.000Z",
+      "author": "Durrie Bouscaren",
+      "excerpt": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+      "section": "news",
+      "rankScore": 0.458269
+    },
+    {
+      "id": "7665250208ee7e92",
+      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+      "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-07T17:57:12.000Z",
+      "author": "Zane Irwin",
+      "excerpt": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
+      "section": "news",
+      "rankScore": 0.399552
+    },
+    {
+      "id": "369d77a139d1a703",
+      "title": "沙特首都利雅得传出爆炸声",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EdGxPTVQxSUJlY1RtOWt0dkhJaUViQWVFdjkwRFZLZmI2T29uVXpGdnZjU0tScVVHT1k5MlhSbDRDam5STlZ4akpVc2NLdnNNenJoQlludEFDNGNsU2liOA?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-07T23:16:19.000Z",
+      "excerpt": "沙特首都利雅得传出爆炸声 东方财富网",
+      "section": "news",
+      "rankScore": 0.397854
+    },
+    {
+      "id": "3a0045b550cc5363",
+      "title": "【专题报道】气候安全与社区韧性：让地方行动守护社区安全",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143299",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "excerpt": "在气候变化加剧、极端天气持续冲击人类生活的背景下，如何增强社区抵御气候风险的能力，已成为全球气候适应行动的重要议题。从洪水、台风到干旱和极端高温，气候风险不仅威胁人的生命安全，也可能破坏基础设施、影响粮食和水资源供应，并冲击居民生计。对于本已面临发展压力的脆弱社区而言，这些影响还可能进一步加剧社会不稳定。",
+      "section": "news",
+      "rankScore": 0.284634
+    },
+    {
+      "id": "0ae2af5285c06f18",
+      "title": "Live: Myanmar crisis in the spotlight",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "excerpt": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+      "section": "news",
+      "rankScore": 0.189756
+    },
+    {
+      "id": "98c8809ee71634f1",
+      "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-08T00:14:41.000Z",
+      "excerpt": "中新网12月8日电 据公安部网安局微信公众号消息，公安网安部门深入推进“净网—2026”专项行动，持续加大网络违法犯罪打击整治力度，维护网络空间安全有序。近日，湖南公安网安部门依据今年9月1日正式施行的《互联网信息内容多渠道分发服务管理规定》，依法对涉事MCN机构“一案双查”——不仅打击涉案主播，更追究背后MCN机构内容管理责任，实现对网络直播乱象“主播+机构”的全链条打击治理。",
+      "section": "cn-news",
+      "rankScore": 0.831625
+    },
+    {
+      "id": "f75b57082c06bf10",
+      "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-07T23:26:09.000Z",
+      "excerpt": "近日，央视新闻披露了一起特大走私人类遗传资源材料案，查证走私出境孕妇血样3.8万余份，另有2000余管血样在境内被截下。目前案件已移送检察机关审查起诉。",
+      "section": "cn-news",
+      "rankScore": 0.734945
+    },
+    {
+      "id": "d05126136bf19cb9",
+      "title": "“虚拟电厂”为何能快速生长？如何保障用电？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744617.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-08T00:10:39.000Z",
+      "excerpt": "到今年6月底，我国虚拟电厂最大调节能力2042.8万千瓦，提前完成2027年目标——",
+      "section": "cn-news",
+      "rankScore": 0.621857
+    },
+    {
+      "id": "ccf53fb338d2817d",
+      "title": "运动大牌慌啥子嘛？全球款不吃香了，本土设计开始上大分",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3UTBTb1RLMU0zVmhkeEdmQm5wWXNpczl1ejVqUkd2XzZvQWZuWG5YUGVlZXJWRmFZOTBmdGRRaEc1V29fV2hLdy1XNnZWYjNHeE9XX1hsTTVjSi1ZRkJYNQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-08T00:04:00.000Z",
+      "excerpt": "运动大牌慌啥子嘛？全球款不吃香了，本土设计开始上大分",
+      "section": "cn-news",
+      "rankScore": 0.618788
+    },
+    {
+      "id": "5b41c699c65e4665",
+      "title": "未来三天北京气温低迷最高气温跌至零下2℃ 明后天多地或有降雪",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96dnZjcEoxYWpSV2ZHbTNYVkplbHROMmJmVFJyb3Vaa3RfRmI3Mi1OX0hoMTBjdUE2dXBUTUtoRkIzQTE4dzhaXzNxdkhKUlNuVUFEb2FMVHQzdGYx?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-07T23:01:41.000Z",
+      "excerpt": "未来三天北京气温低迷最高气温跌至零下2℃ 明后天多地或有降雪 天气网 本周京城气温速冻 周三夜间至周四还有雪 注意防寒保暖 中华网 气象北京 新浪网 北京本周气温进入速冻模式，最高气温在冰点上下徘徊 京报网 雪后“速冻”！北京本周二至周五最高气温难超冰点 京报网",
+      "section": "cn-news",
+      "rankScore": 0.524468
+    },
+    {
+      "id": "94882281270db42e",
+      "title": "二〇二六中国经济高频词",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTduMjRjLUsyY2xRTzBJZGxZM05PenVDd2FmbWd0YmNnTGRibUNwajZHSld3cGJDeUdSYlAyRWN4XzBob0lLTzE3WmtUdVNhdHZnNjBBRW9tSGJLNFZQT19xNlE3dmNBOFQ1ODF2QTJSY3pyb2FMQzRxSW1lTk5oeXdYUQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-07T23:41:50.000Z",
+      "excerpt": "二〇二六中国经济高频词 新华网 国家先进制造业集群名单公布 景南九低空装备集群入选 凤凰网江西 习近平总书记关切事｜锻造先进制造业“骨干”力量 中国网新闻中心 这份名单，关系我国产业发展主动权 Sohu 三个集群、三种分工、一道共同的考题：低空装备“国家队”落子意味着什么 36氪",
+      "section": "cn-news",
+      "rankScore": 0.473322
+    },
+    {
+      "id": "178bfc5373fab19f",
+      "title": "Chinese students struggle with US visa limbo, seek Beijing’s help",
+      "url": "https://www.scmp.com/news/us/article/3377201/chinese-students-struggle-us-visa-limbo-seek-beijings-help",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-07T22:45:12.000Z",
+      "author": "Han Li",
+      "excerpt": "Jonathan Zhou has been waiting for five months. A third-year PhD student at the University of Texas Southwestern Medical Centre in Dallas, Zhou returned to China to visit family in late June.",
+      "section": "cn-news",
+      "rankScore": 0.452993
+    },
+    {
+      "id": "ef1280792062db61",
+      "title": "芬兰总统说不希望俄乌冲突蔓延至波罗的海",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZUzE2TWxiQkpMVUFHWU42NG11S3dRUUhfUjZxRnlMSE9WdmM4ajBIZ2NwcTV3RXdaVmwtWFFHV2RTRklRQ3JCd0hXYVlTX0hxTFBUU3AtQV8?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-07T15:57:05.000Z",
+      "excerpt": "芬兰总统说不希望俄乌冲突蔓延至波罗的海 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.394057
+    },
+    {
+      "id": "5a142426857c98d2",
+      "title": "成都混团世界杯国乒后续赛程和王楚钦孙颖莎出场安排如何？",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aSDNyOU1mbzdvdEVBR2liUHdNTUJTZFBXczlCcmdrUUpUbG1VSk5IMnhseE12aVBpQld6TGxzUzV0T1hqMU9YYzVqR201ZTZndERaX0FWdG44Rl9Fb0EzZkNncklJWHQ0S3ltN2hValZ3ZDAzYVRr?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-07T22:29:56.000Z",
+      "excerpt": "成都混团世界杯国乒后续赛程和王楚钦孙颖莎出场安排如何？ 新浪网 乒乓球——混合团体世界杯颁奖仪式举行 新华网 “中日对决”还是一边倒，进化版的国乒就是世界最强队 凤凰网 张本智和多次擦网赢王楚钦一局 新浪财经_金融信息服务商 国乒四连冠！2026年成都国际乒联混合团体世界杯在成都高新体育中心收官 央视网",
+      "section": "cn-news",
+      "rankScore": 0.383582
+    },
+    {
+      "id": "b8a60da82477dce2",
+      "title": "中國連續25個月增持黃金 11月外匯存底下降",
+      "url": "https://www.cna.com.tw/news/acn/202612070299.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-07T15:07:49.000Z",
+      "excerpt": "（中央社台北7日電）中國國家外匯管理局今天公布，截至11月底，中國外匯存底3兆3841億美元，較10月底下降210億美元，降幅0.62%。另一方面，金價回調，中國官方不改增持節奏，已連續25個月增持黃金。",
+      "section": "cn-news",
+      "rankScore": 0.330061
+    },
+    {
+      "id": "229443cdeca4edb0",
+      "title": "中国外骨骼机器人加速“走进”康养未来",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744612.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-08T00:06:53.000Z",
+      "excerpt": "“在中国，外骨骼机器人正在为运动功能障碍者提供更多康复和行动选择。”拉美社的报道中这样写道。",
+      "section": "cn-life",
+      "rankScore": 0.826825
+    },
+    {
+      "id": "49f6ca045a938651",
+      "title": "社保基金投资二级市场股票类产品比例最高可达40% - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNm0tUzZkekhER1Ztb2RYTFRGWkJ5d2NGOFh4cktlTngtd1I0TmlBOHF6VGtOaDU0cjV4UzQ0WC1KWVo1Wm00R2tJNkhRRVZfbkZwSmUyZURxdllKdm9ITGcwX3FGUDY3dHNkcE5HVW1tMjBKZjFjSmFzWEJVMFdOczZ0RTFNTHhpeXlkejhjTQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-07T23:59:00.000Z",
+      "excerpt": "社保基金投资二级市场股票类产品比例最高可达40% 21财经",
+      "section": "cn-life",
+      "rankScore": 0.616481
+    },
+    {
+      "id": "7f0edaaeaf09638c",
+      "title": "中央气象台12月8日06时继续发布暴雪蓝色预警",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkFqZnpaUl83akFYMEN2N0t5TU5weEFlQmktWVRWbzFxamIwS1daYzV1cTFTcGRUc1A4UmJoUkNYejlfYzJFSDNoQ3pBdXlIX0ZWYktpZGdDTkpzd0tBSU83U2VBUF9xc1g3emdGWHNmc3A2SldoRDhGU1dUb3NhZmxuVQ?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-07T23:11:12.000Z",
+      "excerpt": "中央气象台12月8日06时继续发布暴雪蓝色预警 新华网",
+      "section": "cn-life",
+      "rankScore": 0.594419
+    },
+    {
+      "id": "505f5902f83d64de",
+      "title": "湘南能源保供再添新通道",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LbjZsZEVOSlVnMzM2aUYxcEs3RDU2QmZHb2JEMkt3SC1iNHRZYmd5WUhIN3AwYlA4NV90OE9pU1ZMc3kzVE9YUWpPV3R3N1ZkMDRIb1dsS0FQWUdlaGNXaGE0eXlEeTlOS1dlaExaWnBRNjZiLTlwbU1vMA?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-07T23:34:00.000Z",
+      "excerpt": "湘南能源保供再添新通道 湖南省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.537726
+    },
+    {
+      "id": "64a627110ce62453",
+      "title": "强迫症患者及其未患病一级亲属的皮质-纹状体边社区组织异常：一项边中心功能连接研究",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VSlVhME1VVWRiSUFIMTVzcUlOYUN3YWdkclBIdlZPRGdJbW1xRzUzSWpoSFZNMEJNUEVreE92aWlOU0E0LXZ2TFladTZMVkZ5TWJzVm1INFROOGxjZVk2M3J2VWVDQ0xnVl9IQ2Rn?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-08T00:06:09.000Z",
+      "excerpt": "强迫症患者及其未患病一级亲属的皮质-纹状体边社区组织异常：一项边中心功能连接研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.482052
+    },
+    {
+      "id": "615a7f1771269b05",
+      "title": "人民日报三问线上售药乱象：同一小区注册40多家“幽灵药房”，消字号、健字号“撞脸”药品，处方药可秒开",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoUFU0ZHNxUldiTkdGZEYzeWJCRzNuWVVVNVJRV2FhMkVETkVUb1NlbDRKY1VTRjkwYmdyaGZyeUZHbTM1WFl4bDFsRmN2SUxJRGdkOGJtTldob3FNTHk5dlRKNUNnV282NUM4b0xmN0xWRnBqdlVVR1FBMVdaZFk?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-07T23:44:43.000Z",
+      "excerpt": "人民日报三问线上售药乱象：同一小区注册40多家“幽灵药房”，消字号、健字号“撞脸”药品，处方药可秒开 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.474358
+    },
+    {
+      "id": "a49e03a8c9174cdf",
+      "title": "教育部：扩大硕士研究生招生规模 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd004cmt4eVRSc3g0aDRJSC1RWDhCUnJoRGFOTk1CczdpWnIwRGhfVUc5ejB0YndCUnZ3RFpLajV6MGg4eHZlTktqTDVNZ3dZZTE0VDZtblBJNkwxUHhvRGFKTUxSSUdKeldHUVNzYXl5Vkd4OWdncVVMcjV3ZFQtNWlZc2h4QkR2NXFpWE03WQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-07T23:43:00.000Z",
+      "excerpt": "教育部：扩大硕士研究生招生规模 21财经",
+      "section": "cn-life",
+      "rankScore": 0.406064
+    },
+    {
+      "id": "6ecca8b2abbbe707",
+      "title": "饶议科学｜也许中国会出现第一位公开认错的院士 - China Digital Times",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlenhyOEYyX1B5aVRGek5RWGlXSUNqNkVsOXI3eDVDRFYtRzVtS2hEUFJoOTRwOGJ3ZU9aa1c5dFlPNEh4MG44YzNKSlVENC02bVpuc1FYMjUzWi1sVXfSAV5BVV95cUxQZXp4cjhGMl9QeWlURnpOUVhpV0lDajZFbDlyN3g1Q0RWLUc1bUtoRFBSaDk0cDhid2VPWmtXOXRZTzRIeDBuOGMzSkpVRDQtNm1abnNRWDI1M1otbFV3?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-07T14:27:37.000Z",
+      "excerpt": "饶议科学｜也许中国会出现第一位公开认错的院士 China Digital Times",
+      "section": "cn-life",
+      "rankScore": 0.195981
+    }
+  ],
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted"
+  ]
+}
