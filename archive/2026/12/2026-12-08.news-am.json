@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-08T07:51:28.379Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "e81437f7282d5f6e",
+      "title": "澳洲華人涉主動替中國國安監視許智峯被捕",
+      "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-08T07:44:49.000Z",
+      "excerpt": "澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。",
+      "section": "news",
+      "rankScore": 0.837781
+    },
+    {
+      "id": "687cecade6a5a07a",
+      "title": "特朗普误判黄仁勋事件政治形势，在华盛顿陷入孤立",
+      "url": "https://cn.nytimes.com/usa/20261208/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-08T03:03:24.000Z",
+      "author": "PETER BAKER",
+      "excerpt": "特朗普曾挺过多场政治风波，但英伟达事件让他陷入孤立。两党人士均对黄仁勋大力施压，反对特朗普助其复职，甚至连总统的政治盟友也对他表现出违抗态度。 Alex Kent/The New York Times 周五，特朗普总统离开白宫，前往安德鲁斯联合基地。",
+      "section": "news",
+      "rankScore": 0.681978
+    },
+    {
+      "id": "d90f074e3776d802",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-08T06:52:29.000Z",
+      "excerpt": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+      "section": "news",
+      "rankScore": 0.615253
+    },
+    {
+      "id": "c27909ad9b19a2ae",
+      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+      "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-08T07:30:53.000Z",
+      "author": "Niha Masih",
+      "excerpt": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state.",
+      "section": "news",
+      "rankScore": 0.555425
+    },
+    {
+      "id": "5e1a71a7394f7584",
+      "title": "张国清空降上海救火 习近平为何复刻张德江模式",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E5%BC%A0%E5%9B%BD%E6%B8%85%E7%A9%BA%E9%99%8D%E4%B8%8A%E6%B5%B7%E6%95%91%E7%81%AB-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E4%BD%95%E5%A4%8D%E5%88%BB%E5%BC%A0%E5%BE%B7%E6%B1%9F%E6%A8%A1%E5%BC%8F",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-07T22:46:51.000Z",
+      "author": "安德烈",
+      "excerpt": "中共政治局委员、被视为政坛新星的上海市委书记陈吉宁落马引发的高层震荡或可暂告一段落，另一名政治局委员、国务院副总理张国清空降上海，“兼任上海市委书记”，上任伊始，周一便在首次会议上对中共总书记习近平大表忠心。",
+      "section": "news",
+      "rankScore": 0.548716
+    },
+    {
+      "id": "612ce8afc82b104d",
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-08T06:54:28.000Z",
+      "author": "Zia ur-Rehman",
+      "excerpt": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "section": "news",
+      "rankScore": 0.547332
+    },
+    {
+      "id": "d620d56953627ad5",
+      "title": "Attacks on water systems are now a common feature of war",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-08T06:46:53.000Z",
+      "excerpt": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+      "section": "news",
+      "rankScore": 0.545647
+    },
+    {
+      "id": "1b5b98e4bab5108b",
+      "title": "The West Is Rushing to Normalize the New Syria. At What Cost?",
+      "url": "https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-08T06:00:10.000Z",
+      "author": "Loubna Mrie",
+      "excerpt": "While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.",
+      "section": "news",
+      "rankScore": 0.468357
+    },
+    {
+      "id": "c5e1bed2cffa0e59",
+      "title": "US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte",
+      "url": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-08T06:00:06.000Z",
+      "excerpt": "Also in this newsletter: Europeans are wary of Trump, Putin — and von der Leyen",
+      "section": "news",
+      "rankScore": 0.468344
+    },
+    {
+      "id": "1384277d780fd804",
+      "title": "日本偷袭珍珠港85周年，外交部：和平来之不易，战争不能重演",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05cTVDSDFhUzczaV8tZG8xXzdXX0xTcU9WOVNBNktmNlFadHZWdU9sNElnSG12SThPQzZyUm1Qc3NVaS12djVzaGROQ21MUW92VlloaXgzX05UbXBucVREbQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-08T07:20:57.000Z",
+      "excerpt": "日本偷袭珍珠港85周年，外交部：和平来之不易，战争不能重演 ThePaper.cn 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年 美国之音 珍珠港事件85周年，特朗普发文：永远不会忘记“恶毒袭击” 凤凰网 特朗普就日本偷袭珍珠港发文称永远不会忘记85年前遭遇的这一惨烈袭击，缅怀所有遇难者，向多年来承受伤痛的家属致意 Sohu 国际随笔丨回望珍珠港，警惕日本“新的战前状态” 昆明信息港",
+      "section": "news",
+      "rankScore": 0.414913
+    },
+    {
+      "id": "e2748e19ac3789a8",
+      "title": "How 23/5 stock trading could change the markets",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "source": "npr-news",
+      "publishedAt": "2026-12-07T21:13:50.000Z",
+      "author": "Lauren Hodges",
+      "excerpt": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+      "section": "news",
+      "rankScore": 0.366015
+    },
+    {
+      "id": "84b122626f27602b",
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "excerpt": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+      "section": "news",
+      "rankScore": 0.221421
+    },
+    {
+      "id": "46c61fb414e6c899",
+      "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-08T07:43:05.000Z",
+      "excerpt": "中新网12月8日电 据人社部网站消息，日前，人力资源社会保障部等16部门印发《关于开展服务业发展促就业行动的通知》(以下简称《通知》)，坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。",
+      "section": "cn-news",
+      "rankScore": 0.837203
+    },
+    {
+      "id": "f5cc933662ded1b7",
+      "title": "中方谈太平洋战争爆发85周年：所有爱好和平的国家都应坚守和平底线",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744866.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-08T07:38:15.000Z",
+      "excerpt": "中新网北京12月8日电 (记者 张蔚然)中国外交部发言人毛宁8日主持例行记者会。",
+      "section": "cn-news",
+      "rankScore": 0.76596
+    },
+    {
+      "id": "82cac3426d48433c",
+      "title": "（走进中国乡村）精深加工助秦巴深山好物“翻山出海”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744886.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-08T07:47:08.000Z",
+      "excerpt": "中新社陕西镇巴12月8日电 题：精深加工助秦巴深山好物“翻山出海”",
+      "section": "cn-news",
+      "rankScore": 0.628915
+    },
+    {
+      "id": "c6b952ad61210908",
+      "title": "4艘，回浦船舶承建",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BVUltMHNJQThvdFRCTnRrSDNYdE96TUplcHFWT1M0eHBtdnlfT3hIc0xIUkpobGc5dHhxLVFTbTNTZUNsV1lQcWV5MnVHc1dhOW9XNFlNTXF4dFlIOVRrbw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-08T07:45:00.000Z",
+      "excerpt": "4艘，回浦船舶承建",
+      "section": "cn-news",
+      "rankScore": 0.628382
+    },
+    {
+      "id": "9417272718eb1108",
+      "title": "看AI漫剧，找产业链机会",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xcUJxVGFuUjZZZ3F4ajJWcHN4dDZWVENsWWp5aDdmTE9qSmtuRnZZUlVMNHVuLXpUMlZnaXB6SUxmZm82MGpTVmZzMnkwbjVQZGQtYzFiRHU4blZvOFZLNg?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-08T07:40:37.000Z",
+      "excerpt": "看AI漫剧，找产业链机会 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.627286
+    },
+    {
+      "id": "3a700ffe5a85f319",
+      "title": "中俄将举行执法安全合作机制第十一次会议",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43THhTQXM5R3FZVGE5bW1PVThEc21FUXdlMVgzREt2ajhtYlFZQ1Rnd0ZkOFVORXhxSlB5cUFuNlotZ2xsS2xSd1pqZ2w0SW56MlJmT3d3V0VvWjRzMXhWWDRmMGtNdVBpWTlUQzAxQmJ2V1VIY3c?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-08T07:37:23.000Z",
+      "excerpt": "中俄将举行执法安全合作机制第十一次会议 习近平外交思想和新时代中国外交",
+      "section": "cn-news",
+      "rankScore": 0.556869
+    },
+    {
+      "id": "807e030daee0c75f",
+      "title": "日本關西經濟界20日訪北京 盼與中國高層官員會談",
+      "url": "https://www.cna.com.tw/news/acn/202612080102.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-08T04:39:45.000Z",
+      "excerpt": "（中央社台北8日電）中日關係持續低迷下，日本關西經濟界將於20日訪問北京，訪問團共約80人，盼與中國高層官員舉行會談。",
+      "section": "cn-news",
+      "rankScore": 0.517395
+    },
+    {
+      "id": "8fcc85d4c92f3981",
+      "title": "美国国安局考虑限制AI辅助密码技术研究",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ3oyZ18wUjJ0OG5HZ2ZoUnRRUlktM1BTYjBpaXFuTHYwdERSRzU1bDFlOTd0UG9YcWFQVmFMM21Hc2JjWkVNY3cycXJqNkExdWxoREc0a2RRUktaMWRWSDJHaE96OVMtZXZKeXl5OEVVemVpaXl1Skp5MEt0Yi1Da0NB?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-08T07:24:17.000Z",
+      "excerpt": "美国国安局考虑限制AI辅助密码技术研究 新华网",
+      "section": "cn-news",
+      "rankScore": 0.484713
+    },
+    {
+      "id": "3975f61aaf1f4213",
+      "title": "The great reversal: how Europe’s free traders turned into China hawks",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377231/great-reversal-how-europes-free-traders-turned-china-hawks",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-08T06:00:17.000Z",
+      "author": "Finbarr Bermingham",
+      "excerpt": "Through the summer and autumn of 2024, Germany’s powerful car industry fought tooth and nail to prevent the European Union from imposing anti-subsidy tariffs on electric vehicles made in China.",
+      "section": "cn-news",
+      "rankScore": 0.46838
+    },
+    {
+      "id": "2a0e80ce800042ca",
+      "title": "射击——世界杯总决赛：中国选手获25米男子手枪速射二三名",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZjAyY29kUTJLMEh2YlNoRlhOY1Nzd3ZDdENaWGNadDJZWGpfZDNlSVRhVzd5RXlWbzlRMURPTlQybDhzT25yYnJTVjZlS0pRUEJBcTlRbXNwRGdIQnRwOEh1WkhVUElRTGQ4X1dUODZOazZkWnYzcXNRc2ppdzQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-08T07:01:43.000Z",
+      "excerpt": "射击——世界杯总决赛：中国选手获25米男子手枪速射二三名 新华网",
+      "section": "cn-news",
+      "rankScore": 0.411707
+    },
+    {
+      "id": "b8a9a44e378916b5",
+      "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-08T07:16:12.000Z",
+      "excerpt": "中新网广州12月8日电 (记者 程景伟)2026年广西食材·湾区味道品鉴会暨广西优质食材产销对接活动7日在广州举办。30家广西企业携灵山香鸡、南乡鸭、陆川猪、螺蛳粉等地标产品、库库鱼等区域公用品牌和名优特产集中亮相，拓展粤港澳大湾区消费市场。",
+      "section": "cn-life",
+      "rankScore": 0.828242
+    },
+    {
+      "id": "3720cade7a615150",
+      "title": "筑牢安全防线 提升应急本领—体育部联合保卫处开展场馆消防疏散与应急救护实战演练",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LTjdTbDJxaExBOTJzQi1fNEhyYXdnNS0yS2dmYWZhWjhMTmh4U0R0cDBNaHI2YlBGMXYwclhRaTg5TmpGeGQtRUpGWTZ5Q3dl?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-08T07:35:51.000Z",
+      "excerpt": "筑牢安全防线 提升应急本领—体育部联合保卫处开展场馆消防疏散与应急救护实战演练 黑龙江科技大学",
+      "section": "cn-life",
+      "rankScore": 0.626094
+    },
+    {
+      "id": "7e6b8bbc0d390729",
+      "title": "奔忙有力量运动暖朝阳——2026朝阳区新就业群体运动会圆满收官",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwZnRlQlpsOGdVY1pvazVtUEJwVmE2V25rbEhOMVdTeERNdy1LTUhocVRsVmotemdxMWhlN1R2ZDVjWVN5Qk8wZTFkbFhCQWtiZnpFU2dRWWR6WTkxWWEzbkExNmxhZWI2Qy1rbV84d0ZoMGFsMW9LekpQM3E?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-08T07:34:37.000Z",
+      "excerpt": "奔忙有力量运动暖朝阳——2026朝阳区新就业群体运动会圆满收官 中国日报网",
+      "section": "cn-life",
+      "rankScore": 0.625786
+    },
+    {
+      "id": "457244abd513ba0c",
+      "title": "甘肃省自然资源厅关于“美丽中国” 第七届少儿手绘地图大赛甘肃地区选拔赛评选结果的公示",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzWTZVODhpb1I2eWNlVC1ySzZpMHZOY2VGMFdka1ZkXzlrUVAxekV1OTI0anNoVTQ1NDE5S3dnaGJjNEFEUmJ1b1AxaFc5WXlwSnVDVDF3SzRCTHBteG5TMGVzMGJwcnhZRGZVTg?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-08T07:34:20.000Z",
+      "excerpt": "甘肃省自然资源厅关于“美丽中国” 第七届少儿手绘地图大赛甘肃地区选拔赛评选结果的公示 甘肃自然资源厅",
+      "section": "cn-life",
+      "rankScore": 0.556191
+    },
+    {
+      "id": "3f1409a2519e68a5",
+      "title": "虎牙被罚；“双立人”“夏普科技”召回净饮机",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwUFRLa3g2VS1hZmU1ZUdDbDBWdEtnaWRGRUk3aFBkRG9wbFVDT3ZQQlp2WkVrQmFzX1N3V2NvdzRpLVJCT0lTYmR5ZGYwZ0ltRWlGMzM2WGhaSU9WU3hMS0NmQ1JSMnVpMkZ6MDVrY21Idw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-08T06:32:00.000Z",
+      "excerpt": "虎牙被罚；“双立人”“夏普科技”召回净饮机 中国经济网",
+      "section": "cn-life",
+      "rankScore": 0.474547
+    },
+    {
+      "id": "2d2e80188f49ca47",
+      "title": "22人实验：两周超加工食品，年轻脑区反应有变",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14elh6Q2FXM2FPbEpWalMtSGhiNkZGRkM0T3FOVjd5WlhHeFREWFV3ZWdQQjVSTDBfaUZ0cE5vYTM5RnF6WUZBckZ3dXhnd2RLLWk2VmJ3ejJnUVlObWtmLThR?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-08T05:18:34.000Z",
+      "excerpt": "22人实验：两周超加工食品，年轻脑区反应有变 手机网易网 研究：年轻人吃超加工食品两周 大脑就改变 亲友传真 超加工食品：对肌肉和健康的影响 www.unicaradio.it 選購加工食品 留意3要素 世界新聞網",
+      "section": "cn-life",
+      "rankScore": 0.460268
+    },
+    {
+      "id": "f03c6407adab3763",
+      "title": "学校举办第二届国防教育主题演讲比赛",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96MkU1b0lnQUVLU3ByVi1NRmdBaF9oamg5MndiN2RGT0tWWGdCbzBEVm5TVm5PV3RrRUVucUp6WUNWWjktV29ya3dPRkMxVE9sbEFMUGhFVQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-08T07:43:56.000Z",
+      "excerpt": "学校举办第二届国防教育主题演讲比赛 合肥工业大学新闻网",
+      "section": "cn-life",
+      "rankScore": 0.418743
+    },
+    {
+      "id": "be99b54196ed0fd3",
+      "title": "日企开发出0.02秒内控制900公里外工厂的技术",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMnBpakRQejcxWWNYdnFqRlhHVG1tRC1DSjVnOXVoNTVqUlVBUWtveG9yZVFZdnR3Sld6UGlJZnJwSFhYemxuWVdGNF9VM0pueHFESkxWT0tJSDIwN2tHb1BxTGVRV1dkc28xYjl0UVYwejQzYjFjaUlDV0tqdmtUcnZBUWlfN0k?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-08T02:48:26.000Z",
+      "excerpt": "日企开发出0.02秒内控制900公里外工厂的技术 日经中文网",
+      "section": "cn-life",
+      "rankScore": 0.307911
+    }
+  ],
+  "warnings": []
+}
