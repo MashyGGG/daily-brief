@@ -273,7 +273,10 @@
     "c06a0ecc8cf79559",
     "4d0958e9b45b3080",
     "b99031e977f35c49",
-    "d22e6ead488425a3"
+    "d22e6ead488425a3",
+    "15412a977231195c",
+    "154547acd9b834c2",
+    "eb3857f5220652a7"
   ],
   "huggingface": [
     "9e1e6a898bac9ad8",
@@ -416,7 +419,8 @@
     "e2a54fc233105914",
     "996e1e38f1fdf347",
     "8ce52a815c0dbb3a",
-    "aad13ff1c6ade590"
+    "aad13ff1c6ade590",
+    "cc94f82d01fa8abb"
   ],
   "anthropic": [
     "d112cba902a55689",
@@ -508,7 +512,8 @@
     "4d2a7bf7c0051930",
     "5b6fbc5f500801c9",
     "3f2aa2daeec2c5fe",
-    "821ae1f760a3882e"
+    "821ae1f760a3882e",
+    "1458facbafdcc75a"
   ],
   "tldr-ai": [
     "3e10de878b3472d9",
@@ -587,7 +592,8 @@
     "8e20b46ceda7fdc3",
     "99c8d2f9a4709ede",
     "a07a2e732be00245",
-    "ca5223ce4e7cc48e"
+    "ca5223ce4e7cc48e",
+    "03f6b7b720c52b2f"
   ],
   "tldr-tech": [
     "ae2e1741e57ba0ec",
@@ -666,7 +672,8 @@
     "d0cfc4d3ada041b9",
     "233d8b6f7825266a",
     "d93532a51a1b90b1",
-    "0194707c13d9194f"
+    "0194707c13d9194f",
+    "04ff64f7cdc80902"
   ],
   "google-developers": [
     "cd25aaa0b5ba58fc",
@@ -751,7 +758,11 @@
     "0aa8193471bdab3f",
     "bc77f4cac71b3820",
     "d5174e6d5410fc05",
-    "222bb407bb8f71e3"
+    "222bb407bb8f71e3",
+    "09b667f18c43fc54",
+    "df06b5926c740cd5",
+    "83dc66113b332bd5",
+    "4e222524b739b94b"
   ],
   "javascript-weekly": [
     "67b3f4c8956c1ec3",

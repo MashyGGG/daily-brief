@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-08T23:29:51.691Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "226eb9c9c73e9855",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-08T23:29:51.691Z",
+      "score": 713,
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "62d0c354ec9bf25b",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "score": 754,
+      "author": "ollin",
+      "excerpt": "754 points · 371 comments · https://news.ycombinator.com/item?id=50810966",
+      "section": "tech",
+      "rankScore": 0.95696
+    },
+    {
+      "id": "09b667f18c43fc54",
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-08T23:29:51.691Z",
+      "excerpt": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune…",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "ab2b25a1022854b7",
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-08T22:21:55.000Z",
+      "excerpt": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a…",
+      "section": "tech",
+      "rankScore": 0.667645
+    },
+    {
+      "id": "a06627e7e537043d",
+      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities.",
+      "section": "tech",
+      "rankScore": 0.614357
+    },
+    {
+      "id": "c95c183e0d309ad6",
+      "title": "What’s a “software factory” anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-08T16:59:28.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
+      "section": "tech",
+      "rankScore": 0.565507
+    },
+    {
+      "id": "1458facbafdcc75a",
+      "title": "v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "anthropic",
+      "publishedAt": "2026-12-08T22:05:51.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added…",
+      "section": "ai",
+      "rankScore": 0.824993
+    },
+    {
+      "id": "bd6cbe88fa20d1e1",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought.",
+      "section": "ai",
+      "rankScore": 0.810365
+    },
+    {
+      "id": "cc94f82d01fa8abb",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "huggingface",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "section": "ai",
+      "rankScore": 0.678476
+    },
+    {
+      "id": "ea3839cd121f9c96",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Latent.Space",
+      "excerpt": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "section": "ai",
+      "rankScore": 0.534358
+    },
+    {
+      "id": "6f9a06d02ea4dbb6",
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-08T18:45:27.000Z",
+      "author": "火山引擎视频云",
+      "section": "cn-tech",
+      "rankScore": 0.564566
+    },
+    {
+      "id": "0fdc55d313bf98ef",
+      "title": "科学家发现一种隐藏生物钟与月球相关",
+      "url": "https://www.solidot.org/story?sid=86116",
+      "source": "solidot",
+      "publishedAt": "2026-12-08T14:57:02.000Z",
+      "excerpt": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/Qom 社区的 192 位原居民，加州圈养的铜色伶猴(Plecturocebus cupreus) 。数据显示，当月球引力达到峰值时（每 15 天一次），人类平均入睡时间会推迟约 20-30 分钟。西雅图居民身上的关联更为显著——当地的人造光影响很大，表明月球引力产生的影响比月光更大。猴子身上也观察到了类似的睡眠模式。",
+      "section": "cn-tech",
+      "rankScore": 0.501376
+    },
+    {
+      "id": "8bdb5eb2112a6aa2",
+      "title": "ai 加持下众生平等",
+      "url": "https://www.v2ex.com/t/1263124",
+      "source": "v2ex",
+      "publishedAt": "2026-12-08T09:43:07.000Z",
+      "score": 42,
+      "author": "juedihanfeng",
+      "excerpt": "以前不会的技术，实现不了的功能，现在都能实现了。只要舍得 TOKEN，感觉众生平台。简直就是程序员的真理啊。有没有同感？",
+      "section": "cn-tech",
+      "rankScore": 0.500681
+    },
+    {
+      "id": "632018f69b35efbf",
+      "title": "Loading Lazy懒加载终于可以用在音视频上啦",
+      "url": "https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/",
+      "source": "zhangxinxu",
+      "publishedAt": "2026-12-08T09:38:57.000Z",
+      "author": "张 鑫旭",
+      "excerpt": "好消息，和图片一样，音视频元素也支持Loading Lazy懒加载啦，快来看看吧。",
+      "section": "cn-tech",
+      "rankScore": 0.365193
+    },
+    {
+      "id": "3603265834302035",
+      "title": "做「拼多多版的张雪峰」，这家公司融到了2000万",
+      "url": "https://www.36kr.com/p/4103361558464000",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-08T12:42:13.000Z",
+      "author": "未来人类实验室",
+      "section": "cn-tech",
+      "rankScore": 0.352438
+    },
+    {
+      "id": "9b6cbb60d4c68c92",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-08T16:41:03.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.",
+      "section": "security",
+      "rankScore": 0.505328
+    },
+    {
+      "id": "3161003a9c674b84",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions.",
+      "section": "security",
+      "rankScore": 0.371495
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
