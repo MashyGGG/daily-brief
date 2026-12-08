@@ -56,6 +56,76 @@
           "lastError": null
         }
       }
+    },
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-07",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 30,
+      "itemIds": [
+        "3fd79eabe2811a3b",
+        "46163cf22aeaa5a2",
+        "83846f35b51d9b82",
+        "b672e50010abcf16",
+        "60015dbbb29d1e70",
+        "9f798fbbe86f0e4c",
+        "ca23564dd779df03",
+        "2f9e7c796744da56",
+        "821ae1f760a3882e",
+        "732c03be44c8faee",
+        "266b25eb2a9a68a5",
+        "8aec90d20cff9601",
+        "6c226d4d876eea89",
+        "f5994403045635d3",
+        "c90601100d2e3568",
+        "fb7753bd3d82fa2d",
+        "e958b8885eff8d6f",
+        "7076a1a599d66216",
+        "e147c95e8ffa1719",
+        "2f0d7b2d76802c79",
+        "fa94a601e283b636",
+        "c3bcae3b23d9217b",
+        "d3357eb36f4c0816",
+        "f3a3253562974c1d",
+        "2475cc99452e32b1",
+        "6df7a93673d7a630",
+        "9da951af81619951",
+        "19855156c501be6f",
+        "d7d42b7f63f7e2fa",
+        "332b4b70e63d8d0e"
+      ],
+      "contentHash": "44bcfe3a539e0da6",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "4309696e-9c08-8139-83d8-c49f4b6188ee",
+          "url": "https://app.notion.com/p/2026-12-07-4309696e9c08813983d8c49f4b6188ee",
+          "contentHash": "44bcfe3a539e0da6",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-08T02:22:31.404Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7716511949893451811",
+          "url": "https://juejin.cn/editor/drafts/7716511949893451811",
+          "contentHash": "44bcfe3a539e0da6",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-08T02:22:31.404Z",
+          "lastError": null
+        }
+      }
     }
   }
 }
