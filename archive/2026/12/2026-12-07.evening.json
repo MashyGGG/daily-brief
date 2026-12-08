@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-07",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-08T01:54:54.867Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "3fd79eabe2811a3b",
+      "title": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-08T01:54:54.867Z",
+      "score": 1780,
+      "excerpt": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "section": "tech",
+      "rankScore": 1.167273
+    },
+    {
+      "id": "b672e50010abcf16",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "hn-front",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "score": 658,
+      "author": "susam",
+      "excerpt": "658 points · 78 comments · https://news.ycombinator.com/item?id=50798828",
+      "section": "tech",
+      "rankScore": 0.891462
+    },
+    {
+      "id": "732c03be44c8faee",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-08T01:29:41.000Z",
+      "author": "mrbruh.com via mtlynch",
+      "section": "tech",
+      "rankScore": 0.670786
+    },
+    {
+      "id": "7076a1a599d66216",
+      "title": "Why git blame is not enough to trace a production bug",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-07T21:39:08.000Z",
+      "author": "Oren Keinan",
+      "section": "tech",
+      "rankScore": 0.549289
+    },
+    {
+      "id": "f3a3253562974c1d",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "source": "verge",
+      "publishedAt": "2026-12-08T00:40:03.000Z",
+      "author": "Sean Hollister",
+      "excerpt": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers!",
+      "section": "tech",
+      "rankScore": 0.465045
+    },
+    {
+      "id": "6df7a93673d7a630",
+      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-07T15:30:00.000Z",
+      "author": "Michael Redlich",
+      "excerpt": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+      "section": "tech",
+      "rankScore": 0.432603
+    },
+    {
+      "id": "ca23564dd779df03",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land…",
+      "section": "ai",
+      "rankScore": 0.772925
+    },
+    {
+      "id": "821ae1f760a3882e",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "anthropic",
+      "publishedAt": "2026-12-07T21:23:46.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This…",
+      "section": "ai",
+      "rankScore": 0.713603
+    },
+    {
+      "id": "266b25eb2a9a68a5",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-07T22:44:03.000Z",
+      "author": "Latent.Space",
+      "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "section": "ai",
+      "rankScore": 0.670023
+    },
+    {
+      "id": "c3bcae3b23d9217b",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "section": "ai",
+      "rankScore": 0.47385
+    },
+    {
+      "id": "60015dbbb29d1e70",
+      "title": "我是 ITV 的作者，请问哪里买到便宜的 200 以内包年的 4G 服务器？",
+      "url": "https://www.v2ex.com/t/1262944",
+      "source": "v2ex",
+      "publishedAt": "2026-12-08T01:26:03.000Z",
+      "score": 7,
+      "author": "leegradyllljjjj",
+      "excerpt": "http://itv.prisma.wiki/",
+      "section": "cn-tech",
+      "rankScore": 0.849058
+    },
+    {
+      "id": "c90601100d2e3568",
+      "title": "浙大校友三年2夺NeurIPS最佳论文，英伟达开源模型加冕",
+      "url": "https://www.36kr.com/p/4102850682668805",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-08T01:26:54.000Z",
+      "excerpt": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。 刚刚， NeurIPS 2026 （第40届神经信息处理系统大会）揭晓主赛道四篇最佳论文。 英伟达凭借开源推理模型工作 《Nemotron-Cascade》 ，从 30709篇 有效投稿中杀出重围，夺得一席。 值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为 0.013% 。也就是说，大约每7677篇投稿里才诞生一篇最佳论文。 含金量可见一斑～ 在《Nemotron-Cascade》论文中，团队抛弃了行业惯用的「多领域混合强化学习」，提出 分阶段逐领域串行训练（Cascade RL） 。",
+      "section": "cn-tech",
+      "rankScore": 0.617994
+    },
+    {
+      "id": "fb7753bd3d82fa2d",
+      "title": "Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布",
+      "url": "https://www.oschina.net/news/504121",
+      "source": "oschina",
+      "publishedAt": "2026-12-08T01:20:52.000Z",
+      "excerpt": "Skyeye 云企业级AI+零代码智能制造，智能制造一体化，采用 SpringBoot+ UNI-APP + Ant Design Vue 的零代码平台开发模式。包含 100 多种电子流程，CRM、PM、ERP、MES、ADM、OA、EHR、AI、项目、商城、财务、多班次考勤、薪资、招聘、云售后、论坛、问卷、报表设计、工作流、Saas 等功能。打造全网首套零代码、AI应用最广...",
+      "section": "cn-tech",
+      "rankScore": 0.615408
+    },
+    {
+      "id": "e147c95e8ffa1719",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "url": "https://sspai.com/post/120177",
+      "source": "sspai",
+      "publishedAt": "2026-12-08T00:15:21.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...",
+      "section": "cn-tech",
+      "rankScore": 0.522071
+    },
+    {
+      "id": "fa94a601e283b636",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-07T19:00:32.000Z",
+      "author": "Arm社区",
+      "section": "cn-tech",
+      "rankScore": 0.502676
+    },
+    {
+      "id": "d3357eb36f4c0816",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-07T17:50:04.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"",
+      "section": "security",
+      "rankScore": 0.46912
+    },
+    {
+      "id": "9da951af81619951",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-07T16:12:42.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.",
+      "section": "security",
+      "rankScore": 0.422755
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
