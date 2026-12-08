@@ -1,0 +1,75 @@
+{
+  "publishDate": "2026-12-08",
+  "lines": {
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-08",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 30,
+      "itemIds": [
+        "ee4ffd2248e561e9",
+        "226eb9c9c73e9855",
+        "62d0c354ec9bf25b",
+        "7ad2f403dd112503",
+        "5db6791f7fe1dcc8",
+        "1458facbafdcc75a",
+        "bd6cbe88fa20d1e1",
+        "09b667f18c43fc54",
+        "f5dd69002b2b8f1b",
+        "cc94f82d01fa8abb",
+        "ab2b25a1022854b7",
+        "57f7065dce60892e",
+        "aad13ff1c6ade590",
+        "3cf0ed1e80a436a6",
+        "47e018ce1d603bb5",
+        "a06627e7e537043d",
+        "c95c183e0d309ad6",
+        "6f9a06d02ea4dbb6",
+        "ea3839cd121f9c96",
+        "9b6cbb60d4c68c92",
+        "0fdc55d313bf98ef",
+        "8bdb5eb2112a6aa2",
+        "0a011156bc237a79",
+        "7e1d1960b5b8461e",
+        "80b0d55f56bae17a",
+        "c7320727ad1a4052",
+        "6431840e6b44d613",
+        "0df37ee8f5ff58de",
+        "3161003a9c674b84",
+        "632018f69b35efbf"
+      ],
+      "contentHash": "21cfd0d42c3abb60",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "4309696e-9c08-8155-a17b-c9abcf0bdac5",
+          "url": "https://app.notion.com/p/2026-12-08-4309696e9c088155a17bc9abcf0bdac5",
+          "contentHash": "21cfd0d42c3abb60",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-08T23:39:18.230Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7716813283810131968",
+          "url": "https://juejin.cn/editor/drafts/7716813283810131968",
+          "contentHash": "21cfd0d42c3abb60",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-08T23:39:18.230Z",
+          "lastError": null
+        }
+      }
+    }
+  }
+}
