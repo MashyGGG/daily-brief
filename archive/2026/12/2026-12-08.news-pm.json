@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-08",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-08T22:20:19.350Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "628c4becac4a3ced",
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-08T19:14:29.000Z",
+      "excerpt": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
+      "section": "news",
+      "rankScore": 0.725637
+    },
+    {
+      "id": "fc89788abf3b7ed1",
+      "title": "路透：李强拟明年1月访英 料成2015年以来访英级别最高的中国领导人",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261208-%E8%B7%AF%E9%80%8F-%E6%9D%8E%E5%BC%BA%E6%8B%9F%E6%98%8E%E5%B9%B41%E6%9C%88%E8%AE%BF%E8%8B%B1-%E6%96%99%E6%88%902015%E5%B9%B4%E4%BB%A5%E6%9D%A5%E8%AE%BF%E8%8B%B1%E7%BA%A7%E5%88%AB%E6%9C%80%E9%AB%98%E7%9A%84%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-08T21:48:11.000Z",
+      "author": "安娜",
+      "excerpt": "路透社援引两名消息人士透露，中国总理李强预计将于2027年1月访问英国。伦敦与北京多年来在安全、人权和贸易问题上争执不断，此行将是双方修复关系的重要一步。",
+      "section": "news",
+      "rankScore": 0.683518
+    },
+    {
+      "id": "153f28239da84732",
+      "title": "Kenyan High Court Voids Health Deal With U.S.",
+      "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-08T22:09:15.000Z",
+      "author": "Matthew Mpoke Bigg",
+      "excerpt": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+      "section": "news",
+      "rankScore": 0.555457
+    },
+    {
+      "id": "e08773b898238071",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-08T19:31:06.000Z",
+      "excerpt": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "section": "news",
+      "rankScore": 0.551897
+    },
+    {
+      "id": "4cb8dc3466c67eae",
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-08T21:53:22.000Z",
+      "author": "Robert Mackey (now); Shrai Popat, Léonie Chao-Fong and Tom Ambrose (earlier)",
+      "excerpt": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s…",
+      "section": "news",
+      "rankScore": 0.548941
+    },
+    {
+      "id": "84ef57e84f661fcb",
+      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-08T21:27:41.000Z",
+      "excerpt": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
+      "section": "news",
+      "rankScore": 0.538404
+    },
+    {
+      "id": "11c7cd6d025ac20a",
+      "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
+      "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-08T21:39:41.000Z",
+      "author": "George Gene Gustines",
+      "excerpt": "His influence spanned comics, films and streaming series. He was 69.",
+      "section": "news",
+      "rankScore": 0.475412
+    },
+    {
+      "id": "0c40c3a1913ed7d0",
+      "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+      "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-08T21:21:53.000Z",
+      "excerpt": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+      "section": "news",
+      "rankScore": 0.469022
+    },
+    {
+      "id": "f8142c8815f285c5",
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "source": "npr-news",
+      "publishedAt": "2026-12-08T20:34:56.000Z",
+      "author": "Dave Davies",
+      "excerpt": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+      "section": "news",
+      "rankScore": 0.452168
+    },
+    {
+      "id": "068daaf83b0f7888",
+      "title": "泽连斯基：美施压对象应是俄罗斯而非乌克兰",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OUkJ6SU1BVDcyRXhXYWlJTWNfdG0xV2p4MERTNnFTWHpfY0dxRlh5SFE1NnZCRmxrbHBWQWw0VWVoZmJNdmVlaXFady1rSnM?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-08T22:10:00.000Z",
+      "excerpt": "泽连斯基：美施压对象应是俄罗斯而非乌克兰 新蓝网",
+      "section": "news",
+      "rankScore": 0.416824
+    },
+    {
+      "id": "911430dbdef6b58b",
+      "title": "水就是生命：阿布扎比联合国水事会议拉开帷幕",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143325",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "excerpt": "联合国秘书长古特雷斯周二在阿布扎比举行的、由阿拉伯联合酋长国和塞内加尔共同主办的联合国水事会议开幕式上表示，水是生命之源，每个人都应能够获得水资源，因为水是“推动发展、正义与和平的力量”。",
+      "section": "news",
+      "rankScore": 0.343697
+    },
+    {
+      "id": "397d2be1abe60954",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "excerpt": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+      "section": "news",
+      "rankScore": 0.229132
+    },
+    {
+      "id": "57f8f35965848cb0",
+      "title": "中俄蒙举行安全事务高级代表会晤",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-08T21:54:08.000Z",
+      "excerpt": "中新社北京12月8日电 12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古，蒙古国家安全委员会秘书宾巴扎尔格勒出席。",
+      "section": "cn-news",
+      "rankScore": 0.755227
+    },
+    {
+      "id": "2d1118f6a0b9753a",
+      "title": "中国自主研制民用搜救机预计年内完成适航批准",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745216.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-08T15:57:54.000Z",
+      "excerpt": "中新社广东珠海12月8日电 (记者 阮煜琳)在第十六届中国国际航空航天博览会上，身披橙色涂装的中国自主研制的“新舟”60民用搜救机首次亮相并参加飞行表演。中航西飞民用飞机有限责任公司市场销售中心主任党一闻8日在中国航展现场举行的新闻发布会上表示，“新舟”60民用搜救机预计今年内完成适航批准，将为中国中远海航空搜救装备体系补上关键一环。",
+      "section": "cn-news",
+      "rankScore": 0.554274
+    },
+    {
+      "id": "0e501f856ef033ee",
+      "title": "总台曝光后，湖南、山西、河北成立联合调查组",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYd1RMNHBhWFJVaFBFTXBGMXJPVGVuNHFzVGt5Vm1jZU5PWDJEUTF6SXowaVdfT2VEcFRhaWlpSEpWTHZHbHhLTXRtQXJBMVRGLXp2cFRlVlNuWnFmVVJQUQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-08T16:05:00.000Z",
+      "excerpt": "总台曝光后，湖南、山西、河北成立联合调查组",
+      "section": "cn-news",
+      "rankScore": 0.456774
+    },
+    {
+      "id": "4083db57ad23c30a",
+      "title": "中船黄埔文冲签约建造第二艘万吨级大型海事巡逻船",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745219.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-08T15:59:58.000Z",
+      "excerpt": "中新社广州12月8日电 中船黄埔文冲船舶有限公司与福建海事局“东海海区大型巡逻船建造合同”签约仪式8日在广州南沙举行。该船是黄埔文冲继“海巡09”后建造的第二艘万吨级大型海事巡逻船，是专门为东海海区打造的一艘深远海海事监管旗舰装备。",
+      "section": "cn-news",
+      "rankScore": 0.454451
+    },
+    {
+      "id": "a9e557fbd3567a04",
+      "title": "中俄举行战略安全磋商",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745055.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-08T11:22:19.000Z",
+      "excerpt": "中新社北京12月8日电 12月8日，中共中央政治局委员、中央外办主任王毅在北京同俄罗斯联邦安全会议秘书绍伊古共同主持中俄第二十一轮战略安全磋商，围绕涉及两国战略安全利益的重要问题进行深入讨论，就进一步深化中俄战略协作达成新的共识。",
+      "section": "cn-news",
+      "rankScore": 0.435073
+    },
+    {
+      "id": "61f79875728d0699",
+      "title": "New York expands National Guard subway patrols after Chinese chef Jacky Liang’s killing",
+      "url": "https://www.scmp.com/news/us/article/3377350/new-york-expands-national-guard-subway-patrols-after-chinese-chef-jacky-liangs-killing",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-08T19:03:59.000Z",
+      "author": "Teresa Elena Frontado",
+      "excerpt": "New York is increasing the police and National Guard presence on its subway system following the killing of Chinese chef Jacky Liang Jiecai, Governor Kathy Hochul and Mayor Zohran Mamdani said on Tuesday.",
+      "section": "cn-news",
+      "rankScore": 0.419519
+    },
+    {
+      "id": "41726de41883c33a",
+      "title": "界面早报 | 张国清兼任上海市委书记；特斯拉与SpaceX终止合并谈判",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ESHo3ZDFoMmJfZS1VZWpiU0NJeFozV0huOW1QZG8wZGZPd2VaeDVKOXhHVkY4dUJ3bVlQRF84SjJ2YTBYdjBXWE5taVNReFJOLWxpTE1fT0M?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-08T14:19:13.000Z",
+      "excerpt": "界面早报 | 张国清兼任上海市委书记；特斯拉与SpaceX终止合并谈判 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.407951
+    },
+    {
+      "id": "4685d81c05a87975",
+      "title": "JR车站推人致死案或涉及嫌疑人与母亲的关系",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fbzloQmRmTjd2aXU3XzY1TzA5R0t1azJtcTRLd3hvZV9xSThtanB6ckNWcVRxQXlGNmdYaW5KaWJ4dHpwRklwY2s1dzVNbVR5R0pPTEpRNA?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-08T15:24:45.000Z",
+      "excerpt": "JR车站推人致死案或涉及嫌疑人与母亲的关系 共同网 中国留学生在日本推人致死，日媒炒作中国“仇日教育”，中方回应 凤凰网 东京都知事称中国籍男子在日本火车站推人坠轨致死，与中国从早到晚播放抗日电影有关，中方：中国没有所谓“仇日教育” ThePaper.cn 中方回应“女大学生遭推落轨”事件：中国没有仇日教育，日方个别人以偏概全、挑动仇恨 RFI 在日本行凶的中国留学生：有精神治疗史 曾对父母施暴 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.389509
+    },
+    {
+      "id": "5865845d5b460847",
+      "title": "張國清空降上海 分析：獲高層信任「入常」機率大",
+      "url": "https://www.cna.com.tw/news/acn/202612080332.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-08T14:43:06.000Z",
+      "excerpt": "（中央社台北8日電）新加坡聯合早報今天分析，中國國務院副總理張國清在明年中共21大後出任政治局常委的機率極大，他不但具有深厚的軍工系背景，多位親信近來得到重用，加上在多位昔日同行、上司被查之際還能脫穎而出，顯示得到最高層的信任。",
+      "section": "cn-news",
+      "rankScore": 0.372422
+    },
+    {
+      "id": "9223bbc2fa8064ae",
+      "title": "03:10:51【在岸人民币兑美元较周一夜盘收盘跌64点】",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zNmFyTU1wbFpCbjEwQ0Vta1ZlMmMxNlJzdlJ1S0xaR05jdnIzM0lnMWotVjJUN1dtUVl2VWtHNFFQVjAtaUFFSg?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-08T19:10:51.000Z",
+      "excerpt": "03:10:51【在岸人民币兑美元较周一夜盘收盘跌64点】 财联社 12月8日人民币对美元中间价报6.7062 上调11个基点 中国青年网 人民币中间价报6.7073，三大人民币汇率报价全线贬值！ 中华网财经 在岸人民币兑美元（CNY）北京时间03:00收报6.6726元，较周一夜盘收盘跌64点。成交量677.03亿美元。 Sohu 在岸人民币兑美元较上周五夜盘收盘跌12点 手机网易网",
+      "section": "cn-news",
+      "rankScore": 0.361701
+    },
+    {
+      "id": "770d8cb600722cac",
+      "title": "气象局04:32发出黄色暴雨警告 - TDM",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3YzTXFQaGc2bWpZQ2tER0Q4QWlZTGFFRWdrajdTaEN6bHdwWEhydDcwYWNCSG9hcUtCYVlKeHI4V003ZGYzSkhCVXVHM1hJTlM1Q3hwQjJaLWNobzRmd0FDUGpHNUM2cy1GMzI5aXh6ZnFIMEZjVWtPLXpJVXZtZWlHRQ?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-08T21:46:00.000Z",
+      "excerpt": "气象局04:32发出黄色暴雨警告 TDM",
+      "section": "cn-life",
+      "rankScore": 0.614159
+    },
+    {
+      "id": "bc9fad70e49001d9",
+      "title": "技能沉乡村饭碗端得稳",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGFBdU55OHM4Y1dLbDlvZDJEZTFxck51dklRMEVOTWE5M1V1c0pKNUttNG9BM2pPT0FyaTlrRUdhbEptdkJ1RVVLY0hqOXZ1aGZxajNPTmtiSEZaOGlxY2F4YnBCc3Z4WHNadlFDT3h3Zk90Zzg4RTM2UzBBTG81dG9B?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-08T21:45:08.000Z",
+      "excerpt": "技能沉乡村饭碗端得稳 天津日报",
+      "section": "cn-life",
+      "rankScore": 0.613759
+    },
+    {
+      "id": "5a768cedaa8c9208",
+      "title": "浙江衢州古城获评5A景区 将为游客发放“百万鸭头”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745214.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-08T15:57:02.000Z",
+      "excerpt": "中新社浙江衢州12月8日电 (张斌)浙江省衢州市政府新闻办8日举行发布会介绍，近日，中国文化和旅游部发布公告，衢州古城文化旅游区作为参评代表之一，成功获评国家5A级旅游景区。",
+      "section": "cn-life",
+      "rankScore": 0.60413
+    },
+    {
+      "id": "7c00edaed5a3cae0",
+      "title": "“陇原助残创”助残障人士指尖技艺变“指尖经济”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745198.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-08T15:33:55.000Z",
+      "excerpt": "中新网兰州12月8日电 (记者 闫姣)“身体有局限，但梦想无边界。”学员代表李婕说，此次活动不只是一次培训、一场路演，更是一次扶志赋能、一次信心重塑。甘肃省“陇原助残创”新业态创业就业系列活动创业项目路演活动8日在甘肃兰州举行，以“技能照亮前程·创业成就梦想”为主题，电商、数字、非遗、智能四大赛道项目同台展示。",
+      "section": "cn-life",
+      "rankScore": 0.589904
+    },
+    {
+      "id": "22ef20d4b5467d9e",
+      "title": "综述：小胶质细胞膜动态微环境的生物学功能及其在疾病诊疗与脑靶向仿生递送中的应用",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rNEpNUl8wd19IZkpnMkZfZXZmY2RqbUVnZXZ6VThEdnFlY1pEVkNnSElfd2pQXzNVdlViMGwyeHY5MVgzT0ZIU3U1b3dqUWRSeXNzaEk3MS1mWXl1SGhWZFQxRmZkWVhEVGNn?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-08T21:59:19.000Z",
+      "excerpt": "综述：小胶质细胞膜动态微环境的生物学功能及其在疾病诊疗与脑靶向仿生递送中的应用 生物通",
+      "section": "cn-life",
+      "rankScore": 0.482459
+    },
+    {
+      "id": "cc96d311cadb17ef",
+      "title": "媒体关注丨答案易得思考难见，华东师大成立三研究院重构教育评价体系",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoRzNOelpCUE1NREgzMmdGaXMta3JnRGp5aFlZWmtiUWhxNWJJMTB2Umh0bE5iZDVqeXVXb3Bidkt1R3I1ZHAwbVFrWHc3bEprZXVQV1h3?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-08T22:08:44.000Z",
+      "excerpt": "媒体关注丨答案易得思考难见，华东师大成立三研究院重构教育评价体系 华东师范大学",
+      "section": "cn-life",
+      "rankScore": 0.416434
+    },
+    {
+      "id": "21b5e2374adc6a87",
+      "title": "山西证监局扎实开展2026年“宪法宣传周”活动_山西监管局",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Z2JQb05leXJaSF9lY3pHWktkazRBU1VxOXVMU0pOSmhzWWJJeGVTN3FVSm5FNHh1YU1GWV8tSTY4MVJPTE1lNF96VTZpcjF1eV9ieEZRcWFGMGZpWXpiVkVOQkltbW9MNjRibk5B?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-08T16:27:04.000Z",
+      "excerpt": "山西证监局扎实开展2026年“宪法宣传周”活动_山西监管局 中国证券监督管理委员会",
+      "section": "cn-life",
+      "rankScore": 0.415075
+    },
+    {
+      "id": "77fd52fd99ecc598",
+      "title": "下雪不冷化雪冷！雪后的寒意到底从哪来",
+      "url": "https://www.chinanews.com.cn/life/2026/12-08/10745069.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-08T11:23:17.000Z",
+      "excerpt": "这两天，北方地区下了不少雪，新疆、陕西、辽宁等地出现中到大雪或雨夹雪，局地暴雪的天气，随着雨雪渐停，不少网友热议“下雪不冷化雪冷”。这句谚语藏着什么科学道理？化雪天真的比下雪时更冷吗？",
+      "section": "cn-life",
+      "rankScore": 0.363057
+    }
+  ],
+  "warnings": [
+    "source \"gn-business-zh\" failed: Error: HTTP 429",
+    "source \"gn-food\" failed: Error: HTTP 429"
+  ]
+}
