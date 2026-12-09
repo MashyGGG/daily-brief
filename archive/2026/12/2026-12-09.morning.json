@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-09",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-09T06:39:51.967Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "94a541489f6365da",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-09T06:39:51.967Z",
+      "score": 618,
+      "excerpt": "Local inference engine optimized for NVIDIA Blackwell",
+      "section": "tech",
+      "rankScore": 1.045714
+    },
+    {
+      "id": "8f8cd5fd6a39226f",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hn-front",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "score": 796,
+      "author": "encyclopedism",
+      "excerpt": "796 points · 544 comments · https://news.ycombinator.com/item?id=50809071",
+      "section": "tech",
+      "rankScore": 0.826164
+    },
+    {
+      "id": "10d576f9e1e72a53",
+      "title": "A homebrew 16K Sord M5 cartridge board",
+      "url": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-09T03:30:39.000Z",
+      "author": "leadedsolder.com via classichasclass",
+      "section": "tech",
+      "rankScore": 0.631254
+    },
+    {
+      "id": "edf37ecfb5a7245d",
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-08T21:56:45.000Z",
+      "excerpt": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit…",
+      "section": "tech",
+      "rankScore": 0.55469
+    },
+    {
+      "id": "911355740a0fa6df",
+      "title": "How Can a Small LLM Outsmart a Bigger Model",
+      "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-08T16:30:50.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we’re going to understand in this article.",
+      "section": "tech",
+      "rankScore": 0.510573
+    },
+    {
+      "id": "e34a2f88695d7c88",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "kubernetes",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "excerpt": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need.",
+      "section": "tech",
+      "rankScore": 0.488926
+    },
+    {
+      "id": "1dd3f53bf57ca2d3",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-09T05:52:48.000Z",
+      "excerpt": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens.",
+      "section": "ai",
+      "rankScore": 0.824311
+    },
+    {
+      "id": "a8c0ea90112bdd97",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "author": "Richard MacManus",
+      "excerpt": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "section": "ai",
+      "rankScore": 0.482819
+    },
+    {
+      "id": "22bda99da5da031a",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "section": "ai",
+      "rankScore": 0.472259
+    },
+    {
+      "id": "154547acd9b834c2",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "openai",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "section": "ai",
+      "rankScore": 0.402824
+    },
+    {
+      "id": "bd6335efb8445831",
+      "title": "antigravity 不干活了，弹了一个验证，我该怎么办啊",
+      "url": "https://www.v2ex.com/t/1263255",
+      "source": "v2ex",
+      "publishedAt": "2026-12-09T02:13:43.000Z",
+      "score": 10,
+      "author": "lokamir",
+      "excerpt": "是被制裁了吗？",
+      "section": "cn-tech",
+      "rankScore": 0.803463
+    },
+    {
+      "id": "5d671120290d65ae",
+      "title": "开源 MOM/MES 底座 SmartMOM 开源发布：覆盖 ISA-95 四大运营、多协议设备直连与虚拟仿真工厂",
+      "url": "https://www.oschina.net/news/504155",
+      "source": "oschina",
+      "publishedAt": "2026-12-09T06:24:17.000Z",
+      "excerpt": "近日，面向铸造机加与离散制造场景的开源制造运营管理平台 SmartMOM 正式以 AGPL-3.0 协议开源（最新已发布 Release 1.2.0）。该项目整理自团队在一线离散制造工厂的实际落地经验，采用 Python (FastAPI) + Vue 3 + PostgreSQL / SQLite 架构，旨在为中小制造企业与 MES 二次开发团队提供一套完整可运行、免从零造轮子的...",
+      "section": "cn-tech",
+      "rankScore": 0.626104
+    },
+    {
+      "id": "8ba7787304a66d8d",
+      "title": "12个月，人类“烧掉”3130万亿Token",
+      "url": "https://www.36kr.com/p/4104465125771016",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-09T04:03:41.000Z",
+      "author": "36氪的朋友们",
+      "section": "cn-tech",
+      "rankScore": 0.590954
+    },
+    {
+      "id": "7e7ad40b5ef43186",
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+      "url": "https://sspai.com/post/120073",
+      "source": "sspai",
+      "publishedAt": "2026-12-09T02:41:01.000Z",
+      "author": "PJHubs",
+      "excerpt": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "section": "cn-tech",
+      "rankScore": 0.506922
+    },
+    {
+      "id": "ec8f91cc1c8feab1",
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-08T18:24:43.000Z",
+      "author": "林绮蓓",
+      "section": "cn-tech",
+      "rankScore": 0.495792
+    },
+    {
+      "id": "66da638115899560",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "krebs",
+      "publishedAt": "2026-12-09T00:42:14.000Z",
+      "author": "BrianKrebs",
+      "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
+      "section": "security",
+      "rankScore": 0.660723
+    },
+    {
+      "id": "dd1441af025f1d80",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-08T13:31:48.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"",
+      "section": "security",
+      "rankScore": 0.414426
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
