@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-09",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-09T07:04:37.844Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "98fccaa4f6b3cbdc",
+      "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-09T04:25:15.000Z",
+      "excerpt": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
+      "section": "news",
+      "rankScore": 0.786873
+    },
+    {
+      "id": "a93c11489e822aec",
+      "title": "华裔厨师遇袭身亡，愤怒与不安笼罩纽约亚裔社区",
+      "url": "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-09T04:05:41.000Z",
+      "author": "EMMA G. FITZSIMMONS",
+      "excerpt": "华人移民梁杰财之死重新点燃了新冠期间曾笼罩亚裔社群的恐惧。一些人质疑为何这起袭击没有被视为仇恨犯罪。数千人参加游行，表达对事件的悲痛和愤怒。 Ryan Murphy/Reuters 上个月底，42岁的厨师梁杰财在布鲁克林的一处地铁站台遭殴打致死，此事让纽约的一些亚裔美国人感到不安。",
+      "section": "news",
+      "rankScore": 0.715322
+    },
+    {
+      "id": "389d20a91b153d6d",
+      "title": "两年前逃亡莫斯科的叙利亚前总统阿萨德，如今过着怎样的生活？",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261208-%E4%B8%A4%E5%B9%B4%E5%89%8D%E9%80%83%E4%BA%A1%E8%8E%AB%E6%96%AF%E7%A7%91%E7%9A%84%E5%8F%99%E5%88%A9%E4%BA%9A%E5%89%8D%E6%80%BB%E7%BB%9F%E9%98%BF%E8%90%A8%E5%BE%B7%EF%BC%8C%E5%A6%82%E4%BB%8A%E8%BF%87%E7%9D%80%E6%80%8E%E6%A0%B7%E7%9A%84%E7%94%9F%E6%B4%BB",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-08T23:29:56.000Z",
+      "author": "阿曼亭",
+      "excerpt": "2024年12月8日，叙利亚前总统巴沙尔·阿萨德政权垮台，阿萨德随后逃往俄罗斯，并与家人在莫斯科避难。 整整两年过去了，这位曾经统治叙利亚24年的前总统如今过着隐居的生活。他住在豪华的住所里，继续享受着优越的物质生活，无需担心被引渡回大马士革，但他却处于与外界隔绝的状态。",
+      "section": "news",
+      "rankScore": 0.573695
+    },
+    {
+      "id": "4415e25e6ee93f98",
+      "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-09T06:49:20.000Z",
+      "excerpt": "Chess.com’s Spanish commentator accused of racism after using an exaggerated Indian accent while making remarks.",
+      "section": "news",
+      "rankScore": 0.556601
+    },
+    {
+      "id": "c889a602ac857b6c",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-09T06:37:56.000Z",
+      "author": "Hannah Ellis-Petersen in Delhi",
+      "excerpt": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones…",
+      "section": "news",
+      "rankScore": 0.554067
+    },
+    {
+      "id": "8f9e136ceef75840",
+      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-09T05:45:45.000Z",
+      "author": "The New York Times",
+      "excerpt": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+      "section": "news",
+      "rankScore": 0.542471
+    },
+    {
+      "id": "c59a84ea0e165cb9",
+      "title": "In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace",
+      "url": "https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-09T06:00:10.000Z",
+      "author": "Dmytro Kuleba",
+      "excerpt": "European unity is not a slogan. It is a survival strategy.",
+      "section": "news",
+      "rankScore": 0.477465
+    },
+    {
+      "id": "9fa15aeb65eeb5be",
+      "title": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet",
+      "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-09T05:30:11.000Z",
+      "excerpt": "Also in today’s newsletter: NSA’s AI warning and Polymarket’s fundraising",
+      "section": "news",
+      "rankScore": 0.471635
+    },
+    {
+      "id": "79424aa108e5d712",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-08T19:15:56.000Z",
+      "excerpt": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "section": "news",
+      "rankScore": 0.452826
+    },
+    {
+      "id": "687cc42812784a68",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "source": "npr-news",
+      "publishedAt": "2026-12-09T01:05:27.000Z",
+      "author": "Katie McQue",
+      "excerpt": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+      "section": "news",
+      "rankScore": 0.420159
+    },
+    {
+      "id": "06b1829a15ffc400",
+      "title": "日本广岛市发生疑似枪击事件致两人死亡",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkxEY0RDdjd0MXhIQ2FhTmNjcGZ3TDFLSkxkQ3d5WjBWSGMzTTMxR28xM2V1MlIzTkFFZVY3T2ZqSnpYX1pKZzA2eTg4TGJVYjdMQ1ZEd09nam1aemRqOTBoQk5xSmxiSGIza2pQVmRDaTNHSTNHRlNXc1R2LUVCVGZSVEpDZw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-09T06:37:07.000Z",
+      "excerpt": "日本广岛市发生疑似枪击事件致两人死亡 新华网 广岛一牙科医院有人开枪2人死亡 一人或为院长 共同网 广岛牙医诊所爆枪击案2死 150米外幼儿园急全关窗户 星島頭條 日本广岛市一诊所发生枪击事件 2人死亡 新湖南 日本广岛牙医诊所爆枪击案酿2死 警初步怀疑男子射杀牙医后自尽 香港01",
+      "section": "news",
+      "rankScore": 0.415414
+    },
+    {
+      "id": "0fa6c4c7f50ca3b5",
+      "title": "难民署启动“志在更高”计划 承诺到2035年提供逾14万个高等教育名额",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143328",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "excerpt": "联合国难民署与全球高校、政府、企业、学生及难民领袖组成的联盟周二在日内瓦启动“志在更高”（Aiming Higher）计划，旨在扩大难民接受高等教育的机会，消除学习障碍，促进经济融入和自力更生。",
+      "section": "news",
+      "rankScore": 0.343842
+    },
+    {
+      "id": "35b5459d7f632c10",
+      "title": "以笔刻史：南京大屠杀幸存者后人著书创作绘本接续历史记忆",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745486.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-09T06:47:45.000Z",
+      "excerpt": "中新网南京12月9日电 题：以笔刻史：南京大屠杀幸存者后人著书创作绘本接续历史记忆",
+      "section": "cn-news",
+      "rankScore": 0.834373
+    },
+    {
+      "id": "1601659914eb838a",
+      "title": "中国科技馆2026年已累计组织志愿者超1.1万人次 服务时长超9万小时",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745491.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-09T06:50:19.000Z",
+      "excerpt": "中新网北京12月9日电 (记者 孙自法)记者12月9日从中国科技馆获悉，截至2026年11月底，该馆累计组织志愿者来馆服务超1.1万人次，服务时长超9万小时，市民志愿者同比增长近50%；“小小志愿者”项目入选2025年全国最佳志愿服务项目。",
+      "section": "cn-news",
+      "rankScore": 0.765626
+    },
+    {
+      "id": "eac4e9d09f39624a",
+      "title": "货拉拉：宁波、金华两地部分搬家小哥涉嫌利用平台垫付规则骗取公司资金，已报案",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0TTVpMF8zaUZ6ZC0wR0ZkRzRRekZQVVNnQ3d0dnVLZXFTSUFFb3ZqZHo0ZVN3b0tuWjZ5c3Rfclg4d1hhTWxUX29VaTdadU13bFRYaUhyNkM?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-09T06:53:08.000Z",
+      "excerpt": "货拉拉：宁波、金华两地部分搬家小哥涉嫌利用平台垫付规则骗取公司资金，已报案 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.627126
+    },
+    {
+      "id": "f26437b71c12d7fe",
+      "title": "12月9日“农产品批发价格200指数”比昨天上升0.26个点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745483.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-09T06:51:15.000Z",
+      "excerpt": "中新网12月9日电 据农业农村部网站消息，据农业农村部监测，12月9日“农产品批发价格200指数”为114.45，比昨天上升0.26个点，“菜篮子”产品批发价格指数为114.58，比昨天上升0.29个点。",
+      "section": "cn-news",
+      "rankScore": 0.626655
+    },
+    {
+      "id": "edf311f3c5649a7c",
+      "title": "欧委会2亿欧元用于应对航运脱碳",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LOHE2T3hta3BQZ3ZfTFhoYW81UElaVVBHQlN2N3lCdUpXdS1uZ1Z2bUlvVVRJQjE2eUdsMUZ6RWE5Wk55Sk5PbzE1TGJ1cG5fVVF5c3VKMUl1YUkwOHFrVw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-09T06:30:01.000Z",
+      "excerpt": "欧委会2亿欧元用于应对航运脱碳",
+      "section": "cn-news",
+      "rankScore": 0.621346
+    },
+    {
+      "id": "d413bfe16c48306b",
+      "title": "張國清空降接掌上海 分析：以副總理身分鎮住當地官場",
+      "url": "https://www.cna.com.tw/news/acn/202612090140.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-09T05:56:37.000Z",
+      "excerpt": "（中央社記者呂佳蓉台北9日電）針對中共中央決定，由中國國務院副總理張國清兼任上海市委書記一職，旅居美國的中國政治評論員鄧聿文表示，以現任國務院副總理的身份空降上海，更能體現中央權威，鎮得住上海官場。",
+      "section": "cn-news",
+      "rankScore": 0.544886
+    },
+    {
+      "id": "ed99abffc550a41a",
+      "title": "邱垂正称大陆对台策略不再局限于传统“和统”与“武统”，而是转向更具挑衅性的“未统先治”；国台办：我们的对台方针是一贯的、明确的",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GX1c4TVRhRU1wWEJqcXpMYnFnUFdMN1FVU2ZTWHRrOVNzdzRPMm9Nc1dMVnNiTnd5N3BzVHp5aEVtU2FpRUJqV1pPWkk3UDlVa2U2RDdGX09CQlVKaHQxTG53?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-09T04:35:20.000Z",
+      "excerpt": "邱垂正称大陆对台策略不再局限于传统“和统”与“武统”，而是转向更具挑衅性的“未统先治”；国台办：我们的对台方针是一贯的、明确的 手机网易网 台湾陆委会主委：习近平若获第四任期 对台将采取“更具侵略性、挑衅性”策略 美国之音 “未统先治” 台湾示警北京扩大对台管辖战略– 普通话主页 Radio Free Asia 国台办驳斥所谓“未统先治”论调 中国新闻网 邱垂正：習近平將第四任 未來對台不侷限和統、武統 大紀元",
+      "section": "cn-news",
+      "rankScore": 0.526823
+    },
+    {
+      "id": "9947d0cc83165748",
+      "title": "从机载互联到海上能源运输 空客公司持续深耕中国市场",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMnFfYmxjOXZ4VWpWSUUzdm4zdGhKRHljUVNxYzRnM3BBLV9oMi1vT1NWSk4wVDI5RHotNlV6d2lJRWczT2Y2bjBKZlNvM0VzMDNKWXF5Z2dobzRYS3B4aFdaU0NVTmtoMWc0aWtB?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-09T06:33:00.000Z",
+      "excerpt": "从机载互联到海上能源运输 空客公司持续深耕中国市场 中国民航网 珠海航展“全勤生”说“离不开中国”！ 观察者网 空客中国：中国市场销售量保持稳定，为实现增产将提升在华采购维度 ThePaper.cn 空客：预计到2045年，中国航空服务市场规模翻倍至785亿美元 凤凰网 “入世”二十五年，与全球市场共成长 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.48385
+    },
+    {
+      "id": "3c3592059b330ea4",
+      "title": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign",
+      "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-09T04:00:10.000Z",
+      "author": "Alcott Wei",
+      "excerpt": "Military officers across China have renewed their commitment to eradicating the “lingering pernicious influence” of disgraced officials following the confirmed downfall of a series of commanders.",
+      "section": "cn-news",
+      "rankScore": 0.454132
+    },
+    {
+      "id": "da8cdba2651e1018",
+      "title": "U20亚洲杯国青首战马来西亚，小组出线怎么算？前三直通世青赛规则解析与晋级条件一文看懂 - Sina Sports",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrY0F0YjVyZjVxMUV0aUZmcXlpZktRWFhQZ1NqWWwwRjZjemZqU2loMnhnNXpac1c5bmZIdmZZdU81R1FOZlFQdW9hbHB2WjNzTjRCYWFJUENablFOekw2LWdHdWR4aVlaTEw4cUVTem12eXVqS2pj?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-09T06:36:04.000Z",
+      "excerpt": "U20亚洲杯国青首战马来西亚，小组出线怎么算？前三直通世青赛规则解析与晋级条件一文看懂 Sina Sports 2027亚足联U20亚洲杯抽签仪式在杭州举行 新华网 杭州一夜降温到5 度，郑智龙在德寿宫雨夜抽完签，2026 年的工作先告一段落|U20 亚洲杯|AFC|杭州_新浪新闻 新浪网 2027亚足联U20亚洲杯：中国队与伊朗队同组 新华网 这支国青什么水平？熊猫杯不败夺冠，可能增补U17国足队员 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.415239
+    },
+    {
+      "id": "2173c6b98836bcbd",
+      "title": "成都一饭店外墙成“寻亲墙” 善举带动附近商家加入",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745497.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-09T06:57:09.000Z",
+      "excerpt": "中新网成都12月9日电(陈选斌)午饭时分，成都市金牛区一条老街人来人往。路过一家开了近20年的饭店，不少行人会不自觉放慢脚步。饭店外那面墙原本闲置，半个多月前，店主刘俊森开始在上面贴“宝贝回家”寻人启事，如今已贴满整面墙。",
+      "section": "cn-life",
+      "rankScore": 0.837506
+    },
+    {
+      "id": "545507e5296061b0",
+      "title": "张国华调研雄安新区重点项目建设、产业发展、民生服务和安全生产工作",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92UDI3WFNIaVJaZlBWZUtOUEQtX1pjdTE5cE5zYUEtM3J4Znd2N0NNU1RjazRaUXV4U0o2ZjNJYnNBTE9MazNuWUxqbFF1SFQ0UVI3S2lLQ1BqODRNSkxtZUZVWF9QTnhIN1RhcTVma0J6WTg2c3FiRHBEV3JvcDQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-09T06:57:42.000Z",
+      "excerpt": "张国华调研雄安新区重点项目建设、产业发展、民生服务和安全生产工作 中国雄安官网",
+      "section": "cn-life",
+      "rankScore": 0.628267
+    },
+    {
+      "id": "21dc5ba83e0617ad",
+      "title": "泰国44府及首都曼谷发布雷暴强风预警 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWVUZVRRZHdWeUJONmZWRFV3SWJEUGVxb25wSlNSTDNjWkZaQzVBM0dKR3dvY29laWZkRktzd3hvV2VYUDdLYkkwb1dSMWhERTI1c0NJbWI0WFdUeUtFV1Q4R0xZdHRRcmdVMGRkVmlmdFBwazZWQWc3c2RvUDV2c3JNR0dZSG9o?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-09T06:30:24.000Z",
+      "excerpt": "泰国44府及首都曼谷发布雷暴强风预警 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.621442
+    },
+    {
+      "id": "bd4abe5c21ae15b9",
+      "title": "辽宁省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXJSUkVUV1BGZGlHMUJjTVVNUWM0a3lBYWdqeHQ3TFI1d0Y3UG8tUTV6b1dHSkhJS1Q4NEx2OW43aEt0Tk8yV1dBajNWdFdIWFJuaHdVVUJqV2pydUJRRHVxSmJHRVBfQUJidDh0a1ljWXNDcHk2SkZyTzd0Qmpacw?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-09T07:01:07.000Z",
+      "excerpt": "辽宁省人民政府 辽宁省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.559219
+    },
+    {
+      "id": "888a1f44713a0299",
+      "title": "韩股异动丨Hyundai Pharm触及30CM涨停，取得韩国首张堕胎药许可",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzQTZFUlNqR2dFSUJEWHZoNE9yTmJJOWFQejZfYkh0REFnaEZBTHFpckx6MlgybU84cGcyNGlSYnpkRERUcUY2cmkzYjVBQXp4U05CZUwzYVUzX2xGaV82UXlIcw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-09T06:07:41.000Z",
+      "excerpt": "韩股异动丨Hyundai Pharm触及30CM涨停，取得韩国首张堕胎药许可 金融界",
+      "section": "cn-life",
+      "rankScore": 0.478927
+    },
+    {
+      "id": "cef15f315e1e1625",
+      "title": "女子鼻翼上一个小黑点，以为是痣，一查竟是癌！医生提醒：出现这些变化要当心 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkZkdFNvRGhYZUN6bjJsOHdDZnRLX2tjVk9EOV9hLXI2UlBqZzhvUzR0cTNnd1F2QWZTN25jWUdoNGFwa0hkeFJXSGFyZUZJV1pWYXRtMzBWd2d1cU9lQmtUZHpWMzl2cHo4TWhkTEN4S21FQUtkX3RlaWx0SktwTGtZZjhrejVHV0tTeg?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-09T04:51:45.000Z",
+      "excerpt": "女子鼻翼上一个小黑点，以为是痣，一查竟是癌！医生提醒：出现这些变化要当心 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.464162
+    },
+    {
+      "id": "dc1e00771c390244",
+      "title": "中国高等教育学会副会长、中国科学院院士严纯华：让人工智能成为创新的“向善引擎”",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1VBU0ZQY0taa0k3M2ZSc3JJcEs5akptcGQwZUROazExempSMlBBSGFuV0tlUDJ3RE94T1BJQml4aVVUcWlucjN4cktXalk3c0FIMkdpYWdXeEdDS01sdDhCSTlsUEhtZk9uNktfcktsUVk5QXBPX2RxNkJkcVNRSjgwOUN1YnB0VE43T25kOHNUWDRob0d0YWtR?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-09T06:53:08.000Z",
+      "excerpt": "中国高等教育学会副会长、中国科学院院士严纯华：让人工智能成为创新的“向善引擎” 新华网客户端",
+      "section": "cn-life",
+      "rankScore": 0.418084
+    },
+    {
+      "id": "44824051d75eb0eb",
+      "title": "中国民企全球首破万秒核聚变 洪荒70稳态运行超3小时",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQVFpS2NUX1p5LXR5aHBWMGEzcVNOVVI0a3BnaEQ4RnRoWDFoSjlMN1kyc25lcENjNTBjWXRCZnJ6djVTNmc1YlBsTjRIWDdIN2RRc0FtdWNxZm9CbnBkS2NRRmI5c1pu?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-09T03:11:37.000Z",
+      "excerpt": "中国民企全球首破万秒核聚变 洪荒70稳态运行超3小时 文学城",
+      "section": "cn-life",
+      "rankScore": 0.317637
+    }
+  ],
+  "warnings": []
+}
