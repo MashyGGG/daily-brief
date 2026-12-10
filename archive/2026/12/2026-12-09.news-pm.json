@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-09",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-10T01:26:56.883Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "8619ef5b96f7a718",
+      "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
+      "url": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-10T01:19:10.000Z",
+      "excerpt": "薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。",
+      "section": "news",
+      "rankScore": 0.835211
+    },
+    {
+      "id": "f025845598894bd6",
+      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
+      "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-10T00:20:54.000Z",
+      "excerpt": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "section": "news",
+      "rankScore": 0.799355
+    },
+    {
+      "id": "191ab9d3f0497c6b",
+      "title": "奥巴马：相信中美在人工智能问题上能找到共同点",
+      "url": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-10T01:14:18.000Z",
+      "author": "JACK McCORDICK",
+      "excerpt": "奥巴马在做客《埃兹拉·克莱因秀》表示，中美在人工智能领域的竞争无法消除，但两国合作可以大有作为。他还向新一代民主党人提出建议。 The Ezra Klein Show",
+      "section": "news",
+      "rankScore": 0.762865
+    },
+    {
+      "id": "60f7536c71d0ad63",
+      "title": "为了一个承诺 ——电影《武汉2020–天边》诞生记",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261209-%E4%B8%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E6%89%BF%E8%AF%BA-%E7%94%B5%E5%BD%B1-%E6%AD%A6%E6%B1%892020%E2%80%93%E5%A4%A9%E8%BE%B9-%E8%AF%9E%E7%94%9F%E8%AE%B0",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-09T23:59:02.000Z",
+      "author": "安德烈",
+      "excerpt": "千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。",
+      "section": "news",
+      "rankScore": 0.654916
+    },
+    {
+      "id": "66dcd6beafaa4d42",
+      "title": "Australia cyber-attacks live updates: Banks and regulators to hold emergency meeting with cybersecurity agency as PM says ‘no indication’ foreign actor behind hacks",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-10T01:14:56.000Z",
+      "author": "Nick Visser",
+      "excerpt": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks 4WD Supacentre, which provides four-wheel drive…",
+      "section": "news",
+      "rankScore": 0.555071
+    },
+    {
+      "id": "5032b06278f5c4a7",
+      "title": "Serbia’s students pick medical doctor as PM candidate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-10T00:44:31.000Z",
+      "excerpt": "Serbia’s students have picked 48-year-old doctor and first-time MP Jugoslav Gasic as their PM nominee.",
+      "section": "news",
+      "rankScore": 0.542592
+    },
+    {
+      "id": "c319ee5962fbbdbb",
+      "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-10T00:35:16.000Z",
+      "author": "Edward Wong",
+      "excerpt": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
+      "section": "news",
+      "rankScore": 0.538797
+    },
+    {
+      "id": "2d7f9c03d4b97c38",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-09T21:02:37.000Z",
+      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "section": "news",
+      "rankScore": 0.508001
+    },
+    {
+      "id": "48079c2294ceca60",
+      "title": "Bristol Myers Squibb nears $2bn deal for blood cancer biotech",
+      "url": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-10T01:00:01.000Z",
+      "excerpt": "US pharmaceutical group closes in on purchase of Halia Therapeutics as it seeks to replenish drug pipeline",
+      "section": "news",
+      "rankScore": 0.480332
+    },
+    {
+      "id": "a2ddc20a75e3017c",
+      "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-10T00:44:30.000Z",
+      "author": "Colby Smith",
+      "excerpt": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
+      "section": "news",
+      "rankScore": 0.474762
+    },
+    {
+      "id": "aacf6ff11c1bc9e3",
+      "title": "日媒曝“允许运进核武器”已被写入日本安保战略草案",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTRYM3BHZ3Aza1VCd0pxMVY2WEM3dnRDWDA0X3JWcTJ0YlpRRS1mX1drOExQVlVXblNYcFYyVTNNRUJreVZGSmEzZzFWa19FM2tkbm5YVi05eXU3SWVJUE5qTkRvQnFtWXlYczdhbC1IMkRtb3dBdmJURXZyc1lTbmFtSTNMeFZkZlVZTGZORi1oM1RtTUZyWGRR?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-10T01:18:04.000Z",
+      "excerpt": "日媒曝“允许运进核武器”已被写入日本安保战略草案 新华网客户端",
+      "section": "news",
+      "rankScore": 0.417267
+    },
+    {
+      "id": "3fe074cf417d7daa",
+      "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+      "source": "npr-news",
+      "publishedAt": "2026-12-09T16:20:13.000Z",
+      "author": "Chloe Veltman",
+      "excerpt": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle.",
+      "section": "news",
+      "rankScore": 0.293737
+    },
+    {
+      "id": "9cf46e5a7a4dcbfa",
+      "title": "新规出台！全面规范推进海域分层立体利用",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745913.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-10T01:02:27.000Z",
+      "excerpt": "今天(10日)，自然资源部印发《进一步推进海域分层立体利用的通知》，从分类确权、审批提质、数字监管三方面，系统完善海域分层立体利用管理制度，推进海域资源节约集约利用。",
+      "section": "cn-news",
+      "rankScore": 0.824924
+    },
+    {
+      "id": "044ffcc9405a2efb",
+      "title": "从中国航展看强军之路",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745912.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-10T00:59:40.000Z",
+      "excerpt": "空军歼-35A中型隐身战斗机、陆军直-20突击型直升机、海军歼-15T舰载战斗机……当战机列阵，铁翼破云，发动机的轰鸣再次震动珠海金湾机场上空，第十六届中国航展于12月7日正式开幕，成为世界瞩目的焦点。",
+      "section": "cn-news",
+      "rankScore": 0.754611
+    },
+    {
+      "id": "1e0b4b6f89de0df8",
+      "title": "《榨菜国际标准》正式发布 系全球榨菜领域首项统一国际标准",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745908.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-10T01:01:33.000Z",
+      "excerpt": "中新网重庆12月10日电 (记者 贾楠)《榨菜国际标准》9日在重庆涪陵正式发布宣贯。该标准由重庆市涪陵区牵头，联合中国食品发酵工业研究院等单位制定，由国际标准化组织(ISO)出版发布，是全球榨菜领域首项统一国际标准。",
+      "section": "cn-news",
+      "rankScore": 0.618278
+    },
+    {
+      "id": "93877d8b041be179",
+      "title": "中信证券：火电投资放缓，风光消纳接近压力极值",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ialpnc0p5LUxYQzJHZ3pMNVdINzZfek1jTkpIaGJkakx6dXVvR3ZIOXlqVU83LU81aVpFRzU4b0xuRmlBLUg3TFpYMmJNalJyWDk1eWphQmU?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-10T00:20:46.000Z",
+      "excerpt": "中信证券：火电投资放缓，风光消纳接近压力极值 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.599455
+    },
+    {
+      "id": "810106d8849463d2",
+      "title": "学生盛两碗饭被定性为重大违纪？河南滑县教育局通报",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TWTlQbGdQczc0X3E5NHhNQ0ZBRmZ5MmY0ZGpDdFJ2VWxyQTNQaXR4a0dNT1lCYkd2RXZ6MDloQkNBemZ6bmFiWEFIdy16dEJuZjc5NUNaVWVQS3pCMGZKOQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-09T23:37:00.000Z",
+      "excerpt": "学生盛两碗饭被定性为重大违纪？河南滑县教育局通报",
+      "section": "cn-news",
+      "rankScore": 0.579255
+    },
+    {
+      "id": "7b56845f08b0a844",
+      "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWmpmaGhoMHRFNGRmamp2ZkctajRXRTdvYmdLLWtkcklDREV6Mjk4bDdOTXVqSjl4Nkxsczkwd3kxUUJHQ1kzczZXSkpiQ25Ma1JibFExX05NQmtFQkNSQXE1eE5aNHpWaVU5WnY2cjBLMF9fcEE?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-10T01:16:24.000Z",
+      "excerpt": "习近平致电祝贺内韦斯当选连任佛得角总统 习近平外交思想和新时代中国外交",
+      "section": "cn-news",
+      "rankScore": 0.555673
+    },
+    {
+      "id": "0fa03696ddf1ca71",
+      "title": "Stabilise, reset, deliver: what Zhang Guoqing’s Shanghai mission looks like",
+      "url": "https://www.scmp.com/news/china/politics/article/3377434/stabilise-reset-deliver-what-zhang-guoqings-shanghai-mission-looks",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-10T01:00:07.000Z",
+      "author": "William Zheng",
+      "excerpt": "As Vice-Premier Zhang Guoqing steps in to lead China’s financial hub following the shock ousting of Politburo member Chen Jining, historical precedent and Zhang’s technocratic track record all point to a pragmatic Communist Party playbook.",
+      "section": "cn-news",
+      "rankScore": 0.480368
+    },
+    {
+      "id": "05c1fd4172276f74",
+      "title": "发展新质生产力需处理好质态和业态的关系",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZS1lTGdNdlJzX0hkcEJNYy1fWktILXNPX2Y1YmROd3JydGlwUjZlMVdCZE1kaTJCaXBRT0lTQm40YXcwWDdwb05FTGxDb005Sm5DTnZIZ3ZaQzNyWm1udmpWNA?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-10T01:00:05.000Z",
+      "excerpt": "发展新质生产力需处理好质态和业态的关系 光明网理论 向“新”转型，为世界提供发展新范式 新浪新闻_手机新浪网 以科技创新拓展新质生产力发展广阔空间（专题深思） 人民日报 “新质引领・质效升级——新质生产力下的产业趋势与央国企创新发展”年度论坛成功举办 证券日报 开局之年经济发展观察——因地制宜推动高质量发展 上观新闻",
+      "section": "cn-news",
+      "rankScore": 0.480356
+    },
+    {
+      "id": "81001c90f407194b",
+      "title": "孙颖莎女单首轮遇队友陈幸同 WTT香港总决赛今日赛程→ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREZqRjNXOVpieGVjeWJrSjEyRGdJWU11Tzk0N0NibTJzQ09DV09Ibk51d1dVVnFrbDR2YWdRdHFmRjFTUmRaaDdSLUhDSUJyaXFEWS1Mc1FFY0JZT1Fqem1wdEVyQlpGRnVRUTZiS09Bc2lmbDV6SXl6dEpSc3dleXJpVUxVTWltYWVDRA?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-10T00:18:15.000Z",
+      "excerpt": "孙颖莎女单首轮遇队友陈幸同 WTT香港总决赛今日赛程→ 21财经 WTT总决赛签表出炉！王楚钦再遇大勒布伦，王曼昱首轮战早田希娜|国乒|男单|孙颖莎|香港|对阵_新浪体育_新浪新闻 新浪财经_金融信息服务商 WTT香港总决赛今日开赛：王楚钦/孙颖莎对阵德国组合邱党/温特，林诗栋对阵户上隼辅，石洵瑶对阵佐藤瞳 ThePaper.cn WTT总决赛：12月10日赛程公布！国乒迎战强敌，孙颖莎对决陈幸同 Sohu 孙颖莎20点20分战陈幸同，WTT香港总决赛今日赛程 新浪财经_金融信息服务商",
+      "section": "cn-news",
+      "rankScore": 0.398862
+    },
+    {
+      "id": "4d8f1fe43aba21b5",
+      "title": "受賄逾百億破中國紀錄 南京經開區前官員執行死刑",
+      "url": "https://www.cna.com.tw/news/acn/202612090348.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-09T14:11:07.000Z",
+      "excerpt": "（中央社台北9日電）中國南京經濟技術開發區管委會前常務副主任楊有林因受賄等罪一審遭判死刑，上訴駁回維持原判，今天執行死刑。楊有林受賄金額逾人民幣22億元（約新台幣108億元），創下公開裁判案件中國官員受賄金額之最。",
+      "section": "cn-news",
+      "rankScore": 0.282736
+    },
+    {
+      "id": "a6b36104688a6637",
+      "title": "“一键转人工”，咋就这么难？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745915.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-10T01:08:31.000Z",
+      "excerpt": "“一键转人工”，咋就这么难？(四海听音)",
+      "section": "cn-life",
+      "rankScore": 0.828658
+    },
+    {
+      "id": "064aab202b838ec0",
+      "title": "主食只吃米饭馒头就亏大了 一个小改变帮你抗炎减重",
+      "url": "https://www.chinanews.com.cn/life/2026/12-10/10745883.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-09T23:22:13.000Z",
+      "excerpt": "全谷物对身体有3大好处",
+      "section": "cn-life",
+      "rankScore": 0.636035
+    },
+    {
+      "id": "237d91b1f0acb4c3",
+      "title": "民生论谈丨AI赋能最终应转化为企业活力和就业岗位",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DT2RlV1ROcnlHSzNfNjZLRTZlal9JNlE1XzVPWWdRbE8tMkJ6Y1RCS3N0MURqa2NFaWxHTUpWc19sZjJ2UmRwa2MxaDE2NEFGVGhNZndEaFlPNzdXQXVwWFZlMjM4aFVTMFFxY3hfMUM3UQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-10T01:23:39.000Z",
+      "excerpt": "民生论谈丨AI赋能最终应转化为企业活力和就业岗位 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.628478
+    },
+    {
+      "id": "be9f1b1e20101fc1",
+      "title": "新疆克孜勒苏州阿克陶县发生3.8级地震 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY09tTVd2TFBXM0EwQW54MWNOTHF2NngwVjMyVzFCMklvdFdYUk1PSGpmdUJGMGFTRFFqZzdGNkxoQ191TmoxYWgzM0xlX1AzSE1DSzE2YkNUbUh2T3FWMEx3ek1hYTBlaXYyZzZLVFE5Z2hoOUJjLW1yZFJBQjJFVzhnby11YlZV?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-10T00:37:48.000Z",
+      "excerpt": "新疆克孜勒苏州阿克陶县发生3.8级地震 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.607316
+    },
+    {
+      "id": "cef20f8f9b9e4db8",
+      "title": "基金及家办税务优惠修订草案通过",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfb1ZocXc2WE8yOWx2Q2FSNHlYV0NjeEhVTTlmR2dUMWs1bHVsTzBRNnFJdTcwZzU3RDBKVHNQNlNJLVA0YVZGaDBpT3FaS1l5aXdPN2tQMXIxRXNnT1pxN3lkSmFqdkxCQ01xNVA4YnExY1ZrVWowSkZ3?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-10T01:21:47.000Z",
+      "excerpt": "基金及家办税务优惠修订草案通过 国务院港澳事务办公室",
+      "section": "cn-life",
+      "rankScore": 0.557881
+    },
+    {
+      "id": "f08580f1008fb5a8",
+      "title": "机械活跃T细胞界面中的力屏蔽保障TCR/pMHC抗原判别保真性",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQjh3OFhKN0FjazlvcVRNOWZVQmNCMWdIMFYxMEdQMWVObkRMTWVYXzVOTS1MTTA5S1ZfeURsa2U3VWRUZFBMMkRyVFg3TWpUcHJheHFFNHdQdGJLWjNyNjNJbFNpOGxZOG5N?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-10T00:38:09.000Z",
+      "excerpt": "机械活跃T细胞界面中的力屏蔽保障TCR/pMHC抗原判别保真性 生物通",
+      "section": "cn-life",
+      "rankScore": 0.472483
+    },
+    {
+      "id": "8796c688b59e4699",
+      "title": "陕西医保药品比价小程序新增热力图便民功能 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdDBfbDNmRzdXU0Z3NlFMdFYzY2pxeTF6cXpOWUFCYXhVYXp2V0pUNWFFRlM1UHh3cTBYOUYxMGFtZWVfRDdIMmxNOVNPNlBDc2ZDeHZyU2pUaUttUlpVRW1hdmdkODZMUEdlcFlrOFZ6OVBCM01kZkZjb08zM3QtZ0xQQ19yeE03NzBjUg?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-10T00:18:00.000Z",
+      "excerpt": "陕西医保药品比价小程序新增热力图便民功能 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.465249
+    },
+    {
+      "id": "fdc2644821400268",
+      "title": "教育学与心理学学院赴双流区西航港星月幼儿园开展党支部联学暨教学实践基地签约活动",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5U2VHWnVxdElnR2V3dHlBY0hJWm5DRmxISHB1b3NZMG9ReENCc0RBbGk3Q0FrQ0d1dnRtcHdxQVQ2WmdfQ1VjOXR6UUVfMy1hRlNLUENSY3A?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-10T01:25:45.000Z",
+      "excerpt": "教育学与心理学学院赴双流区西航港星月幼儿园开展党支部联学暨教学实践基地签约活动 西南民族大学",
+      "section": "cn-life",
+      "rankScore": 0.419631
+    }
+  ],
+  "warnings": []
+}
