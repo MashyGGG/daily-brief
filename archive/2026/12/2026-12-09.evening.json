@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-09",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-10T02:56:29.331Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "f454bae84ffe5a56",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-10T02:56:29.331Z",
+      "score": 1573,
+      "excerpt": "Hindsight: Agent Memory That Learns",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "c4708222bb127448",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "score": 796,
+      "author": "charlieok",
+      "excerpt": "796 points · 296 comments · https://news.ycombinator.com/item?id=50826306",
+      "section": "tech",
+      "rankScore": 0.880525
+    },
+    {
+      "id": "caa8b936f877973c",
+      "title": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-10T02:56:29.331Z",
+      "excerpt": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "dcf2513bef349dc1",
+      "title": "Why UUIDs won't protect your secrets",
+      "url": "https://alexsci.com/blog/uuids-and-idor/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-09T22:17:42.000Z",
+      "author": "alexsci.com via gavinmorrow",
+      "section": "tech",
+      "rankScore": 0.553062
+    },
+    {
+      "id": "ca0f289e424d59b7",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
+      "author": "Dan Jones",
+      "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+      "section": "tech",
+      "rankScore": 0.463248
+    },
+    {
+      "id": "14fc4f31fed1a7c5",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source": "verge",
+      "publishedAt": "2026-12-10T00:45:02.000Z",
+      "excerpt": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge.",
+      "section": "tech",
+      "rankScore": 0.446181
+    },
+    {
+      "id": "d356a0b3559c334e",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this…",
+      "section": "ai",
+      "rankScore": 0.737121
+    },
+    {
+      "id": "07c6432e44803640",
+      "title": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source": "anthropic",
+      "publishedAt": "2026-12-09T20:25:55.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual…",
+      "section": "ai",
+      "rankScore": 0.642517
+    },
+    {
+      "id": "164f6487a7a00eed",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "excerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "section": "ai",
+      "rankScore": 0.573101
+    },
+    {
+      "id": "39bf113e75fb8f4c",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "openai",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "section": "ai",
+      "rankScore": 0.555661
+    },
+    {
+      "id": "ef21730ec9d84b99",
+      "title": "大佬们推荐些国内性价比高的 coding plan",
+      "url": "https://www.v2ex.com/t/1263511",
+      "source": "v2ex",
+      "publishedAt": "2026-12-10T01:56:24.000Z",
+      "score": 9,
+      "author": "tangrenli",
+      "excerpt": "重度开发，但是好多套餐很贵，而且还限速，有没有啥便宜大碗的渠道或者套餐？ 或者说大家都在用哪些套餐？",
+      "section": "cn-tech",
+      "rankScore": 0.835676
+    },
+    {
+      "id": "ea409e393f092407",
+      "title": "GPT-6.3猛龙出洞，OpenAl首曝下一代内部模型，跑分惊人",
+      "url": "https://www.36kr.com/p/4105755272709890",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-10T02:11:57.000Z",
+      "author": "新智元",
+      "section": "cn-tech",
+      "rankScore": 0.610912
+    },
+    {
+      "id": "a0e2dddb44aba3a2",
+      "title": "RuoYi 4.8.4 发布，更多细节优化",
+      "url": "https://www.oschina.net/news/504174",
+      "source": "oschina",
+      "publishedAt": "2026-12-10T01:00:41.000Z",
+      "excerpt": "若依管理系统 v4.8.4 已发布，更新日志： 支持多sheet导出 删除用户头像校验地址 禁止html后缀文件上传 新增代码生成详情页功能 新增数据库异常全局提示 通知公告新增阅读用户列表 数据权限注解支持自定义字段名 在线用户踢下线清理SessionData 校验字典数据在同类型内是否唯一 限制修改菜单不能为自己或自己的子菜单 角...",
+      "section": "cn-tech",
+      "rankScore": 0.580369
+    },
+    {
+      "id": "04c8e4b49f5458ae",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "url": "https://sspai.com/post/120288",
+      "source": "sspai",
+      "publishedAt": "2026-12-10T00:15:46.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。",
+      "section": "cn-tech",
+      "rankScore": 0.498773
+    },
+    {
+      "id": "776f9c86d0942bae",
+      "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "url": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-09T16:49:58.000Z",
+      "author": "InfoQ 中文站",
+      "section": "cn-tech",
+      "rankScore": 0.41118
+    },
+    {
+      "id": "6b562058ed236285",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-09T17:28:54.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+      "section": "security",
+      "rankScore": 0.42972
+    },
+    {
+      "id": "6fc21f472e4d7408",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-09T14:54:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.",
+      "section": "security",
+      "rankScore": 0.355966
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
