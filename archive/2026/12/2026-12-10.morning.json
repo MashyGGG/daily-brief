@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-10",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-10T10:19:50.617Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "47babe5e458e5d70",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-10T10:19:50.617Z",
+      "score": 1598,
+      "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "section": "tech",
+      "rankScore": 1.17
+    },
+    {
+      "id": "93018e1bdaf60ada",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "hn-front",
+      "publishedAt": "2026-12-09T18:43:50.000Z",
+      "score": 984,
+      "author": "bigwheels",
+      "excerpt": "984 points · 536 comments · https://news.ycombinator.com/item?id=50826766",
+      "section": "tech",
+      "rankScore": 0.872997
+    },
+    {
+      "id": "42599750d5a159ca",
+      "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-10T08:29:00.000Z",
+      "author": "Steef-Jan Wiggers",
+      "excerpt": "Cloudflare has introduced Search for Agents, a toggle that indexes a website with AI Search and serves a /.well-known/search endpoint on the site's own domain, so AI agents can query its content instead of crawling page by page.",
+      "section": "tech",
+      "rankScore": 0.719401
+    },
+    {
+      "id": "cf4503f44ad69281",
+      "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
+      "url": "https://notatallshaw.dev/specifiers/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-10T08:14:55.000Z",
+      "author": "notatallshaw.dev via azhenley",
+      "section": "tech",
+      "rankScore": 0.648666
+    },
+    {
+      "id": "59c52c5e159c00e0",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-10T06:51:01.000Z",
+      "excerpt": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…",
+      "section": "tech",
+      "rankScore": 0.641993
+    },
+    {
+      "id": "4911e7c4dbadfc02",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "excerpt": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet.",
+      "section": "tech",
+      "rankScore": 0.625039
+    },
+    {
+      "id": "82df2f14304cf124",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "excerpt": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.",
+      "section": "ai",
+      "rankScore": 0.785135
+    },
+    {
+      "id": "e64a99819b5dc87e",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "huggingface",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "section": "ai",
+      "rankScore": 0.768216
+    },
+    {
+      "id": "6435b2be96613f51",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-10T04:44:23.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "section": "ai",
+      "rankScore": 0.667498
+    },
+    {
+      "id": "021c55349bb00ca9",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "openai",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "section": "ai",
+      "rankScore": 0.49311
+    },
+    {
+      "id": "07186003f146da44",
+      "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+      "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-10T10:19:50.617Z",
+      "excerpt": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "0ef2038b62673a78",
+      "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
+      "url": "https://www.v2ex.com/t/1263638",
+      "source": "v2ex",
+      "publishedAt": "2026-12-10T07:14:02.000Z",
+      "score": 77,
+      "author": "wmlz",
+      "excerpt": "理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源] 最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析 但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂 我就想不明白，我们应用是在 Redis 里存 Session，这么一搞完犊子了，没法用了 真是离了大谱了 PS： 补充一下：生产故障是因为网络变更导致的，并非 Redis 本身挂了（这更凸显决策层的 SB，这完全是头疼医屁股，MySQL 也可能因为网络变更导致访问不了，它咋不要求各应用系统在 MySQL…",
+      "section": "cn-tech",
+      "rankScore": 0.826547
+    },
+    {
+      "id": "44d1d928f73e3cf3",
+      "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+      "url": "https://www.solidot.org/story?sid=86133",
+      "source": "solidot",
+      "publishedAt": "2026-12-10T09:37:19.000Z",
+      "excerpt": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。比特币平均每 10 分钟产生一个区块，研究人员的数学模型显示，在交易确认前恢复私钥的概率将从 61.4% 跃升至 96.6%。",
+      "section": "cn-tech",
+      "rankScore": 0.757006
+    },
+    {
+      "id": "7287e54697aba8be",
+      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+      "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "author": "李冬梅",
+      "section": "cn-tech",
+      "rankScore": 0.694488
+    },
+    {
+      "id": "b2736ed8537d23fd",
+      "title": "酷哇科技李柯宏：当智能不再稀缺，机器人公司拼什么？ | 36氪 2026WISE商业之王大会",
+      "url": "https://www.36kr.com/p/4106023885539074",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-10T09:37:24.000Z",
+      "author": "时氪分享",
+      "section": "cn-tech",
+      "rankScore": 0.619389
+    },
+    {
+      "id": "46ad03838131795b",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-10T07:27:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.",
+      "section": "security",
+      "rankScore": 0.651993
+    },
+    {
+      "id": "2ca639859ed41ef1",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-10T06:41:22.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network.",
+      "section": "security",
+      "rankScore": 0.639312
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
