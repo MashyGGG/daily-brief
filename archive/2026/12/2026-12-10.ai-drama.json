@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-10",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-11T02:34:27.798Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "ccbf0c2efcfc9522",
+      "title": "短剧不许重生逆袭了？团队烧钱破产，出海是唯一出路吗|在下刀哥|AI 短剧_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00UzVYMGcwN2pMQ0NPc2tVX0daeDVLNV96ZGhtTHNfRXZwZGpCV2czR3F1eVZ0V3A3RTJ0TzFiX21UZEdrWHZwM2Q3ekt2RmF3dXdscC1Sb2hLckFnUWp4UkpNUQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T12:27:00.000Z",
+      "excerpt": "短剧不许重生逆袭了？团队烧钱破产，出海是唯一出路吗|在下刀哥|AI 短剧_新浪新闻 新浪网",
+      "section": "drama-news",
+      "rankScore": 0.582297,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "b8e7ed6b02999525",
+      "title": "兑吧(01753)盘中涨超10%，AI短剧海外表现亮眼：热播榜TOP10独占5席，单周新增播放超1.2亿，多部获平台激励-证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRWxxRnRtNTFtWldZUUU1aWFrOTRybGdlV201RDVpS2wtTTdzZ21iMGtKNnUza3l6anlFeE5BaHdjOHA1aXZwUVRSX0daUTBESTRsZjFTOEh1bWJyMUE?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T06:36:48.000Z",
+      "excerpt": "兑吧(01753)盘中涨超10%，AI短剧海外表现亮眼：热播榜TOP10独占5席，单周新增播放超1.2亿，多部获平台激励-证券之星 证券之星",
+      "section": "drama-news",
+      "rankScore": 0.533658,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "014144439674e215",
+      "title": "西部国际AI漫剧产业园·抖音AI创作公开课服务产业受欢迎",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DWEVzTE9zUnBPWlg1TmQxLXZ0VU1INjQ1Qk42c2k4OUJuOWNVb3FfeGg2TlJBME00aFRiWkJxcDgtZm4zUnBSUUswRWFxQQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T02:52:00.000Z",
+      "excerpt": "西部国际AI漫剧产业园·抖音AI创作公开课服务产业受欢迎 川观新闻",
+      "section": "drama-news",
+      "rankScore": 0.502436,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "978fd97b63fe9bbd",
+      "title": "地铁刷AI 短句的人很多，但愿意为三套衣服较真的创作者极少|卿本红尘却相宜|金铭|AI 短剧|宋式美学_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01VmZwUndJdFBmWE9rTzBhOFJMaGpPUmNKaG9IWnF1UTA3ei03a0lCSXpTSzNzUUg4czNGNjdXZ05KdmlTVC1HWG5JM0NIS3VaQkx5UFN1RlpXZXdKVC0yeWFMOA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T02:33:00.000Z",
+      "excerpt": "地铁刷AI 短句的人很多，但愿意为三套衣服较真的创作者极少|卿本红尘却相宜|金铭|AI 短剧|宋式美学_新浪新闻 新浪网",
+      "section": "drama-news",
+      "rankScore": 0.499797,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "f9f4a978aeab5d21",
+      "title": "一月孵化AI短剧精品！瓦卡奖创作营选手在龙岗“交卷”-政务动态",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MjNMbG1IT1gtcG10MnRya2YtSF9VLWV1UEJFUmdyU0lRcTlPaW81TFVSb3NnN2FzVFd5X3FXekxBUkpSQm1WckQwaVJWNFEwT3JDcTFIaC1CWlRtd29RV0h6NUppaTlhZlRIeVI5Tnc?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T01:53:39.000Z",
+      "excerpt": "一月孵化AI短剧精品！瓦卡奖创作营选手在龙岗“交卷”-政务动态 龙岗政府在线",
+      "section": "drama-news",
+      "rankScore": 0.494331,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "6c706c23785a0a21",
+      "title": "揭秘AI短剧肖像侵权灰产：几千到几万元，“撞脸素人”按项目打包授权",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuTndiRHlaZHpoaGVYc0dpTVJueU52eENqcFNNby1nSzRGUm5tRlVuYzBEVzVxRHVQeXBqRS1xT2Z2YlJBRC1MVzJsTHE?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-09T08:39:03.000Z",
+      "excerpt": "揭秘AI短剧肖像侵权灰产：几千到几万元，“撞脸素人”按项目打包授权 凤凰网",
+      "section": "drama-news",
+      "rankScore": 0.350637,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "b2422f520d809897",
+      "title": "v0.48.2",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-10T21:24:53.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.48.2",
+      "section": "drama-tools",
+      "rankScore": 0.9395139,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "ec5f5176034fc8e7",
+      "title": "v0.48.1",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-10T05:39:01.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.48.1",
+      "section": "drama-tools",
+      "rankScore": 0.7516548000000001,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-cn-models\" failed: Error: HTTP 429",
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 6/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}
