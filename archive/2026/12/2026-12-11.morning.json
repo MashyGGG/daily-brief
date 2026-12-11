@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-11T11:31:27.597Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "afad6398557da99d",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-11T11:31:27.597Z",
+      "score": 1555,
+      "excerpt": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi,…",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "69dbb79a97e0dbb2",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "hn-front",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "score": 644,
+      "author": "toss1",
+      "excerpt": "644 points · 335 comments · https://news.ycombinator.com/item?id=50847856",
+      "section": "tech",
+      "rankScore": 0.907099
+    },
+    {
+      "id": "42e99bf0c6bd7170",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
+      "source": "lobsters",
+      "publishedAt": "2026-12-11T09:42:29.000Z",
+      "author": "by caius",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "section": "tech",
+      "rankScore": 0.652985
+    },
+    {
+      "id": "07a0e6ed2f0c12cf",
+      "title": "Turning watts into tokens without melting the rack",
+      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-11T08:40:00.000Z",
+      "author": "Phoebe Sajor",
+      "excerpt": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization are shaping AI infrastructure, and why real-time industrial telemetry requires operational databases…",
+      "section": "tech",
+      "rankScore": 0.619754
+    },
+    {
+      "id": "8539f143796f9b67",
+      "title": "Dec 11, 2026 Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-11",
+      "source": "tldr-tech",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "section": "tech",
+      "rankScore": 0.533324
+    },
+    {
+      "id": "caa8f09da7b82ea1",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-11T11:00:59.000Z",
+      "author": "Lily Hay Newman, WIRED.com",
+      "excerpt": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "section": "tech",
+      "rankScore": 0.484074
+    },
+    {
+      "id": "c9ad2b50a2f9344a",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-10T23:17:18.000Z",
+      "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\…",
+      "section": "ai",
+      "rankScore": 0.59528
+    },
+    {
+      "id": "b6304dbbc45a63a1",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "huggingface",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "section": "ai",
+      "rankScore": 0.571419
+    },
+    {
+      "id": "e71043d3ddcbedaf",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "openai",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "section": "ai",
+      "rankScore": 0.44741
+    },
+    {
+      "id": "5903ac1081e7ea81",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "author": "Tejas Mehta",
+      "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "section": "ai",
+      "rankScore": 0.391261
+    },
+    {
+      "id": "7bd8ff906484063d",
+      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+      "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-11T11:31:27.597Z",
+      "excerpt": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "97f58d54bf0cf7aa",
+      "title": "最近可太傻逼了",
+      "url": "https://www.v2ex.com/t/1263915",
+      "source": "v2ex",
+      "publishedAt": "2026-12-11T07:04:04.000Z",
+      "score": 44,
+      "author": "furlxy",
+      "excerpt": "产品文档 ai 出，设计稿 ai 出，服务器接口 ai 出 完了一问一个不知道 啊这个删了，这个改了，一个个回答的跟 gpt 一个屌样不说人话",
+      "section": "cn-tech",
+      "rankScore": 0.803152
+    },
+    {
+      "id": "94fdc0351fc97a5e",
+      "title": "旅行者 1 号恢复发送工程数据",
+      "url": "https://www.solidot.org/story?sid=86143",
+      "source": "solidot",
+      "publishedAt": "2026-12-11T08:26:31.000Z",
+      "excerpt": "12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数据子系统（Flight Data Subsystem，FDS）进行重置后，遥测数据重新开始传回地球。FDS 是一台机载计算机，负责对探测器的工程数据和科学数据进行打包处理，然后再将其发送回地球。任务团队还重新正确设置了 FDS 的状态向量（state vectors）。状态向量是一组用于配置系统运行状态的参数。",
+      "section": "cn-tech",
+      "rankScore": 0.71349
+    },
+    {
+      "id": "a88c59658741129e",
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "author": "Eran Stiller",
+      "section": "cn-tech",
+      "rankScore": 0.691261
+    },
+    {
+      "id": "afe2c62bc0d900ff",
+      "title": "Anthropic又来了：训练中的Mythos 5.2把人类当阻碍，还自创了加密语言",
+      "url": "https://www.36kr.com/p/4107704892917257",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-11T11:18:40.000Z",
+      "author": "量子位",
+      "section": "cn-tech",
+      "rankScore": 0.626802
+    },
+    {
+      "id": "f736ae42ff569967",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-11T09:19:37.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.",
+      "section": "security",
+      "rankScore": 0.663377
+    },
+    {
+      "id": "6d23e139a9e8bd1a",
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by…",
+      "section": "security",
+      "rankScore": 0.307928
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
