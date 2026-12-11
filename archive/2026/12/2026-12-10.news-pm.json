@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-10",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-11T04:21:04.112Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "955fefff62de43eb",
+      "title": "紐約地鐵有多少罪案？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-11T02:36:10.000Z",
+      "excerpt": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。",
+      "section": "news",
+      "rankScore": 0.775445
+    },
+    {
+      "id": "99f13c026104391d",
+      "title": "梁杰财之死让未成年人司法量刑问题成为焦点",
+      "url": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-11T03:44:28.000Z",
+      "author": "MILES G. COHEN,NATE SCHWEBER",
+      "excerpt": "本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律，他们认为现行法律在追究青少年责任方面力度不足。 Angela Weiss/Agence France-Presse — Getty Images 两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。",
+      "section": "news",
+      "rankScore": 0.749353
+    },
+    {
+      "id": "62e565f38b7b0edf",
+      "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+      "url": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-11T03:19:27.000Z",
+      "author": "TIFFANY MAY",
+      "excerpt": "陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。 Yufang Rong, via Reuters 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。",
+      "section": "news",
+      "rankScore": 0.735241
+    },
+    {
+      "id": "7ba4db301e5f9757",
+      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-11T03:52:14.000Z",
+      "author": "Patrick Commins",
+      "excerpt": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email , free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next year or so.",
+      "section": "news",
+      "rankScore": 0.54817
+    },
+    {
+      "id": "e6aedb08e36e24fd",
+      "title": "欧盟终于就建立“军事申根区”达成了协议",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261210-%E6%AC%A7%E7%9B%9F%E7%BB%88%E4%BA%8E%E5%B0%B1%E5%BB%BA%E7%AB%8B-%E5%86%9B%E4%BA%8B%E7%94%B3%E6%A0%B9%E5%8C%BA-%E8%BE%BE%E6%88%90%E4%BA%86%E5%8D%8F%E8%AE%AE",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-10T23:18:36.000Z",
+      "author": "阿曼亭",
+      "excerpt": "法国世界报周四写道，在俄乌战争的背景下，欧盟成员国和欧洲议会于12月10日（星期四）就一项新法规达成协议。该法规旨在简化军队及军事装备在欧洲各国之间的调动，打破欧洲各国军事运输方面的行政和制度障碍，目的是更好地保卫欧洲大陆。",
+      "section": "news",
+      "rankScore": 0.544888
+    },
+    {
+      "id": "3add00f61a9a3807",
+      "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+      "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-11T03:25:55.000Z",
+      "excerpt": "Prime minister wins parliamentary no-confidence vote with the backing of 346 lawmakers.",
+      "section": "news",
+      "rankScore": 0.537374
+    },
+    {
+      "id": "394410314799290d",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-11T00:57:03.000Z",
+      "excerpt": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "section": "news",
+      "rankScore": 0.535838
+    },
+    {
+      "id": "4b56a0e44246d268",
+      "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-11T01:33:21.000Z",
+      "author": "Isabel Kershner",
+      "section": "news",
+      "rankScore": 0.491192
+    },
+    {
+      "id": "1e03ff1bdd5e7153",
+      "title": "Asian markets tumble on fears of further US rate rises",
+      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-11T03:19:09.000Z",
+      "excerpt": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+      "section": "news",
+      "rankScore": 0.467773
+    },
+    {
+      "id": "75a96365321c53fa",
+      "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-11T02:26:29.000Z",
+      "author": "Bayliss Wagner",
+      "excerpt": "Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.",
+      "section": "news",
+      "rankScore": 0.448867
+    },
+    {
+      "id": "62747b5e3b017b0b",
+      "title": "日本防卫大臣证实在北海道部署远程导弹",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uZ2Q0SW1hdUZiMzJDMXZpZVIxcF93TW5DOEx0MjVvQTZGdVVpaXdPMDlhdERsZ19lTExfMUstaXFycFFFUXd1a1k1RFdHZnNveERIakNmVGUtUlFrNkpwWjJueTBZZw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-11T03:56:15.000Z",
+      "excerpt": "日本防卫大臣证实在北海道部署远程导弹 东方财富网 日本正式在北海道部署远程导弹 新华网 视频丨日本将部署长射程导弹 地方议员：应恪守和平宪法 反对扩军备武 光明网 日本北海道民众集会 要求停止部署长射程导弹 中国青年网 俄罗斯批评日本在北海道部署导弹计划是“蓄意敌对” 风闻",
+      "section": "news",
+      "rankScore": 0.412364
+    },
+    {
+      "id": "570ab172558c1a36",
+      "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+      "source": "npr-news",
+      "publishedAt": "2026-12-10T22:40:57.000Z",
+      "author": "Debbie Elliott",
+      "excerpt": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
+      "section": "news",
+      "rankScore": 0.367906
+    },
+    {
+      "id": "c3c0717bb0248bc2",
+      "title": "日媒：日本一小型飞机失联 机上共有3人",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746763.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-11T03:19:39.000Z",
+      "excerpt": "中新网12月11日电 据日本广播协会(NHK)报道，当地时间11日，日本国土交通省表示，一架当天8时许从大分机场起飞的小型飞机与地面失联，机上载有3人。",
+      "section": "cn-news",
+      "rankScore": 0.802204
+    },
+    {
+      "id": "6f225fa3301d00ec",
+      "title": "“量子纠缠”到底是啥啊？用一个比喻讲明白",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746773.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-11T03:52:16.000Z",
+      "excerpt": "相信各位都戴过成双成对的手套吧？",
+      "section": "cn-news",
+      "rankScore": 0.753753
+    },
+    {
+      "id": "8ba14d3d26d96258",
+      "title": "扎克伯格晒华裔老婆怀四胎，“怀孕的普莉希拉最可爱”，曾花式宠妻立雕像、生日献歌",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hSzF6VkhuZVo2dkNpUjlXQVFQa3RlSk5SelhSN2dLQ1g2Vm1tRzgtVjZSMkN0OExfUGs4SHR4eDMyLXBZek5zejh2LXN6ZjNBRG40WkVHWHFSN0p2SDhENg?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-11T04:09:11.000Z",
+      "excerpt": "扎克伯格晒华裔老婆怀四胎，“怀孕的普莉希拉最可爱”，曾花式宠妻立雕像、生日献歌 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.624515
+    },
+    {
+      "id": "81215a83497ff81c",
+      "title": "A股午评：超3800只个股飘绿，三大指数集体收跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746779.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-11T03:45:16.000Z",
+      "excerpt": "A股午评：超3800只个股飘绿，三大指数集体收跌；科创50跌超3%；半导体、贵金属重挫，通信设备下跌；餐饮旅游、农业、煤炭上涨",
+      "section": "cn-news",
+      "rankScore": 0.613476
+    },
+    {
+      "id": "59432969b5721c55",
+      "title": "“国补”，明年继续！",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41VW5TdkRBdFk5b1d6a2V1ZGhOVG5mWDdYZFMyOEhYVmQyMWdaRkhYUzhvTWxTNElhTnNyeDM0MmE3VmxJNnlMNXk5WVlBM2pERGg2RTZILUwxT0h3UEl1Ng?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-11T03:19:00.000Z",
+      "excerpt": "“国补”，明年继续！",
+      "section": "cn-news",
+      "rankScore": 0.601353
+    },
+    {
+      "id": "038be6e678faa9bd",
+      "title": "雙城論壇上海台辦未獲准來台 蔣萬安：不希望美中不足",
+      "url": "https://www.cna.com.tw/news/acn/202612110081.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-11T03:51:49.000Z",
+      "excerpt": "（中央社記者葉蓁芸台北11日電）陸委會副主委兼發言人梁文傑昨天說，上海市副市長盧山等100人獲准來台，針對不准來台人員不會特別公布原因；台北市長蔣萬安今天表示，雙城論壇是最高且僅存的官方平台，不希望有美中不足之處。",
+      "section": "cn-news",
+      "rankScore": 0.547999
+    },
+    {
+      "id": "55d2002c5c984269",
+      "title": "深圳市龙岗区劳动人事争议仲裁委员会公告（深圳市膜膜畅想汽车科技有限公司）-通知公告",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5OEh2N2QyUGNkY003aW02ZXdHdGJKTHJXemRUQkZkS3c1YlZ3UEE2cGdTa2YtMUZDZWlnU1JJMGg3NmtDT2xCQ1dNb2hEbUtlN1hrMG11cGhEdXZ1MVFtTHFUdjdCcXhFbDliQnZybmI?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-11T03:50:44.000Z",
+      "excerpt": "深圳市龙岗区劳动人事争议仲裁委员会公告（深圳市膜膜畅想汽车科技有限公司）-通知公告 龙岗政府在线",
+      "section": "cn-news",
+      "rankScore": 0.547555
+    },
+    {
+      "id": "99d48fad947d44c9",
+      "title": "Tiny blood spot snared Abby Choi killers, Comac wins large orders: SCMP’s 7 highlights",
+      "url": "https://www.scmp.com/news/world/article/3377673/tiny-blood-spot-snared-abby-choi-killers-comac-wins-large-orders-scmps-7-highlights",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-11T04:15:06.000Z",
+      "author": "SCMP",
+      "excerpt": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.",
+      "section": "cn-news",
+      "rankScore": 0.487857
+    },
+    {
+      "id": "2ac41e6d50ed22fd",
+      "title": "详讯：日元汇率跌至161后半区间 财务相暗示或干预汇市",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIbjAtajFfR0l6elZ0WEFtZWg4N1RYR0JzN0tGajhTbG8zREYtMlBfbDBLQWdwZ0tzN0RtS2xnSHltQUMxTmdZSzJET2tod04zb3UzRk85Yw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-11T03:46:17.000Z",
+      "excerpt": "详讯：日元汇率跌至161后半区间 财务相暗示或干预汇市 共同网 日美联合干预又要上演? 美联储点阵图指向明年再加息两次 日元汇率应声贬至7月以来最低 同花顺 日本最高外汇事务官员：过度汇率波动将被修正-36氪 36kr 美元强势反扑，日元跌势难止！日本央行下周加息也未必救得了汇率？-市场参考 金十数据 跌破161关口！高盛警告：日元跌至“敏感水平”，美日再次出手干预风险上升_滚动新闻 证券之星",
+      "section": "cn-news",
+      "rankScore": 0.477513
+    },
+    {
+      "id": "a0f96d744f182b26",
+      "title": "国产佳作再获大奖：《影之刃零》 继《黑神话：悟空》 后斩获TGA最佳动作游戏奖，共获五项提名；发售3天卖出400万份，全球玩家好评如潮",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mMXFWdmFqNmhZSmhUN2RMVTFJc0lOYTlkdU1aamlReHZxTzRQN0hCRDVyZUN2Z1hkM0tYaWQ4VWRLcTdmX0VDU0V2VDJSZEp5bDhKVVJFeGVTVjYxTHEwVFpoeHdIQQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-11T03:23:29.000Z",
+      "excerpt": "国产佳作再获大奖：《影之刃零》 继《黑神话：悟空》 后斩获TGA最佳动作游戏奖，共获五项提名；发售3天卖出400万份，全球玩家好评如潮 东方财富网 《影之刃零》获TGA“最佳动作游戏” 新浪财经_金融信息服务商 甄子丹拍下影之刃零获奖瞬间 TGA五项提名荣耀时刻 中华网娱乐 实至名归，《影之刃零》荣获TGA2026最佳动作游戏奖项 懂球帝 国产3A再获国际大奖！《影之刃零》斩获TGA 2026最佳动作游戏奖 驱动之家",
+      "section": "cn-news",
+      "rankScore": 0.402281
+    },
+    {
+      "id": "a606b7cae2bf4589",
+      "title": "沈阳开启2026—2027冬季游 200余项活动主打“圆梦”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746769.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-11T03:24:21.000Z",
+      "excerpt": "中新网沈阳12月11日电 (王艺霖 宋佳芮)“冬日雪暖阳·圆梦在沈阳”2026—2027沈阳冬季游暨冰雪梦工场主题乐园推介会10日在沈阳举行。会上正式发布今冬沈阳冰雪旅游整体布局，同时推出全新沉浸式冰雪童话项目“沈阳冰雪梦工场”，并以“圆梦”为核心筹备200余项特色活动。",
+      "section": "cn-life",
+      "rankScore": 0.805096
+    },
+    {
+      "id": "7dfc5f232ba6044d",
+      "title": "整治代办理赔乱象不能只靠“擦亮眼睛”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746755.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-11T03:18:13.000Z",
+      "excerpt": "近期，金融监管部门发布风险提示，提醒消费者警惕非法代理理赔行为。从医院、事故现场的蹲点搭讪，到网络平台的“全额理赔”虚假宣传，再到伪造材料、截留赔款等违法操作，非法代理理赔利用消费者急于理赔的心理，表面上承诺“代办维权”，实际上可能导致消费者钱财受损、理赔延误，甚至承担法律风险。治理这一乱象，既要依法打击非法行为、堵住风险漏洞，更要补齐理赔服务短板、畅通正规渠道，实现标本兼治。",
+      "section": "cn-life",
+      "rankScore": 0.801322
+    },
+    {
+      "id": "f78053d1a489e489",
+      "title": "暴雨中战机集体穿雨衣，网友好奇：为啥有的只蒙眼睛丨珠海航展",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1eWJpbXdRZVZfZjFvblhCWUVZNXA0aHZESV9JZ0lwbnkxeFkzaXZ4MnFMLURNc0Vtc2ktZ3NpNVFBdVRWS2QxTGNoUXRZRzFOcFNjRkh5YUtQMWFWSklF?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-11T03:39:58.000Z",
+      "excerpt": "暴雨中战机集体穿雨衣，网友好奇：为啥有的只蒙眼睛丨珠海航展 新湖南",
+      "section": "cn-life",
+      "rankScore": 0.61103
+    },
+    {
+      "id": "71c6746dabe0d57e",
+      "title": "稳就业如何加力？用好服务业“蓄水池”",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zclBFVWJiUGFtVEVaNVpKNG5jTXBRRUtUMms4M0M3OEhBUTVLWDdyR1YxaEQ0NjNfR3Q5N0sySnRVZDNWN0kxc2Z1Z3JNbkt6NmFxaFlXSHFuUTRSeVpaNzRFZmRrWDFnWDZjZFlkX0ZyZw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-11T03:14:00.000Z",
+      "excerpt": "稳就业如何加力？用好服务业“蓄水池” 京报网",
+      "section": "cn-life",
+      "rankScore": 0.599045
+    },
+    {
+      "id": "e69abbf8cd08fee1",
+      "title": "下雪后，这些小地方最容易让人滑倒，很多人还不知道！",
+      "url": "https://www.chinanews.com.cn/life/2026/12-11/10746632.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-11T00:12:40.000Z",
+      "excerpt": "入冬后气温下降，路面结冰在北方通行环境中十分常见。结冰主要来源有：夜间降温至 0°C 以下，路面积水冻结； 降雪经碾压、融化后再次冻结；冻雨落到地面快速冻结。路面结冰后摩擦系数明显下降，行走时容易打滑失衡，可能造成骨折等较严重损伤。以下8处位置尤其需要注意：",
+      "section": "cn-life",
+      "rankScore": 0.572614
+    },
+    {
+      "id": "d1f4b48cc36b4bca",
+      "title": "闵行区2026年12月11 日主副食品价格监测表2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdlF5TC1kTzQwMkFBLUJFb24tV1ZOQUJZQ1FCVE00NjlEWVFmRTctM001VHRCQWlQSVhPdlJ5enFWaVVTZHJUT2hncEdFRldPMmkyemszaWdpUUJHUXJucXNmS1ljMlU2ZzBBeW9ic19QR0htWnlkZlVsZFVHMEtzR1Q2NEVFM0tlWUE?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-11T03:44:56.000Z",
+      "excerpt": "闵行区2026年12月11 日主副食品价格监测表2026-12-11 上海市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.545175
+    },
+    {
+      "id": "799c306b9a5d6f79",
+      "title": "MIF驱动结肠炎相关结直肠癌（CAC）阶段依赖性进展、免疫重塑与侵袭性：MIF-CXCR4轴的候选研究价值",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LOG5HcVlNM0dCeHJ0N3A3X01WMTkzMl9EOFEtSmhwN0I4YkJqN1BzRVZJdEdRWmhRWFN3R3Y4Z2NHNHp4ZkNubGszWUpRUmNrWW0tMlN3VU8ySFpDUDlkS19DcXJCOHBPa1BuczJB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-11T03:41:18.000Z",
+      "excerpt": "MIF驱动结肠炎相关结直肠癌（CAC）阶段依赖性进展、免疫重塑与侵袭性：MIF-CXCR4轴的候选研究价值 生物通",
+      "section": "cn-life",
+      "rankScore": 0.475724
+    },
+    {
+      "id": "f9e36541a794da27",
+      "title": "临泽县倪家营镇市场监管所筑牢养老食堂安全防线",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1laUk2c1VVU0RZZk1LZ21ZSUpQb2dlWTlSYWdkemNlM2ZxTHZjSjF4dm12aWZZckJyTVBBajZWQ3I2UEFrVVFBelI4RGpXTlRpVWhMeUcxRjNWVkVnSHgyS1FJV3lOV3lOQlhldm5xVnpLdGM?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-11T03:39:00.000Z",
+      "excerpt": "临泽县倪家营镇市场监管所筑牢养老食堂安全防线 每日甘肃网",
+      "section": "cn-life",
+      "rankScore": 0.474898
+    }
+  ],
+  "warnings": [
+    "source \"gn-edu\" failed: Error: HTTP 429"
+  ]
+}
