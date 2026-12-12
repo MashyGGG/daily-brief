@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-11",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-12T02:26:09.057Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "c5a46188587cbd65",
+      "title": "Indian siblings make Forbes 30 Under-30 for AI filmmaking platform - Indian Broadcasting World",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXMzdEUS04bUtOWmlMRzJJU1gtcEtCMVdzRDMybnoyZDBaVXdwTVNpSHk3RnFPX21QdTlFZ2JxZGF6RHdPQVJ0ZkYxNWthMGtWTmhjNUdUbDhaQ09rT3VHWk9Tc0dqako3VlloQXlTNl81RjdrTW1QbVVuOG41dw?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-12T01:47:39.000Z",
+      "excerpt": "Indian siblings make Forbes 30 Under-30 for AI filmmaking platform Indian Broadcasting World",
+      "section": "drama-news",
+      "rankScore": 0.694653,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "c2343c3a20506af1",
+      "title": "27位残障青年做出5800万热度AI短剧，红果纪录片讲述创作故事",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MblVhb2VmenppVV9IVEs0MUVYQmU1Y3A4cTcyTmV1OV81NURPMHEtMnMyS3J4RnljaHZ4VTZheTMyeUR6OUZub0k1RDNYV1VCbXpVM0JobFJJY1dmNVUyLQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T00:25:20.000Z",
+      "excerpt": "27位残障青年做出5800万热度AI短剧，红果纪录片讲述创作故事 ThePaper.cn",
+      "section": "drama-news",
+      "rankScore": 0.68322,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "337765ac787dcab9",
+      "title": "AI Filmmaking Meetup #10: FILMHACK Recap and showcase - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdU1zRzdSQ2N5ejlvQ3pLU215NEZrSnhNY1lWa0d2ZlpHZE40UThJbE5qQnNIVm9uTXZKb0JYYkdjR19oeE5YajRqVU1NLXoyb24wQjl1dTBNUmtqbTVGdmhTR2djN0tKSlQ3SDJQb2ZGZXdIZ0VHZGdCVjhkTkJoX1JCR0xpOUI0bi13RkpZcnNWRzNUZ21UOUJ3Y1pteEdmOXFBN01JMU51MTdXQWRIbWhVM2preEo3NkFDWWx4LVM?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "excerpt": "AI Filmmaking Meetup #10: FILMHACK Recap and showcase Superpower Daily",
+      "section": "drama-news",
+      "rankScore": 0.621368,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "d9f528c683096d57",
+      "title": "AI短剧海外平台Anamana验证观众覆盖能力，加入AI短剧互动新叙事",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2OUluZENTbFd4QnotRXRLYlJOUS1hMFJiTHRDY0dqdjZpOU9SNlVZQWVSb1VQX1huOEpiX0VIbXZ1bjNtQ0VrZzFuQjNNYUFJUm5DX2JfOUhHdzZ2YmdjTXpWN0ZSQQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-11T15:39:30.000Z",
+      "excerpt": "AI短剧海外平台Anamana验证观众覆盖能力，加入AI短剧互动新叙事 东方财富网",
+      "section": "drama-news",
+      "rankScore": 0.610187,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "52095c76891fd47f",
+      "title": "Mehul and Gauri Agarwal's Koyal AI filmmaking tool raises $3.5 million - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWMwNW51bGgtcE96LTV0TmxLaUdwVTU2N3RwSV94cjRfTXRqTnAwUnZRekhfTUFVdUhtRGtyNzAtOHZzZmhoeVNLbURaSHl2aGJMaTF6MFl3cnJ3Qi1OS1dqbWR2bzVabmE3UmdDNkpfLVJyd3dFcVo5dTFZQm9PRGtPWHozZzFwNEVadmRCXzAtMWk3ZVR0OVJfeTI5b2lHSU5WLUZXSllWdDBnanc3V3FkRnY?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-11T13:11:51.000Z",
+      "excerpt": "Mehul and Gauri Agarwal's Koyal AI filmmaking tool raises $3.5 million NewsBytes",
+      "section": "drama-news",
+      "rankScore": 0.58968,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "c8ce5d784ae5b846",
+      "title": "两个韩国男人，解开AI短剧出海困境-36氪 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RQ3BzVGgxdXBCWUt2cFB3WWExbFp3Nld2NHllLV9KX3B0NlQ3dmhZTklKMDk2QnI5LWRyZ3pTN0RQZ3RoVHpBQnU1OA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-11T11:56:23.000Z",
+      "excerpt": "两个韩国男人，解开AI短剧出海困境-36氪 36Kr",
+      "section": "drama-news",
+      "rankScore": 0.579199,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "de4cd561a603f7bb",
+      "title": "最新报告：短剧爆款率仅0.47%，九成AI短剧公司亏损 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWE9GQkJjX3VjWlBxX29BSnV1TE9vbWQzRVVsSkk4U1d5S3dyMktEUEVCcEJoQ29scVJHcFVDQ0pxT3BHSE5zSy1FRmRrZDU0QnNZM2R1WDgxM3BJc3N0aWZpQnk0NUpoTEhINUk3VUdEd1NObHdIWnhOUW1jUl96b2FKdFlDYmlnaHBV?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-11T11:49:29.000Z",
+      "excerpt": "最新报告：短剧爆款率仅0.47%，九成AI短剧公司亏损 Sohu",
+      "section": "drama-news",
+      "rankScore": 0.37585665,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "d33bc33ea60e56e3",
+      "title": "腾讯视频号内测AI文章转视频，可灵AI营收超8.5亿 - https://zgeo.net/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYUI2bVBxellYTVY3NkJNRm1nem1KdDl5TDJCdW5WT2Rwb25SM2Z6LUhzZ09qNHltWkh5UnBvNEZqU1oxSmE2YVM4TkFYVUxqWHl6TkFLOVFUdDd0cVUxZ2w4NmxDNTFPZ0E?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-10T03:52:13.000Z",
+      "excerpt": "腾讯视频号内测AI文章转视频，可灵AI营收超8.5亿 https://zgeo.net/",
+      "section": "drama-news",
+      "rankScore": 0.2027701,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "587963751f20d562",
+      "title": "AI短剧开源工具：剧本到成片的本地化全流程实践 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tdk1HdExxQVpTMkZYRnVMalhZUFQ5LWs3XzVmcEoyU21UeDk5QWY4MUZvTWVSdXAwSzBuc0QyRzNXYU9WZDdhTUNoM1hYOEo0Tkt3WGtUNlVCZEtXdXdz?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-10T17:06:31.000Z",
+      "excerpt": "AI短剧开源工具：剧本到成片的本地化全流程实践 CSDN",
+      "section": "drama-tools",
+      "rankScore": 0.422273,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-models\" failed: Error: HTTP 429",
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 8/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
