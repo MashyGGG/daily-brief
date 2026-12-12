@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-11",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-12T04:08:11.010Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "28005e842651fd0c",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-12T03:54:14.000Z",
+      "excerpt": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "section": "news",
+      "rankScore": 0.623561
+    },
+    {
+      "id": "c16bff506255de78",
+      "title": "迈阿密G20峰会：习特今年将第4次会晤，中美贸易休战能否延长？习近平将替金正恩传信息？",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261211-%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E7%89%B9%E4%BB%8A%E5%B9%B4%E5%B0%86%E7%AC%AC4%E6%AC%A1%E4%BC%9A%E6%99%A4%EF%BC%8C%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E8%83%BD%E5%90%A6%E5%BB%B6%E9%95%BF-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E6%9B%BF%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%A0%E4%BF%A1%E6%81%AF",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-11T23:55:45.000Z",
+      "author": "阿曼亭",
+      "excerpt": "习近平即将前往迈阿密出席G20峰会。习近平还将和特朗普进行两人今年的第4次会晤。本届G20峰会关注的焦点问题是什么？中美贸易休战能否延长？在乌克兰战争、伊朗战争和朝鲜问题等这些地缘政治问题上，在全球经济增长、能源与AI监管问题上，本届G20峰会能否取得突破？",
+      "section": "news",
+      "rankScore": 0.570547
+    },
+    {
+      "id": "b946961bd5685dfa",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-12T03:58:54.000Z",
+      "author": "Anatoly Kurmanaev",
+      "excerpt": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "section": "news",
+      "rankScore": 0.556191
+    },
+    {
+      "id": "9f08e793c9fc8f15",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-12T01:25:30.000Z",
+      "excerpt": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "section": "news",
+      "rankScore": 0.554915
+    },
+    {
+      "id": "3199bc65fd52fc58",
+      "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-12T03:37:10.000Z",
+      "excerpt": "Joshua beat Fury 114-114, 116-112 and 116-112 to win the vacant WBA belt and become a three-time world champion.",
+      "section": "news",
+      "rankScore": 0.547275
+    },
+    {
+      "id": "b8f9f4f49d993d33",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-12T03:13:27.000Z",
+      "author": "Marina Dunbar and agencies",
+      "excerpt": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding…",
+      "section": "news",
+      "rankScore": 0.537545
+    },
+    {
+      "id": "b82318ba908581c7",
+      "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-12T02:18:53.000Z",
+      "author": "Olivia Diaz",
+      "excerpt": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+      "section": "news",
+      "rankScore": 0.450764
+    },
+    {
+      "id": "f29e85d088692a72",
+      "title": "外交部：日本部署远程导弹再次暴露“再军事化”动向",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CS3JCcldDZ0p2b0NsNlFyekZNSllSUVJKUzBjSGxmNGF0VWxTQkZtcU1DTGRxYlQ0aTRMcXQ0WTVBUTVrV3hfQzhmM2lTWUpHSi1ERDVRMVJidXRHYkxSc1JfWUNMZ2RrTzhRd0pKODBmTGkyTmc?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-12T02:09:03.000Z",
+      "excerpt": "外交部：日本部署远程导弹再次暴露“再军事化”动向 习近平外交思想和新时代中国外交 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件 美国之音 外交部：敦促日方立即停止加剧地区紧张和军事对立 凤凰网 北海道政界人士：日本政府在北海道部署导弹加剧紧张局势 光明网 日本民众反对政府部署远程导弹：“煽动对立”“脱离理性轨道” 新浪新闻",
+      "section": "news",
+      "rankScore": 0.383344
+    },
+    {
+      "id": "eaf87ce5fad598f5",
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "source": "npr-news",
+      "publishedAt": "2026-12-11T22:58:14.000Z",
+      "author": "Stephan Bisaha",
+      "excerpt": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "section": "news",
+      "rankScore": 0.378736
+    },
+    {
+      "id": "6df19d3d83363d3a",
+      "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+      "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-11T15:35:19.000Z",
+      "excerpt": "曾經的軍隊指揮官，加迪·艾森科特（Gadi Eisenkot）終結了本雅明·內塔尼亞胡（Benjamin Netanyahu）的長期執政，實現以色列久違的政治輪替。",
+      "section": "news",
+      "rankScore": 0.376697
+    },
+    {
+      "id": "53e6f7e7e2ba9035",
+      "title": "Oil tumbles to four-month low over Iran peace hopes",
+      "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-11T21:04:24.000Z",
+      "excerpt": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
+      "section": "news",
+      "rankScore": 0.337873
+    },
+    {
+      "id": "2f674f847cd10c8b",
+      "title": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
+      "source": "economist-week",
+      "publishedAt": "2026-12-11T18:55:36.000Z",
+      "excerpt": "An exclusive look at how we designed our cover",
+      "section": "news",
+      "rankScore": 0.291637
+    },
+    {
+      "id": "f6ed6609e982d4bd",
+      "title": "公安部公布4起涉敏感化学品典型案件",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747323.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-12T02:31:47.000Z",
+      "excerpt": "中新网12月12日电 据公安部微信公众号消息，近年来，国家禁毒办多次发布通告提醒相关企业和个人严格遵守国家相关法律法规，防范境外法律风险。然而，国内仍有个别不法分子为谋取高额利润，向境外贩运兴奋剂类物质等敏感化学品，造成重大涉毒风险。",
+      "section": "cn-news",
+      "rankScore": 0.780677
+    },
+    {
+      "id": "19f2991a8eb9b397",
+      "title": "宋强太：5年来，铁路文艺百花竞放、硕果累累",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747340.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-12T03:56:45.000Z",
+      "excerpt": "中新网北京12月12日电 纪录片《中老铁路纪行》在全球107个国家和地区播出，记录铁路职工成长梦想的纪录片《认识你很温暖》获香港紫荆花国际电影节最佳纪录短片奖，讲述抗美援朝铁路英模事迹的评书《挑“滑车”》荣获中国曲艺牡丹奖……",
+      "section": "cn-news",
+      "rankScore": 0.76355
+    },
+    {
+      "id": "d40b98dee96ba29a",
+      "title": "广西培育入境消费新增长点 离境退税网点突破千家",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747338.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-12T03:57:13.000Z",
+      "excerpt": "中新网南宁12月12日电 (林浩 陈秋霞)12月11日，广西壮族自治区商务厅介绍，为进一步激活入境消费潜力，今年以来，广西不断完善离境退税服务体系，当前，退税商店网点数量已突破1000家，较2025年底增加逾7倍，覆盖14个设区市，涵盖广西老字号、桂字号、非遗、特产、文创、纪念品、礼品、国际名品、国货“潮品”等店铺。",
+      "section": "cn-news",
+      "rankScore": 0.624938
+    },
+    {
+      "id": "1795339ab16ac194",
+      "title": "浦东法院持续推动司法资源下沉基层一线 “浦法新枫”为基层治理开“良方”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUzFONFE4cmFsUXFNZGt3SVF1MkszcGVubmZMejJwbkx1c1NPeHROWHViUGFtTHlWakRvX3lLeTA1ZmlldDh4Q3YwMVhlZDBCMjh1QXNwNXRiWUlod0t1Zw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-12T01:41:19.000Z",
+      "excerpt": "浦东法院持续推动司法资源下沉基层一线 “浦法新枫”为基层治理开“良方”",
+      "section": "cn-news",
+      "rankScore": 0.562215
+    },
+    {
+      "id": "e486ef782b8740a3",
+      "title": "梁傑財紐約遇害案 中國網友遷怒谷愛凌表態不足",
+      "url": "https://www.cna.com.tw/news/acn/202612120040.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-12T03:03:19.000Z",
+      "excerpt": "（中央社台北12日電）綜合媒體報導，中國移民梁傑財在紐約地鐵遇害一事在中國持續發酵。在中國社群媒體上，一場原本圍繞案件本身的討論，逐漸演變成對亞裔名人的輿論審判，其中，美中混血的冬奧金牌得主谷愛淩受到的關注和批評最強烈。",
+      "section": "cn-news",
+      "rankScore": 0.533388
+    },
+    {
+      "id": "55119c06d7877b46",
+      "title": "外交部介绍习近平主席出席二十国集团领导人峰会安排",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEQTVSeUk1d0dkd0hKWTVqLTdRVkY4WFZraXRqdzEwMUFfNGRJYXp6RzlBRllWWVdWRFllMmJzcVZVNEhlMUlPelhOSVdUVFB0QTU3ZDB2alR6c3Z2ZXVhXzFfRkpMZGFfSXEzRDlNNHRrS21ZSjRLYkRCdE8?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-12T02:27:14.000Z",
+      "excerpt": "外交部介绍习近平主席出席二十国集团领导人峰会安排 求是 要闻分析 - 迈阿密G20峰会：习特今年将第4次会晤，中美贸易休战能否延长？习近平将替金正恩传信息？ RFI 习近平主席赴美国出席二十国集团领导人峰会前瞻 央视网 同舟共济 共赴新程 人民日报 2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部",
+      "section": "cn-news",
+      "rankScore": 0.518585
+    },
+    {
+      "id": "ce712dbec067c228",
+      "title": "From deep space to the deep seas, how China is exploring new diplomatic frontiers",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377752/deep-space-deep-seas-how-china-exploring-new-diplomatic-frontiers",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-12T04:00:09.000Z",
+      "author": "Laura Zhou",
+      "excerpt": "China’s scientific research vessels are offering partner countries exclusive access to “strategic new frontiers” that range from the deepest depths of the ocean to outer space as a way for Beijing to expand its influence.",
+      "section": "cn-news",
+      "rankScore": 0.487116
+    },
+    {
+      "id": "ac07b2a113ec1867",
+      "title": "紧跟经济主线 多只宽基指数样本迎调整",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ddnl4OHNHV3A3bmhfRXZMY0pGYUJMT2g0c3IwcFlNb0RWRnd3a1kxdWhHUFA3bzBCSjBwMmU4Z3NsVUlQMXpMdjZ4YWg1cXJWR0J5UDdvbXduV19VMUVFRw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-12T01:42:38.000Z",
+      "excerpt": "紧跟经济主线 多只宽基指数样本迎调整 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.437751
+    },
+    {
+      "id": "5d0b29f665b481c6",
+      "title": "2026贺岁档总票房破6亿元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PV3pOR1BlVkxfbkJQaWZCUDdIS2d4ak5jUHh3MDBVbnV6cXFEVXUwdkJrWDNYaUludVhVaUZQWl9uLWtzd1VZNkpveE5HdnAxSG1lOF9hZkQ3bkdudFdyX1JGVi1HQQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-12T02:44:28.000Z",
+      "excerpt": "2026贺岁档总票房破6亿元 东方财富网",
+      "section": "cn-news",
+      "rankScore": 0.394241
+    },
+    {
+      "id": "b59be42aa81e923f",
+      "title": "纳斯达克中国金龙指数涨幅扩大至3%，百度、理想涨超7%",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWFZ5aFp0elVycUw0WElvdl9fbkxYYmlfeWh3cnVQMExZd0VuNDhXeWZuSG12MFljZUZuTGs3QjdUeExPbmFkaTRQZmtXYmR2aEVCZ2hB?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-11T15:42:37.000Z",
+      "excerpt": "纳斯达克中国金龙指数涨幅扩大至3%，百度、理想涨超7% Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.285892
+    },
+    {
+      "id": "315684c83d9eeb9c",
+      "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747339.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-12T03:49:35.000Z",
+      "excerpt": "根据气象部门最新预报，预计12月中旬，我国中东部地区气温将持续偏低，并伴有低温雨雪冰冻天气。12日至15日，陕西南部、山西南部、山东南部、河南中南部、湖北、江苏和安徽中北部及西藏东南部等地部分地区有大到暴雪，河南中南部、湖北西部等局地大暴雪。湖北、湖南、重庆、贵州等地部分地区有冻雨或冰粒。另外，17日至20日，中东部大部地区还将有一次大范围雨雪和降温过程，两轮过程叠加影响，持续时间长。经综合研判和应急会商，中国气象局启动重大气象灾害(暴雪、低温、冰冻)Ⅲ级应急响应。",
+      "section": "cn-life",
+      "rankScore": 0.828554
+    },
+    {
+      "id": "1ab0895fe0a29199",
+      "title": "民生领域有更多新思路、新举措",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBV3VIUlNOU1g5UXVTNXctS0EzWnl2LXVZNUE3N2ttblozU2ZHbWxFZTdoQmZpVEZJelVRSUpxZHBXeGZnejNpNHZtSEZORmtmcHh1dE9SWDZ6X1NkRHc?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-12T03:57:53.000Z",
+      "excerpt": "民生领域有更多新思路、新举措 京报网",
+      "section": "cn-life",
+      "rankScore": 0.625246
+    },
+    {
+      "id": "ae24e90ed7039535",
+      "title": "今天凌晨，贵州毕节市威宁县发生3.2级地震 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEJXSGJPX0xocFAxZ3FIMTVkRnNjamRsQkxEeWZ3aU45U1dVNFhka1I0ejZMUElVMWpEamJYSW1TbVRXeUtVOHRuUFFFSVNuZFF1NkVROEF0eFQ5cWtPMzMxNzRnWDRnb0VfN091YVIzRHFnbjY3Z0s2bEQyWlZNdmhPTEpkbFd5TTBlQw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-12T03:42:54.000Z",
+      "excerpt": "今天凌晨，贵州毕节市威宁县发生3.2级地震 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.618331
+    },
+    {
+      "id": "024639bf91f20358",
+      "title": "真的建议，别把装菜的塑料袋放进冰箱！",
+      "url": "https://www.chinanews.com.cn/life/2026/12-12/10747286.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-12T00:32:34.000Z",
+      "excerpt": "不少人为图方便",
+      "section": "cn-life",
+      "rankScore": 0.589427
+    },
+    {
+      "id": "16e04b0e4fb87c6c",
+      "title": "山东：打造全国北方区域性就业聚集地",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WenZYRzczejU3RF9RYk95NUk4YWtZNl9pVXliQjlOSl9aYzhpY2lpLTJ1Nno5dmcwZFZfbW0yRWRmTVJqTTdTWjc3Z3NCX1dWNmlScW5ENTdkdnRuaFlpdEhJSTRiUnh2TjNLTldYMEs?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-12T02:19:00.000Z",
+      "excerpt": "山东：打造全国北方区域性就业聚集地 山东宣传网",
+      "section": "cn-life",
+      "rankScore": 0.515207
+    },
+    {
+      "id": "ef1ff11fe0d7bb65",
+      "title": "抽检不合格，头部中产品牌翻车",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90M08wOXdoRHZSNFNtaTFRZVFDaFNnSFZRaS1PUURhRDNWOFJhVmdaYlB6YVJSLWhqb2JMUmJQZEtIS211NmhnOEZqS3Y?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-12T03:42:04.000Z",
+      "excerpt": "抽检不合格，头部中产品牌翻车 凤凰网",
+      "section": "cn-life",
+      "rankScore": 0.480625
+    },
+    {
+      "id": "aab8e6444795dfdc",
+      "title": "维生素D充足或改善癌症生存率，补充效果因人而异 - ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wV2ZKcUg4dmRJbzVCb1Z1elpZa3B2M18zTGNaT1NOU0IxSGVZLUpZcU5Ea05XWlJxQVY3Q3QwQjAyXzRBTi1ERUFBY3VMR1IydEx2MF9wcjFXa29zZzU2M2xXOXZURmw5eUFyaHhqTlh3WGVKdFFYVUowNjgtdw?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-12T02:43:57.000Z",
+      "excerpt": "维生素D充足或改善癌症生存率，补充效果因人而异 ByDrug 维生素不是吃得越多越好，过量甚至会中毒 阳江新闻网 冬天总生病、难恢复，或许是缺了维生素 D ThePaper.cn 靠维生素\"续命\",小心中毒 过量补充风险大 中华网 长期超量补维生素当心中毒 专家提醒勿盲目叠加 Dosya Haber",
+      "section": "cn-life",
+      "rankScore": 0.459762
+    },
+    {
+      "id": "5c6cb049a748e40d",
+      "title": "儿童正在穿越一个前所未有的复杂童年",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kdFBISW5VcXE4VFc1X2kxZV9lUmtleERpNmxiX2IycDZzY2lyekp5NTIzV0xYY2l2bGlHeW5CMG5VZXNVbW9WYjdFaXNaOG5GTDB2UlpEZUZMZVpTVU85dQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-12T03:35:32.000Z",
+      "excerpt": "儿童正在穿越一个前所未有的复杂童年 ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.409954
+    }
+  ],
+  "warnings": []
+}
