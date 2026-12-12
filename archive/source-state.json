@@ -283,7 +283,10 @@
     "e71043d3ddcbedaf",
     "8ceb5e0049cba216",
     "ca210edd3a5e313e",
-    "4c71efc60249d814"
+    "4c71efc60249d814",
+    "183d57eb223a2f02",
+    "4f5f23bf5834843c",
+    "074cd869c350f8a2"
   ],
   "huggingface": [
     "9e1e6a898bac9ad8",
@@ -437,7 +440,8 @@
     "bbafed1ee0da3d8a",
     "5ee16d538a2f2653",
     "7c6969033a989b6f",
-    "b6304dbbc45a63a1"
+    "b6304dbbc45a63a1",
+    "9be5c78c087a48f5"
   ],
   "anthropic": [
     "d112cba902a55689",
@@ -532,7 +536,8 @@
     "821ae1f760a3882e",
     "1458facbafdcc75a",
     "07c6432e44803640",
-    "cd4a3e467edcf895"
+    "cd4a3e467edcf895",
+    "73755dddb31628ea"
   ],
   "tldr-ai": [
     "3e10de878b3472d9",
@@ -614,7 +619,8 @@
     "ca5223ce4e7cc48e",
     "03f6b7b720c52b2f",
     "01a486792b00c932",
-    "c7ab31cb9dcfa2b4"
+    "c7ab31cb9dcfa2b4",
+    "2ed3043f3d9eafa8"
   ],
   "tldr-tech": [
     "ae2e1741e57ba0ec",
