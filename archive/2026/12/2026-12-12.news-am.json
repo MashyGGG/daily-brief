@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-12",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-12T11:57:26.801Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "406989fea36335ee",
+      "title": "美商务部对进口电池及衍生产品启动国家安全调查",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E7%BE%8E%E5%9B%BD%E5%AF%B9%E8%BF%9B%E5%8F%A3%E7%94%B5%E6%B1%A0%E5%8F%8A%E8%A1%8D%E7%94%9F%E4%BA%A7%E5%93%81%E5%90%AF%E5%8A%A8%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E8%B0%83%E6%9F%A5",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-12T11:07:41.000Z",
+      "author": "弗林",
+      "excerpt": "美国商务部周五表示，已针对电池、高性能储能系统及其他相关组件的进口启动了一项新的国家安全调查。",
+      "section": "news",
+      "rankScore": 0.686177
+    },
+    {
+      "id": "7d8753a354f2aa2a",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-12T11:33:13.000Z",
+      "excerpt": "A number of people are dead and hundreds injured, local officials say.",
+      "section": "news",
+      "rankScore": 0.623942
+    },
+    {
+      "id": "441bd5bdbf1c292a",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-12T11:50:38.000Z",
+      "author": "Andrew Higgins and Alisa Dogramadzieva",
+      "section": "news",
+      "rankScore": 0.558486
+    },
+    {
+      "id": "db7bc61fae0bbb0b",
+      "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-12T11:43:26.000Z",
+      "author": "Helena Horton",
+      "excerpt": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party Zarah Sultana has quit Your Party after accusing its leaders of “bullying, intimidating and silencing” her, as well as sending her legal correspondence on the first day of her maternity leave.",
+      "section": "news",
+      "rankScore": 0.556886
+    },
+    {
+      "id": "4dc57c1c42cbf29d",
+      "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+      "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-12T11:40:51.000Z",
+      "excerpt": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
+      "section": "news",
+      "rankScore": 0.556312
+    },
+    {
+      "id": "4ecd8a40812d84f4",
+      "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+      "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-12T10:15:08.000Z",
+      "author": "Lulu Garcia-Navarro",
+      "excerpt": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+      "section": "news",
+      "rankScore": 0.470106
+    },
+    {
+      "id": "2ae6128f6bb9ec64",
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+      "source": "npr-news",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "author": "Rhitu Chatterjee",
+      "excerpt": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+      "section": "news",
+      "rankScore": 0.467163
+    },
+    {
+      "id": "3317b811a53c11b4",
+      "title": "特朗普宣布俄乌新年和东正教圣诞节停火，泽连斯基支持并再邀特朗普访乌",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUHdMbmZfSUtjT3MtMVVVZzh3ajN4R1RoendvNDZaNU4zODljNmFkaTA0WmVaazVxTVk0ekJDcnkzc1FVbzdNeFRzZUdkS2lCY2Q3NG8zSVBIaTFEMnN6YXpHZUktNzZSSDRMM1o0WnRjeE5wem5xX2RtTVlRQm9kbVEwRzYtVmxjSzVYUGNfR2xuZDZoWFdLNm5haUc1U2U4RTBpUHZqQUJhZ0k4cjNlNWxjYzdBRzZselNYalhEdjFmWTRtbmhwUFEwNDRhTmlfeWdqS3pHVEUyQW9XaU5KeWVRR01QMjZuakdndHZ3LUc0SFZBQ3pMU29OZzJXNUxiTjlvXzcyQTBiY2ZkZVJneEFfOS11Q3Vqckx0dkpRaVRqQ3VJZjd5bFFPOHlZMmYxbkcwMk9ib0XSAbgCQVVfeXFMTmlHU0FwN1NaY2pMb3ZhX3pTa1laYU9kMVNDdVFibFk0MXQyNllSY0xLU1Qzc3UwYnVSTjVmWkd1NGRFNllQaVVjZ1lHWURRRXE4akNLb3A0VUhjVllPVGs0b1kydHl2Ul80d2hseDRsQmtjVHlOZ2RVX3YwN3VodUZROXJNcDZ2SlZ4LUhUMng0dnBEZ1Byc0JmU1JwVTI2akMwQVh0RWV6UFJOS2dJa29VaFBLLWFIU1ExYTNYQ2w0TVNKclFvMzdvRWJHU2JldDZleTNNTHZkM3J5elZicUp5MjQ3WWlRSkZOeGZmeF96ODhNcjBDai1fYk83RVZSR2o0aDFHcGJrN3dIa1dIZlNqNGdzWmF6R0hpZHhpOVR0S0lqRC1UOEVaOS1heVEzdVU5a29ScGI1?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-12T11:31:11.000Z",
+      "excerpt": "特朗普宣布俄乌新年和东正教圣诞节停火，泽连斯基支持并再邀特朗普访乌 DW.com 普京提议两件事，特朗普都支持 观察者网 和泽连斯基通话，特朗普“不时提高嗓门” 凤凰网 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员 美国之音 暴雪+道路结冰黄色预警，河南双预警齐发 新浪财经_金融信息服务商",
+      "section": "news",
+      "rankScore": 0.415623
+    },
+    {
+      "id": "3dee179d76f03441",
+      "title": "The divisions laid bare on Israel’s streets",
+      "url": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-12T05:00:37.000Z",
+      "excerpt": "Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society",
+      "section": "news",
+      "rankScore": 0.40895
+    },
+    {
+      "id": "4bdf6001c9d4d00a",
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-11T13:53:26.000Z",
+      "excerpt": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+      "section": "news",
+      "rankScore": 0.398662
+    },
+    {
+      "id": "1d25d45004d16c8d",
+      "title": "古特雷斯：塞浦路斯问题谈判进程取得进展 希土双方同意增设新过境点",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143343",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "excerpt": "联合国秘书长古特雷斯周四表示，塞浦路斯希族塞人和土族塞人社区领导人已就增设四个过境点达成协议，并同意在三个月内汇报谈判进展。这是双方在建立信任措施方面取得的一项重要进展。",
+      "section": "news",
+      "rankScore": 0.270638
+    },
+    {
+      "id": "0e088549705a9c86",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "excerpt": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+      "section": "news",
+      "rankScore": 0.180426
+    },
+    {
+      "id": "8c5e0681a3dff678",
+      "title": "外媒：塞尔维亚爆炸事故已致超1000人受伤",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-12T11:18:01.000Z",
+      "excerpt": "中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事故伤者超过1000人，其中122人留院接受“治疗和观察”。",
+      "section": "cn-news",
+      "rankScore": 0.826857
+    },
+    {
+      "id": "d8b8da2f213d494a",
+      "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-12T10:52:38.000Z",
+      "excerpt": "中新网12月12日电 据应急管理部网站消息，12月12日，国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省，启动国家低温雨雪冰冻灾害四级应急响应。",
+      "section": "cn-news",
+      "rankScore": 0.750196
+    },
+    {
+      "id": "6eb3ebbfbae405ac",
+      "title": "太原⇌海口⇌新加坡、海口⇌金边航线开通",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747524.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-12T11:31:36.000Z",
+      "excerpt": "中新网海口12月12日电 (蔡莲珠 王彩霜)海口美兰国际机场(简称美兰机场)12日介绍，12月11日和12日，该机场先后开通太原#8652;海口#8652;新加坡与海口#8652;金边两条国际客运航线，并计划于12月22日将海口#8652;金边航线延伸至太原，调整为太原#8652;海口#8652;金边客运航线。",
+      "section": "cn-news",
+      "rankScore": 0.623538
+    },
+    {
+      "id": "7f9c351c25b1c4ee",
+      "title": "塞尔维亚取消总统选举竞选活动",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UUtsdUgzZUFiWHN4b3c4SllXNUZJWGZmUksyVy1LTU91ejBUZVpua1hVeEpza2VIc3JjUHA4ZGFaZTU4c0Q3aHNZclltTlZxMkVKQk16Z1I?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-12T10:50:00.000Z",
+      "excerpt": "塞尔维亚取消总统选举竞选活动 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.613138
+    },
+    {
+      "id": "fa09d42cb01246c6",
+      "title": "商务部：部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态，近日约谈了通用汽车等美国车企",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lamE4anBITVVwMWNfR0M3ZWtxOExUamlVV041Q21jYnRYcHFybTdkY3FTdVd4c0QxUjdhRmt6MnZhLWk4UlYwcVgxRU43SGVzcHRna0NMUFg3QldPWHd2ag?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-12T10:35:00.000Z",
+      "excerpt": "商务部：部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态，近日约谈了通用汽车等美国车企",
+      "section": "cn-news",
+      "rankScore": 0.609388
+    },
+    {
+      "id": "9c8f76f8a8116151",
+      "title": "復仇者聯盟5中國預售票房近10億 業界盼帶動低迷電影市場",
+      "url": "https://www.cna.com.tw/news/acn/202612120155.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-12T11:21:36.000Z",
+      "excerpt": "（中央社台北12日電）復仇者聯盟5（復仇者聯盟：末日崛起）尚未上映，在中國的預售總票房已破人民幣1.97億元（約新台幣9.7億元），成為12月中國電影票房冠軍，以及2026年賀歲檔票房榜第一名，業界盼能帶動今年低迷的票房。",
+      "section": "cn-news",
+      "rankScore": 0.552034
+    },
+    {
+      "id": "652b3b44da5023f0",
+      "title": "马来西亚东海岸铁路首段工程正式开通运营",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2hZUFJPR1FLdmIySGRpZDRnZkJDSndiV3dXZnBIVC12U3BwQWs5emc3Ty05ZVlJVHRsLThKS2JDTUtBYzZCYmlYbWZKNHlXNmVPTnluZmNOZS1ZTm52N0hjVW9aeEFtRllwZ2tEUjlLN0tJR2R1Y1Fhd1d5VWgyT1ozTjJWQQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-12T11:05:20.000Z",
+      "excerpt": "马来西亚东海岸铁路首段工程正式开通运营 新华网 “有了中国建的铁路，回家不用翻那么久的山了” 观察者网 由中国企业承建的马来西亚东海岸铁路首段工程正式开通运营 ThePaper.cn 马来西亚东海岸铁路一期工程正式开通 中国日报网 鲸生：这条铁路，为何是马来西亚的“改命关键”？ 观察者网",
+      "section": "cn-news",
+      "rankScore": 0.548419
+    },
+    {
+      "id": "524c8ecac3461c53",
+      "title": "Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier",
+      "url": "https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-12T11:00:06.000Z",
+      "author": "Liu Zhen",
+      "excerpt": "China has released the first video footage of the third electromagnetic catapult on its Fujian aircraft carrier launching a fighter jet, with a second jet standing ready on an adjacent track.",
+      "section": "cn-news",
+      "rankScore": 0.478849
+    },
+    {
+      "id": "b50ff5c1aa095df2",
+      "title": "全国多地冷空气活动频繁 能源企业全力保供",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkT0l4QVRWOEtZLW15eFVpeXY3am05WkNKb0lUcFRRMHlOUDRwYTRwZzZ2X0MyMVowMm5iSEpmbGVibEZ6TG1vbk45YnVfZGxCcWRLTklJenFFYVhTcUVjTkRrTVl4dw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-12T10:31:29.000Z",
+      "excerpt": "全国多地冷空气活动频繁 能源企业全力保供 东方财富网",
+      "section": "cn-news",
+      "rankScore": 0.473285
+    },
+    {
+      "id": "6d027bf048b15ae3",
+      "title": "女足世界杯抽签结果出炉 日本与荷兰同组",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xYnhTWDhBWXE0MjFVVzEwWXVPWEQtMHNJV1U3UlA2blhmeV95M2wzMTk1d3Z0eVRoVDhZa1F2QUZqWS0teExfT3JIRjhYQTllT0RLT0RaQQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-12T11:02:00.000Z",
+      "excerpt": "女足世界杯抽签结果出炉 日本与荷兰同组 共同网 追光丨巴西世界杯，中国女足，有的一拼 新华网 2027年女足世界杯分组抽签结果揭晓 中国日报网 2027年女足世界杯中国队与加拿大、意大利等队同组 浙江在线 为了省事儿让AI 做了张图，算出 32 支球队的小组赛通勤距离|2027 巴西女足世界杯|中国队|赛程赛历|移动距离_新浪新闻 手机新浪网",
+      "section": "cn-news",
+      "rankScore": 0.410759
+    },
+    {
+      "id": "8e46fa7316d22079",
+      "title": "宁夏贺兰启动冬季文旅系列活动 借岩画文脉打造暖冬文旅品牌",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747518.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-12T11:13:07.000Z",
+      "excerpt": "中新网银川12月12日电 (记者 李佩珊)冬日贺兰山山色清朗、光影温润，贺兰山岩画景区霜染崖壁，古老岩画在暖阳下静静诉说千年文脉，山间市集暖意融融、人声熙攘，一派热闹鲜活的冬日景致。",
+      "section": "cn-life",
+      "rankScore": 0.825223
+    },
+    {
+      "id": "027d03b55c5c5a89",
+      "title": "个人医保云上线首个国家级应用场景，“买过、用过什么药”，手机上一目了然",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ENi1UMDRkb0dySUowYm5RTW5DTEZKbElmVG50MXN4a0xTcHF5bDBIWnNRMF9JZUJodEcyeVMxcDE5RjM2dDdWMGlpeW9pNi1lNmFCYlVPbEd3Q0RWcFQwT2NxZzRKQQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-12T11:47:50.000Z",
+      "excerpt": "个人医保云上线首个国家级应用场景，“买过、用过什么药”，手机上一目了然 东方财富网",
+      "section": "cn-life",
+      "rankScore": 0.627597
+    },
+    {
+      "id": "90fa27e8d5cb897c",
+      "title": "提前十几年预警老年痴呆！湖南首例精准筛查技术落地",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KODVxYXp2d085QXdTdjdSQmd6bmNhWHdoQmZpUmlHdnZUd3V0aDVEUTg3bVN6bko5enFSRWVlOFRVcllvem5GdXc1REVfU2FyZ2RBbVdGcUxpUnVaYzc0?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-12T11:39:24.000Z",
+      "excerpt": "提前十几年预警老年痴呆！湖南首例精准筛查技术落地 华声在线",
+      "section": "cn-life",
+      "rankScore": 0.625488
+    },
+    {
+      "id": "04c1d4a393e34d0a",
+      "title": "自治区人民政府与怀柔实验室在京签署战略合作协议嘎玛泽登汤广福见证签约",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UMjN0WTFSUXVZQlNmRWYyWUZId21ZTG50NHdoZFR4SGdhQ3VmRlZ1ZU1vbVJmQ3FIR1Y0ZElXUDVibFFRcWpGeXdqZWdVQ0J3WlRRVXhvb2ltWnkwM28zU2cwb25jMlZCS194RTNqQkRkZEJWYmZF?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-12T10:03:25.000Z",
+      "excerpt": "自治区人民政府与怀柔实验室在京签署战略合作协议嘎玛泽登汤广福见证签约 西藏自治区人民政府",
+      "section": "cn-life",
+      "rankScore": 0.53466
+    },
+    {
+      "id": "694733b3d2824ed8",
+      "title": "芳香刺激可改善早期脑功能衰退？专家：正在探索芳香干预的规范应用",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fTHdqb2JHTWtCX1FRaEJSOW1waGFxWEZId1p6aDFMc09hNWNNMnZWMjZMeHpSZnFoVE5lcjExMHJQelJCQ0RlcndHSThoRTJkVVdnSGp6cE02YVRmcm0xRy1sZVFaTlk?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-12T11:16:00.000Z",
+      "excerpt": "芳香刺激可改善早期脑功能衰退？专家：正在探索芳香干预的规范应用 中国青年网",
+      "section": "cn-life",
+      "rankScore": 0.481941
+    },
+    {
+      "id": "a68d4205514ba211",
+      "title": "广东20批次食品抽检不合格，涉盐焗鸡、自消毒餐碗、荔枝……",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQWxTZDgyZlc3TVB0RDF5ekFOQ0x2SHc4eHBVM2tFQkRjTEczMGpHeThaZVBnTUZueEx1UmlDUzlyQ04tZ2Z2ZE9xZXRPY0dOSTFjNzd3X2ZEUFVnb2x4YmxPbjhwQTRtN0kyUXVRek1VdDFkdzFjWS1ld3Q1Y0FuRk16b0pWTnk2TzYwUTl2OEw2V1lKcEg1NUs5Slc3MjZqaHVRdjRrSTZ1WUFOTmJyMF80SGlPZElXRUtTMTJDUUs1LU4yV3RJcWVWNkNRN3U4Tm1KdUdTZi0?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-12T10:51:46.000Z",
+      "excerpt": "广东20批次食品抽检不合格，涉盐焗鸡、自消毒餐碗、荔枝…… 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.477229
+    },
+    {
+      "id": "b6c942e0954259e9",
+      "title": "萌娃巡“城”，这场学前教育嘉年华你打卡了吗？",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUVGcnRoUHRsWnZBNURNQ0tpRUlZMVF2R25XdFFWYjBGYktZa2haSkJWMnlQbXNPbTFLOWFNam9qXzdacUtNbFVrTnctWHhZd3Q2aERaWW90MkJ6MmlXaWhNSWFLWjNSdVdxcW9ZeDNyR1RDMEJCVGV0aVFreWxvRmxVYzRhVFhNUkE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-12T11:22:07.000Z",
+      "excerpt": "萌娃巡“城”，这场学前教育嘉年华你打卡了吗？ 广州日报新花城",
+      "section": "cn-life",
+      "rankScore": 0.414112
+    },
+    {
+      "id": "f43295918f4ea1ba",
+      "title": "打破世界纪录！国产核聚变装置“洪荒70”连续运行5个半小时",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RbWg2Y1pHbU9pNnpNNzNzSW5MczlLcnBMYzUxQ0hQejMxNmRISzEwYmlPZzVXaENQOXpZNklxM3FvWmF1MmROSUFYdTFqclFBOUF6clczR1g?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-11T13:01:00.000Z",
+      "excerpt": "打破世界纪录！国产核聚变装置“洪荒70”连续运行5个半小时 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.158827
+    }
+  ],
+  "warnings": []
+}
