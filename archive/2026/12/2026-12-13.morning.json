@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-13T09:36:59.406Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "0a78fd3873face6c",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-13T09:36:59.406Z",
+      "score": 1090,
+      "excerpt": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "section": "tech",
+      "rankScore": 1.045714
+    },
+    {
+      "id": "eba4f085346dec88",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "score": 369,
+      "author": "pelican0",
+      "excerpt": "369 points · 187 comments · https://news.ycombinator.com/item?id=50870672",
+      "section": "tech",
+      "rankScore": 0.893926
+    },
+    {
+      "id": "99197fa111c00f3e",
+      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-13T06:31:00.000Z",
+      "author": "Renato Losio",
+      "excerpt": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS.",
+      "section": "tech",
+      "rankScore": 0.696961
+    },
+    {
+      "id": "a729e59864b04901",
+      "title": "And now we are Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "source": "lobsters",
+      "publishedAt": "2026-12-13T08:37:00.000Z",
+      "author": "patreon.com via diktomat",
+      "section": "tech",
+      "rankScore": 0.666253
+    },
+    {
+      "id": "19cb319565a863e4",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "source": "verge",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "author": "Cameron Faulkner",
+      "excerpt": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
+      "section": "tech",
+      "rankScore": 0.307807
+    },
+    {
+      "id": "ee868c5bbfec6c24",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-12T12:11:14.000Z",
+      "author": "Sarah Scoles, Undark Magazine",
+      "excerpt": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "section": "tech",
+      "rankScore": 0.239992
+    },
+    {
+      "id": "6dd8c7ff9969d862",
+      "title": "还有必要用高级模型设计，用低级模型实现吗？",
+      "url": "https://www.v2ex.com/t/1264279",
+      "source": "v2ex",
+      "publishedAt": "2026-12-13T06:21:25.000Z",
+      "score": 9,
+      "author": "biuuuuu",
+      "excerpt": "看过有人分享过用 Claude+GPT+Gemini 合作开发的。我没有那么豪，所以我是 GPT 设计，让 Grok/Deepseek 去实现代码，最后 GPT 再来验收。 但是现在头部三家拉开的差距越来越大，我担心现在这种方式，是否低级模型的实现能力会是最终效果的瓶颈？如果这样，那还不如狠狠心直接买更大的套餐，直接 GPT 一把梭了？",
+      "section": "cn-tech",
+      "rankScore": 0.635107
+    },
+    {
+      "id": "658b13bd96de88d5",
+      "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
+      "url": "https://www.36kr.com/p/4110345211397635",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-13T07:39:33.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.60064
+    },
+    {
+      "id": "7aaf9bd321c9af6d",
+      "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
+      "url": "https://www.oschina.net/news/504242",
+      "source": "oschina",
+      "publishedAt": "2026-12-12T23:40:23.000Z",
+      "excerpt": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。V...",
+      "section": "cn-tech",
+      "rankScore": 0.480848
+    },
+    {
+      "id": "94229cd8a35f0e4b",
+      "title": "用 GPT-6.3 重剪两条视频， 我把动效和声音做成了可复用组件",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94bENtWXNsRWxaOHV6RV9fSU5CdTZ4V0IwOFJ4S3A2U2tQOU1jckxWOHNfMHFDdmhMRlk5dnRncmpyWlQ1QXZZLUg2d2ZCZ3pZSHlDQQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-13T08:21:39.000Z",
+      "excerpt": "用 GPT-6.3 重剪两条视频， 我把动效和声音做成了可复用组件 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.475351
+    },
+    {
+      "id": "045528789ef01edd",
+      "title": "OpenWrt 项目缩短稳定版本的支持时间",
+      "url": "https://www.solidot.org/story?sid=86152",
+      "source": "solidot",
+      "publishedAt": "2026-12-12T16:37:25.000Z",
+      "excerpt": "OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新稳定版本发布之后还会继续支持旧版本 6 个月时间。新的政策取消了继续支持 6 个月。OpenWrt 项目将只支持当前的稳定版本和正在开发的版本。",
+      "section": "cn-tech",
+      "rankScore": 0.458464
+    },
+    {
+      "id": "14d15de891e14dea",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-13T06:14:43.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.",
+      "section": "security",
+      "rankScore": 0.643813
+    },
+    {
+      "id": "278e5e5eb3bce502",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-12T11:48:35.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.",
+      "section": "security",
+      "rankScore": 0.336554
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
