@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-13T01:08:10.621Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "21b599148ccc8471",
+      "title": "两个韩国男人，解开AI短剧出海困境",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16VVQ0azhPbWhhcW03bkxqdjJyRVZqV3FJSkdmWjdaSXJJSFVTUXl4d0stRU16WUZ6TmZVY0JHNVljTndsRXRjYkJheWdVTGVIV2hNdWFXQjNsOHh2dTk5b3gxRQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T10:30:49.000Z",
+      "excerpt": "两个韩国男人，解开AI短剧出海困境 潮起网",
+      "section": "drama-news",
+      "rankScore": 0.578144,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "5ebef70b79be5a55",
+      "title": "别被“付费 AI 短剧”带节奏，广电实际是在规范AI 剧扶持真人|爱优腾芒|剧好看|广电|AI 短剧|付费_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80Y2JPN0FnR09BX1M2OUV0RlJZal9yelJJRTRQdFpybUJlUngtOERZTUxQX2pyNkoyMjFrbWotNXRyWldkYklrM0FSQnAtdkpOWHdrVU9icE1XTlNzaFBJbWZ3SQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T10:14:00.000Z",
+      "excerpt": "别被“付费 AI 短剧”带节奏，广电实际是在规范AI 剧扶持真人|爱优腾芒|剧好看|广电|AI 短剧|付费_新浪新闻 手机新浪网",
+      "section": "drama-news",
+      "rankScore": 0.575809,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "0da94e7e76746700",
+      "title": "四大平台 付费AI短剧 广电指导共创新模式",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MOVpJNnBCeVhDVGx5Ny04ckFkQXh0S0g1S3phUkdVUGF2OF9VdlUxZEFpTXRzNnJDNVdnTTVQSGdyclBHQ3JVdkJfTXFFSnV6QUhwdkxDSkRuTVc3WERUdnVzSEtPTHVablI0NXoyc3c?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T09:56:44.000Z",
+      "excerpt": "四大平台 付费AI短剧 广电指导共创新模式 中华网",
+      "section": "drama-news",
+      "rankScore": 0.573411,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "616c25b1074370fb",
+      "title": "广电总局 - 四大平台联合专区，AI 短剧要来了|芒果 TV",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByREFXdUh5SndWWVI4SFEyWXBFU2VrMGZXa3dkT1JhMXJ5bnJ3aDhaeXJIeU96cUN4VTc4Q0lZVTZ0dWZxQks4N1N5UHlYVG1DNWI0Y2JDc1hYMzF4X0h6Q3V6RQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T03:36:00.000Z",
+      "excerpt": "广电总局 - 四大平台联合专区，AI 短剧要来了|芒果 TV 手机新浪网",
+      "section": "drama-news",
+      "rankScore": 0.520531,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "9a9c3efe957758bc",
+      "title": "GPT-6.3 Astra发布，解锁音频理解；央视曝光AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TdnR4S2tPMkRxR1NXQzhQYVlmeW1WdmJMWkVoTjJkdHlzRUJWZlhSQVROR0tZSWNwamlLWTZoeFlScExienlKUGxtVVk?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-12T00:48:01.000Z",
+      "excerpt": "GPT-6.3 Astra发布，解锁音频理解；央视曝光AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道 极客公园",
+      "section": "drama-news",
+      "rankScore": 0.4972,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 5/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 0/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}
