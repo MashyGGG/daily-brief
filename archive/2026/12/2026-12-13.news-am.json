@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-13",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-13T09:45:14.823Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "c80a70d0c20367db",
+      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-13T09:43:33.000Z",
+      "excerpt": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
+      "section": "news",
+      "rankScore": 0.839434
+    },
+    {
+      "id": "563f1715f18a1cbb",
+      "title": "中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%8089%E5%91%A8%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD-%E6%97%A5%E6%9C%AC%E9%A9%BB%E5%8D%8E%E4%BD%BF%E9%A6%86%E5%91%BC%E5%90%81%E5%9C%A8%E5%8D%8E%E6%97%A5%E6%9C%AC%E4%BA%BA%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-13T08:54:40.000Z",
+      "author": "东京特约记者 楚良一",
+      "excerpt": "12月13日是“南京大屠杀”事件发生89周年，中国13日上午在江苏省南京市的“侵华日军南京大屠杀遇难同胞纪念馆”举行国家公祭仪式。",
+      "section": "news",
+      "rankScore": 0.68595
+    },
+    {
+      "id": "dca7d9defe8dd4f8",
+      "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-13T09:26:58.000Z",
+      "author": "Charlie Moloney",
+      "excerpt": "Blast at explosives factory near Belgrade killed at least 11 people and injured more than 1,700 Good morning, Serbia continues to seek the cause of blast at an explosives plant as residents sift the rubble left in the blast’s wake.",
+      "section": "news",
+      "rankScore": 0.555938
+    },
+    {
+      "id": "84d5d3c23ef77c52",
+      "title": "Teen female driver targeting Formula 1 history",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-13T09:14:02.000Z",
+      "excerpt": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+      "section": "news",
+      "rankScore": 0.553064
+    },
+    {
+      "id": "05f032bc0a284aa5",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-13T04:13:21.000Z",
+      "excerpt": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "section": "news",
+      "rankScore": 0.547026
+    },
+    {
+      "id": "2c066cfefdafec8d",
+      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+      "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-13T07:06:34.000Z",
+      "author": "Victoria Kim",
+      "excerpt": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+      "section": "news",
+      "rankScore": 0.524738
+    },
+    {
+      "id": "00139c0a75827cc8",
+      "title": "I’m Done With Efficiency",
+      "url": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-13T09:27:34.000Z",
+      "author": "Esau McCaulley",
+      "excerpt": "The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.",
+      "section": "news",
+      "rankScore": 0.486562
+    },
+    {
+      "id": "61ffa42a3f67af44",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "source": "npr-news",
+      "publishedAt": "2026-12-13T09:07:25.000Z",
+      "author": "The Associated Press",
+      "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "section": "news",
+      "rankScore": 0.482644
+    },
+    {
+      "id": "2b7f1bab0efd32ef",
+      "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+      "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-13T05:00:17.000Z",
+      "excerpt": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+      "section": "news",
+      "rankScore": 0.43459
+    },
+    {
+      "id": "b4627f8e549b1e6f",
+      "title": "加拿大与印度宣布完成贸易协定谈判 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmVNU20zVmV0a2VTdGJNeGRqZzNHcHNuTG8wWUVKekJCMV9NUFVEZGdDSU81MDhZYy1rUTZnaHpKQ1pDU0NCaHBycU1ZaEV1UGNacWlyN0VRckNFMTJPcjJURUtNM1BvQms1eDFtVnltQkcwakJFYUw3TFpMX3k1QUlSWDY4eVJlcUY3Qw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-13T08:07:00.000Z",
+      "excerpt": "加拿大与印度宣布完成贸易协定谈判 21财经 加拿大与印度签署贸易协定决定下调关税_7x24快讯_新浪财经 手机新浪网 加印外交回暖 卡尼与莫迪会晤寻求新合作 RFI 莫迪称赞加拿大总理：卡尼思维清晰，他一开口，世界都在倾听 Sohu 印度向加拿大喊话：千亿美元投资换粮食出口资格 风闻",
+      "section": "news",
+      "rankScore": 0.403625
+    },
+    {
+      "id": "d0abdb65358b8ce8",
+      "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "excerpt": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。当错误最终被发现时，美方的军事飞机已经升空。这一事件促使人们重新审视一个重要问题：如果人工智能在情报分析中出现错误，是否可能导致军事误判和冲突升级、甚至引发核战争？本期《前方视野》就让我们来聊聊这个话题。",
+      "section": "news",
+      "rankScore": 0.303688
+    },
+    {
+      "id": "5b5deaf1bc88d3f2",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "excerpt": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+      "section": "news",
+      "rankScore": 0.202459
+    },
+    {
+      "id": "712c794c3b47aa39",
+      "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-13T08:31:38.000Z",
+      "excerpt": "近日，在美国佛罗里达州迈阿密大都会区经营国际货运代理生意的刘伟手机不时响起。尽管年末并非货运旺季，但还是有不少客户联系他，希望把货物从中国运至美国。他一边核对船期，一边协调装箱、报关与转运细节。",
+      "section": "cn-news",
+      "rankScore": 0.815462
+    },
+    {
+      "id": "fdc63cb23cd52aef",
+      "title": "黄河兰州段渐成国际候鸟“休闲乐园”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747881.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-13T09:38:28.000Z",
+      "excerpt": "中新社兰州12月13日电 (记者 冯志军 高莹)12月中旬，黄河兰州段的水面渐显平缓而清澈，自北方来此越冬的大批国际候鸟迎来迁徙高峰，它们或在水中自在游弋、觅食休憩，或成群掠过水面，在芦苇与滩涂间起落。经过多年生态修复与治理，兰州黄河畔渐成国际候鸟的“休闲乐园”。",
+      "section": "cn-news",
+      "rankScore": 0.767928
+    },
+    {
+      "id": "b9a783f0dab97b07",
+      "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747887.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-13T09:41:44.000Z",
+      "excerpt": "中新网杭州12月13日电(曹丹)2026中国设计智造大奖(Design Intelligence Award，下称“DIA”)颁奖典礼12月12日晚在中国美术学院举行，仙工具身智能开放平台摘得年度全场大奖。为期两天的活动中，2026DIA总决赛答辩、创新孵化奖答辩、国际论坛、颁奖典礼和智造大展五大板块接续亮相，海内外800余名设计师、企业家、专家学者参会。",
+      "section": "cn-news",
+      "rankScore": 0.629122
+    },
+    {
+      "id": "29656bc7b08f0218",
+      "title": "惠州新电竞馆，开业新体验",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2NTVUQ3BsdUV4Q1lkY2FBVTlVT1hheGZBZGNiaW8taTRaOTIweGpGbGZTa1dXSTlYYVctU2EzUnkzYW1uVDBKZUlKNmdLSVVqaVQ1OE9iTEo?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-13T09:39:03.000Z",
+      "excerpt": "惠州新电竞馆，开业新体验 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.628451
+    },
+    {
+      "id": "3ce4039c083d5e22",
+      "title": "对话密码学研究者王更：AI带来的冲击像“海啸”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SbzYwdHllUkVlZVA1UzlCcHhjS3RVU0NaRWN3YjFTeENpalotN3FyczlQeWVtX1oycFRjVkdOU1FsaDN4enJSNzZtX2VucUdGeFVuZUcySVY5eTluRjV0OQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-13T08:18:15.000Z",
+      "excerpt": "对话密码学研究者王更：AI带来的冲击像“海啸”",
+      "section": "cn-news",
+      "rankScore": 0.608251
+    },
+    {
+      "id": "56c00f3ee4f2e3b9",
+      "title": "聚焦践行多边主义 法学会与各界共商入世开放合作新挑战",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUDRNYmZNbmZSZU5vOF9MQ2NHRVAzXzFqS2ZJRG5pUlUtSFo3UU14bmRGVWxwZ3Nzd0hOTjhQZV81T3ZmcGRVX0R5SWdUeWZNeXlsb3E5em52Zk1ZZGNHMDJyZUNNckZGT2hnZUNTd241OTFqdk5sQjhidlFHbzdRY213?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-13T08:47:29.000Z",
+      "excerpt": "聚焦践行多边主义 法学会与各界共商入世开放合作新挑战 新华社广西分社 入世25年，读懂开放的价值 新浪新闻 全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方 光明网 高端访谈丨专访世界贸易组织总干事伊维拉 凤凰网 李成钢：中国是“超级买家” 愿与贸易伙伴共同做大蛋糕 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.547164
+    },
+    {
+      "id": "5dbaa82985e7a57e",
+      "title": "雙城論壇上海踩線團訪民生水資源廠 接駁車倒車引議論",
+      "url": "https://www.cna.com.tw/news/acn/202612130107.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-13T08:30:09.000Z",
+      "excerpt": "（中央社記者楊淑閔台北13日電）雙城論壇上海市踩線團近10人今天抵台，下午前往民生水資源再生廠暨環境教育館，離場時接駁車先倒車拉開與媒體的距離，踩線團一行人才搭車離去，引起議論。",
+      "section": "cn-news",
+      "rankScore": 0.543312
+    },
+    {
+      "id": "9c073c7969c00195",
+      "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-13T09:13:57.000Z",
+      "author": "Laura Zhou",
+      "excerpt": "Chinese Vice-Premier Liu Guozhong warned of the “lingering poison of Japanese militarism” on Sunday as China marked the 89th anniversary of the Nanking massacre.",
+      "section": "cn-news",
+      "rankScore": 0.483914
+    },
+    {
+      "id": "e883cff90ef794aa",
+      "title": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0EtMFRKMVlMUlhQQko2V24tNXFPeW5odU5qN0o4ZHJQZDF2NzFyZUZkcGp4N05BRmVNOHRZOWJiTVA1dGIzQXZUTHpXNFUwSE9VQ0NBei1jaWZWWV9mWVJWVkZVanFFZTA4RjhjUnhIZVRHc0RCcUV3LWpONmtnV2ZBUHM1d25jODB2WA?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-13T07:55:02.000Z",
+      "excerpt": "博迈科：全资子公司签订22-28亿元FPSO上部模块建造合同 Sohu 博迈科(603727.SH)：签署12-17亿元液化天然气工厂模块建造合同 AAstocks 博迈科(603727.SH)：签署22-28亿元海上浮式生产储卸油船（FPSO）上部模块的建造合同_期市动态 中金在线 博迈科：签订12-17亿元液化天然气工厂模块建造合同_7x24快讯_新浪财经 手机新浪网 博迈科：全资子公司签订22亿-28亿元FPSO上部模块建造合同 大河财立方",
+      "section": "cn-news",
+      "rankScore": 0.46857
+    },
+    {
+      "id": "35533a523d359df3",
+      "title": "以“能战”告慰“止战”！八一飞行表演队航展现场拉出六道白烟",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PRG5VZ0s1cGV5TThXQTJpUjM4aTNNTVh1RXRjTGNvZVI4Y3FCeGVScVJnQXZCU1YzZW5xSlBidWRBclh1UmxZOEZVNGx4dmJnV0ZFUWVDR1FSOFcxcTRpWEtOQk9SQQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-13T09:12:00.000Z",
+      "excerpt": "以“能战”告慰“止战”！八一飞行表演队航展现场拉出六道白烟 观察者网 航展最催泪一瞬：长空为碑，战鹰拉出6道白烟为香 凤凰网 航展最催泪一瞬：战鹰拉出6道白烟缅怀英烈 中华网",
+      "section": "cn-news",
+      "rankScore": 0.414459
+    },
+    {
+      "id": "1e852852dc82ed8a",
+      "title": "千年丝路入宴来 兰州餐秀解锁文旅新体验",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747880.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-13T09:37:22.000Z",
+      "excerpt": "中新社兰州12月13日电 (记者 闫姣)敦煌飞天翩跹入席，七彩丹霞化作乐舞，张骞出使等丝路故事徐徐铺展，甜醅子、油馃馃等陇原风味飘香......沉浸式体验兰州餐秀后，来自浙江杭州的游客宋建近日受访时说，餐秀门槛低、受众广，不少原本对历史人文兴趣不深的游客，愿意为一席盛宴驻足，在轻松氛围里完成一场鲜活的文化启蒙。",
+      "section": "cn-life",
+      "rankScore": 0.837373
+    },
+    {
+      "id": "fc1b2c58cecd8567",
+      "title": "肿瘤、罕见病等患者用药负担再度减轻！国家新版医保药品目录下月执行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GelZyYldjMm9BSk5CRzRlVmt2SlZDYjZRUGpRZTJrNXhqME92Z1BJbGhnNW50Y2hqMG9JblA2ZGwxRnNQUzdXalNDWGhYRWxDcm1tbTVObDlDelNBMnc?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-13T08:43:00.000Z",
+      "excerpt": "肿瘤、罕见病等患者用药负担再度减轻！国家新版医保药品目录下月执行 上观新闻",
+      "section": "cn-life",
+      "rankScore": 0.614438
+    },
+    {
+      "id": "341b548c010eb99f",
+      "title": "“澎湃·安全应急”品牌正式上线：主流媒体与专业智库携手，让安全被看见、让应急更有力",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14TFdPNEVuZElYYnVMRXhOSDI1SnRTbk5rSEFnTXlTZ1pPMThiM2hfNDlTVTZ0MjZsUnlzdnRyY1FQdWtUTUQwcGNXR1NfS1YybXFoRDRNVzQtWUVnWjdYSg?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-13T08:04:01.000Z",
+      "excerpt": "“澎湃·安全应急”品牌正式上线：主流媒体与专业智库携手，让安全被看见、让应急更有力 ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.604692
+    },
+    {
+      "id": "3c6a5d4e7eab6aa2",
+      "title": "进厂入企“问诊破题”，京津冀协同创新科技成果转化与场景对接活动走进保定",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwMm5zc3lsVFJtV2prdFVSbEZPa2xYQ0xYZXJEUkt6M0JvN3IzaTNlc0dDcldtZ18tYXg5d3FIaXFLZk1neWVSdElCU0RFUF8tYVBHazA5SU5BOUtTSldzT3FWWHY2RUxRbDRoYWNpUnQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-13T06:38:52.000Z",
+      "excerpt": "进厂入企“问诊破题”，京津冀协同创新科技成果转化与场景对接活动走进保定 国际科技创新中心",
+      "section": "cn-life",
+      "rankScore": 0.518582
+    },
+    {
+      "id": "47670d260f117309",
+      "title": "医保目录上新扩容 新增107种药品利好患者",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTVV4SUNRaUNqSER4RGZTcGlGRnBMazMycUszVlBuR0ZCTVhObDJtT1U4WlBwYkZqU2hTUGZxTzdBOHJCc0Y3WkJYS1VSX0wxRk5zV041SEtneG1oWU5veVNlMkhqYXFfUE9lNXctaWI?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-13T09:34:35.000Z",
+      "excerpt": "医保目录上新扩容 新增107种药品利好患者 中华网",
+      "section": "cn-life",
+      "rankScore": 0.487926
+    },
+    {
+      "id": "127b976417a5ae2a",
+      "title": "老年急性冠脉综合征（ACS）患者他汀治疗的实施与临床有效性：瑞士多中心队列研究",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMN0NRU0pNWjdhMTY3QU5sTUVIV2dMcml5VkxyVk9WaEFfWWZwdGhDaUE2ZU1kc05IdVJFeE9BUDhZclBKY3VrNFJfdlNfbnBNdDRyNlRGZlN2Wk50QWhmS2Q5OUFxQTJMOWw3cTFB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-13T05:08:20.000Z",
+      "excerpt": "老年急性冠脉综合征（ACS）患者他汀治疗的实施与临床有效性：瑞士多中心队列研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.436156
+    },
+    {
+      "id": "8c7adc3701e80c2f",
+      "title": "中国人民大学人口与健康学院教职工第二党支部与北京大学公共卫生学院社会医学与健康教育系教职工党支部开展联学共建",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1ZU5hOXJqWmpscVVmd0xTbVo1UHE1ZExZTWt3aWZRcV9za1hWSG1qX0dpTVJDRW5JS29LU2x2bE11TnhUZnE3OHFpU21NUnVGVFFTc1F5SEhULWo4?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-13T09:38:14.000Z",
+      "excerpt": "中国人民大学人口与健康学院教职工第二党支部与北京大学公共卫生学院社会医学与健康教育系教职工党支部开展联学共建 人大新闻网",
+      "section": "cn-life",
+      "rankScore": 0.418831
+    },
+    {
+      "id": "8d3005dab5bb0589",
+      "title": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWU1icGdiamF0YUJqM0E5b3dza3p3eUZNQWNxWlNMN1ZIQ1NiWnh5Q29WZkNLcWdaNy1BNW9vcVVneXpqNnN5Zm93djR2M19KbjZEYUljcGI?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-13T05:44:00.000Z",
+      "excerpt": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.316493
+    }
+  ],
+  "warnings": []
+}
