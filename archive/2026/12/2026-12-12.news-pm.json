@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-12",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-13T02:48:34.935Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "22ca9b612fe945d1",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-13T02:09:38.000Z",
+      "excerpt": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "section": "news",
+      "rankScore": 0.612024
+    },
+    {
+      "id": "61682752eaa7d016",
+      "title": "礼尚往来： 特朗普星期二在迈阿密设晚宴招待习近平，可能谈什么？",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261212-%E7%A4%BC%E5%B0%9A%E5%BE%80%E6%9D%A5-%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%9F%E6%9C%9F%E4%BA%8C%E5%9C%A8%E8%BF%88%E9%98%BF%E5%AF%86%E8%AE%BE%E6%99%9A%E5%AE%B4%E6%8B%9B%E5%BE%85%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%8C%E5%8F%AF%E8%83%BD%E8%B0%88%E4%BB%80%E4%B9%88",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-12T23:36:00.000Z",
+      "author": "安东尼",
+      "excerpt": "美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。",
+      "section": "news",
+      "rankScore": 0.60124
+    },
+    {
+      "id": "28a8c3f57d4b7f83",
+      "title": "新上任的以色列国防部长和外交部长积极与美国互动，期待深化盟友关系",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E6%96%B0%E4%B8%8A%E4%BB%BB%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%92%8C%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E7%A7%AF%E6%9E%81%E4%B8%8E%E7%BE%8E%E5%9B%BD%E4%BA%92%E5%8A%A8%EF%BC%8C%E6%9C%9F%E5%BE%85%E6%B7%B1%E5%8C%96%E7%9B%9F%E5%8F%8B%E5%85%B3%E7%B3%BB",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-12T23:31:55.000Z",
+      "author": "安东尼",
+      "excerpt": "以色列国防部周六表示，以色列新任国防部长阿维格多·利伯曼在与美国副总统万斯通话时表示，他期待深化以色列与关键盟友美国之间的关系。",
+      "section": "news",
+      "rankScore": 0.599146
+    },
+    {
+      "id": "5f3ca25d3db52115",
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-13T00:33:20.000Z",
+      "excerpt": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+      "section": "news",
+      "rankScore": 0.567577
+    },
+    {
+      "id": "9ee132bd5eacebfd",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-13T00:13:23.000Z",
+      "excerpt": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "section": "news",
+      "rankScore": 0.55837
+    },
+    {
+      "id": "7c65f1fad65d3654",
+      "title": "Nearly 1,000 Santas take over London streets for charity ride",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-13T01:44:50.000Z",
+      "excerpt": "Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.",
+      "section": "news",
+      "rankScore": 0.533847
+    },
+    {
+      "id": "4a48568b0ff10a72",
+      "title": "Two dead and three others critical after Sydney dance music festival, Epik, where pill-testing program was available",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-13T01:22:51.000Z",
+      "author": "Joe Hinchliffe",
+      "excerpt": "NSW police say all five, ranging in age from 18 to 27, attended the event at Sydney Olympic Park Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say.",
+      "section": "news",
+      "rankScore": 0.524828
+    },
+    {
+      "id": "f5607b516b43f32f",
+      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-12T22:37:02.000Z",
+      "author": "Mack Liederman",
+      "excerpt": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+      "section": "news",
+      "rankScore": 0.4568
+    },
+    {
+      "id": "5a4e53f0617feeb3",
+      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-13T01:09:50.000Z",
+      "author": "Emily Davies",
+      "excerpt": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+      "section": "news",
+      "rankScore": 0.454552
+    },
+    {
+      "id": "3bb456c29d36ed90",
+      "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
+      "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-13T01:00:07.000Z",
+      "excerpt": "Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region",
+      "section": "news",
+      "rankScore": 0.451064
+    },
+    {
+      "id": "46de83e904d6b2a0",
+      "title": "分别与俄乌总统通话，G20峰会前特朗普忙些啥",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyVmExRmJaUGNlSW90UnNYS3lBUHJKbXdRd1pfdTBhUHZqTC1ncUt4WTloS2pMdk9lYTZ4VzZTbnp3ZFpIY1JPbDhwV3B0MWhqQWt6R2N6aTlyUQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-13T01:48:00.000Z",
+      "excerpt": "分别与俄乌总统通话，G20峰会前特朗普忙些啥 上观新闻 特朗普和泽连斯基，这次真谈崩了 凤凰网 泽连斯基与特朗普通话，敦促美方持续援助 ThePaper.cn 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员 美国之音 俄总统助理：普京提议在新年期间实施停火 央视网",
+      "section": "news",
+      "rankScore": 0.401359
+    },
+    {
+      "id": "8f7973663c349bac",
+      "title": "How poetry can help you when you have a beauty emergency",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "source": "npr-news",
+      "publishedAt": "2026-12-12T22:35:43.000Z",
+      "author": "Sarah Robbins",
+      "excerpt": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "section": "news",
+      "rankScore": 0.399228
+    },
+    {
+      "id": "224836128fb33bb8",
+      "title": "特朗普：梁杰财家属已抵美，将于18日参加葬礼",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747686.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-13T02:03:15.000Z",
+      "excerpt": "特朗普：梁杰财家属已抵美，将于18日参加葬礼；涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定",
+      "section": "cn-news",
+      "rankScore": 0.812103
+    },
+    {
+      "id": "cea86a29f5837bba",
+      "title": "不断推动中美建设性战略稳定关系取得新进展（大使随笔）",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747681.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-13T02:44:57.000Z",
+      "excerpt": "应美国总统特朗普邀请，习近平主席将于12月13日至16日赴美国迈阿密出席二十国集团领导人第二十一次峰会。这是继9月成功对美国进行国事访问之后，习近平主席年内第二次访问美国，将为中美关系稳定发展继续注入强劲动能，实现中美关系历史性、标志性“大年”的圆满收官。",
+      "section": "cn-news",
+      "rankScore": 0.767951
+    },
+    {
+      "id": "52223371bb74dbb1",
+      "title": "纳米大片流水线桌面版上线：AI接手电脑，创意直达成片",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-13T02:19:16.000Z",
+      "excerpt": "近日，纳米大片流水线桌面客户端正式上线，将AI操作电脑的能力融入视频制作。创作者可以让AI使用浏览器寻找参考、衔接本地素材，并操作电脑软件推进后期制作。配合更丝滑的大画布和网页、桌面双端联动，此次升级进一步打通从创意到成片的制作流程。",
+      "section": "cn-news",
+      "rankScore": 0.61647
+    },
+    {
+      "id": "fa2bc330cba93df1",
+      "title": "海口新海港、铁路南港因大雾停航，预计复航时间→",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xNUx6Z2xiOFpfQ19uTENTaEpGdmJnN1BSb0ktaGNsZlpOSUJHdEtLaTBOQmZEWGFaSUh6RUtpR3VWQVRTT080V3lSbko3RURrbV9fZTl3SFdGT1pxSEUzeg?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-13T01:39:18.000Z",
+      "excerpt": "海口新海港、铁路南港因大雾停航，预计复航时间→",
+      "section": "cn-news",
+      "rankScore": 0.598024
+    },
+    {
+      "id": "d17dd1164f83b9f9",
+      "title": "方程豹汽车：钛9交付有所延迟，将提供延期交付补贴权益",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wYzdqN2xsbGFEdWczU18tTEdjLXNWdmw4S3hCRHRROEVFYy12NGEtRzVIRjBpQ2RCWXRwYmlyQmVMT1dVZVY1aFF3dE41WDZ5WGRiazRn?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-13T01:20:03.000Z",
+      "excerpt": "方程豹汽车：钛9交付有所延迟，将提供延期交付补贴权益 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.589139
+    },
+    {
+      "id": "c66813d96da2395e",
+      "title": "南水北调工程已累计向北方调水929亿立方米",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXZsNmxsY3JGWUlENzBoSU5aLTJudW1WOHZPYzhNbHhUWGZXQlBMeDNNckxoYmpaVnJwS2hrUkFIT0xPclhvRE04eTVkTkxDM0ZfUE5CZmVpcWJONjBWUXVJTUxpZzdhSDBrdGM0Mjh4LUE4b2tQb1hXREhIeVUxdjZhclZSdlRFR3NGdlVFSkY1X3d1NkJtUXhB?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-13T02:21:44.000Z",
+      "excerpt": "南水北调工程已累计向北方调水929亿立方米 新华网客户端 天上看、空中巡、地面查、水中探 “智慧守护”让一泓清水永续北送 央视网 南水北调东中线一期工程累计调水929亿立方米 手机新浪网 南水入郑12年 超900万群众受益 凤凰网 南水北调12年：北京把生活、生态、生产连成一个水循环 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.548985
+    },
+    {
+      "id": "2337e6dbd2a9fbb8",
+      "title": "兩岸電影交流持續 朱延平談台藝人赴陸「要知分寸」",
+      "url": "https://www.cna.com.tw/news/acn/202612130017.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-13T01:21:50.000Z",
+      "excerpt": "（中央社記者張淑伶北京13日電）一場兩岸電影交流活動昨日在北京登場，除推介兩岸合作影片，也宣布徵集「台灣歷史題材電影劇本」。導演朱延平談到台灣藝人加入中國文聯等組織被罰款的爭議時說「自己斟酌、要知道分寸」。",
+      "section": "cn-news",
+      "rankScore": 0.524411
+    },
+    {
+      "id": "10fc0495b51dd31e",
+      "title": "适度宽松货币政策延续 2027年债市关注结构性配置机会",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVDBZQ2I4S0tDdEYzdElkWWNDSVMwS2ZoSm9TM00yeVNRbGZsZEp5N3ZiZVlOS0NsY0NxR1F2UnU0SnZtOHloVFFRSE45NHV1RUFCaDZYM3I1cHhzZDdqV29CNUM1M0oyWXVTZm5qc1NvNHVGUWRZ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-13T02:05:48.000Z",
+      "excerpt": "适度宽松货币政策延续 2027年债市关注结构性配置机会 央广网 焦点访谈｜谋篇布局明年经济工作 领会这“六个重大问题” 中国经济网 形成推动高质量发展的强大合力（谈体会 话落实） 人民日报 联播+｜定调2027：新部署里的民生主线 中国日报网 点“经”之笔丨关键时期，我国经济如何争取主动权？ 光明网",
+      "section": "cn-news",
+      "rankScore": 0.474642
+    },
+    {
+      "id": "f1236eaf357b9503",
+      "title": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+      "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-13T01:55:43.000Z",
+      "author": "Nayan Seth",
+      "excerpt": "US Vice-President J.D. Vance declared on Saturday that “the era of globalism is over”, setting an assertive tone for Washington’s economic priorities as leaders of the world’s largest economies and partner nations prepared to gather in Miami for the Group of 20 (G20) summit.",
+      "section": "cn-news",
+      "rankScore": 0.471023
+    },
+    {
+      "id": "105b338ffc0c7764",
+      "title": "第八届海南岛国际电影节闭幕 《向往的冒险》获最佳影片奖",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HSVRIYlZXZkVFeDk4TGY1VFpSejQxZkg2cHlHMC1ZbTNLMWU1UGxLeEMtTzVwYXFXUjdtRmtoU0Y3dGUwTDFmb0lNckMzM3VkamtOemQwcEhfVm45MHNaN1d4QkdtWk5IT0p3Tg?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-13T01:45:00.000Z",
+      "excerpt": "第八届海南岛国际电影节闭幕 《向往的冒险》获最佳影片奖 中国新闻网",
+      "section": "cn-news",
+      "rankScore": 0.400436
+    },
+    {
+      "id": "418af1c230d0eafb",
+      "title": "加号有“渠道”，考证有“套路”？陪诊市场乱象仍存",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-13T01:42:10.000Z",
+      "excerpt": "加号有“渠道”，考证有“套路”？",
+      "section": "cn-life",
+      "rankScore": 0.799129
+    },
+    {
+      "id": "6f3d29f910b37eb5",
+      "title": "“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747678.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-13T01:34:58.000Z",
+      "excerpt": "听到“冰淇淋小番茄”，您想尝一口吗？最近，这种口感软糯绵密、吃起来像冰激凌一样的小番茄在社交媒体上火了，光听名字就让人忍不住想试试。其实，如今市面上的小番茄早已琳琅满目，颜色五花八门，口感也越来越丰富。",
+      "section": "cn-life",
+      "rankScore": 0.794698
+    },
+    {
+      "id": "467649a395f960fc",
+      "title": "AI如何影响就业和经济？人民日报透视中国经济热点专访_时政要闻",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11S2QxYWh5dzVoMjNJNG9mQjhZLVFJWUZKRHcxXzlHMWVvb3hxRDNva1MxeVJBbnhqaFV4NUZCNHpKNlNvdnNzbVdFU1VfUml0ZlZ0ODdTekFyUGxmdmp3NlV2eGFfVHpFcWtWNmRPMFJtUzVwc2hveg?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-13T02:22:00.000Z",
+      "excerpt": "AI如何影响就业和经济？人民日报透视中国经济热点专访_时政要闻 中国台湾网",
+      "section": "cn-life",
+      "rankScore": 0.617731
+    },
+    {
+      "id": "3760dfe664a7e1df",
+      "title": "暴雪蓝色预警：安徽云南西藏等地局地有暴雪",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4RWxDdDl4dWRyd1lOa2d0OHpGOFpiejdzbHlDa3hqek5teVVGemRlTTJrWEE4b09WRzVST21xaWl3djRGUEluU1BUdG1Sdkk2T3UxRE93NC1PUURY?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-13T02:05:09.000Z",
+      "excerpt": "暴雪蓝色预警：安徽云南西藏等地局地有暴雪 天气网",
+      "section": "cn-life",
+      "rankScore": 0.609954
+    },
+    {
+      "id": "219c1c260c10b4a3",
+      "title": "丛丽到大庆市调研",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JVUlxRC1VVm1vMzlfaVN3R1JkUXdvNkUxekstUVZvN2h6UEs5VEFmcDU4U01yYk1vVTJNc21ZNUlYQkgyQmZYcDYxMVlYNmstZmRmQmk0ZUozdHNzZXBvbE5tZzJlME1HbElJOFNn?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-13T02:35:00.000Z",
+      "excerpt": "丛丽到大庆市调研 黑龙江省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.554428
+    },
+    {
+      "id": "76fc83986145b491",
+      "title": "斯凯奇中国回应童鞋抽检不合格：已购消费者可全额退款",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2a0xxQ3FMLTd0aG1MTzZ2NVYwZ0Q2a1AyM1pCeFdFNTc4NkJValF1OGtLTExOVFNIaENIYmVHWXZ1OEExTmQ5OFZaUQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-13T02:03:06.000Z",
+      "excerpt": "斯凯奇中国回应童鞋抽检不合格：已购消费者可全额退款 手机新浪网",
+      "section": "cn-life",
+      "rankScore": 0.473673
+    },
+    {
+      "id": "59619183c34f1587",
+      "title": "同样“中招”流感，为什么有的人发烧有的人不发？医生告诉你 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlFlU1ZFSjdiMWRuXy1Zc0FOaWpaLVl2azBYTjh0bW54aUhPMzF0YU5DczhkNXItQzZGYjBZMVB0bG1Nd3FkVFYtV2tVWnlyQ19rOTBtZW5OUXRHem9uSkRhRUFHODVRS2prVnM1SFRJcEVoYmZtNFRQX1RLNVRnN0VmTzBKMmNB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-13T01:46:00.000Z",
+      "excerpt": "同样“中招”流感，为什么有的人发烧有的人不发？医生告诉你 Sohu 老人流感不发烧反而更危险 警惕非典型症状 中华网 流感季身边人总有不发烧的？未必是幸运，是免疫在悄悄发力|流感季|免疫力|病毒_新浪新闻 手机新浪网 一到换季就反复感冒，问题可能不只在 “着凉” 衡阳新闻网 同样“中招”流感，为什么有的人发烧有的人不发？医生告诉你_北晚在线 北晚在线",
+      "section": "cn-life",
+      "rankScore": 0.467535
+    },
+    {
+      "id": "0e5459ca0dc11f17",
+      "title": "上海开放大学奉贤分校2027春季招生简章 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2hMdG1iYkZQSmRFT1R2cmY5d2p1dEJTUjhvcXAtNFdUekswemp6RHRNRGRzNjBOTnc2aFdIeVFSbEkybU1yZG5idWZwdEtDdWdUSG4tdk9kR2NWX292d0x3NHA3VHFKUnRHVm9aVEFoTG5XLWxLcVVxZ3NVMF9OUzJkdUpMU2ZYMDFIaA?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-13T02:02:54.000Z",
+      "excerpt": "上海开放大学奉贤分校2027春季招生简章 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.405944
+    }
+  ],
+  "warnings": []
+}
