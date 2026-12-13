@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-12",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-13T04:19:51.767Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "cdb63f4a82b92b4e",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-13T04:19:51.767Z",
+      "score": 1274,
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "04fe01baf66e5d2c",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-13T04:19:51.767Z",
+      "score": 1109,
+      "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "section": "tech",
+      "rankScore": 1
+    },
+    {
+      "id": "10d3223d4ae97fad",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "score": 377,
+      "author": "momentmaker",
+      "excerpt": "377 points · 170 comments · https://news.ycombinator.com/item?id=50870018",
+      "section": "tech",
+      "rankScore": 0.891173
+    },
+    {
+      "id": "4c1ca0f3cfd5ad14",
+      "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+      "url": "https://subjective.work/blog/saenguine/en.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-12T23:29:40.000Z",
+      "author": "subjective.work via refi64",
+      "section": "tech",
+      "rankScore": 0.547766
+    },
+    {
+      "id": "271adf33729c516d",
+      "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+      "url": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-12T16:30:42.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
+      "section": "tech",
+      "rankScore": 0.398534
+    },
+    {
+      "id": "09e90f68d29ef928",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "verge",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "author": "Terrence O’Brien",
+      "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+      "section": "tech",
+      "rankScore": 0.307724
+    },
+    {
+      "id": "aa811fd104572340",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-12T23:54:53.000Z",
+      "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.",
+      "section": "ai",
+      "rankScore": 0.688583
+    },
+    {
+      "id": "1e43b121dca52dd5",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-12T23:35:39.000Z",
+      "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.",
+      "section": "ai",
+      "rankScore": 0.677593
+    },
+    {
+      "id": "8dd6786bcfbe827a",
+      "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+      "url": "https://www.36kr.com/p/4109996474893827",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-13T01:51:39.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.56648
+    },
+    {
+      "id": "e1149fc7453d7780",
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "url": "https://sspai.com/post/118271",
+      "source": "sspai",
+      "publishedAt": "2026-12-13T02:48:46.000Z",
+      "author": "纳兰音韵",
+      "excerpt": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？",
+      "section": "cn-tech",
+      "rankScore": 0.525297
+    },
+    {
+      "id": "920a75166a4aa4dd",
+      "title": "德州拟建数据中心项目大部分未找到客户",
+      "url": "https://www.solidot.org/story?sid=86153",
+      "source": "solidot",
+      "publishedAt": "2026-12-12T16:55:09.000Z",
+      "excerpt": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
+      "section": "cn-tech",
+      "rankScore": 0.411341
+    },
+    {
+      "id": "f6d5c9cd5157a8f5",
+      "title": "AI一日热点（20261213）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WX1oxQk0zUGxta0JzU0Jja3JRdExUc3pDWHI4RWFXa19IRDN1YWVqdno0MG41MWVVODZOUTNZdVMwajh1Ylg2b0VERnhEUUlKazFIcA?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-13T00:22:45.000Z",
+      "excerpt": "AI一日热点（20261213） 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.410962
+    },
+    {
+      "id": "c7203455ec67e83d",
+      "title": "youtube 升级风控后，yt-dlp 该怎么用？无论用不用 cookie，都下载失败。 但在家用 ip 上不用 cookie 就能成功。",
+      "url": "https://www.v2ex.com/t/1264216",
+      "source": "v2ex",
+      "publishedAt": "2026-12-12T19:02:35.000Z",
+      "score": 2,
+      "author": "blackantt",
+      "section": "cn-tech",
+      "rankScore": 0.391166
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
