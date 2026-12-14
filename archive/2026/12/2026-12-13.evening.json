@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-13",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-14T03:44:08.394Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "59c46d280f9d5b8c",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-14T03:44:08.394Z",
+      "score": 604,
+      "excerpt": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "section": "tech",
+      "rankScore": 1.11
+    },
+    {
+      "id": "9a567225aca79bff",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-14T03:44:08.394Z",
+      "score": 576,
+      "excerpt": "The agent that grows with you",
+      "section": "tech",
+      "rankScore": 0.93
+    },
+    {
+      "id": "4cc547420b17bac2",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-13T19:39:58.000Z",
+      "score": 400,
+      "author": "ADevWithAnIdea",
+      "excerpt": "400 points · 185 comments · https://news.ycombinator.com/item?id=50880229",
+      "section": "tech",
+      "rankScore": 0.85133
+    },
+    {
+      "id": "61832dadb8f92614",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "hn-front",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "score": 367,
+      "author": "theanonymousone",
+      "excerpt": "367 points · 245 comments · https://news.ycombinator.com/item?id=50879862",
+      "section": "tech",
+      "rankScore": 0.783977
+    },
+    {
+      "id": "d206bbcb98de177d",
+      "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+      "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-13T23:25:25.000Z",
+      "author": "blog.scottlowe.org via arcathrax",
+      "section": "tech",
+      "rankScore": 0.562378
+    },
+    {
+      "id": "feace267c0b7a595",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "source": "verge",
+      "publishedAt": "2026-12-13T19:43:13.000Z",
+      "author": "Terrence O’Brien",
+      "excerpt": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk…",
+      "section": "tech",
+      "rankScore": 0.329692
+    },
+    {
+      "id": "1a739653f5e2793b",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.",
+      "section": "ai",
+      "rankScore": 0.703491
+    },
+    {
+      "id": "0b68dce379ded6a0",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.",
+      "section": "ai",
+      "rankScore": 0.652977
+    },
+    {
+      "id": "ff6321b4f192a475",
+      "title": "2026 微信小程序开发大赛，获奖的几乎都是普通人，程序员出身的不超过一只手",
+      "url": "https://www.v2ex.com/t/1264424",
+      "source": "v2ex",
+      "publishedAt": "2026-12-14T02:02:32.000Z",
+      "score": 17,
+      "author": "meiyiliya",
+      "excerpt": "不知道有没有人关注这个赛事，限制了只有 7-10 月报名 新上线 的小程序才能参赛，由评委根据后台日活、月活真实用户数、产品完整度、AI 贴近生活等多个方面考核评分。 看了入围的采访才知道拿到奖的人，之前写过代码或是程序员的屈指可数。 以前站内很多人 觉得普通人许愿式编程后不知道怎么上线的，现在是真实上线运行了。 觉得普通人许愿式编程后不懂服务器不懂数据库上线后出问题的，和出了 bug 不知道怎么修的，现在由 AI 部署的服务器，能撑得起 百万级 （第一名）的真实用户，出 bug 后 AI 定位+解决问题比审核的速度要快几倍。",
+      "section": "cn-tech",
+      "rankScore": 0.822704
+    },
+    {
+      "id": "9950eb5763e033bc",
+      "title": "被梁文锋震撼到重建80%基建，昨夜闫俊杰团队魔改DeepSeek塞进自家套餐：成本降72%",
+      "url": "https://www.36kr.com/p/4111481546819078",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-14T03:02:52.000Z",
+      "author": "AI前线",
+      "section": "cn-tech",
+      "rankScore": 0.612311
+    },
+    {
+      "id": "2f2fe1b650a18e96",
+      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
+      "url": "https://www.oschina.net/news/504278",
+      "source": "oschina",
+      "publishedAt": "2026-12-14T02:47:46.000Z",
+      "excerpt": "Termexo 是一款采用 MIT 许可证的开源终端工作台，可在同一工作区管理 Codex CLI、Claude Code 等编程助手。0.22.0 新增独立的 termexo-server，服务器无需安装图形桌面即可运行，用户可用浏览器连接工作区。 服务端支持局域网 HTTPS 直连、自建中继和只读访问。关闭浏览器后，终端继续在服务账号下运行。Linux x64 和 ...",
+      "section": "cn-tech",
+      "rankScore": 0.60584
+    },
+    {
+      "id": "e53574a3ce280505",
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "url": "https://sspai.com/post/120610",
+      "source": "sspai",
+      "publishedAt": "2026-12-14T02:00:14.000Z",
+      "author": "Microhoo",
+      "excerpt": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...",
+      "section": "cn-tech",
+      "rankScore": 0.520417
+    },
+    {
+      "id": "1ab574df518dbd2b",
+      "title": "不再需要IDE？ Android CLI 让你的Agent开发效率爆增77%！前言 Google 内部测试数据：Agen",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xUDNSTVFFWXRGdmdhUTdwbG95VkZ1RnZsdUZyR3k5b3lMY3V1eE1YTS1XaU5wUzBBRTlHMzNVSVBKZUswRENaVDB5SjJ0YzE2OVVDeQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-14T03:26:11.000Z",
+      "excerpt": "不再需要IDE？ Android CLI 让你的Agent开发效率爆增77%！前言 Google 内部测试数据：Agen 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.484014
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
