@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-14",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-14T10:11:16.214Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "3c62fe9b5d8bfbaf",
+      "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？",
+      "url": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-14T09:13:09.000Z",
+      "excerpt": "台北上海城市論壇（雙城論壇）將於本週三舉行。上海代表團此次共有100人來台，包括上海市副市長盧山，但上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦的領導層參與論壇。",
+      "section": "news",
+      "rankScore": 0.820627
+    },
+    {
+      "id": "1511bb7f22c3dffb",
+      "title": "在中国被以间谍罪判刑的日本人刑满释放归国",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261214-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E4%BB%A5%E9%97%B4%E8%B0%8D%E7%BD%AA%E5%88%A4%E5%88%91%E7%9A%84%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%88%91%E6%BB%A1%E9%87%8A%E6%94%BE%E5%BD%92%E5%9B%BD",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-14T10:09:12.000Z",
+      "author": "东京特约记者 楚良一",
+      "excerpt": "一名因被指控在中国从事“间谍活动”而被判处徒刑的日本安斯泰来制药公司60多岁的日本籍男性员工，14日上午因刑满释放走出北京市内的一所监狱，该男子随后被处以强制离境处分，并于当地时间当天中午过后返回日本。日本驻华大使馆公布了这一消息。",
+      "section": "news",
+      "rankScore": 0.699425
+    },
+    {
+      "id": "36eb2c7bfd09f814",
+      "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+      "url": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-14T04:28:19.000Z",
+      "author": "KATRIN BENNHOLD",
+      "excerpt": "根据时报民调，美国选民如今对巴勒斯坦人的同情略多于对以色列人的同情，大多数选民反对向以色列提供更多援助。以色利新政府面临的首要问题之一就是如何修复美以关系。 Abir Sultan/Agence France-Presse — Getty Images 周四，本雅明·内塔尼亚胡在以色列议会。",
+      "section": "news",
+      "rankScore": 0.665209
+    },
+    {
+      "id": "a037e3da793935d4",
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-14T10:00:36.000Z",
+      "excerpt": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "section": "news",
+      "rankScore": 0.627332
+    },
+    {
+      "id": "a18318daf30ebdce",
+      "title": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
+      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-14T10:03:54.000Z",
+      "author": "Mark Sweney",
+      "excerpt": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the country’s fourth largest broadband…",
+      "section": "news",
+      "rankScore": 0.558362
+    },
+    {
+      "id": "229c1665b42c7a93",
+      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-14T10:03:33.000Z",
+      "author": "Susan Dominus",
+      "excerpt": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+      "section": "news",
+      "rankScore": 0.558284
+    },
+    {
+      "id": "6484d10b0879deca",
+      "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-14T09:46:51.000Z",
+      "excerpt": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+      "section": "news",
+      "rankScore": 0.554573
+    },
+    {
+      "id": "edba5fa4b40bd54f",
+      "title": "Meat grown from animal cells is showing up on menus. What is it?",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+      "source": "npr-news",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "author": "Ari Daniel",
+      "excerpt": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+      "section": "news",
+      "rankScore": 0.487809
+    },
+    {
+      "id": "5e4fa1c74ec4af94",
+      "title": "Chip-backed AI debt deals surpass $200bn",
+      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-14T09:24:54.000Z",
+      "excerpt": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+      "section": "news",
+      "rankScore": 0.480984
+    },
+    {
+      "id": "38a1c8cc58671e4f",
+      "title": "The Big A.I. Safety Risk We’re Ignoring",
+      "url": "https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-14T07:45:57.000Z",
+      "author": "Jake Sullivan",
+      "excerpt": "If the U.S. loses to China, it won’t be because of overregulation. It will be because we failed to secure the labs.",
+      "section": "news",
+      "rankScore": 0.461743
+    },
+    {
+      "id": "97967c9c6dbb0e52",
+      "title": "高市早苗一下飞机转着圈鞠躬6次；其寻求与特朗普单独接触，美方：特朗普时间有限，预计不会与她举行正式会谈 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWpsR2phTmt6VzFTTndrTG5DRk5GbzBkTVg3MXloQ0JpYVZuWGhjM041S2p6aTN2YmphUjBGbEtBM0RoZGljWU5jdEl6T0xMaGlwLXhNOUc1aE45b2dKcGJVQWJHVnRneGh5TVVNR1FsOGptSTA3cHQ2dDVQOGdjaTlPVG8zSzg3NVVxYg?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-14T08:31:00.000Z",
+      "excerpt": "高市早苗一下飞机转着圈鞠躬6次；其寻求与特朗普单独接触，美方：特朗普时间有限，预计不会与她举行正式会谈 21财经 美国没安排日美首脑会谈，高市早苗仍寻求与特朗普单独会面的机会，白宫回应 凤凰网 高市早苗抵达美国迈阿密，现场“冷清”没红毯，无美方高级官员迎接，日本网友：千万别再丢人了 Sohu 舷梯落差没被骂，站立交谈却被嘲，这双标有点意思|高市早苗|G20|舷梯落差_新浪新闻 手机新浪网 详讯2：高市启程赴美出席G20峰会 与特朗普对话受关注 共同网",
+      "section": "news",
+      "rankScore": 0.403288
+    },
+    {
+      "id": "6522bbe342d7824f",
+      "title": "Treating malnutrition, one child at a time in central Haiti",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-13T12:00:00.000Z",
+      "excerpt": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+      "section": "news",
+      "rankScore": 0.198122
+    },
+    {
+      "id": "d672ac3397586a96",
+      "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-14T09:44:55.000Z",
+      "excerpt": "中新社首尔12月14日电 (金旭 陈艺玲)韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年。",
+      "section": "cn-news",
+      "rankScore": 0.831215
+    },
+    {
+      "id": "4330839e72a9ae58",
+      "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-14T09:52:51.000Z",
+      "excerpt": "新华社北京12月14日电 为贯彻落实习近平总书记重要指示精神，近日，中央组织部从代中央管理党费中划拨专项资金7000万元，用于支持甘肃、宁夏2省区抗震救灾工作。",
+      "section": "cn-news",
+      "rankScore": 0.764372
+    },
+    {
+      "id": "cd108634dcd807b1",
+      "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-14T10:03:08.000Z",
+      "excerpt": "中新网合肥12月14日电 (记者 吴兰)记者14日获悉，安徽工业大学等单位科研人员研发出一种新型催化剂，成功以二氧化碳和氢气直接合成液化石油气。",
+      "section": "cn-news",
+      "rankScore": 0.627966
+    },
+    {
+      "id": "0fa4dddae8745102",
+      "title": "明年1月1日起实施！小汽车等五个品目消费税征收环节后移",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZHRQM0oxa19KWXlyU3FxQVpCc0NqT3VncV9XUFgwZWlZN0QwaU1GM3Fnc0lmWTFQLV9sNk85eGpOdE4xb2JSTHFuM0U5bFozbVFmY19PcHI?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-14T08:51:54.000Z",
+      "excerpt": "明年1月1日起实施！小汽车等五个品目消费税征收环节后移 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.610157
+    },
+    {
+      "id": "f0b9fe91d508e72d",
+      "title": "8个月大宝宝凌晨误拨110，听到民警询问声，爸爸惊醒紧急向民警道歉，妈妈回应：孩子不小心点到紧急求助，已给手机开启儿童模式",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zVVdyVUxoWktOaGd2SEo0a0FXWFNHNGE4TzNkSW1wUlFmeUJfeGVMRUdHclA1aGJtOHExSVhDTHJTa3VNZTMwXzNGY040YlVJd3VjQy1vMkZoTThydnhCUA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-14T08:24:00.000Z",
+      "excerpt": "8个月大宝宝凌晨误拨110，听到民警询问声，爸爸惊醒紧急向民警道歉，妈妈回应：孩子不小心点到紧急求助，已给手机开启儿童模式",
+      "section": "cn-news",
+      "rankScore": 0.603182
+    },
+    {
+      "id": "6f3633e31b78026a",
+      "title": "深圳市龙岗区第五人民医院关于医用耗材公开遴选的结果公告（遴选编号：LWYHC-2026-30）-通知公告",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sa20tUVQ4aEN3NldnM0lkMjlXeFM4ZTRJM1N4UUNUVURYelkxekJxNm91REUyMXRYa3FoS2dBa2VzdjFfWFo5VlN5S2dRX0o5czYzcmxDM0dpa0w2WDdOcDF0T3dqWWRzSzNJcy05UEg?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-14T09:36:44.000Z",
+      "excerpt": "深圳市龙岗区第五人民医院关于医用耗材公开遴选的结果公告（遴选编号：LWYHC-2026-30）-通知公告 龙岗政府在线",
+      "section": "cn-news",
+      "rankScore": 0.552325
+    },
+    {
+      "id": "6cf0b847e576a6f7",
+      "title": "江西2高官接連落馬 當地政府要求幹部管好家屬",
+      "url": "https://www.cna.com.tw/news/acn/202612140181.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-14T08:41:14.000Z",
+      "excerpt": "（中央社記者呂佳蓉台北14日電）前江西省長葉建春和前中共江西省委常委、宣傳部長盧小青先後遭調查。江西省委常委會13日開會要求省級領導幹部帶頭嚴以律己，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。",
+      "section": "cn-news",
+      "rankScore": 0.539992
+    },
+    {
+      "id": "2da0b86ff661d915",
+      "title": "法拉第未来造车梦碎：12年40亿美元交付不足20辆车 靠机器人\"贴牌\"故事撑过听证会？",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHBGdnJ6SlIweUY5OENaYWYyRXZOa3ctemlVUFdrNXZTaTh3S2JUVUR5cXNObEdRelhNVHlyalg0UFBQRkpPakZPelQtTzJFUDFJcjBScHUtYlo0b1Q1OUZudmZvbnh3X29xVGV0aWtRVUVYZWNfSU5MWGFPUldjcw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-14T09:56:16.000Z",
+      "excerpt": "法拉第未来造车梦碎：12年40亿美元交付不足20辆车 靠机器人\"贴牌\"故事撑过听证会？ 新浪财经 贾跃亭造车12年：烧掉近40亿美元，交付不足20台车 凤凰网汽车 贾跃亭放弃造车 汽车之家 烧了近40亿美元后贾跃亭放弃造车：国内合作方项目已暂停 驱动之家 烧光270亿，贾跃亭还是不服 36Kr",
+      "section": "cn-news",
+      "rankScore": 0.487083
+    },
+    {
+      "id": "23cdedf4c93853a2",
+      "title": "Xi meets EU leaders as G20 stand-off underlines global trade tensions",
+      "url": "https://www.scmp.com/plus/economy/global-economy/article/3378013/xi-meets-eu-leaders-g20-stand-underlines-global-trade-tensions",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-14T09:41:48.000Z",
+      "author": "Brian Rhoads,Haining Gao",
+      "excerpt": "Chinese President Xi Jinping met European Union leaders for the first time in more than a year as the nation’s bulging trade surplus strains relations with the bloc and other members of the Group of 20 (G20). “China is not a maker of Europe’s troubles,” Xi told European Council President Antonio…",
+      "section": "cn-news",
+      "rankScore": 0.48427
+    },
+    {
+      "id": "f96ae40d025dd46b",
+      "title": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营”",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSUHhGR1hFWDdJOTBJTGNRUHRDQlF0MDZwZlFPUzIwOTFFTkVFR3ZCQzkwaTUyaUNGRWtkWXdMZXdfVFEyX2xvZmpRcmtIcEE?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营” 新蓝网",
+      "section": "cn-news",
+      "rankScore": 0.398122
+    },
+    {
+      "id": "310d91401073584e",
+      "title": "（乡村行·看振兴）重庆一片山换了四代“橘”：日子越种越“甜”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748445.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-14T09:59:18.000Z",
+      "excerpt": "中新网重庆12月14日电 题：重庆一片山换了四代“橘”：日子越种越“甜”",
+      "section": "cn-life",
+      "rankScore": 0.83601
+    },
+    {
+      "id": "069e6dae6c94c430",
+      "title": "关于对《应急指挥中心多源信息处理要求（征求意见稿）》公开征集意见的公告",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTRNMEdIUUxIZ002cnJzTHQzZ2RzYTVMQWdwLU9aNHE4bmZtNVBTSkxNOUxKek5idmNDYnJYYnJxVU55SU1rNEZ4YmNjU0FFQ2k5a254RjRFd2xYV1NOankyYWg2LUc3QURpZncxSS1Gb3JGZ0lMMVd3eDFOcTVhTFNR?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-14T10:02:09.000Z",
+      "excerpt": "关于对《应急指挥中心多源信息处理要求（征求意见稿）》公开征集意见的公告 北京市人民政府门户网站",
+      "section": "cn-life",
+      "rankScore": 0.62772
+    },
+    {
+      "id": "1cad7f190a764f0d",
+      "title": "鱼生的“鲜”里藏着危险 发热或是肝吸虫感染预警信号",
+      "url": "https://www.chinanews.com.cn/life/2026/12-14/10748179.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-14T03:05:21.000Z",
+      "excerpt": "提起生鱼片，很多人想到的就是一个“鲜”字，它被很多食客喜爱。不过近日，一位演员却因为这份“鲜”住了院。她描述说，自己连续发烧两周，起初以为是急性肠胃炎，经专业的寄生虫血检后才发现是感染了肝吸虫，病源指向一个月前食用的鱼生类食品。",
+      "section": "cn-life",
+      "rankScore": 0.581689
+    },
+    {
+      "id": "b09146d2d415ef5a",
+      "title": "横琴与澳门签署个人信息跨境流动标准合同",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOUtWRGtENUVranNLaExJSG1sY21nV0M4ckJPSHN3Y09uMjg0ZWVsRDRFR2JhMDI5U3JFRXJuVDNuaGR6UzZEcUVwSnNOVi15UnMyR0FDN0g3UDdzeFR6dFkyZVhiWW5oc1pXSjVVLWtleWpjNzBCV28yQQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-14T09:48:10.000Z",
+      "excerpt": "横琴与澳门签署个人信息跨境流动标准合同 中央政府驻澳门联络办公室",
+      "section": "cn-life",
+      "rankScore": 0.554866
+    },
+    {
+      "id": "854d913c391be6f0",
+      "title": "国家医保局部署2027年重点工作",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSWNyRmYyTnVXcFd6RmRuM2tSNHREbXdFQmduWUJzckNLTEJvWlEwMHZQdzc0QXdEaVMzMlRBcGlaU0FGWGdKR25Ga0JTeXNYdURCaG92TlVWZG1RZDhONA?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-14T10:05:25.000Z",
+      "excerpt": "国家医保局部署2027年重点工作 www.sdenews.cn",
+      "section": "cn-life",
+      "rankScore": 0.488862
+    },
+    {
+      "id": "54d48f6be4aebff4",
+      "title": "36岁女性双侧附件肿块伴腹膜、阑尾转移，疑晚期卵巢癌，宫颈和子宫内膜活检未见恶性，FISH检出JAZF1重排，确诊低级别子宫内膜间质肉瘤 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnYzd3g3NlRxU0V0ZGYycnliRWN1TVRabGJ2Uk1ldUZoVm45c3I2OG1qX3hVbWtVdjMtcm9OMXJ3UkxFazJYZ29obFRtZXgtSXJxTWl6MWFuUWtQZm5Pb2hYb2Rza2pJb0JXdXJub1NNeEtBYUdhYU5QMW1xcVVYbUFOamduYmFJZFI1QQ?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-14T09:32:28.000Z",
+      "excerpt": "36岁女性双侧附件肿块伴腹膜、阑尾转移，疑晚期卵巢癌，宫颈和子宫内膜活检未见恶性，FISH检出JAZF1重排，确诊低级别子宫内膜间质肉瘤 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.482455
+    },
+    {
+      "id": "169352a217d8f3f7",
+      "title": "探寻百年路史！“相约铁路爱国主义教育基地”探访活动在京启动",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYWdLb0N6cENyQkJ5UDQyQVdBMTQydWg0aWJSZTB1ZGZjMEE4R25NTFJDQzhHNWZaRVNCVkNEaTJra1BWZDBaVHhZOG1WcnVOcXhPMHdCSTY5emhxakE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-14T10:00:32.000Z",
+      "excerpt": "探寻百年路史！“相约铁路爱国主义教育基地”探访活动在京启动 京报网",
+      "section": "cn-life",
+      "rankScore": 0.418211
+    },
+    {
+      "id": "1b75fbf3b70cb500",
+      "title": "自重1克比硬币还轻！美国科学家造出微型直升机",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83czJsdlBtRlp6T0hDSFl3X0EtZ0JMS0xESlpmNkhpVmhBSnBXZ3F0eXIyazJDSkVqUmVpMTBtaXlzZDZibWw0RG1JMndHVFBEempXWlBuTlY?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-14T04:17:00.000Z",
+      "excerpt": "自重1克比硬币还轻！美国科学家造出微型直升机 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.300796
+    }
+  ],
+  "warnings": [
+    "source \"gn-minsheng\" failed: Error: HTTP 429"
+  ]
+}
