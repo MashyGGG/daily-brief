@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-14",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-15T09:59:56.211Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "1e225815e157799f",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-15T09:59:56.211Z",
+      "score": 1514,
+      "excerpt": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "5dd0ec5278ebb7a3",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-15T09:59:56.211Z",
+      "excerpt": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "c201511a2ed20183",
+      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "author": "Shoumik Chakravarty",
+      "excerpt": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server.",
+      "section": "tech",
+      "rankScore": 0.721818
+    },
+    {
+      "id": "a7623ce7d81a9421",
+      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "lobsters",
+      "publishedAt": "2026-12-15T09:34:54.000Z",
+      "author": "youtube.com via juliethefoxcoon",
+      "section": "tech",
+      "rankScore": 0.670876
+    },
+    {
+      "id": "323a56f964641aec",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "hn-front",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "score": 328,
+      "author": "daRealDodo",
+      "excerpt": "328 points · 97 comments · https://news.ycombinator.com/item?id=50896804",
+      "section": "tech",
+      "rankScore": 0.654808
+    },
+    {
+      "id": "79d1d7383ade3842",
+      "title": "Data is a civil liberties issue",
+      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-15T08:40:00.000Z",
+      "author": "Phoebe Sajor",
+      "excerpt": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why protecting civil liberties in technology requires…",
+      "section": "tech",
+      "rankScore": 0.628838
+    },
+    {
+      "id": "0e6effb643d37658",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "section": "ai",
+      "rankScore": 0.677781
+    },
+    {
+      "id": "557de5b659d2ae25",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-14T23:52:55.000Z",
+      "excerpt": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several…",
+      "section": "ai",
+      "rankScore": 0.493131
+    },
+    {
+      "id": "7dc8e16bcb8b0d05",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "huggingface",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "section": "ai",
+      "rankScore": 0.39632
+    },
+    {
+      "id": "66023d6a75104cb2",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "openai",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "section": "ai",
+      "rankScore": 0.375038
+    },
+    {
+      "id": "142df8a789ad438c",
+      "title": "AI 如何影响哈佛的 Math 55 课",
+      "url": "https://www.solidot.org/story?sid=86169",
+      "source": "solidot",
+      "publishedAt": "2026-12-15T08:14:12.000Z",
+      "excerpt": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex Analysis(Math 55b)。比尔盖茨大一曾选修过 Math 55，最后拿到了 B+ 的成绩，他可能意识到自己的数学天赋并不那么出众，大二他创办了微软。另一位选修过 Math 55 的是最近因为 AI 证明黎曼猜想而引发广泛关注的数学家 Levent Alpöge。今年选修 Math 55 的学生正处于一个特殊时刻，整个数学领域正经历一场重塑。",
+      "section": "cn-tech",
+      "rankScore": 0.714614
+    },
+    {
+      "id": "44ad4706a2c76c74",
+      "title": "昨天看大家推荐编辑器，下了 winc 确实挺不错的。那么问题来了，数据库客户端有推荐的吗？不想用 datagrip 了。",
+      "url": "https://www.v2ex.com/t/1264826",
+      "source": "v2ex",
+      "publishedAt": "2026-12-15T05:22:32.000Z",
+      "score": 22,
+      "author": "spike0100",
+      "section": "cn-tech",
+      "rankScore": 0.700113
+    },
+    {
+      "id": "358480f8231aa9f0",
+      "title": "装了又卸的「龙虾」，和热锅上的你",
+      "url": "https://www.36kr.com/p/4113220743497472",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-15T09:57:23.000Z",
+      "author": "未来人类实验室",
+      "section": "cn-tech",
+      "rankScore": 0.628906
+    },
+    {
+      "id": "ada06082721ecd10",
+      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+      "url": "https://www.oschina.net/news/504313/openai-skydive",
+      "source": "oschina",
+      "publishedAt": "2026-12-15T09:44:20.000Z",
+      "excerpt": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 塞进 Mac 版 ChatGPT 桌面应用里的一个功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个...",
+      "section": "cn-tech",
+      "rankScore": 0.623313
+    },
+    {
+      "id": "c13b6d98d7bfb1de",
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "url": "https://sspai.com/post/120587",
+      "source": "sspai",
+      "publishedAt": "2026-12-15T07:37:45.000Z",
+      "author": "Vanilla",
+      "excerpt": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...",
+      "section": "cn-tech",
+      "rankScore": 0.505834
+    },
+    {
+      "id": "7b865927b051500a",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T09:27:30.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.",
+      "section": "security",
+      "rankScore": 0.684554
+    },
+    {
+      "id": "7b75b4bdb5290e72",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T08:46:42.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.",
+      "section": "security",
+      "rankScore": 0.665125
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
