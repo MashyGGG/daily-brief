@@ -56,6 +56,74 @@
           "lastError": null
         }
       }
+    },
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-14",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 28,
+      "itemIds": [
+        "1e225815e157799f",
+        "7b53fc467be70b68",
+        "3d216daa3df36e70",
+        "1f8dee7381580091",
+        "5dd0ec5278ebb7a3",
+        "72e355e90cb0e9f7",
+        "1f8e0008279cabd9",
+        "c201511a2ed20183",
+        "142df8a789ad438c",
+        "44ad4706a2c76c74",
+        "7b865927b051500a",
+        "d1db3085db83750d",
+        "0e6effb643d37658",
+        "a7623ce7d81a9421",
+        "7b75b4bdb5290e72",
+        "323a56f964641aec",
+        "358480f8231aa9f0",
+        "79d1d7383ade3842",
+        "7a4fee03cb3a081c",
+        "ada06082721ecd10",
+        "9571116f44b79594",
+        "b30029189abcb7d8",
+        "c13b6d98d7bfb1de",
+        "557de5b659d2ae25",
+        "7dc8e16bcb8b0d05",
+        "66023d6a75104cb2",
+        "f0bacba8504b4960",
+        "41fb24c811e7e9c4"
+      ],
+      "contentHash": "951e1fc51773c328",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "4379696e-9c08-81f3-9c40-e6a0fb0867cf",
+          "url": "https://app.notion.com/p/2026-12-14-4379696e9c0881f39c40e6a0fb0867cf",
+          "contentHash": "951e1fc51773c328",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-15T10:10:47.582Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7719335441975738408",
+          "url": "https://juejin.cn/editor/drafts/7719335441975738408",
+          "contentHash": "951e1fc51773c328",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-15T10:10:47.582Z",
+          "lastError": null
+        }
+      }
     }
   }
 }
