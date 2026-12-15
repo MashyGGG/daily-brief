@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-15",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-15T15:59:38.258Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "1ec85ec6f80dc2fa",
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-15T15:59:38.258Z",
+      "score": 1215,
+      "excerpt": "Minecraft 26.3 rewritten in Rust.",
+      "section": "tech",
+      "rankScore": 0.93
+    },
+    {
+      "id": "a06abf8c6389a9e2",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "score": 294,
+      "author": "goatley",
+      "excerpt": "294 points · 176 comments · https://news.ycombinator.com/item?id=50903585",
+      "section": "tech",
+      "rankScore": 0.827805
+    },
+    {
+      "id": "0a5e8599fd9dacc3",
+      "title": "Fragments: December 15",
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "source": "martinfowler",
+      "publishedAt": "2026-12-15T14:29:00.000Z",
+      "author": "Martin Fowler",
+      "excerpt": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of…",
+      "section": "tech",
+      "rankScore": 0.809787
+    },
+    {
+      "id": "117d63b2ceb8ea64",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "excerpt": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.",
+      "section": "tech",
+      "rankScore": 0.695286
+    },
+    {
+      "id": "50db971dbbfd7d48",
+      "title": "Big Dumb Networks",
+      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-15T15:10:21.000Z",
+      "author": "ispcol.potaroo.net via fanf",
+      "section": "tech",
+      "rankScore": 0.669151
+    },
+    {
+      "id": "6270a5933541c7e6",
+      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data…",
+      "section": "tech",
+      "rankScore": 0.645108
+    },
+    {
+      "id": "183a00b934682ac3",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "huggingface",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "section": "ai",
+      "rankScore": 0.783822
+    },
+    {
+      "id": "21e4755b56a796e4",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "section": "ai",
+      "rankScore": 0.683434
+    },
+    {
+      "id": "f262c6d466f4e67e",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "openai",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "section": "ai",
+      "rankScore": 0.666792
+    },
+    {
+      "id": "54db3f29b6959d76",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-14T22:41:58.000Z",
+      "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original.",
+      "section": "ai",
+      "rankScore": 0.49411
+    },
+    {
+      "id": "9eae49b066586c2e",
+      "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
+      "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-15T15:59:38.258Z",
+      "excerpt": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "ce221a6871f40fd1",
+      "title": "没人关注今天三大运营商国际骨干网炸了吗 梯子卡卡的",
+      "url": "https://www.v2ex.com/t/1264977",
+      "source": "v2ex",
+      "publishedAt": "2026-12-15T11:46:27.000Z",
+      "score": 31,
+      "author": "ycl10875222",
+      "excerpt": "🌐 中美国际网络监控报告 🕐 检查时间：2026-12-15 19:44（北京时间） [当前状态] 🔴 故障中。DMIT 仍标为 Major · Identified（重大故障，已定位），未宣布恢复。 [运营商状态] 中国联通 AS10099：DMIT 报告洛杉矶接口流量显著下降。 中国联通 AS9929：LAX EB 带宽受限；LAX Pro 联通去程在最新公告中报告丢包超过 10%，不是本次实测。 中国联通 AS4837：暂无独立公告确认该骨干网故障。 中国电信：DMIT 的 LAX CN2 GIA（AS4809）组件仍显示故障，关联单列的路由器维护；AS4134 未知。",
+      "section": "cn-tech",
+      "rankScore": 0.806703
+    },
+    {
+      "id": "0755442b05d39126",
+      "title": "甲骨文可能终止了 VirtualBox 项目开发",
+      "url": "https://www.solidot.org/story?sid=86174",
+      "source": "solidot",
+      "publishedAt": "2026-12-15T13:26:34.000Z",
+      "excerpt": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光了，没有人能更新官方库了。另一名 GitHub 用户称，甲骨文解雇了整个开发团队，放弃了这个项目。对 VirtualBox Git 活跃度的观察发现，自 9 月底以来，其活跃度出现暴跌。9 月以来的大部分活动都是维护性质的工作，而且几乎是由同一个人完成。",
+      "section": "cn-tech",
+      "rankScore": 0.723228
+    },
+    {
+      "id": "1881a90409ab0110",
+      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+      "url": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-15T15:48:48.000Z",
+      "author": "凌敏",
+      "section": "cn-tech",
+      "rankScore": 0.69699
+    },
+    {
+      "id": "f911284513a23017",
+      "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+      "url": "https://www.36kr.com/p/4113532254570243",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-15T13:46:57.000Z",
+      "author": "赵芮Jacklin",
+      "section": "cn-tech",
+      "rankScore": 0.596828
+    },
+    {
+      "id": "d32bcbaf2d1f1517",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T14:27:17.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a…",
+      "section": "security",
+      "rankScore": 0.674346
+    },
+    {
+      "id": "978fa16b4e2fcfe5",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.",
+      "section": "security",
+      "rankScore": 0.644545
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
