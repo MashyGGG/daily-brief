@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-14",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-15T06:34:49.044Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 12,
+  "items": [
+    {
+      "id": "b3c6f74aca6c6f03",
+      "title": "创作者分成可达100%，18亿下载的韩国手游发行商入局AI短剧",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EbGxXMGNPT0pnYlJYQ0NqRXlORzJ2bWF3cWd3M3NDY1B1Y3FPcUJxTGpLcFRSR3F3VWlNTWtwalZGUWg4NHB4MFo0ZGM?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-15T05:47:29.000Z",
+      "excerpt": "创作者分成可达100%，18亿下载的韩国手游发行商入局AI短剧 白鲸出海",
+      "section": "drama-news",
+      "rankScore": 0.693426,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "da3f1f889a6fb2b0",
+      "title": "ADC 106th Annual Awards Adds CapCut AI Filmmaking Category - Branding in Asia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZkczbFhQaHlZNWttbmktTVFmZHhISDFwQU1BWk95eXpwUW5nUEJGUzFSbkJOVldPWThBZjdyTkttaHJrbDdqdjZLNFYwdWZibHlpcmRBYUNkVlNYY1JLdS1UX0NTT05jTmZPNkJSa1JjT0dIbnhyd0lwaHZLR01tMDN0X1FfSGZSTWpIWmROdWdfc2U5?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-15T02:34:56.000Z",
+      "excerpt": "ADC 106th Annual Awards Adds CapCut AI Filmmaking Category Branding in Asia",
+      "section": "drama-news",
+      "rankScore": 0.666683,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "1c28315930b174d6",
+      "title": "零基础报名AI短剧制作班，真的几天就能学会吗？_上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84cXJNemFKemFUaFg3cEVpTEtFRUUtTW42VWpmRllxZGdYcjFtd3UxTW9DSWZKU18zajNhblZPOTFJQUIyOTdONzJqQUpnVTFXblJaQW5hVGI?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-14T11:19:20.000Z",
+      "excerpt": "零基础报名AI短剧制作班，真的几天就能学会吗？_上观新闻 上观新闻",
+      "section": "drama-news",
+      "rankScore": 0.539516,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "3dbc21320b70b481",
+      "title": "Beyond Fest Denounces ‘AI Filmmaking’ In Post Online - mxdwn Movies",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWYwUVQzYWpEcVRtZ0tpTl9ZMjU3UTNrT2QySnctajUwenBfMWNyRm10b2MxS2tiZGxRYTBnUVdJRUU3UzVxVmk3dHhhWURRNWliN3JZZ0w1QjRydEJjNFlWMU1YWG1IOVc3UTUzTnRUQ2l0LUJLY0pVQUpzX2F0UmpKNEFTQ1M40gGOAUFVX3lxTFBQSkIwTExrUE14eUM1Z3F1cXBfeE5oYkttSWNQandEZHh6MVFmZTVaX2ctWnpBRExNZjJ0WkdHandDZU1aSTBIZE9fT21kOHp2ZFFBTFlFTkIwdGJFYlI5dHBzTnNERFFaQjlWYlJSTExidnNma040dHVRdUpaek1Zd0dhZmxrNEV6VFJvaUE?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-14T04:05:29.000Z",
+      "excerpt": "Beyond Fest Denounces ‘AI Filmmaking’ In Post Online mxdwn Movies",
+      "section": "drama-news",
+      "rankScore": 0.479259,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "ecb9a121c92ec73d",
+      "title": "PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost - FinancialContent",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdE40OHY4eS1lc1lUM0plODRzY3NKYnRsMjI0RFQxbGxvTEMzcGd4RlBmaEM4cE1YWlFXZXM5bk1uSjV2MVlpUjAtc3FVVktnNnU3Q05TcGV4YnpZT255aWJfalJ4aktOVi1BR1k0Y1RyamNBQVBKUmc0c2lCa3NtRDVuVEduM3lTb3BIc1Qta245OGJqT0RGU0tSMXdBZWJ3bXlTYll1SWxhdXktTEwtVHA0a3BEOGZWSHg3NXV1YnloMVQ5c1Jtc1RscmRJb2F0cC01dzNTQ29zSUJXVWFQaw?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-15T03:31:00.000Z",
+      "excerpt": "PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost FinancialContent",
+      "section": "drama-news",
+      "rankScore": 0.4384055,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "2a6c98a79ebfb771",
+      "title": "华泰证券：AI短剧商业化打开美妆增量新空间",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NaTdESDJjeWdrMnRTRkZSdUZWdm0tRkdNMDZCdGNPZ0d4ekFldEJCVHZqRGoyc2dzc3VoTDdGSGVrZ2xVVk8wZzR2WQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-15T00:03:03.000Z",
+      "excerpt": "华泰证券：AI短剧商业化打开美妆增量新空间 手机新浪网",
+      "section": "drama-news",
+      "rankScore": 0.41963220000000007,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "f0abcf4a99779378",
+      "title": "Ideogram 4.6 open weights are now available in ComfyUI",
+      "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+      "source": "drama-comfy-tutorials",
+      "publishedAt": "2026-12-15T00:26:18.000Z",
+      "author": "Rob",
+      "excerpt": "A new cutting edge Open weights image model — text to image and image editing — new Magic Prompt and Snapback nodes for precise edits — Ideogram 4.6 runs natively in ComfyUI.",
+      "section": "drama-tools",
+      "rankScore": 1.012154,
+      "editorial": {
+        "kind": "release",
+        "evidence": "fulltext",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "d2d938a27926ec6f",
+      "title": "v0.49.1",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-15T02:51:13.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.49.1",
+      "section": "drama-tools",
+      "rankScore": 0.9565907,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "cebb9a979a270a65",
+      "title": "v0.49.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-15T01:20:26.000Z",
+      "author": "github-actions[bot]",
+      "excerpt": "Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image.",
+      "section": "drama-tools",
+      "rankScore": 0.9385597,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "af602c6aadb465bb",
+      "title": "刚接入阿里又迎来快手！字节即梦AI上线老对手可灵4.5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SSkVPNzI4aXdpUzhRV25RTlZjbGJxaG0zX0hTa0pRQzNMck5mQmg4OXdSVGhkeHdRRVZ5Vno4WFRZN0tFSWE4d0pkWDRBaHZCa3NCNlY0RUg?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-15T05:09:00.000Z",
+      "excerpt": "刚接入阿里又迎来快手！字节即梦AI上线老对手可灵4.5 驱动之家",
+      "section": "drama-tools",
+      "rankScore": 0.688081,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "b59ced94bc1fa63d",
+      "title": "可灵AI发布Kling 4.5 Preview：支持45秒直出视频、多语种自然对白与“样片模式” - SmartHey",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtZEVSVkJ3Y3BPRWdTT0p4QzRaMV9TRDB6WE80QS14RnJpdnFIVFJJRmltMHB5TFR2RF9VendZRF9rZ3B5ZzVSYlI2cTFJbktIcC1sNjg4S216T0pxVFE?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-15T02:21:00.000Z",
+      "excerpt": "可灵AI发布Kling 4.5 Preview：支持45秒直出视频、多语种自然对白与“样片模式” SmartHey",
+      "section": "drama-tools",
+      "rankScore": 0.664748,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "44701dca007c7bff",
+      "title": "Protoface Launches the Cheapest Seedance 2.5 Flash API From $0.06 per Second, Adds 1080p and 4K Support - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV2JLTjBDQktEczZMM1JnZFFyanVLWEhQY2preUplSm9uUERyOUhWMC05UjRZNjFBV1pmUlF3OWlLTzZRcURHQ2lSVXI2eTJqUXBrWkswQ3ZCSFNCYVlsWFQ3VVltdUdBNnAydUV3bGJuRGtIZzFIQzJxUzExNFFiUXJmYm1XTnRsZHN2Q08yQTdNeFFOc3o3ZzY2WWZOUWtsbE91cTV4dWxIcHo0M0hPbFM2LThlSVRManU2MDd0emJVZHVtS25kWE82UGtxZXd2TjZPemZlNFlESjV6QVFjbmdVWVBCMXhha2xRSmt3?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-14T13:43:14.000Z",
+      "excerpt": "Protoface Launches the Cheapest Seedance 2.5 Flash API From $0.06 per Second, Adds 1080p and 4K Support The Detroit News",
+      "section": "drama-tools",
+      "rankScore": 0.559502,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 6/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 6/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}

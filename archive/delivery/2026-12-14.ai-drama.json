@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "scheduleId": "ai-drama",
+  "recipients": {
+    "me-mail": {
+      "status": "sent",
+      "at": "2026-12-15T06:34:49.044Z"
+    }
+  }
+}
