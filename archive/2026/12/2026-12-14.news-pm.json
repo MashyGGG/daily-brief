@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-14",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-15T08:34:10.951Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "cd27cd5512f16959",
+      "title": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
+      "url": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-15T07:49:24.000Z",
+      "excerpt": "這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。",
+      "section": "news",
+      "rankScore": 0.812442
+    },
+    {
+      "id": "570b3597c51c6782",
+      "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
+      "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-15T06:17:36.000Z",
+      "excerpt": "17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。",
+      "section": "news",
+      "rankScore": 0.755949
+    },
+    {
+      "id": "25ad4d8d63b86387",
+      "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
+      "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-15T04:27:03.000Z",
+      "excerpt": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
+      "section": "news",
+      "rankScore": 0.687918
+    },
+    {
+      "id": "ac828eda8ece43b5",
+      "title": "日本首相在二十国集团峰会微笑与习近平握手 发言时批判中国",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261215-%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E5%9C%A8%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E5%B3%B0%E4%BC%9A%E5%BE%AE%E7%AC%91%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8F%A1%E6%89%8B-%E5%8F%91%E8%A8%80%E6%97%B6%E6%89%B9%E5%88%A4%E4%B8%AD%E5%9B%BD",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-15T07:41:54.000Z",
+      "author": "东京特约记者 楚良一",
+      "excerpt": "日本首相高市早苗当地时间12月14日在美国迈阿密举行的二十国集团（G20）峰会上，主动走向站在美国总统特朗普身旁的中国国家主席习近平，面带笑容向习近平伸手示意握手，习近平主席面带一丝微笑，与她握手。而在她所进行的约4分钟的演讲中，她接连发表不指名批判中国的言论，其中包括：试图以武力和威胁单方面改变现状、任意限制重要矿产出口、不透明、过度补贴等非市场政策和做法所导致的产能过剩等问题。",
+      "section": "news",
+      "rankScore": 0.673188
+    },
+    {
+      "id": "71780805a99146ca",
+      "title": "“双11”也不再买买买，中国国内消费持续低迷",
+      "url": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-15T04:41:34.000Z",
+      "author": "MURPHY ZHAO,艾莎",
+      "excerpt": "数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。 The New York Times 预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。",
+      "section": "news",
+      "rankScore": 0.638781
+    },
+    {
+      "id": "9443ba318e1d1417",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-15T08:08:27.000Z",
+      "excerpt": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
+      "section": "news",
+      "rankScore": 0.618123
+    },
+    {
+      "id": "b445cb3063aa5fc8",
+      "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-15T08:24:43.000Z",
+      "author": "Julia Kollewe",
+      "excerpt": "UK’s biggest pharmaceutical company extends its portfolio of rare disease medicines Business live – latest updates AstraZeneca has struck a $11.2bn (£8.7bn) deal to buy the US biotech company Rhythm Pharmaceuticals, which has developed a drug for patients with rare conditions causing “insatiable…",
+      "section": "news",
+      "rankScore": 0.556117
+    },
+    {
+      "id": "04d79488e4ca6f5f",
+      "title": "Sudan’s army bombs RSF military headquarters in Nyala",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-15T08:20:16.000Z",
+      "excerpt": "This is a breaking news story.",
+      "section": "news",
+      "rankScore": 0.554291
+    },
+    {
+      "id": "e8f956bf8a920434",
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-15T07:28:17.000Z",
+      "author": "Jin Yu Young",
+      "excerpt": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+      "section": "news",
+      "rankScore": 0.532964
+    },
+    {
+      "id": "1ff45baa67edd023",
+      "title": "China’s investment on course for biggest annual drop",
+      "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-15T07:36:29.000Z",
+      "excerpt": "Slowing industrial growth and weak demand point to signs of strain in export-led model",
+      "section": "news",
+      "rankScore": 0.469287
+    },
+    {
+      "id": "e188fc043a26ce9b",
+      "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+      "url": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-15T07:04:54.000Z",
+      "author": "Trish Bendix",
+      "excerpt": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
+      "section": "news",
+      "rankScore": 0.45795
+    },
+    {
+      "id": "426af35c710a9848",
+      "title": "【理响中国·幸福有“理”】在AI浪潮中乘风破浪",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxeThDVUhUUnJ0S21fdmlsME5IcERFR19LTU9ab1hldjV6N0tZVE5mUUg0QjNhZUJyc1Q2bXQ1ZFk5d0tlQy1YNlBoLVFCeGRvWVljQ19vOWc2cmtlN3JOYUJHOA?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-15T08:04:05.000Z",
+      "excerpt": "【理响中国·幸福有“理”】在AI浪潮中乘风破浪 光明网理论 AI来了，中小学课堂应该怎么“变”？ Sohu 教育观察｜在人口结构变化与AI浪潮中，重塑基础教育 新京报 [忠武路上] 人工智能（AI）时代，若设计升学制度 매일경제 媒体关注丨世界未来学校联盟在沪启动，探索数智时代如何开展学校教育 华东师范大学",
+      "section": "news",
+      "rankScore": 0.410739
+    },
+    {
+      "id": "ffd65c0eb4591042",
+      "title": "黑龙江省双鸭山市政府原副市长李世芳被查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749058.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-15T08:29:55.000Z",
+      "excerpt": "中新网12月15日电 据黑龙江省纪委监委消息：黑龙江省双鸭山市政府原党组成员、副市长李世芳涉嫌严重违纪违法，目前正接受黑龙江省纪委监委纪律审查和监察调查。",
+      "section": "cn-news",
+      "rankScore": 0.767594
+    },
+    {
+      "id": "090417c774a3fe15",
+      "title": "“涨”潮来袭！电脑、手机、游戏机，全球大涨价！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748759.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-15T03:21:16.000Z",
+      "excerpt": "AI算力建设热潮之下，全球芯片产业资源分配正在发生明显倾斜。大量产能优先供给AI服务器芯片，传统存储芯片供给随之收紧，涨价效应顺着产业链层层传递，终端消费者、消费电子厂商、车企都在承接由此带来的成本压力。",
+      "section": "cn-news",
+      "rankScore": 0.647436
+    },
+    {
+      "id": "cc826200dbdb885c",
+      "title": "钢花起处百花春——辽宁经济向新向优向绿发展观察",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749066.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-15T08:30:31.000Z",
+      "excerpt": "钢花，是辽宁最深的记忆。炉火正旺、铁水奔流，那是工业长子最骄傲的模样。如今，钢花正盛、百花齐发。近年来，辽宁老工业基地把厚重家底盘活、升级，因地制宜发展新质生产力。",
+      "section": "cn-news",
+      "rankScore": 0.628308
+    },
+    {
+      "id": "26526ad341e63b37",
+      "title": "LG Innotek投资1.05万亿韩元扩建FC-BGA基板产能",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oa2tGUGsxLUhmcUVsZWN5XzN1T2tkeXlaaDU4akdkVF9zV1NfZzkwZElqWjlFYTRzZWJxSXpCNUQxNGFpMW5VVUNWWGpwd2hoa3A1U0tDVlQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-15T08:20:45.000Z",
+      "excerpt": "LG Innotek投资1.05万亿韩元扩建FC-BGA基板产能 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.6238
+    },
+    {
+      "id": "57b9e126fcc3e190",
+      "title": "G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NR3ljMUkzR3BSUWctSmhpWTlsaGVWU2F6RE44TDVZRlNCaDlfbUtoQWg5bUZVOTNuUi1YdlQ4Q1p5U01Za1ZGWHo5azBSeXVTRzRDMHlTazJ4Y1hpaUJsTg?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-15T07:45:28.000Z",
+      "excerpt": "G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？",
+      "section": "cn-news",
+      "rankScore": 0.607516
+    },
+    {
+      "id": "110e927afae1e2f2",
+      "title": "渝万高铁进入试运行阶段",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2pDUVd3bzJDd19VOW9ITUdXQzhfNmFJZ2VNalpKcFRUYnlLLUJLaWJTYnhCM0gzV2Nia2taTnM1dWlZLUhaY2prMWc4Z2xjSVFlTHh3dS1tQUJYUWQ5S3M2RGNOVm9zX1hzOWRQaVlBRUVnWDIyTEltcWtPQktnQVoyTTRqQQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-15T06:54:50.000Z",
+      "excerpt": "渝万高铁进入试运行阶段 新华网",
+      "section": "cn-news",
+      "rankScore": 0.519241
+    },
+    {
+      "id": "324d2b81cfe86186",
+      "title": "中國內需疲軟 11月社會消費品零售總額年增0.5%",
+      "url": "https://www.cna.com.tw/news/acn/202612150164.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-15T06:53:21.000Z",
+      "excerpt": "（中央社記者李雅雯上海15日電）中國國家統計局最新統計資料顯示，今年11月社會消費品零售總額年增0.5%。官方解讀，商品零售額成長速度放緩主要受到汽車等商品拉動效應減弱，耐久財有一定的消費週期。",
+      "section": "cn-news",
+      "rankScore": 0.518633
+    },
+    {
+      "id": "1fefd1b82706cc7f",
+      "title": "Chinese rescuers relocate 7,500 as Gansu quake exposes fragile state of rural housing",
+      "url": "https://www.scmp.com/news/china/politics/article/3378136/chinese-rescuers-relocate-7500-after-gansu-quake-fragile-rural-housing-draws-attention",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-15T07:23:59.000Z",
+      "author": "Caroline Lin",
+      "excerpt": "Online commenters in China have paid tribute to victims of Monday’s Gansu earthquake, while expressing surprise at the housing conditions of residents in the disaster zone.",
+      "section": "cn-news",
+      "rankScore": 0.4648
+    },
+    {
+      "id": "88972ffc74a3f262",
+      "title": "问界累计交付突破126万辆：鸿蒙智行“五界”矩阵同台亮相 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUlhZTZveUtob1VVNW91bDdRNEpHR1pVazJQSFdBXzhlSFNxd3JwR3F6bjJBWjk4bU8tU0xzdGxLZEw3SHBEb0lndXA4TEhsVnQwZVJ6Qk5IeDhDV1dRbHJ3NXU4RlN0OERsb3pOUWRsR3ViZ0tnUThJWjBwaDR3ZzVvN0xLVmZf?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-15T07:00:51.000Z",
+      "excerpt": "问界累计交付突破126万辆：鸿蒙智行“五界”矩阵同台亮相 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.456496
+    },
+    {
+      "id": "8e225d460d07387d",
+      "title": "迈阿密G20首日：俄乌战争成焦点 川习明日再会",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOVnE5T1djVVRtNGFEMm0wS1JtbmJGN3pVOW12ZVVZNWh3WGRhd21DUDZaMmRuRE1HelI0dlJWLXRfTDVjY0RlZUhNT1c4XzNTRkNYa0pPVHR0REZTOW5Hek9oUk91aU1WOEZXSjVWQTBfX1MzSnh0VGNsajB2WDkxQU93Y0x5ZGF4SEdVWVJMT0NSRzg3V2l2VTU0LVpReWZOaUlyQ2pib0Q2ZDA1UTk1cXJlenVxU0tnVGJXaDduYUhHajRfLXVmdjJYR2l1dW5BMFRPcTlLcFhpdzQyVUVkTWQySW8tdzNlMkVrb1pWQ0c5NnAwSXVxaFZReVdtdGxKbDVBNEJfWUxzOTV0V0NkV2NGci1DT0owc2tYMzYtRm9fUGVubUHSAaYCQVVfeXFMUEVvYlBKTE9hMFItQTVSTUR2Qy13a0hFYy1hMUZYX0JuYjQxLWlMeFpqZFBPR1JFejJsVjRmWTI3ejA0WE1selZ6aUtpVnM4MllSRndXbGpVd0tRak5wN3NnZm1tZXlQNXFTd0lnMmJoTnpGdFdjaVVaYlhXS09Ua0xzMENlYzJXQlh1RXd0R0NUZlM0YWd4eUN2ZV9QdE81cy1MQzdPb2pXb1ZPTDZyZ2lqZmxBOWNBWEFlaC1rQk1XdzNfczJGaF9LUmh3VV9fQllCWEpyazl0WHZTQWV5cVRVb2M3ZWpJcm5IRnllLWlKUG1uTG5wakpLZU9NbjY1UnNqR3lSWmdmbGJSZlBVbHR0cE1sN1NSR3VFVTVEa1BqREw2QXJn?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-15T07:53:03.000Z",
+      "excerpt": "迈阿密G20首日：俄乌战争成焦点 川习明日再会 DW.com G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？ ThePaper.cn 共谋全球治理共商全球发展--国际 人民网 习近平G20讲话：防范化解金融和新兴技术领域风险 让科技创新赋能千行百业 财新 【学习小组】从深圳到迈阿密 光明网",
+      "section": "cn-news",
+      "rankScore": 0.407344
+    },
+    {
+      "id": "08a52f5575facdee",
+      "title": "西部战区官兵驰援会宁抗震救灾一线",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749060.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-15T08:26:09.000Z",
+      "excerpt": "昨天(14日)早上5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米，甘肃白银、兰州、定西等地有较强震感。",
+      "section": "cn-life",
+      "rankScore": 0.835057
+    },
+    {
+      "id": "165062b368059e19",
+      "title": "冬季登山，莫忘安全细节",
+      "url": "https://www.chinanews.com.cn/life/2026/12-15/10748944.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-15T07:52:17.000Z",
+      "excerpt": "冬季登山，莫忘安全细节(健身服务站)",
+      "section": "cn-life",
+      "rankScore": 0.678513
+    },
+    {
+      "id": "9de327944050667e",
+      "title": "福建医保新规！取消门槛 ，账户有余额就能共济",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR3o2Q0NsdnEyZUNNc1N1R2NSc25XY2F6UmxQdUY1TExVRU5jS3dfZUI0cGlaS1pMVWRGUzlLYjN5NVg0d3AyTjl0Yks0enpvTGZyY040bW9TUTUzNnVIRndwLTRoZDNGdFFDVWRjQW1GZC1oSjBOcFlJN2k4cUhQTFVvZ1NXVXJpWlF3UFNpbzN2dTFNZkp1UFFVSkJPS2dZTmd3VEYtandKcWJocms5Qno3WnZiSVZ2eGl0V3NqQmd1eUNnLXlILTYzWTkweDBpNTItY3JFYWo?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-15T08:22:05.000Z",
+      "excerpt": "福建医保新规！取消门槛 ，账户有余额就能共济 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.624416
+    },
+    {
+      "id": "d928d07a2b19e290",
+      "title": "多家民企驰援甘肃会宁地震灾区-证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rTTZsNExNTVdBbE1FZzBpY3d5dmpuQmlsUW5YRmRwUGh3WTRhRW83SzNzN0xTd2JkUExrbEtHeUJBb3FJR1R6TkZNc2pqWjBvN2FIMS1ieWZ6Y0V0TFE?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-15T07:33:00.000Z",
+      "excerpt": "多家民企驰援甘肃会宁地震灾区-证券之星 证券之星",
+      "section": "cn-life",
+      "rankScore": 0.601762
+    },
+    {
+      "id": "757b3275cbd5a467",
+      "title": "东北能源监管局扎实完成2026年资质许可条件保持常态化监管阶段性任务",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GVE1INHNpQXk2QnhWQUlpcFpPcWNLUXNPTHRhenhPeWdUcUN2YXpjaDFSdmJLSFNTNnpCbk9MTzJ0Y3hfRjBHTzhVbWx6QzFVeHJtM3lTODVPMUI1LXQ0QTRMU3R5ZVg1bGJYY012MGxVVFBsdW5iaTR3?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-15T08:21:35.000Z",
+      "excerpt": "东北能源监管局扎实完成2026年资质许可条件保持常态化监管阶段性任务 国家能源局",
+      "section": "cn-life",
+      "rankScore": 0.554831
+    },
+    {
+      "id": "4b7f8f0d743b05eb",
+      "title": "Stellantis NV就高田气囊召回事件与法国消费者团体达成交割协议 提供者 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pams3TWMtcV9KSGhheXZXWmJraEtHaDNxWXcyM3BMVEpmdkY5dkFXbjFvS0VzV0llVTVTQlhvckpNMklqb1BKeGp6Si1feTlUZ3lUd3lkbm5zZG04WVUyZnVWc09Qc2xPNVJXOU9JMFd0d0xNNFpn?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-15T08:01:00.000Z",
+      "excerpt": "Stellantis NV就高田气囊召回事件与法国消费者团体达成交割协议 提供者 Investing.com 英为财情 Investing.com",
+      "section": "cn-life",
+      "rankScore": 0.478088
+    },
+    {
+      "id": "dea89f59ef2db98d",
+      "title": "跟风禁欲挑战可提战力？医破精子吸收迷思：频射精降前列腺癌风险",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQRGVVQngtd0Y2Smhvcm1yT05YblNUZzdxZHFEU0E1V01LOVJDVWRfWEhzOWZDNTlxRnROclM3R3QtUXNVMGI2aHFuejlkY3lCYlYzY2lLWENvX3VxZkVFVTczbXFRbWs5YlZkOEpmdEk3N2Z6Z1dzcjVCTTBVR2lMYkpDWTAzeEVrZXBMbGt0cHVwOEhOQTVTbGpOQzQzQ20zQkh3cjRhTVd4cWxOZWYtbmxBUnBwem0xdEowYm9PdHRFYUtGbG9FajhqYngwSVR2Q042dUhPX3MyQ3IzLXBZTnhpZTlvLVVUcFZqMDNQc2NTMm5tQ2p2YUpBNzJhM05ndGFRSEVTV0wtYUVGMXJneEItdmE0YzhIeWljWXBldlVjSXhyYnZUeUFFVDl6c3VreDZ4WE9haV9FWWNJZ0sxd0lVOTlBUlJBUnRjM1h2Y20wTWJub1BjQ3k2REtZamU2dHZUSmlFT1NwazRnZEg0MXFZUnRKQnIwQ3JUMWFzeDZPV29GTkxEcW5JNmtlVDRsQmtaMEg0V1NfZnR0X2hpQWpyM3d4RVk1NGZ6QWJ5aTdzdDhl?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "跟风禁欲挑战可提战力？医破精子吸收迷思：频射精降前列腺癌风险 香港01",
+      "section": "cn-life",
+      "rankScore": 0.477729
+    },
+    {
+      "id": "ce236427b4b46455",
+      "title": "贵州：计划到2030年 力争劳动年龄人口平均受教育年限达到11年",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SMmdtQ1g2b2tZM1M1bjlHOEVqcmk4aXdCVnVZUjRUa3I4LWxJTF9rX2lDMWFiNXBNWmwxOFU0YUI1ZTNoRGJFdU8yVi1sbUFqMVcya2xVSUthUnQtZm9ZeGNES2NOWHY0VGc?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-15T08:18:21.000Z",
+      "excerpt": "贵州：计划到2030年 力争劳动年龄人口平均受教育年限达到11年 中国新闻网",
+      "section": "cn-life",
+      "rankScore": 0.415128
+    }
+  ],
+  "warnings": []
+}
