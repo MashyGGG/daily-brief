@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-15",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-15T16:12:28.607Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "a2628ca602cea967",
+      "title": "普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+      "url": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-15T09:25:34.000Z",
+      "excerpt": "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。",
+      "section": "news",
+      "rankScore": 0.704363
+    },
+    {
+      "id": "a9cb56855def4882",
+      "title": "美贸易代表称有信心贸易休战协议将会延期 指个人倾向较短期限",
+      "url": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261215-%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BB%A3%E8%A1%A8%E7%A7%B0%E6%9C%89%E4%BF%A1%E5%BF%83%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%B0%86%E4%BC%9A%E5%BB%B6%E6%9C%9F-%E6%8C%87%E4%B8%AA%E4%BA%BA%E5%80%BE%E5%90%91%E4%BA%8E%E8%BE%83%E7%9F%AD%E6%9C%9F%E9%99%90",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-15T15:29:35.000Z",
+      "author": "弗林",
+      "excerpt": "美国贸易代表格里尔（Jamieson Greer）周二在受访时表示，有信心美中双方会在明年1月10日现行贸易休战协议到期前将其延长。格里尔补充说，其更倾向于进行短期续期，以确保中方能持续遵守协议条款。",
+      "section": "news",
+      "rankScore": 0.688085
+    },
+    {
+      "id": "a1a61bc653c1b112",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-15T15:28:02.000Z",
+      "excerpt": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "section": "news",
+      "rankScore": 0.618889
+    },
+    {
+      "id": "5460173b28ef55f7",
+      "title": "白宫是如何说服英伟达让黄仁勋复职的",
+      "url": "https://cn.nytimes.com/technology/20261215/jensen-huang-nvidia-trump-jay-clayton/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-15T04:41:02.000Z",
+      "author": "MICHAEL S. SCHMIDT,TRIPP MICKLE",
+      "excerpt": "知情人透露，国家情报总监克莱顿安排一名英伟达律师与万斯的国家安全顾问西姆斯取得了联系。西姆斯告诉这名律师，黄仁勋没有对国家安全构成威胁，也没有受到司法部调查。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋在众议院情报常设特别委员会的一场闭门保密听证会上作证后离开国会山。",
+      "section": "news",
+      "rankScore": 0.558726
+    },
+    {
+      "id": "aea295caafde3d3c",
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-15T16:01:43.000Z",
+      "author": "Jeffrey Gettleman",
+      "excerpt": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
+      "section": "news",
+      "rankScore": 0.557609
+    },
+    {
+      "id": "6855b68b01e19a3c",
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-15T15:53:26.000Z",
+      "excerpt": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+      "section": "news",
+      "rankScore": 0.555768
+    },
+    {
+      "id": "76e608126f96e171",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-15T15:51:06.000Z",
+      "author": "Jakub Krupa (now) and Tom Ambrose (earlier)",
+      "excerpt": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit…",
+      "section": "news",
+      "rankScore": 0.55525
+    },
+    {
+      "id": "f855e073dc411a35",
+      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-15T15:47:16.000Z",
+      "author": "Yan Zhuang, Qasim Nauman and Claire Moses",
+      "excerpt": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+      "section": "news",
+      "rankScore": 0.485098
+    },
+    {
+      "id": "9e061876184d467f",
+      "title": "UK government scraps low-emissions hydrogen target",
+      "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-15T14:01:14.000Z",
+      "excerpt": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’",
+      "section": "news",
+      "rankScore": 0.46448
+    },
+    {
+      "id": "818e1fa18005b17f",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "source": "npr-news",
+      "publishedAt": "2026-12-15T12:31:01.000Z",
+      "author": "Brittney Melton",
+      "excerpt": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+      "section": "news",
+      "rankScore": 0.446938
+    },
+    {
+      "id": "5fe7c33663852eaa",
+      "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzVtbTl2cEUtNm5iQnpRbEJ4dXJ5WmRMWHF5RV9FdFd4RmNvdnAzMzB4NWZZOVA2US1aY0k2SWUxQUwxM29yOXNfdEZ6TTY5WTg3ZGFNRTZEY203SVlIWE1IZmtyQzNXZHAyQ1RJbVRpYXB4MUoxUDFDN0VxT2ZBLVhkN2UzTW9jTGNETjNlNlE0eEtlSnMwZ2R3?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-15T16:03:41.000Z",
+      "excerpt": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 新华网客户端 白俄罗斯称俄乌计划15日至16日进行大规模战俘交换 央视网 新浪网· 手机新浪网 【俄乌开战】为年终佳节停火 俄乌今明大规模换俘 诗华日报 俄罗斯和乌克兰如何进行了有史以来最大规模的换囚。 Vietnam.vn",
+      "section": "news",
+      "rankScore": 0.418534
+    },
+    {
+      "id": "efd5dbc2dcc5baf9",
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "excerpt": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+      "section": "news",
+      "rankScore": 0.377921
+    },
+    {
+      "id": "1b02224175e7c7ec",
+      "title": "我国将深入实施“三北”工程集中攻坚行动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-15T15:38:21.000Z",
+      "excerpt": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+      "section": "cn-news",
+      "rankScore": 0.759572
+    },
+    {
+      "id": "f7e7d34078f7f021",
+      "title": "中国自然资源部将统筹制定24种战略性矿产探矿权出让计划",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749211.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-15T11:05:02.000Z",
+      "excerpt": "中新社北京12月15日电 (记者 庞无忌)中国自然资源部矿业权管理司副司长胡斌华15日在北京称，近日印发的《自然资源部关于规范矿业权管理有关事项的通知》(简称“通知”)首次提出探矿权出让计划管理制度，自然资源部将总体负责24种战略性矿产的出让工作。",
+      "section": "cn-news",
+      "rankScore": 0.737519
+    },
+    {
+      "id": "f6f5980db89a6688",
+      "title": "全市法治政府建设工作会议召开",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdFA0VW5HRUsxMm5oRENXUDUzdVV5UFM3c3F6TTRFTk93TkVhMHBHTlAzRmQyd3FFRGdWNUFNLWotYnJTU204amNMa3JGOVNpRkZKbjI2YlREb01OM0RuZw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-15T15:13:00.000Z",
+      "excerpt": "全市法治政府建设工作会议召开",
+      "section": "cn-news",
+      "rankScore": 0.615131
+    },
+    {
+      "id": "412b2e98b825e805",
+      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-15T14:36:35.000Z",
+      "excerpt": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
+      "section": "cn-news",
+      "rankScore": 0.606027
+    },
+    {
+      "id": "e4134c51ad09fa12",
+      "title": "卡地亚咖啡闹笑话，中英文菜单同步印错",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZOE1TdnBNVTNPVTQ1blNCTWctcnNZTGFpbk5NYTR5dmN0cHVxZUR3Ny1yeUgwZUEyM3htdFVkbGJOcVNiQi1VUWJVZUpJRU4xb0tQcjJXSUdua1dKRWxjZg?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-15T14:01:56.000Z",
+      "excerpt": "卡地亚咖啡闹笑话，中英文菜单同步印错 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.597364
+    },
+    {
+      "id": "3da85b8498e29819",
+      "title": "第一观察｜习近平主席为中欧关系指引方向",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUhoVVBxRGc4WGZjUHMtczhrTjFtem5uckFwbFhhU3FibzVjdUJYU2VXTzlxaUc2bzJOMU1QdURVcXJKOXU5dVZSU1c4b3VjMngzcjYydWFaWVUtNTVrblZIZXE5cEw1UVRUdXhuTW93MU1GUURQZG54eDVGaWNfNW1UYkwzUFZBMm1Ib2hR?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-15T14:50:40.000Z",
+      "excerpt": "第一观察｜习近平主席为中欧关系指引方向 新华网 习近平会见德国总理默茨 北京市人民政府门户网站 时政新闻眼丨G20迈阿密峰会外交启幕，习近平首日会晤三位欧洲政要 中国青年网 在G20，中欧找到四个“不得不合作”的理由 中国日报网 新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩 新浪新闻_手机新浪网",
+      "section": "cn-news",
+      "rankScore": 0.54182
+    },
+    {
+      "id": "08ceabbcbff3026b",
+      "title": "Draft G20 declaration drops US trade push resisted by China, Brazil, developing countries",
+      "url": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-15T15:15:20.000Z",
+      "author": "Igor Patrick",
+      "excerpt": "A draft of the G20 leaders’ declaration circulated in Miami on Tuesday morning leaves out US-backed language loosening a core trade rule that China and Brazil had fought to remove, according to a copy obtained by the South China Morning Post.",
+      "section": "cn-news",
+      "rankScore": 0.478889
+    },
+    {
+      "id": "3d95a0f955998eb5",
+      "title": "香港推進發展黃金市場 擬建500噸黃金倉庫",
+      "url": "https://www.cna.com.tw/news/acn/202612150229.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-15T09:19:42.000Z",
+      "excerpt": "（中央社記者張謙香港15日電）香港正逐步推進發展黃金市場，最新行動是黃金交易所計畫設立容量達到500噸的黃金倉庫。",
+      "section": "cn-news",
+      "rankScore": 0.468272
+    },
+    {
+      "id": "3c613bc0e165c07f",
+      "title": "消费提质扩容、科技向新攻坚，深市公司响应中央经济工作会议部署 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjdjWFpGakcwd2lrTnROYkplTlBzU3FjLXM5cFlQMWx2SVhhU2gxdFFNU18tdEt3VzJ2MmpQWGRGdGpZMWIzZ3ZoVjhfUC1rQVA0VlVoSU9KMVVOTHlTdElqOXNyTk1wWTlWNHp5Zk5oLUxzS2kyT01lQXhHVlA0TXVQNWwzN3hmTFd6bA?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-15T14:14:00.000Z",
+      "excerpt": "消费提质扩容、科技向新攻坚，深市公司响应中央经济工作会议部署 21财经 定调2027 中国经济这样干！扩大内需与就业优先协同推进 新浪财经 促进民营经济发展，中央经济工作会议释放有力信号 中国经济网 世界变局中，看见中国经济的确定性力量 上海热线 从“花钱”到“花好钱”：财政政策为何强调“有效” 中国青年网",
+      "section": "cn-news",
+      "rankScore": 0.466963
+    },
+    {
+      "id": "9b1495edef9c586a",
+      "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6VUxGTV9xNjhzNlF5ckV3NE1xeVNsY1FMbVZDRTFGUHVMcVdaRmZUQ0pnLV8wMEhFSmxXR1dFV0Vxa2MyRXhjSGhVMjk1SFU4N01IelpkM200S2NDVTZpMGtsRjY2WkMy?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-15T14:33:35.000Z",
+      "excerpt": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性 中国新闻网 记者手记丨从三个关键词读懂完善全球治理的中国主张 新华网 G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能 美国之音 学习手记｜“各国共同发展才是真发展” 新浪新闻_手机新浪网 【Bilingual】习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） 北京市人民政府外事办公室",
+      "section": "cn-news",
+      "rankScore": 0.403518
+    },
+    {
+      "id": "f845911ed404eb93",
+      "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-15T14:35:05.000Z",
+      "excerpt": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+      "section": "cn-life",
+      "rankScore": 0.807536
+    },
+    {
+      "id": "6274d58b51326676",
+      "title": "新民帮侬忙 民生直播",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoejd1bjBDX0hxdUtOblRiWE5DUFRERm1WdE1PSXhGZkRlcGdFN2Y0dlpTN1lfSURxdTNIaEpTTkVEVVZOSWRIdURPSHFHenlDeEFUZkNLSzdFTWhfUGc?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-15T15:35:00.000Z",
+      "excerpt": "新民帮侬忙 民生直播 上观新闻",
+      "section": "cn-life",
+      "rankScore": 0.620631
+    },
+    {
+      "id": "3936886c8d57dafb",
+      "title": "甘肃会宁地震灾区6000余户停电用户已全部恢复供电",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OOTQ3ZVRZS3BKM3RKalNQODVFMUVnX1NUZmUxRmJvV09iQ3gxM3BxYmlIemlQT3hHZVJ3QmpCR1BUM1BRZ1BsMDRqWU1NcjNJQUpCQVpYNFB5TzF4WU9ZcUxtdGFCaXF1a1Z0eVFjWXA?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-15T15:09:44.000Z",
+      "excerpt": "甘肃会宁地震灾区6000余户停电用户已全部恢复供电 中国科技网",
+      "section": "cn-life",
+      "rankScore": 0.614314
+    },
+    {
+      "id": "9b9c263b878a4d75",
+      "title": "用废弃鹅毛自制羽绒服，有风险",
+      "url": "https://www.chinanews.com.cn/life/2026/12-15/10749027.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-15T09:32:35.000Z",
+      "excerpt": "用废弃鹅毛自制羽绒服，有风险",
+      "section": "cn-life",
+      "rankScore": 0.588918
+    },
+    {
+      "id": "49f61ee77b13349b",
+      "title": "陈埭镇开展安全生产和消防安全常态化夜查行动",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZjVMbkl4NXU5YU1aRkRXNWY2dWQ0NFlrSnRlOHA2Y21ERjBCemlsbXdydEdlVl90bTlJU2RxcWRDc1V3YXcyQmVVV19ia0cxUzloRWJBY285VV94cFBQZ3cxLVRsTWN3TWNUS1JFcHFOUlda?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-15T12:02:00.000Z",
+      "excerpt": "陈埭镇开展安全生产和消防安全常态化夜查行动 晋江市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.504338
+    },
+    {
+      "id": "fb24bc9c19eb472f",
+      "title": "Long COVID与肌痛性脑脊髓炎/慢性疲劳综合征代谢紊乱：系统综述及定性通路比较分析",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LdzBhV3oySmo1Z3ExWE1TbXJjNFdZTWNKWTFqckpkOU1pOXNpMENEU2N3a29PYUswcnFBU3FCdzJTSW5BYk9SVDlxTm53WnNYLUM4UWRkQ0pNSnRrNlM3TGJvNEZQaksya0dF?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-15T16:01:04.000Z",
+      "excerpt": "Long COVID与肌痛性脑脊髓炎/慢性疲劳综合征代谢紊乱：系统综述及定性通路比较分析 生物通",
+      "section": "cn-life",
+      "rankScore": 0.487781
+    },
+    {
+      "id": "f86ba4ca5ad318d4",
+      "title": "江西一女车主收到“特斯拉（中国）重要召回提醒”",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XWllZS3g2SF9uSHI3Y1pOX1owaDc3Q0Q1WE9RaTA5Njh3azUzU0dyNzEwYnlpYTZqVVdfRVR4bjRWSTBrcDNlS1ZsS2t0Q21GbmdDclZHRlcxYWNpZVRDd2V6WURjMW05TUVvcTZzOTg?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-15T14:34:22.000Z",
+      "excerpt": "江西一女车主收到“特斯拉（中国）重要召回提醒” 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.470923
+    },
+    {
+      "id": "205a1d29328f80a1",
+      "title": "内蒙古印发教育“十五五”规划 部署六方面任务",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DcUkzZmJDR3I3eVgzSV9oQVBBLXpWZEFXejNOZFdPRnp5YmxzdnhDVWo1enQxUzFwbVMtcXFGYWRLaGliME9TTzFNMHktWElVT0dtdVZDdVdDcm8wSnlCVzEwSGVrWmV0N3NycTBKdHE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-15T14:05:54.000Z",
+      "excerpt": "内蒙古印发教育“十五五”规划 部署六方面任务 央广网",
+      "section": "cn-life",
+      "rankScore": 0.398904
+    }
+  ],
+  "warnings": []
+}
