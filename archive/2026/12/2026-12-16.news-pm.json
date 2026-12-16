@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-16",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-16T20:15:00.402Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "d2891b0ac096a8ad",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-16T19:26:16.000Z",
+      "excerpt": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "section": "news",
+      "rankScore": 0.607505
+    },
+    {
+      "id": "7c1d83b17c8051b6",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-16T19:24:43.000Z",
+      "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "section": "news",
+      "rankScore": 0.606789
+    },
+    {
+      "id": "880cb03e45978fd7",
+      "title": "韩国芯片工程师在中国被判八年监禁，曾任职三星，后加入长鑫存储",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261216-%E9%9F%A9%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E5%88%A4%E5%A4%84%E5%85%AB%E5%B9%B4%E7%9B%91%E7%A6%81%EF%BC%8C%E6%9B%BE%E4%BB%BB%E8%81%8C%E4%B8%89%E6%98%9F%EF%BC%8C%E5%90%8E%E5%8A%A0%E5%85%A5%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-16T16:18:24.000Z",
+      "author": "法广",
+      "excerpt": "一名韩国工程师的女儿向路透社透露，中国安徽合肥的一家法院周三（12月16日）以间谍罪判处她的父亲八年有期徒刑。这名工程师曾在三星电子工作，之后加入中国存储芯片制造商长鑫存储（CXMT）。",
+      "section": "news",
+      "rankScore": 0.578663
+    },
+    {
+      "id": "8c7f10c913956543",
+      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-16T20:02:11.000Z",
+      "author": "André Paultre, David C. Adams and Frances Robles",
+      "excerpt": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+      "section": "news",
+      "rankScore": 0.554739
+    },
+    {
+      "id": "19d7b97704b7c12a",
+      "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+      "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-16T19:53:55.000Z",
+      "excerpt": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+      "section": "news",
+      "rankScore": 0.551348
+    },
+    {
+      "id": "cf2f875c3716bcca",
+      "title": "An abbreviated month-by-month timeline of Donald Trump’s very Trumpian 2026",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/trump-timeline-year",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-16T19:52:10.000Z",
+      "author": "Adam Gabbatt",
+      "excerpt": "A look back at a year that included the longest-ever State of the Union address, ongoing Middle East conflict and ‘pretend I’m on the ballot’ This was originally published in This Week in Trumpland. Sign up to receive it in your inbox every Wednesday.",
+      "section": "news",
+      "rankScore": 0.55063
+    },
+    {
+      "id": "9d2a324574c38da7",
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-16T11:36:10.000Z",
+      "excerpt": "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。",
+      "section": "news",
+      "rankScore": 0.520714
+    },
+    {
+      "id": "c2c7d9ca492a8cad",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-16T19:57:02.000Z",
+      "author": "Natasha Singer, Dana Goldstein and David McCabe",
+      "excerpt": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "section": "news",
+      "rankScore": 0.483548
+    },
+    {
+      "id": "f3f5a1747e99fd10",
+      "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+      "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-16T18:57:29.000Z",
+      "excerpt": "Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements",
+      "section": "news",
+      "rankScore": 0.462171
+    },
+    {
+      "id": "2d95309861f65a31",
+      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+      "source": "npr-news",
+      "publishedAt": "2026-12-16T18:37:36.000Z",
+      "author": "Ava Berger",
+      "excerpt": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
+      "section": "news",
+      "rankScore": 0.455033
+    },
+    {
+      "id": "6a5f500623793add",
+      "title": "尼泊尔：8月泥石流灾害遇难人数已超4000人",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43Vzhsbk5hQU1za3lvVmV0dDFySHUzOHJPamFzQjVfcTE3WGtPM0pNY0pEYlpyUlktaXlSOWNwNDNVT1o3ODdQa3VfNzlrUjNIdU13SHcwZUpDdWx2M1BkeTlDVjYxSGtVR0N3TWNKcm1qRlgwR01sb3JpQ2xqMWM?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-16T18:12:05.000Z",
+      "excerpt": "尼泊尔：8月泥石流灾害遇难人数已超4000人 新华网 尼泊尔宣布8月泥石流灾害已致4627人死亡 凤凰网 尼泊尔泥石流遇难人数达4627人，含623名外籍人员 Jiemian.com 尼泊尔通报：今年8月发生在该国北部的泥石流灾害已造成4627人死亡 Sohu 尼泊尔通报8月泥石流灾害死亡人数已达4627人 新京报",
+      "section": "news",
+      "rankScore": 0.382177
+    },
+    {
+      "id": "3f534f7a7896774c",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "excerpt": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+      "section": "news",
+      "rankScore": 0.26769
+    },
+    {
+      "id": "cc4ebba6c2ab38f2",
+      "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-16T16:30:28.000Z",
+      "excerpt": "新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。",
+      "section": "cn-news",
+      "rankScore": 0.643336
+    },
+    {
+      "id": "8b2b65f243787a12",
+      "title": "光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-16T16:03:59.000Z",
+      "excerpt": "中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未决，一直以来备受学界关注。",
+      "section": "cn-news",
+      "rankScore": 0.628397
+    },
+    {
+      "id": "069cd5ae5f1ffdc6",
+      "title": "复旦大学回应“副教授李某论文数据造假”：举报属实，依法依规严肃处理",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bkd5WHk5WVo3RHVsUGxZdXpDNHEwYkZ2QUttV09ub3poLWRGR3lhVURiNFBoelo3NUZfNFhEWXRIUm90VUlZS3k1NndEdnJQQ1VZajJ2ZUVTODJTTFBYaQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-16T15:58:00.000Z",
+      "excerpt": "复旦大学回应“副教授李某论文数据造假”：举报属实，依法依规严肃处理",
+      "section": "cn-news",
+      "rankScore": 0.511382
+    },
+    {
+      "id": "d74154b4fa95ebc3",
+      "title": "尼泊尔泥石流遇难人数达4627人，含623名外籍人员",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsazZ4X2daeHZWbFZ2dVJwUDZmdWNad005cDViRE5vRURLcmI0dUNzYnhhSHlPOGpfQTZmaFdTclh0TTU5NVV0NlBnSm5xTndVc1JZT0FR?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-16T15:39:53.000Z",
+      "excerpt": "尼泊尔泥石流遇难人数达4627人，含623名外籍人员 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.50302
+    },
+    {
+      "id": "0bd04a1f9314dda5",
+      "title": "与习特分别互动90秒与35分钟 高市奔走G20场边与中美边“破冰”边“取暖”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMXNDOEV4MDA2QlNReF9fY0dWZk5ReWk3VHg2cF9rSGZ1anBxTEJXbVJvbVlhUWdMUkNLY2pRdTIxOGZtVW80UGJrQXBoTUQ2aUdIeVpzLWs3TDZyeVpPTDdvRVUyRHZNWjZZ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-16T16:12:40.000Z",
+      "excerpt": "与习特分别互动90秒与35分钟 高市奔走G20场边与中美边“破冰”边“取暖” 联合早报 中日领导人在G20期间简短交谈，外交部回应 凤凰网 特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固 美国之音 一边扩军备战，一边淡化侵略历史，日本在释放什么信号？ 中国青年网 高市早苗在G20的表现，遭日本网民大量批评 同花顺",
+      "section": "cn-news",
+      "rankScore": 0.460578
+    },
+    {
+      "id": "06f01efbee0d74d3",
+      "title": "解读中央经济工作会议：新动能“新”在哪",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-16T14:05:50.000Z",
+      "excerpt": "原标题：中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
+      "section": "cn-news",
+      "rankScore": 0.459612
+    },
+    {
+      "id": "a724e5d8f9b2207c",
+      "title": "China committee in US Congress seeks to cement its role amid uncertain future",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3378381/china-committee-us-congress-seeks-cement-its-role-amid-uncertain-future",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-16T18:49:33.000Z",
+      "author": "Han Li",
+      "excerpt": "As the current US Congress draws to a close, a temporary House committee that has taken a consistently tough stance on China is making a fresh case for its continued existence, with endorsements from two heavyweight figures from opposite sides of the aisle.",
+      "section": "cn-news",
+      "rankScore": 0.459323
+    },
+    {
+      "id": "cf9e287c978f1b6a",
+      "title": "中國國務院宣布 副外長華春瑩再出任外交部發言人",
+      "url": "https://www.cna.com.tw/news/acn/202612160374.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-16T15:30:41.000Z",
+      "excerpt": "（中央社台北16日電）中國國務院新聞辦公室今天公布「中央國家機關和地方2027年新聞發言人名錄」，中國外交部副部長華春瑩再度出任中國外交部新聞發言人。",
+      "section": "cn-news",
+      "rankScore": 0.443355
+    },
+    {
+      "id": "9ff1eb41c408c1d0",
+      "title": "28.98万元起！问界新M7上市，至高3.2万元首销权益",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMS2xwc1hHXzN1VmxndjU5UVJ3cHN2dE4zcExDTzdGWkZIZEZvclA0RXNNSjd4Q0MtajJ5WkVDcnVvN1VwVVdDN2Q5WWlxR2pEMHNWMFFSR3Vra0E?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-16T15:55:05.000Z",
+      "excerpt": "28.98万元起！问界新M7上市，至高3.2万元首销权益 汽车之家 开一天问界新M7，找到家庭幸福旗舰该有的样子 汽车之家 问界新M7上市 余承东亲自站台 汽车之家 余承东一出场 新M7的华为身份就不用掖着了 驱动之家 800V/896线激光雷达全系标配，问界新M7“降价”发布，28.98万起 汽车之家",
+      "section": "cn-news",
+      "rankScore": 0.396694
+    },
+    {
+      "id": "04d31f6584654269",
+      "title": "特朗普与习近平在迈阿密举行今年第四次会晤",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnN0aXFOcU90M2tuYXU2RHpKN1EyYl9SclNyNjRWYk9KREN4eXJyWndJZnFOc2dfWnhndTNvcVVLVkZrOTNFWjB0UjJNdFNBOGhLNUFnMXBnajdvQW1nSFZ6OEdITVl2VzZlaWFuOWVRemJsUnU5RHlvcDVaUmdHc3M3ejMxQzdYNEV3eVViRUdfN03SAZYBQVVfeXFMUFpGQkpLUXlUaEE2c1ZRQ1RXaVMxN0U2ams3cnVjMk0wUDJhVGNYVkFKYkktamxMZjN6MFp3bmI1c2pVTGFaSEZTYmFoNkJ4aVktZ2ctWnVULVZ0MkxSR0Rkd20xd1Z4UXBCSFRHSXhhZ01XdFVjNFJ2dkJteF96T05McUJ5QzY3cWxjYklVdW1QM09OUTdB?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-16T17:24:57.000Z",
+      "excerpt": "特朗普与习近平在迈阿密举行今年第四次会晤 美国之音 特朗普突然结束发言说“我要走了”，“我要和习主席共进晚餐，不能让他等我”(含视频) 新浪新闻 媒体报道称特朗普致力于深化与中方领导人关系，外交部：没有更多信息可补充 ThePaper.cn 时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤 央视网 特朗普急切释放暖风，市场情绪“托而不举” 妙投",
+      "section": "cn-news",
+      "rankScore": 0.367675
+    },
+    {
+      "id": "2f8ea3a3a934d914",
+      "title": "AI如何成为媒体进化动能？这场论坛输出可复制实践路径",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750058.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-16T15:53:48.000Z",
+      "excerpt": "中新网杭州12月16日电(记者 上官云)15日下午，2026中国新媒体大会“智媒·未来”技术应用论坛在杭州举行。该论坛聚焦流程重塑、创意激活、能力拓展三大核心维度，探讨AI如何成为媒体进化的动能。",
+      "section": "cn-life",
+      "rankScore": 0.679257
+    },
+    {
+      "id": "c2fd0098448f30af",
+      "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750044.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-16T13:51:55.000Z",
+      "excerpt": "中新网哈尔滨12月16日电 (记者 王琳)第二十八届哈尔滨冰雪大世界于16日开园迎客，以冰雪复刻众多中外地标建筑。该景区联合迪士尼打造的“冰雪奇缘”主题区域首次亮相，迎来各国的“艾莎公主”前来打卡留念。",
+      "section": "cn-life",
+      "rankScore": 0.604252
+    },
+    {
+      "id": "05e028084b162ecb",
+      "title": "社保基金托管人纳入非银机构 头部信托、实力派券商跃跃欲试",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtZUJyWkZ3MElyU2xRUVBtck40cEhrakY4WXpjcnpRdFhyMDAyWUxycGdKZnR0bGladF93QThOYkUyWDVZOEJyMU4ta2RKd1VTUTktVWZzTHhBbFpiOE5lNg?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-16T18:10:16.000Z",
+      "excerpt": "社保基金托管人纳入非银机构 头部信托、实力派券商跃跃欲试 证券之星",
+      "section": "cn-life",
+      "rankScore": 0.572428
+    },
+    {
+      "id": "413b7365ab50e1a7",
+      "title": "全国首个气象灾害防御跨省四市协同立法实践成果，即将施行！ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTEFpU3FOU25jZ210MG56bDdVU3lkSmp1Mmg3M3FoWkJ5b01lV3NoYzNDS3pkdnBzeW1jXzFhNURrMVlVUnNJd0ZERGlnbnhzRHZkOU1sMlFYaXpndkY0OVhrb0IxMl9sYVp3QnVKekZXekViek51VnNVRmo3WlRJeEpKbzZLNFQ1Xy14Vw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-16T15:23:00.000Z",
+      "excerpt": "全国首个气象灾害防御跨省四市协同立法实践成果，即将施行！ 21财经",
+      "section": "cn-life",
+      "rankScore": 0.495228
+    },
+    {
+      "id": "ef55a2455d916766",
+      "title": "警惕“汽车召回理赔”连环套",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTzlta3poWWdNMWpTMjdEQ1htVmlJWVNfQmdpM012YWV5cjhfRERGRjVwaDhjWjAtSnFvSll1d25FdVJJLUpNNUtFS2JzclJQRUxvV0Z1aVphZTdPb29hTXVZQ1k1b0U1ZGJoemY1VXQyX1g4eVlQOGFBcW9pZU04UVdqQXJyTmpZdWlDamt0OER3Xzd6WHNEZGRydnRZcExYRXctM0RLWU1xSjlfTWYtbWdaXzdPTGU3cFpKZlRxRmpubUw0RnB0bFU5Z2w0VVViTW90VUFlSjQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-16T18:38:42.000Z",
+      "excerpt": "警惕“汽车召回理赔”连环套 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.455428
+    },
+    {
+      "id": "796702cb5fc74fb4",
+      "title": "新辅助治疗重塑HER2阳性乳腺癌肠道菌群与血清代谢组：嗜粪拟杆菌经棕榈油酰胺促进肿瘤进展及治疗抵抗",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QaXJPelJvbFlCcTJnYWFXNzdJLVduX0tNVXJlZVdYcVZOcTBsMnZ2SG9kTlJkal9zX3Y2QTh3TDJzOXo3Wi1jdXREVGt3c2NjeXM4bXd1elY5dVRTc3dmdTlTRW9DN1NCZDFnNlVB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-16T16:38:42.000Z",
+      "excerpt": "新辅助治疗重塑HER2阳性乳腺癌肠道菌群与血清代谢组：嗜粪拟杆菌经棕榈油酰胺促进肿瘤进展及治疗抵抗 生物通",
+      "section": "cn-life",
+      "rankScore": 0.412351
+    },
+    {
+      "id": "885141b974f5c22d",
+      "title": "促进技工教育发展，浙江出台若干措施",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hd3l1Yk10RXphMlFEVHRiall1UExOcVdCSGJvNlgyN1d3eGY5ZElJVTdaLUc5MDRJNW92Um1sZkNsSXhDTTZ0cFdB?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-16T18:58:25.000Z",
+      "excerpt": "促进技工教育发展，浙江出台若干措施 凤凰网",
+      "section": "cn-life",
+      "rankScore": 0.396434
+    },
+    {
+      "id": "51f2a980ba26c2f5",
+      "title": "重要新闻_中华人民共和国外交部",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44ZzdCSWV3V1FpRDRaQVc2LVEzUkNhQVZpSTBwRTZhTmU2blU2RW5zYUhjaEhTSjgyRTdZRWdxTktpZEh0TTVkcU95NkNYZWUyS1RZYlNoVFBxTDYyOHZobjZ0eFQxeC1WOVkxcjlR?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-16T10:43:00.000Z",
+      "excerpt": "重要新闻_中华人民共和国外交部 中华人民共和国外交部",
+      "section": "cn-life",
+      "rankScore": 0.325331
+    }
+  ],
+  "warnings": []
+}
