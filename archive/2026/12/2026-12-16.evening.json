@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-16",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-16T21:00:11.075Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "0da3ef1e30b6eac3",
+      "title": "The End of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-16T18:58:40.000Z",
+      "score": 1046,
+      "author": "jarboot",
+      "excerpt": "1046 points · 245 comments · https://news.ycombinator.com/item?id=50924202",
+      "section": "tech",
+      "rankScore": 1.110561
+    },
+    {
+      "id": "0cd71972e0bc8e4a",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-16T21:00:11.075Z",
+      "score": 899,
+      "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "section": "tech",
+      "rankScore": 1.11
+    },
+    {
+      "id": "50611e2b95233a63",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-16T21:00:11.075Z",
+      "excerpt": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in…",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "271e45637a68f5ae",
+      "title": "Termina: a lightweight Warp-style terminal",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-16T20:35:15.000Z",
+      "author": "lyra-website.avrame.workers.dev by avi_e",
+      "section": "tech",
+      "rankScore": 0.670923
+    },
+    {
+      "id": "0d5794f13aa7a322",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "excerpt": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…",
+      "section": "tech",
+      "rankScore": 0.662936
+    },
+    {
+      "id": "1885190e96038379",
+      "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+      "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-16T16:30:39.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’ll look at how Uber improved AI agent skills.",
+      "section": "tech",
+      "rankScore": 0.628815
+    },
+    {
+      "id": "f03774602b3f0c40",
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "source": "anthropic",
+      "publishedAt": "2026-12-16T19:45:09.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.830337
+    },
+    {
+      "id": "26d50e445e3c67a9",
+      "title": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "anthropic",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build,…",
+      "section": "ai",
+      "rankScore": 0.776745
+    },
+    {
+      "id": "2235b64b99466559",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "deepmind",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "section": "ai",
+      "rankScore": 0.605764
+    },
+    {
+      "id": "eef7fa5f9cad60db",
+      "title": "Bandizip 有替代品么？",
+      "url": "https://www.v2ex.com/t/1265318",
+      "source": "v2ex",
+      "publishedAt": "2026-12-16T15:47:15.000Z",
+      "score": 7,
+      "author": "yjxjn",
+      "excerpt": "目前开始大批量迁移工具了。 1.DBX 替代 Navicat （安利给同事了，非常棒！推荐） 2.Nyaterm 替代 Windterm （开始安利给同事了，推荐！） 3.OpenIDEA 替代 IDEA （还差点意思，但是也还行） 4.SourceGit 替代 SourceTree（安利同事了，已经主力了，非常棒） 5.Winc 替代 sublime （试用中）",
+      "section": "cn-tech",
+      "rankScore": 0.675885
+    },
+    {
+      "id": "bba7cc0adb15be92",
+      "title": "《Squadron 42》将于 6 月 30 日发售",
+      "url": "https://www.solidot.org/story?sid=86188",
+      "source": "solidot",
+      "publishedAt": "2026-12-16T17:12:26.000Z",
+      "excerpt": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模拟飞行游戏，允许玩家在广袤的宇宙空间内探险，交易和战斗。它于 2012 年在 Kickstarter 上成功众筹，原计划的交付时间是 2014 年。但在 Kickstarter 众筹结束后，开发团队继续在官方网站上进行募资，许多募资其实就是销售游戏内的虚拟物品如各种型号的飞船。",
+      "section": "cn-tech",
+      "rankScore": 0.650702
+    },
+    {
+      "id": "e0b815e3ac13d650",
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-16T14:17:37.000Z",
+      "author": "陈姚戈",
+      "section": "cn-tech",
+      "rankScore": 0.508301
+    },
+    {
+      "id": "0e57f2598843875f",
+      "title": "SQL Server 练习题整理与Unicode 编码辨析整理Employees 表的插入、查询、清空练习题，并梳",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HTHZLMlFTSVRPRzl5WHZlSzdZbUpVZmEyR2hZLWw1TmFWa2ZEcEdwMWNHVnBvRmpuR3R0ZzhSOHhXVG1ZYkxybjRvNHZCVlNyMzAtUA?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-16T13:51:31.000Z",
+      "excerpt": "SQL Server 练习题整理与Unicode 编码辨析整理Employees 表的插入、查询、清空练习题，并梳 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.347111
+    },
+    {
+      "id": "a09451815cf8afed",
+      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "oschina",
+      "publishedAt": "2026-12-16T09:56:32.000Z",
+      "excerpt": "一张表格里能挖出的信息，往往不只在数字上。 同样是给一笔新交易判风险，表格里那几个字段本身说明不了太多。真正决定判断的是表外的知识：这一列记的是什么、什么样的情况意味着可疑、银行的规则上周改过哪一条。人做这种事的时候脑子里装着这些，模型却通常只能看见表。 NVIDIA 在 12 月 15 日发布了一个叫 Kumo-Lab...",
+      "section": "cn-tech",
+      "rankScore": 0.345578
+    },
+    {
+      "id": "6b10d6ec09515f64",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-16T19:26:51.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
+      "section": "security",
+      "rankScore": 0.655555
+    },
+    {
+      "id": "e3119a4aeed18de8",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-16T18:49:03.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
+      "section": "security",
+      "rankScore": 0.637555
+    }
+  ],
+  "warnings": [
+    "source \"36kr-ai\" failed: AbortError: This operation was aborted",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
