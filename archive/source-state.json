@@ -294,7 +294,10 @@
     "9a1fa7c5749fad0d",
     "30ee0293936fdc03",
     "6accfe0bacb31f29",
-    "f262c6d466f4e67e"
+    "f262c6d466f4e67e",
+    "45c0d4d2ab991306",
+    "ef510592b6c50668",
+    "2e82e766524d2398"
   ],
   "huggingface": [
     "9e1e6a898bac9ad8",
@@ -453,7 +456,9 @@
     "7dc8e16bcb8b0d05",
     "183a00b934682ac3",
     "c22cac0f420457dc",
-    "febeca9a800da64c"
+    "febeca9a800da64c",
+    "b4fdd9a55fdc3e41",
+    "746b22ee67c14956"
   ],
   "anthropic": [
     "d112cba902a55689",
@@ -560,7 +565,10 @@
     "c2f91da50554ad38",
     "ab5fb224cac67fde",
     "5951c8e8a3fb2e45",
-    "358683acf181ecee"
+    "358683acf181ecee",
+    "ffa716134a6d62ef",
+    "8789ae915215561e",
+    "bacbd817783db6b1"
   ],
   "tldr-ai": [
     "3e10de878b3472d9",
@@ -824,7 +832,8 @@
     "caa8b936f877973c",
     "3b250069dbda2128",
     "5dd0ec5278ebb7a3",
-    "5fbd21eecbae5e04"
+    "5fbd21eecbae5e04",
+    "50c6b9e1db296073"
   ],
   "javascript-weekly": [
     "67b3f4c8956c1ec3",

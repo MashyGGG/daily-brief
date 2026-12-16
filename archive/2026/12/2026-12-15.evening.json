@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-15",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-16T05:53:47.829Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "a74848db2193ae03",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "score": 601,
+      "author": "blueSky1989",
+      "excerpt": "601 points · 235 comments · https://news.ycombinator.com/item?id=50913048",
+      "section": "tech",
+      "rankScore": 0.868944
+    },
+    {
+      "id": "a1bfb539ed79aea0",
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-16T05:53:47.829Z",
+      "score": 621,
+      "excerpt": "A fast, native Microsoft Teams chat client.",
+      "section": "tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "50c6b9e1db296073",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-16T05:53:47.829Z",
+      "excerpt": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "f53e7921b91da23c",
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-16T02:20:04.000Z",
+      "excerpt": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.",
+      "section": "tech",
+      "rankScore": 0.598224
+    },
+    {
+      "id": "964bac70ffa18c6d",
+      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-16T01:24:12.000Z",
+      "author": "malwaretech.com via labria",
+      "section": "tech",
+      "rankScore": 0.55733
+    },
+    {
+      "id": "c8ff0b1ca3301b82",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "source": "verge",
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "author": "John Higgins",
+      "excerpt": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+      "section": "tech",
+      "rankScore": 0.392068
+    },
+    {
+      "id": "6214000c6f5d7a4c",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.",
+      "section": "ai",
+      "rankScore": 0.826754
+    },
+    {
+      "id": "6489a9ccabc4c20d",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "section": "ai",
+      "rankScore": 0.747382
+    },
+    {
+      "id": "ffa716134a6d62ef",
+      "title": "v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "source": "anthropic",
+      "publishedAt": "2026-12-15T20:07:02.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the…",
+      "section": "ai",
+      "rankScore": 0.525736
+    },
+    {
+      "id": "45c0d4d2ab991306",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "openai",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "section": "ai",
+      "rankScore": 0.450121
+    },
+    {
+      "id": "a5a3fd87c50978ba",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-16T05:53:47.829Z",
+      "excerpt": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "6f0e3ecdfa9aeb87",
+      "title": "有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。",
+      "url": "https://www.v2ex.com/t/1265085",
+      "source": "v2ex",
+      "publishedAt": "2026-12-16T02:43:55.000Z",
+      "score": 24,
+      "author": "SilenceLL",
+      "excerpt": "我们的业务关联性强，分支逻辑超级多，动不动几百上千的组合，界面也很复杂。测试用例是传统的 xmind+Excel 表格组合，到底该如何让测试能快点。有主流程的接口自动化集成测试，但疏于维护。 我开始想的是主流程的接口自动化和 UI 自动化，但是感觉可能太理想。同时测试用例怎么管理什么的现在一头雾水，头痛。 又找了很多参考的资料： Dynamics 测试类型 、 业务任务录制实践 、 SAP 测试集成 、 分层测试实践 。 一般业务已经不用测试，但是核心的业务依然不敢走自测流程。想交流下，看看怎样子去做比较合适。",
+      "section": "cn-tech",
+      "rankScore": 0.780051
+    },
+    {
+      "id": "a9ce47a09bd28670",
+      "title": "开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级",
+      "url": "https://www.oschina.net/news/504324",
+      "source": "oschina",
+      "publishedAt": "2026-12-16T05:27:13.000Z",
+      "excerpt": "大家好，禅道开源版23.0正式发布！本次发布，禅道将AI深度融入研发全流程，正式从研发管理软件升级为智能研发工厂——让AI进入项目每一个环节，让研发更高效，让交付更从容。 在智能研发工厂中，需求阶段即可由AI智能识别需求规模，自动拆解需求、辅助需求评审并完成价值评估，让需求进入研发前更清晰、更可控；研发阶段...",
+      "section": "cn-tech",
+      "rankScore": 0.618608
+    },
+    {
+      "id": "1ec18b7421d6d997",
+      "title": "AI时代，品牌也必须开源",
+      "url": "https://www.36kr.com/p/4114274668516995",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-16T03:11:06.000Z",
+      "author": "寻空",
+      "section": "cn-tech",
+      "rankScore": 0.560273
+    },
+    {
+      "id": "303354e2ea8a5519",
+      "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+      "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-15T23:15:52.000Z",
+      "author": "凌敏",
+      "section": "cn-tech",
+      "rankScore": 0.510509
+    },
+    {
+      "id": "0820b46a18e3a88d",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "krebs",
+      "publishedAt": "2026-12-16T03:00:29.000Z",
+      "author": "BrianKrebs",
+      "excerpt": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+      "section": "security",
+      "rankScore": 0.679217
+    },
+    {
+      "id": "6573fc11cb3f5c81",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T16:22:43.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.",
+      "section": "security",
+      "rankScore": 0.313771
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
