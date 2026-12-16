@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-15",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-16T04:17:56.360Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 7,
+  "items": [
+    {
+      "id": "5a76295a6cbda55b",
+      "title": "兼职制作AI短剧漫剧轻松月入数千？小心误堕骗局 大学生也中招",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNUWxoQVlXdlhJYzZUN3lHUmxBNUpQdU56U1JrV0ZPNWZJa2VNSzhfcmFCUGJ3MmlOWEoxenlvMWI3Yk9yUlkzdHhleHh0QnhuQTA5Zk5oSmNSUUlkZkJZREc2dmRGQ3Nwa1NwOXdYN0x2M2d5bF9XdVBTZ2lrcURnMlZDalFWQ3c5R2ZKWVdsTkZrelpyTHVieFB5ZGZ0U3c3Mmo0X3NvQThOdUFYejk0N0pxN2dKS1ZKaWYwc2NkTWMwc2FQLW12d3pyTnc1V25lZUhxMG1GVktnZE16aW9LVEFZVjBFYjBkX1lEYkRad2N0ZnFuc3E4NjdBWXZWY0VTTUNmNXZQTzhCa29TSXhxRVFzNGJhZ3RfWXl0T2FJRXpyWE9zZGh1VHNBbHRoUjl1MDJzOXVKeWlXV3RPNzRKLWtRWFl0UmZzMUFxeHplSUhNSlY3Rno4cUo4QndTMlZadEI0bWEyM3NpUUZXQlFZa3lXNTl6WnZySy1qUElkZzJmRHV1Q3BueWw4MHZTWkJpLTZHMjV3WnlMYWZzN2wyNDFvbkE5dVZldmF5R2FZS1FaM0lFNUJB?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-16T03:30:00.000Z",
+      "excerpt": "兼职制作AI短剧漫剧轻松月入数千？小心误堕骗局 大学生也中招 香港01",
+      "section": "drama-news",
+      "rankScore": 0.693342,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "2085f1a6958bef0b",
+      "title": "AI短剧角色换脸“撞脸”知名演员，法院认定制作方侵害肖像权 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnBJRktDVTYwZGJKTjNFRVprdmZjN2Z4WVZWLVFPY0xJby04M2l6V3dNNXRZUEttNldJQjV5U1VlR3hiSXZSQ3RqdzVKVTNmUGwxaW5xenZiZndpR3JOSmhDQTQwNzh6aEI1SC1RLS15ZU5iTlYxdUhuNHFnaHZUWHh2SUJDV25F?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-16T00:16:00.000Z",
+      "excerpt": "AI短剧角色换脸“撞脸”知名演员，法院认定制作方侵害肖像权 Sohu",
+      "section": "drama-news",
+      "rankScore": 0.666397,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "a1de6ac775154c61",
+      "title": "国内首部明清皇家翡翠古今奇幻真人AI短剧《王者归来》即将上线以真人建模数智技术赋能中国玉文化出海新叙事",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KLXROZEJnNmZrV3RraDdNRTNfSXU3MTRMQW1zb3N5MjFHSXA4UVAwc2FkQlUyV25xeWFMcHJ0eC16RXYxNkhJczhQSlJQUTQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-15T09:19:45.000Z",
+      "excerpt": "国内首部明清皇家翡翠古今奇幻真人AI短剧《王者归来》即将上线以真人建模数智技术赋能中国玉文化出海新叙事 凤凰网",
+      "section": "drama-news",
+      "rankScore": 0.541918,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "aaa270dd520a0de2",
+      "title": "AI短剧收费！中国4大平台联手对抗“红果”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NlB0ejdMQnFqNzJyemF6YlpNR0FtOWJoaXBLSUwxVTI0MFU4Q3Q0d1hxQWpxZjBYSS0wb1FJenowTjRYTl9PVTliRE43Ny1YaWJPQnB0UEVyODlHYWZIYkZsejBUQzFv?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-14T17:38:44.000Z",
+      "excerpt": "AI短剧收费！中国4大平台联手对抗“红果” 文学城",
+      "section": "drama-news",
+      "rankScore": 0.411221,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "29483e034e212117",
+      "title": "可灵AI一键生成长达45秒视频，国产AIGC破局10秒魔咒- 科技商业 - BT财经",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yNTFXMkJqbzRfekpjcVRMbGZHNzlfM1NJTHE2cGczZWpfeFA1aWM4alk0OUNWUldZTG9yc0RJR2U5bmJxcHRIVlZFTVBuWTFqeDd4OFlfMXl0WXF2?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-15T00:56:51.000Z",
+      "excerpt": "可灵AI一键生成长达45秒视频，国产AIGC破局10秒魔咒- 科技商业 BT财经",
+      "section": "drama-news",
+      "rankScore": 0.30684615000000004,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "dadb39c62fb7ac05",
+      "title": "95%的短剧亏损，他却让一部AI短剧卖了50万美金 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MOXZESmNlV3Vlc3ZhVV9QRXk4R3JMVDBPRmx0cHc0WWIwdGQ2cHo1M3p5RUoySDRNbnVuUjU2Uk5OX0FrbDNWekZZM3BHQQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-14T17:48:00.000Z",
+      "excerpt": "95%的短剧亏损，他却让一部AI短剧卖了50万美金 36Kr",
+      "section": "drama-news",
+      "rankScore": 0.2681302,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "8cce2ed9cac0478a",
+      "title": "可灵AI发布全新视频生成模型，支持单次45秒视频和方言 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjJMLVNpdUJVR1pXNU9ZT2swNkhXUjdkMTBPaUNzMl92MjhKd0pnd1VKVVRLdkloYW40WVlRODhrTFREdmJ0anc5MFc4VmRVRTlwU1dja0JHUDFSOW5sbzNOcmtLakZHeE81T1NuUHNJSFF2XzQwTVBIYkgyQ1lGVXJYYkN4SjND?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-15T07:53:17.000Z",
+      "excerpt": "可灵AI发布全新视频生成模型，支持单次45秒视频和方言 Sohu",
+      "section": "drama-tools",
+      "rankScore": 0.529909,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 6/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
