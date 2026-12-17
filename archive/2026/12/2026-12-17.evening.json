@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-17",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-17T17:53:36.488Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "a02955ee8f730077",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "hn-front",
+      "publishedAt": "2026-12-17T14:24:52.000Z",
+      "score": 697,
+      "author": "laurex",
+      "excerpt": "697 points · 168 comments · https://news.ycombinator.com/item?id=50936183",
+      "section": "tech",
+      "rankScore": 1.047992
+    },
+    {
+      "id": "063d575c46230d21",
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-17T17:53:36.488Z",
+      "score": 388,
+      "excerpt": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "section": "tech",
+      "rankScore": 0.96
+    },
+    {
+      "id": "0bfc715adafec781",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-17T17:53:36.488Z",
+      "excerpt": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "2ce2edd2bd0ccb87",
+      "title": "Owning the story and outsourcing visuals to AI",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "source": "martinfowler",
+      "publishedAt": "2026-12-17T14:36:00.000Z",
+      "author": "Martin Fowler",
+      "excerpt": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics.",
+      "section": "tech",
+      "rankScore": 0.727081
+    },
+    {
+      "id": "e919c15cd9627c97",
+      "title": "FanOut and FanIn: Two Shapes of Distribution",
+      "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-17T16:30:41.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’re going to look at these patterns in more detail.",
+      "section": "tech",
+      "rankScore": 0.726563
+    },
+    {
+      "id": "c80983c527e643b5",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-17T16:20:31.000Z",
+      "excerpt": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…",
+      "section": "tech",
+      "rankScore": 0.655671
+    },
+    {
+      "id": "715d3d747edbc2f6",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "openai",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "section": "ai",
+      "rankScore": 0.84309
+    },
+    {
+      "id": "1ef77a1cc350827a",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "huggingface",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "section": "ai",
+      "rankScore": 0.787022
+    },
+    {
+      "id": "e9e3a87d6b8e3edc",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "author": "Richard MacManus",
+      "excerpt": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "section": "ai",
+      "rankScore": 0.679062
+    },
+    {
+      "id": "88b276cbd439d985",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "author": "Barine Tee",
+      "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "section": "ai",
+      "rankScore": 0.674472
+    },
+    {
+      "id": "60d35c9578caf4a2",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-17T17:53:36.488Z",
+      "excerpt": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "9a0dadb65e8189cb",
+      "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+      "url": "https://www.solidot.org/story?sid=86198",
+      "source": "solidot",
+      "publishedAt": "2026-12-17T15:31:01.000Z",
+      "excerpt": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。长期以来，科学家致力于提高超导转变温度，使材料摆脱对极低温环境的依赖。两个团队分别从理论设计和实验探索入手，在三元 La-Sc-H(镧-钪-氢)体系中取得突破。",
+      "section": "cn-tech",
+      "rankScore": 0.695309
+    },
+    {
+      "id": "668f9f438ba06967",
+      "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
+      "url": "https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-17T17:33:01.000Z",
+      "author": "InfoQ 中文站",
+      "section": "cn-tech",
+      "rankScore": 0.690195
+    },
+    {
+      "id": "8fb0a0aaac4fa84c",
+      "title": "个人微信自动收款，终于跑通了！",
+      "url": "https://www.v2ex.com/t/1265537",
+      "source": "v2ex",
+      "publishedAt": "2026-12-17T11:21:00.000Z",
+      "score": 32,
+      "author": "zhilin",
+      "excerpt": "我因为拖欠银行的贷款，征信受损，无法注册公司，可是挣钱还债得先开一家公司，想开公司就得先把银行的钱还了……这就陷了死循环。 AI 时代来临后，开发网站变的非常容易，只要你有一个点子，三天就能让网站上线，我也开发了好几个网站，但这些网站都面临同一个问题：怎么收款？ 没有公司账户，申请不了微信支付接口，我只能把自己的微信个人收款码放到网站上，用户扫码付费后，我在手机上看到收款消息，就在网站后台手动给用户开通服务。 这样行是行，但问题是，我必须时刻盯着手机，一有收款消息，不管当时在干什么，都得连滚带爬地跑过来给用户开通服务，要说白天辛苦点就辛苦点吧，可是晚上睡觉时用户付费了怎么办？",
+      "section": "cn-tech",
+      "rankScore": 0.630489
+    },
+    {
+      "id": "bc788cec08c9ed0c",
+      "title": "4个月股价翻倍，Roblox成游戏界的“红果”了？",
+      "url": "https://www.36kr.com/p/4116268839438336",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-17T13:17:56.000Z",
+      "author": "硅基观察Pro",
+      "section": "cn-tech",
+      "rankScore": 0.511854
+    },
+    {
+      "id": "309e077b27f73249",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-17T14:55:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.",
+      "section": "security",
+      "rankScore": 0.614949
+    },
+    {
+      "id": "0c5f367b5166f92b",
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability…",
+      "section": "security",
+      "rankScore": 0.531615
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
