@@ -1,0 +1,75 @@
+{
+  "publishDate": "2026-12-17",
+  "lines": {
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-17",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 30,
+      "itemIds": [
+        "d386c93e5b038637",
+        "879267dfff87d83d",
+        "a02955ee8f730077",
+        "063d575c46230d21",
+        "2a99364d638d12d8",
+        "715d3d747edbc2f6",
+        "60d35c9578caf4a2",
+        "e7a3ecd6fd3cad24",
+        "f5f321b4ceb18afd",
+        "0bfc715adafec781",
+        "1ef77a1cc350827a",
+        "c2de0fb8e12172fe",
+        "2ce2edd2bd0ccb87",
+        "e919c15cd9627c97",
+        "9a0dadb65e8189cb",
+        "668f9f438ba06967",
+        "e9e3a87d6b8e3edc",
+        "88b276cbd439d985",
+        "82c29c5875b60819",
+        "c80983c527e643b5",
+        "8fb0a0aaac4fa84c",
+        "b61677d5d0a5a378",
+        "ba0c2c400b3f3f4c",
+        "309e077b27f73249",
+        "387cdea70d20fc55",
+        "6d7d9cf8cc9beadb",
+        "0c5f367b5166f92b",
+        "ccb8ecd06d350c43",
+        "bc788cec08c9ed0c",
+        "424f129a8dc33494"
+      ],
+      "contentHash": "cc71ddf6991fdce5",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "4399696e-9c08-8192-92f1-f8dcca45a055",
+          "url": "https://app.notion.com/p/2026-12-17-4399696e9c08819292f1f8dcca45a055",
+          "contentHash": "cc71ddf6991fdce5",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-17T17:58:27.147Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7720114103343890451",
+          "url": "https://juejin.cn/editor/drafts/7720114103343890451",
+          "contentHash": "cc71ddf6991fdce5",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-17T17:58:27.147Z",
+          "lastError": null
+        }
+      }
+    }
+  }
+}
