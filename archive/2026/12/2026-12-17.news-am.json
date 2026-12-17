@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-17",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-17T02:45:16.051Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "cf2475a3bd76a764",
+      "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
+      "url": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-17T00:23:59.000Z",
+      "excerpt": "為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？",
+      "section": "news",
+      "rankScore": 0.792905
+    },
+    {
+      "id": "7351b99ab40820ce",
+      "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+      "url": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-17T01:57:27.000Z",
+      "author": "袁莉",
+      "excerpt": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+      "section": "news",
+      "rankScore": 0.755389
+    },
+    {
+      "id": "ea03c51d8f1a055c",
+      "title": "年内四次习特会 特朗普所获无几 ？",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-16T22:39:58.000Z",
+      "author": "安德烈",
+      "excerpt": "G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一” !",
+      "section": "news",
+      "rankScore": 0.631861
+    },
+    {
+      "id": "215ee35f0bda6a20",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-17T01:51:07.000Z",
+      "excerpt": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "section": "news",
+      "rankScore": 0.616462
+    },
+    {
+      "id": "6b93a017d3bdb3e1",
+      "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+      "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-17T02:30:51.000Z",
+      "excerpt": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
+      "section": "news",
+      "rankScore": 0.556796
+    },
+    {
+      "id": "9c23cbf30626fd37",
+      "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-17T02:14:39.000Z",
+      "author": "Kat Wong and Stephanie Convery",
+      "excerpt": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s…",
+      "section": "news",
+      "rankScore": 0.553196
+    },
+    {
+      "id": "2e7c5da37b6f84b3",
+      "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-17T00:08:28.000Z",
+      "author": "Ian Austen",
+      "excerpt": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
+      "section": "news",
+      "rankScore": 0.525155
+    },
+    {
+      "id": "8d353272999de790",
+      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-17T02:29:31.000Z",
+      "author": "Alexandra E. Petri and Rebecca Chao",
+      "excerpt": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+      "section": "news",
+      "rankScore": 0.486937
+    },
+    {
+      "id": "f16fb4df28aee32e",
+      "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+      "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-17T00:14:01.000Z",
+      "excerpt": "AI lab to cover higher interest costs through extra payments over the life of TeraWulf’s bonds that carry a 10.25% coupon",
+      "section": "news",
+      "rankScore": 0.46059
+    },
+    {
+      "id": "f84f4d9c16cf859d",
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "source": "npr-news",
+      "publishedAt": "2026-12-16T22:57:06.000Z",
+      "author": "Hansi Lo Wang",
+      "excerpt": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+      "section": "news",
+      "rankScore": 0.445634
+    },
+    {
+      "id": "db86136d08b4e563",
+      "title": "安理会举行联合国秘书长遴选第十一轮意向性投票",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aejlVSlRuRGIwMXU3YkhkMXMtcFV0eUpBNnBiLTNhSG43Z3EyZFBwWjNhSGZGM2ZuTWFIX2l5OENsd3dsYW16VFFvOU9obVNza3laY0JHUTJabnQtQXRENkxiaEM0RnpjYkRNYWJ2bHk3N0l0QVdLeWpNd0k?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-17T02:33:22.000Z",
+      "excerpt": "安理会举行联合国秘书长遴选第十一轮意向性投票 求是 卸任联合国秘书长前，古特雷斯这样评价中国 凤凰网 古特雷斯沉重告别联大警示地缘裂痕|联合国安全理事会|联合国宪章|可持续发展|气候危机|安理会 新浪新闻_手机新浪网 安理会就下任联合国秘书长遴选举行第11轮意向性投票 Sohu 即将卸任，联合国秘书长古特雷斯用中文等六种语言说“谢谢” 观察者网",
+      "section": "news",
+      "rankScore": 0.418017
+    },
+    {
+      "id": "011f8649368981c2",
+      "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "excerpt": "联合国秘书长古特雷斯周三在纽约总部举行年终记者会，不出意外的话这也是他以秘书长身份举行的最后一次记者会。他回顾了过去十年的国际形势，指出武装冲突、地缘政治分歧和国际法遭受冲击等问题日益突出，并强调，面对全球挑战，国际合作和多边主义比以往任何时候都更加重要。他重申，战争不能成为常态，《联合国宪章》永不过期。",
+      "section": "news",
+      "rankScore": 0.408683
+    },
+    {
+      "id": "925ebc4b0a50204f",
+      "title": "2030年世界杯名额分配方案确定 亚洲区获8个直通名额",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750157.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-17T02:30:01.000Z",
+      "excerpt": "中新社北京12月17日电 当地时间16日，国际足联理事会在卡塔尔多哈举行会议，确认2030年世界杯决赛圈将有48支球队参赛，并敲定决赛阶段名额分配方案。亚洲区仍获8个直通名额和1个洲际附加赛席位。",
+      "section": "cn-news",
+      "rankScore": 0.834916
+    },
+    {
+      "id": "297a82cdc97fdf26",
+      "title": "湖南省生态环境厅原党组副书记、副厅长黄宇被“双开”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-17T02:37:33.000Z",
+      "excerpt": "中新网12月17日电 据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省生态环境厅原党组副书记、副厅长黄宇严重违纪违法问题进行了立案审查调查。",
+      "section": "cn-news",
+      "rankScore": 0.767642
+    },
+    {
+      "id": "cc325fef3d8a0236",
+      "title": "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-17T02:25:01.000Z",
+      "excerpt": "近日，中国人寿保险股份有限公司(以下简称“中国人寿”，股票代码：601628.SH，2628.HK)斩获多项荣誉。在南方周末新金融大会发布的“金标杆·新金融竞争力测评”中，该公司位列“新金融力量寿险TOP5”，寿险数智理赔新范式荣获“年度新金融创新案例”；在《21世纪经济报道》发布的“21世纪金融竞争力优秀案例(2026年)”中，该公司荣获“年度卓越保险公司”称号，其《看见时代面孔》第二季中国人寿个险营销30周年纪录片入选“年度卓越品牌案例”。",
+      "section": "cn-news",
+      "rankScore": 0.624937
+    },
+    {
+      "id": "6a7073a7aaab55e2",
+      "title": "昂跑鞋子成脆皮，千元“中产神鞋”三月脱胶",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yeVZsY1NvR1Y3b0prRnRaWXcyZ0plVWpFQ0FGZmpiYjNiNjRpSW1KdzVaZk00Zzdvak95cEJoUTMwYThlb1FHWXdQMlFWOGY1WXgxY1BGNHFzYkRFNHU1Vg?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-17T02:18:57.000Z",
+      "excerpt": "昂跑鞋子成脆皮，千元“中产神鞋”三月脱胶 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.623421
+    },
+    {
+      "id": "e59cd02ee62a0279",
+      "title": "“五公天团”跨时空面试，谁能拿下offer？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yckFTd2ZWTFVObUlIMFk2Wk1PWktsZXRLUHk4d21Qb2lmSVV2Q0RQc0R6RXh1ZzNPcFVxTV9ROWtBOThVdWRzd3c4M2Y0YVpWQy1Ub3B4eDU5dUpYLVF2Vg?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-17T00:33:00.000Z",
+      "excerpt": "“五公天团”跨时空面试，谁能拿下offer？",
+      "section": "cn-news",
+      "rankScore": 0.596933
+    },
+    {
+      "id": "0504b22c75ccc207",
+      "title": "2030年我国基层医疗卫生服务网络将进一步健全",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XSGI4OGdaakl0cnZNX1RKSVR4aUNDdjktS1hBbHVZYTdFMXhGV3VKVnoyZ2tWOVhGcHNVMFRTZl83QjVZUXdTVGJCeG1fN25JMW5aRTFwOXZPWVNfOVdyTUEwMnZjOFl2VFFpZ09GZFJ4V3JENW1UbHRKX00?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-17T02:34:15.000Z",
+      "excerpt": "2030年我国基层医疗卫生服务网络将进一步健全 求是",
+      "section": "cn-news",
+      "rankScore": 0.557552
+    },
+    {
+      "id": "3f0a099dd19ad814",
+      "title": "受限算力不足 中國AI企業四面受困抱怨連連",
+      "url": "https://www.cna.com.tw/news/acn/202612170051.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-17T02:16:46.000Z",
+      "excerpt": "（中央社台北17日電）12月間，幾名前往新加坡出差的中國人工智慧（AI）初創公司創始人，聚在一處前天主教修道院裡喝著冰啤酒。其中1人給了所有人1條建議說，如果能弄到1台配備輝達B300晶片的伺服器，「一定拿下」。",
+      "section": "cn-news",
+      "rankScore": 0.553666
+    },
+    {
+      "id": "acf345b4e0330ec1",
+      "title": "ETF资金日记｜股票型ETF吸金近180亿元 - https://www.caiwennews.com/",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NzhPckZDOWthaGwyQ3hQNkNqSFZ4Qi03SGF1QVRLRnlZNEg1WkJxYTROY1ExZXJxajdQcUNMWEpOOE5ic0wyZ1I1YjRXZVo5cDZ0NXhNd1FZc2RV?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-17T01:28:02.000Z",
+      "excerpt": "ETF资金日记｜股票型ETF吸金近180亿元 https://www.caiwennews.com/ 股票型ETF吸金近180亿元 同花顺财经 【ETF观察】12月14日宽基指数ETF净流入47.45亿元 新浪财经_金融信息服务商 ETF资金日记｜科创50强势吸金 Sohu ETF规模速报 | 3只中证1000ETF，昨日合计净流入近66亿元 每日经济新闻",
+      "section": "cn-news",
+      "rankScore": 0.474982
+    },
+    {
+      "id": "cd6b78cb1ff8a5bf",
+      "title": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
+      "url": "https://www.scmp.com/news/china/science/article/3378344/chinese-rig-tests-new-depths-could-it-be-first-drill-mariana-trench",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-17T01:00:15.000Z",
+      "author": "Holly Chik",
+      "excerpt": "Chinese scientists have completed offshore sea trials for the world’s first full-ocean-depth seabed core drilling rig system, which could one day operate in the deepest part of the ocean, according to a report from Science and Technology Daily on Tuesday.",
+      "section": "cn-news",
+      "rankScore": 0.46958
+    },
+    {
+      "id": "b0c89a9db403794a",
+      "title": "乒乓球全锦赛：团体和单打项目开赛",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXRuZDVVVmVBYzJBWDdHVHJhZlFNRUlwdGdacVF5cG44SFNFaW5seHZCbHcyNnAyOWVwNHdoazhVeU1DRHd6cGsxU1NfQ3prQllYb2lhS2ZJRG15X3A3aEg5WjFOMkFaVnhvNVd4dXhSUnVMdldTNGUtb3JCZUhLYg?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-17T01:50:06.000Z",
+      "excerpt": "乒乓球全锦赛：团体和单打项目开赛 新华网 2026年全国乒乓球锦标赛在福州开赛 人民网-福建频道 主力集体缺席全锦赛，赛程表里藏着连轴转的真相|王楚钦|孙颖莎|林诗栋|全锦赛_新浪新闻 手机新浪网 2026全国乒乓球锦标赛男团第一轮：牛冠凯领衔出战 国手分布多队角逐激烈 中华网 2026年全国乒乓球锦标赛（团体和单打）在福州开赛 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.410805
+    },
+    {
+      "id": "eb7ecd4c94c8007a",
+      "title": "台湾大提琴手：一曲《故乡的云》，两岸皆是故乡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750156.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-17T02:28:49.000Z",
+      "excerpt": "中新社福州12月17日电 题：台湾大提琴手：一曲《故乡的云》，两岸皆是故乡",
+      "section": "cn-life",
+      "rankScore": 0.834516
+    },
+    {
+      "id": "2f0e616c9c60ee22",
+      "title": "牙没刷好，竟然会助推癌细胞转移？看完立马想去刷牙！",
+      "url": "https://www.chinanews.com.cn/life/2026/12-17/10750102.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-17T01:09:31.000Z",
+      "excerpt": "中国科学家发现：牙没刷好，竟然会助推癌细胞转移？看完立马想去刷牙！",
+      "section": "cn-life",
+      "rankScore": 0.673403
+    },
+    {
+      "id": "e6d2c7950c860206",
+      "title": "西藏山南：援藏项目托稳就业“饭碗”",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xS2pQa1ZPQmJmSnFjZTJrdzdGSk1wMGhqWTdfZmIza1VzVHR3N0RmY3NCbEQwX3hQdERMVFg2eV9JZUdCdFFvcmFUdklESDFra21XaElSMzRTNnQwRUh1MzgxWjdRS2FYMHl0c2lmaEhHdw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-17T02:37:32.000Z",
+      "excerpt": "西藏山南：援藏项目托稳就业“饭碗” 西藏自治区科学技术厅",
+      "section": "cn-life",
+      "rankScore": 0.628066
+    },
+    {
+      "id": "8e1b452fe0516cdd",
+      "title": "雪塬上，一场中强地震后的损毁、救援与保险前置",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCLUlTTXBfRHFOcThYNmVtNl9ONTEyU2ZKYkI1WXFCWnpubDFpVl9qUG1KYUI5WGJQTTc4WlNnVjJEallXUXJFZjJSQmFxcEZZblFDd1FMaDdIelVHek91Ug?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-17T02:25:27.000Z",
+      "excerpt": "雪塬上，一场中强地震后的损毁、救援与保险前置 ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.625046
+    },
+    {
+      "id": "60512f1a9c6b2a56",
+      "title": "政协委员报到 房山区进入“两会时间”",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnYTRpWm96b3d4Zkc3Yk5FejM1NVgtaTZPc2VqMzFqUEhuVWl6aWNfclZCMUw2LUR1YnZkdTNxY0RwTVFRVzZHajNfcnBjOHlLaFhpZ0lYUkNhMWU3NE9FUkZ0NWg3VnNLR2NqTnBFWkR3M0ow?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-17T02:28:00.000Z",
+      "excerpt": "政协委员报到 房山区进入“两会时间” 北京市人民政府门户网站",
+      "section": "cn-life",
+      "rankScore": 0.556163
+    },
+    {
+      "id": "466434e5b4992b05",
+      "title": "重症肺炎来袭，及时识别守住呼吸防线",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KSTROLWJ0YnhTcW9kX2ZQZmR0dW5IbDNKMHRPQU5Ka3RMM1lxLXVzWjdoMjAzTTBIbnZjSUxwbmo3SW1HWm5aR2s0eHBtX3R4dlJ3Sm1GMA?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-17T02:03:39.000Z",
+      "excerpt": "重症肺炎来袭，及时识别守住呼吸防线 www.zhshbao.com",
+      "section": "cn-life",
+      "rankScore": 0.481908
+    },
+    {
+      "id": "787fbee19d18aff6",
+      "title": "健康定制 安全透明——2026年预制菜食品安全消费者需求洞察报告 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlpwVjVBQXozUXdGVUZ2TUl0S0MydHFwV2hfVG9OZzJIb3kyenRyLVAzSzRGbEhKRnhxd1d5aVp3Y3RqSkl3YlByYllvYXgxeEFheGRRa2oyOU11S1ZVcW1WVTVsWXZmSjZmeXhWU2FWX3VkRGw5ZnIxVXlhZUc3ZGtCY2Z3ZlBFOUlXeA?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-17T01:00:00.000Z",
+      "excerpt": "健康定制 安全透明——2026年预制菜食品安全消费者需求洞察报告 Sohu",
+      "section": "cn-life",
+      "rankScore": 0.469531
+    },
+    {
+      "id": "9f962f5d86cdce66",
+      "title": "首都绿化委员会办公室组织召开首都生态文明宣传教育基地座谈会",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02aVA5YThxV3liclUyYlRaOEJpVW9QX3VMMmg2M0ttZUNrZzNvczJjbG1HT1NpWWZSWXZQdnJYVjd2WkFKUDlKVzBJVGhCVmlMZGZyNFl2OWxZbjkxbVZpT1M3X0ZwWWpMa1ZPMnBsRklNUlFm?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-17T02:20:00.000Z",
+      "excerpt": "首都绿化委员会办公室组织召开首都生态文明宣传教育基地座谈会 北京市人民政府门户网站",
+      "section": "cn-life",
+      "rankScore": 0.415789
+    }
+  ],
+  "warnings": []
+}
