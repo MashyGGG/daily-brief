@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-17T02:17:23.488Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "d386c93e5b038637",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "hn-front",
+      "publishedAt": "2026-12-16T23:28:40.000Z",
+      "score": 955,
+      "author": "pupppet",
+      "excerpt": "955 points · 433 comments · https://news.ycombinator.com/item?id=50927814",
+      "section": "tech",
+      "rankScore": 1.129912
+    },
+    {
+      "id": "879267dfff87d83d",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-17T02:17:23.488Z",
+      "score": 620,
+      "excerpt": "OpenAI Plugins",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "82c29c5875b60819",
+      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
+      "url": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
+      "source": "lobsters",
+      "publishedAt": "2026-12-17T01:22:23.000Z",
+      "author": "dev.to by mirotalk",
+      "excerpt": "MiroTalk LK is an AGPLv3 video meeting app built on the LiveKit media server. You can self-host it with Docker or use LiveKit Cloud. It has host controls, a waiting room, webinar mode, recording, a whiteboard, E2EE and SSO.",
+      "section": "tech",
+      "rankScore": 0.667602
+    },
+    {
+      "id": "b61677d5d0a5a378",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-16T21:58:26.000Z",
+      "excerpt": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…",
+      "section": "tech",
+      "rankScore": 0.628067
+    },
+    {
+      "id": "387cdea70d20fc55",
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-16T14:56:00.000Z",
+      "author": "Leela Kumili",
+      "excerpt": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust…",
+      "section": "tech",
+      "rankScore": 0.549029
+    },
+    {
+      "id": "302672c6b9deb85a",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-16T14:01:07.000Z",
+      "author": "Lai Yi Ohlsen",
+      "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "section": "tech",
+      "rankScore": 0.445931
+    },
+    {
+      "id": "e7a3ecd6fd3cad24",
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "source": "anthropic",
+      "publishedAt": "2026-12-16T23:15:14.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.811751
+    },
+    {
+      "id": "f5f321b4ceb18afd",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
+      "section": "ai",
+      "rankScore": 0.792286
+    },
+    {
+      "id": "c2de0fb8e12172fe",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-16T22:17:40.000Z",
+      "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "section": "ai",
+      "rankScore": 0.760092
+    },
+    {
+      "id": "2a99364d638d12d8",
+      "title": "想知道以前古法编程大家在公司是怎么写代码的？",
+      "url": "https://www.v2ex.com/t/1265343",
+      "source": "v2ex",
+      "publishedAt": "2026-12-17T01:30:37.000Z",
+      "score": 22,
+      "author": "MUSEX",
+      "excerpt": "如题，本人自从进入职场后就基本上使用 AI 在写代码了，可以说是完全不了解之前公司手写代码的时代是如何写的，本帖主要就是了解一下以前大家是如何手写代码的，写不出来的时候怎么办的？以便自己以后真需要古法编程的时候也能上。",
+      "section": "cn-tech",
+      "rankScore": 0.858306
+    },
+    {
+      "id": "ba0c2c400b3f3f4c",
+      "title": "当才华开始“按月付费”",
+      "url": "https://www.36kr.com/p/4115660124046856",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-17T02:04:32.000Z",
+      "author": "36氪的朋友们",
+      "section": "cn-tech",
+      "rankScore": 0.626785
+    },
+    {
+      "id": "ccb8ecd06d350c43",
+      "title": "尼安德特人曾用赭石处理兽皮",
+      "url": "https://www.solidot.org/story?sid=86186",
+      "source": "solidot",
+      "publishedAt": "2026-12-16T12:58:41.000Z",
+      "excerpt": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两者结合使用的直接证据。赭石具有抗菌作用，它能形成一层保护膜，延长皮革使用寿命，即便在更新世北欧潮湿的气候条件下，也能防止皮革腐烂或发霉。它还能提供一定的防水性能——对于一件旨在让使用者在真正的冰河时代保温的衣物而言，这一特性非常有帮助。",
+      "section": "cn-tech",
+      "rankScore": 0.52595
+    },
+    {
+      "id": "424f129a8dc33494",
+      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+      "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "author": "Anthony Alford",
+      "section": "cn-tech",
+      "rankScore": 0.495169
+    },
+    {
+      "id": "b85679318bcad203",
+      "title": "AI 学习与工程实践",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZSWhLRno0T0ZHb2pMOGhpSWVQWnpHbFo2V0FHZVVLczBsNEdHMEhCcl93eGFEU1d6czhRWU9pY2VLWWY5WDRvYU9aSmNNSGhXN2ZNQlR4QQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-17T00:55:07.000Z",
+      "excerpt": "AI 学习与工程实践 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.474002
+    },
+    {
+      "id": "6d7d9cf8cc9beadb",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-16T17:00:55.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
+      "section": "security",
+      "rankScore": 0.545424
+    },
+    {
+      "id": "70c0c63d412721ef",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability…",
+      "section": "security",
+      "rankScore": 0.461836
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" failed: AbortError: This operation was aborted"
+  ]
+}
