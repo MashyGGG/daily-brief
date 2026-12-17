@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-17",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-17T15:47:26.577Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "9cc8cbabb4818770",
+      "title": "又一部宋代古风AI短剧出圈！对话28岁主创：首次试水，一人独立制作，没有投流，平时很少看短剧",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CNE5KYmJWTFViUGxHVmQzR3FHbEZxUHNjMzRNeEtTUVN2c2dFNUlCU2ZWcXlFSW1EVUJodVRQa2VHdW9WVno2QUFoNkpMdTNkZlRGZ2JkMUZXLTMzN0l4aUNmanAtZw?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T13:29:00.000Z",
+      "excerpt": "又一部宋代古风AI短剧出圈！对话28岁主创：首次试水，一人独立制作，没有投流，平时很少看短剧 每日经济新闻",
+      "section": "drama-news",
+      "rankScore": 0.680772,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "2a6cb942dea07b9a",
+      "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjU2aGFxQjRSSVhwM2JZRXNpRFZzR3pBUW9rdy1wMEx5UkNnOWtFWThkaUxCZmtiSDVQWHlWQ2U0ajZITXk2SDdiRGlLZ0xIZDhsNzlaaDRRQUJCaUJRa29pVmFLZXZldV9ZVE9wZVRvOGdER0pCZFRjT3Nvb1lHSEQ5Tm9DMWVSQUVuYzJ1dUxycDEybXc?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "excerpt": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking Business Insider",
+      "section": "drama-news",
+      "rankScore": 0.651744,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "ea313aa7b4fd8ca9",
+      "title": "南京职业培训“上新”：AI短剧制作试点班开班，课堂变身“制片厂”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CN0l5YUNDMEw4bG50WjhyS3phcURuRC14ckt4UDJvT1RQNmV3UVpYaHoxd3ZlVVczZ0liUHlBaGthTUlRQU95TTBYcTZWeUhfakROd3g1dnlqdWgyZmJVV1M1X1lJTVQt?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T08:31:00.000Z",
+      "excerpt": "南京职业培训“上新”：AI短剧制作试点班开班，课堂变身“制片厂” 紫牛新闻",
+      "section": "drama-news",
+      "rankScore": 0.639383,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "5bf20657053fe44f",
+      "title": "AI短剧出海、海丝餐秀入画，黄埔“文旅+影视”新场景有多会玩？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVElfQ2YwQ1duQTNCM1FBdWRUVGV0X01VZFowLW1ybjc2YlVtLXh0Y3BxVjZGOE13NWt1N1NDX0MtSzdRbmt2bU1leUFTM1VFcDcyWmlxa1VnZ1JUTUREZUhFSmM4aGRMX2M1T3ZEWUN4Vm5aNUFGdXNjeE9pZS1haUdkWjViM1ZvTUZ3Xw?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T07:33:56.000Z",
+      "excerpt": "AI短剧出海、海丝餐秀入画，黄埔“文旅+影视”新场景有多会玩？ 21财经",
+      "section": "drama-news",
+      "rankScore": 0.631457,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "eb8ed627bfe907ec",
+      "title": "联想集团等共建AI OPC、AI短剧创作和AI开发者生态",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nZXY0WEdCb0cxLVl1S2dDcWV1ODk1aU15Skd2TXRiMEJoMGJRR3Jlc1BjVHcwZGRpZ0hxeS1kYVJBUXRhU0pHeVhkX2VWejhUc2ZHTzB5Q04?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T06:39:00.000Z",
+      "excerpt": "联想集团等共建AI OPC、AI短剧创作和AI开发者生态 驱动之家",
+      "section": "drama-news",
+      "rankScore": 0.623827,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "614d3a2fd56cbf06",
+      "title": "中金发布AI短剧研报 红果11月DAU达2.24亿",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDNnVLcVNHX0l4MlVaRGE5QXdURUdZUE9GQndoZHg1bC1senBfWDlybDRwbnlNeXFvYUNNaUtQTV9BYTRHMFIzUXpSMG04cUNiUm9oV2ZnSlVMUy1fanFGcUpB?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T00:44:00.000Z",
+      "excerpt": "中金发布AI短剧研报 红果11月DAU达2.24亿 观点网",
+      "section": "drama-news",
+      "rankScore": 0.574522,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "092a0487c5827ea1",
+      "title": "AI filmmaking startup Koyal to turn scripts into feature-length films - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXFTYVIwVWRUa0RidndqOHg0VFNPR0JoaDRudFFEVldGNmRJdmlmVmtaUXZPbm9Vb0hTd1VZamhKZV9kQThFeVBGbTFzMV84bjJHaWpMcU5VRUtMbHlhcTlGT0lYZmFGTzNCYmVwTjZWREZhQ180SHhZSkQ3TmxqajJpWWVfZEZaVDdhWHhiMmUtdHFMNWUzY0ZYRy1lZUNyMXowN2ZXVXl1c2N4TkdPX2poV2pfTlNaUXNZTl83anZfU2N0SFFheWx4MHRHUQ?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "excerpt": "AI filmmaking startup Koyal to turn scripts into feature-length films SiliconANGLE",
+      "section": "drama-news",
+      "rankScore": 0.568411,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "cbedfe2485ef9d74",
+      "title": "长春AI短剧（漫剧）制作公益性培训班招生50人，全程免费",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80WEhpTExGblF0X1A2VUZTcDVnN1ZNQU1GRzFHNWQ0NW80SXFzaFVqMy1ILVZwb3pqSTR2VndpYUprMW8zblVOTHAyd3Y?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-16T07:48:12.000Z",
+      "excerpt": "长春AI短剧（漫剧）制作公益性培训班招生50人，全程免费 凤凰网",
+      "section": "drama-news",
+      "rankScore": 0.433438,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "50bca4fc80057ab6",
+      "title": "Startup Launch Videos, Budgeted Across 60+ AI Video Models on One Plan - AI Funding Tracker",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHa1ZvQUQ2Qk5wQS1pdVlWMXhzWWdRRFpzZ0s1ckZLRTRkVkJDN3lIOUdCUmp3N096YVVwcmtzcV9WZ1ZCLURPakNSOGFWaURTTkVMaUQ1eFlNc0FsWFZfdDFjdzFTM0pFNTRrMGNldU03eTlHZXc?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-15T18:39:27.000Z",
+      "excerpt": "Startup Launch Videos, Budgeted Across 60+ AI Video Models on One Plan AI Funding Tracker",
+      "section": "drama-news",
+      "rankScore": 0.2105285,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "623bde90232ce1f1",
+      "title": "v0.49.2",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-16T19:29:14.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.49.2",
+      "section": "drama-tools",
+      "rankScore": 0.7590505,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "AI短剧漫剧 · 国内外资讯与案例：本期 9/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
