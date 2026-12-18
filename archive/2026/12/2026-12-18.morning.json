@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-18",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-18T01:26:48.312Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "ec486835e7090c2a",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-18T01:26:48.312Z",
+      "score": 1347,
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "section": "tech",
+      "rankScore": 1.11
+    },
+    {
+      "id": "493257218537c747",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "score": 940,
+      "author": "terramex",
+      "excerpt": "940 points · 255 comments · https://news.ycombinator.com/item?id=50940325",
+      "section": "tech",
+      "rankScore": 1.049048
+    },
+    {
+      "id": "8bca80db1ea8cc9f",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-18T01:26:48.312Z",
+      "excerpt": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "adb5a1bf24f383d5",
+      "title": "Enforcing causally-ordered message delivery on the sender’s side",
+      "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-17T23:59:52.000Z",
+      "author": "decomposition.al via gavinmorrow",
+      "section": "tech",
+      "rankScore": 0.658954
+    },
+    {
+      "id": "9d6f188da07f0c87",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-17T18:23:06.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+      "section": "tech",
+      "rankScore": 0.640535
+    },
+    {
+      "id": "1ab99a896eac4f5f",
+      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+      "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.636996
+    },
+    {
+      "id": "0cfb868b4a6a8e59",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
+      "section": "ai",
+      "rankScore": 0.820215
+    },
+    {
+      "id": "dc76bfe62a76922f",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "huggingface",
+      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "section": "ai",
+      "rankScore": 0.738827
+    },
+    {
+      "id": "245220d1510db049",
+      "title": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "source": "anthropic",
+      "publishedAt": "2026-12-17T18:35:15.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as…",
+      "section": "ai",
+      "rankScore": 0.732099
+    },
+    {
+      "id": "5665fd02ca7297c8",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "section": "ai",
+      "rankScore": 0.509221
+    },
+    {
+      "id": "bd3d83191016b808",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-18T01:26:48.312Z",
+      "excerpt": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "711d0facb713fce4",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "source": "ruanyifeng",
+      "publishedAt": "2026-12-18T00:12:18.000Z",
+      "author": "阮一峰",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+      "section": "cn-tech",
+      "rankScore": 0.696287
+    },
+    {
+      "id": "5c4beef783625af1",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-17T23:48:09.000Z",
+      "author": "李冬梅",
+      "section": "cn-tech",
+      "rankScore": 0.672596
+    },
+    {
+      "id": "9efa093ece24b286",
+      "title": "Claude改写生物教科书，发现第23种氨基酸候选，遗传密码能一次读16个碱基",
+      "url": "https://www.36kr.com/p/4117026441431043",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-18T01:08:39.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.625461
+    },
+    {
+      "id": "7c2bf6a6e841e843",
+      "title": "用 Rust、GPUI 写了一个 B 站桌面客户端",
+      "url": "https://www.v2ex.com/t/1265458",
+      "source": "v2ex",
+      "publishedAt": "2026-12-17T06:53:47.000Z",
+      "score": 58,
+      "author": "wenmou",
+      "excerpt": "分享一个我开发的开源项目 GiliGili。 这是一个使用 Rust 和 GPUI 构建的第三方哔哩哔哩桌面客户端，支持 macOS、Windows 和 Linux。 希望在桌面端提供简洁、舒适、可自由定制的 B 站观看体验。 目前已经支持： 视频、番剧、直播、弹幕、字幕及画中画。 多账号管理，可以分别指定推荐、搜索和观看记录使用的账号。 自定义推荐过滤、关键词屏蔽和无痕播放。 深浅色主题、自定义字体和界面布局。 项目采用 MIT 协议开源，提供各平台预编译安装包，欢迎体验和反馈。",
+      "section": "cn-tech",
+      "rankScore": 0.591745
+    },
+    {
+      "id": "79a745b8e4c37bbd",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-17T19:48:21.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.",
+      "section": "security",
+      "rankScore": 0.605985
+    },
+    {
+      "id": "545c7c9bf1013d86",
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.",
+      "section": "security",
+      "rankScore": 0.475887
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
