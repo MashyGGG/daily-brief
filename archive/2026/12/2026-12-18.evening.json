@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-18",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-18T17:40:57.730Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "b3576ba5da3bb20f",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-18T17:40:57.730Z",
+      "score": 768,
+      "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "2bbbaa3671f7d2e8",
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-18T12:24:05.000Z",
+      "score": 756,
+      "author": "pengly",
+      "excerpt": "756 points · 426 comments · https://news.ycombinator.com/item?id=50950460",
+      "section": "tech",
+      "rankScore": 0.982926
+    },
+    {
+      "id": "82772c5d449c97a0",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-18T17:40:57.730Z",
+      "excerpt": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "2d6238ca8bd8ff1e",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-18T16:18:00.000Z",
+      "author": "Andrew Hoblitzell",
+      "excerpt": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production.",
+      "section": "tech",
+      "rankScore": 0.710031
+    },
+    {
+      "id": "e99ae2299a30276d",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-18T16:45:08.000Z",
+      "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "section": "tech",
+      "rankScore": 0.606073
+    },
+    {
+      "id": "f0020c7e717c24a8",
+      "title": "Understanding evals, Part 1: Machine learning evaluation",
+      "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-18T15:02:28.000Z",
+      "author": "Nandana Dileep",
+      "section": "tech",
+      "rankScore": 0.5933
+    },
+    {
+      "id": "f9cbef5c0a62373c",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "author": "Latent.Space",
+      "excerpt": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "section": "ai",
+      "rankScore": 0.685686
+    },
+    {
+      "id": "05af3e46e8429475",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "openai",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "section": "ai",
+      "rankScore": 0.529189
+    },
+    {
+      "id": "c320d0ce2410f7cb",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "openai",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "section": "ai",
+      "rankScore": 0.529189
+    },
+    {
+      "id": "667be147aa1be5da",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "section": "ai",
+      "rankScore": 0.479574
+    },
+    {
+      "id": "33955fbc965668ca",
+      "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+      "url": "https://www.solidot.org/story?sid=86209",
+      "source": "solidot",
+      "publishedAt": "2026-12-18T15:46:54.000Z",
+      "excerpt": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利用漏洞后，攻击者能导致设备崩溃，从而造成拒绝服务（DoS）；也可能以 root 权限执行任意代码，导致受影响设备被完全控制。",
+      "section": "cn-tech",
+      "rankScore": 0.710253
+    },
+    {
+      "id": "0bd72658ab00669c",
+      "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
+      "url": "https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-18T15:22:28.000Z",
+      "author": "InfoQ编辑部",
+      "section": "cn-tech",
+      "rankScore": 0.63405
+    },
+    {
+      "id": "7ae9b209890b7098",
+      "title": "独立开大坑之上架",
+      "url": "https://www.v2ex.com/t/1265728",
+      "source": "v2ex",
+      "publishedAt": "2026-12-18T07:36:44.000Z",
+      "score": 21,
+      "author": "dushixiang",
+      "excerpt": "国内市场建议各位在开发第一个 demo 的时候就立刻申请软著，现在申请软著的速度真的非常慢，申请到了软件也开发测试到位了。申请不到就只能花 600 元搞这个《APP 软著认证电子版权》了。 Google Play 需要花 25 美元进行开发者认证，填写的地址必须要使用水电/信用卡账单地址一致，否则无法提交审核，审核通过之后还要找 12 个人连续测试 14 天才能上架。 相比之下苹果的上架流程就非常简单了，99 美元或者 688 元年费交过之后上架审核通过用户就能下载到了。",
+      "section": "cn-tech",
+      "rankScore": 0.616499
+    },
+    {
+      "id": "06e50c3d8b4433b2",
+      "title": "2026Unity中国开发挑战赛收官，众多创新作品获奖",
+      "url": "https://www.36kr.com/p/4117580902551813",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-18T12:57:35.000Z",
+      "author": "王恒基",
+      "section": "cn-tech",
+      "rankScore": 0.508552
+    },
+    {
+      "id": "a5831a189674a99d",
+      "title": "知语言（zhi）首发：从零自研全中文系统级编程语言，支持无限自举、裸机与多后端",
+      "url": "https://www.oschina.net/news/504397",
+      "source": "oschina",
+      "publishedAt": "2026-12-18T12:24:51.000Z",
+      "excerpt": "大家好，今天正式在开源中国发布 知语言（zhi），一款手写全套编译链路、不依赖 LLVM 的全中文系统编程语言。项目托管在 Gitee，由位中原独立开发，当前基线版本 0.0.62，语言规范 1.0 冻结。 很多人听到 “中文编程” 第一反应就是： 换皮、玩具、没有底层能力。知语言从立项之初就避开这条老路：它不是把 C 的关键字翻...",
+      "section": "cn-tech",
+      "rankScore": 0.494523
+    },
+    {
+      "id": "5790b3035f8097f6",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-18T12:02:23.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.",
+      "section": "security",
+      "rankScore": 0.538772
+    },
+    {
+      "id": "1316a461953d9f47",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-18T11:37:38.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.",
+      "section": "security",
+      "rankScore": 0.526986
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
