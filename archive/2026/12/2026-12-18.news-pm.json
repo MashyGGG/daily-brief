@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-18",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-18T16:44:36.275Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "75906d6e9321ef2a",
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-18T14:11:09.000Z",
+      "excerpt": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
+      "section": "news",
+      "rankScore": 0.745566
+    },
+    {
+      "id": "bbd1141979b300c7",
+      "title": "日本推进战后最大规模军事扩张，动员工业界和民众为持久冲突做准备，中国表示坚决反对",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%88%98%E5%90%8E%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E4%BA%8B%E6%89%A9%E5%BC%A0%EF%BC%8C%E5%8A%A8%E5%91%98%E5%B7%A5%E4%B8%9A%E7%95%8C%E5%92%8C%E6%B0%91%E4%BC%97%E4%B8%BA%E6%8C%81%E4%B9%85%E5%86%B2%E7%AA%81%E5%81%9A%E5%87%86%E5%A4%87%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-18T15:30:40.000Z",
+      "author": "左依",
+      "excerpt": "路透社报导，日本政府周五（12月18日）表示，将推动军队、工业界及整个社会为持久冲突做好准备。日本正从俄罗斯对乌克兰的战争中汲取教训，加快推进第二次世界大战以来最大规模的军事扩张，以应对中国日益增强的实力。",
+      "section": "news",
+      "rankScore": 0.662083
+    },
+    {
+      "id": "bcc430791c0e64d7",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "section": "news",
+      "rankScore": 0.621321
+    },
+    {
+      "id": "7c654e8f2234f18c",
+      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-18T16:34:16.000Z",
+      "author": "Michael D. Shear",
+      "excerpt": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "section": "news",
+      "rankScore": 0.555759
+    },
+    {
+      "id": "f16b29f6ca0cb557",
+      "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-18T16:32:59.000Z",
+      "author": "Léonie Chao-Fong",
+      "excerpt": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb.",
+      "section": "news",
+      "rankScore": 0.555232
+    },
+    {
+      "id": "d9b18bcc04df4443",
+      "title": "Argentine lawmaker tears UK flag during Falklands debate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-18T15:38:16.000Z",
+      "excerpt": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+      "section": "news",
+      "rankScore": 0.532784
+    },
+    {
+      "id": "1c55eb4fe6cec798",
+      "title": "【子午播报】2026年12月18日",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143381",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "excerpt": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯离任在即，联大和安理会向其表达致敬；古特雷斯在最后一次新闻发布会上警告，战争不能成为常态；子午聚焦：联合国落户纽约，凭啥？",
+      "section": "news",
+      "rankScore": 0.498644
+    },
+    {
+      "id": "93ec4fc22aaae40d",
+      "title": "Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Mamdani and Hochul Speak",
+      "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-18T16:42:24.000Z",
+      "author": "The New York Times",
+      "excerpt": "Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul, evoking the slain man’s nickname.",
+      "section": "news",
+      "rankScore": 0.489209
+    },
+    {
+      "id": "774b1b2f3b070127",
+      "title": "US stocks extend gains after one-day surge",
+      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-18T16:30:05.000Z",
+      "excerpt": "Wall Street reverses early losses to add to Thursday’s big rally",
+      "section": "news",
+      "rankScore": 0.484787
+    },
+    {
+      "id": "88ba5eedb789cad9",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "source": "npr-news",
+      "publishedAt": "2026-12-18T15:53:15.000Z",
+      "author": "Juliana Kim",
+      "excerpt": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "section": "news",
+      "rankScore": 0.471565
+    },
+    {
+      "id": "7cb5014e0b19f4fc",
+      "title": "因遇袭交通中断的克里米亚大桥部分恢复通行",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MOWtQTG9FcV9ONlJHek1iSHRUWGdqNkVQcTVJRHNHWnVBUzU1T1ZVRG04bkVsRnFvd3JBLXZGTEV6UkMzeU5sQWh4dWU4eFcxS21iT3N3eGtKdWwtVXBiZmNOMmQwZXotdE5DV0FDM2J5TkhadGpxOFlqcnRkT3c?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-18T15:42:33.000Z",
+      "excerpt": "因遇袭交通中断的克里米亚大桥部分恢复通行 新华网 克里米亚大桥遭袭，桥上交通已关闭 凤凰网 新浪网· 手机新浪网 据国际文传电讯社：俄罗斯称克里米亚大桥未受严重损坏。 富途牛牛 克里米亚遭无人机夜袭 跨海城际列车停运 澳洲",
+      "section": "news",
+      "rankScore": 0.400906
+    },
+    {
+      "id": "976f4c5804c17610",
+      "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+      "url": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-18T04:44:37.000Z",
+      "author": "STEVE LOHR",
+      "excerpt": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
+      "section": "news",
+      "rankScore": 0.363853
+    },
+    {
+      "id": "7e3cc5e50cfa464d",
+      "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-18T15:45:39.000Z",
+      "excerpt": "中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+      "section": "cn-news",
+      "rankScore": 0.736744
+    },
+    {
+      "id": "38c8bb2bb021b05b",
+      "title": "中国官方连打“虎”：张灼华被开除公职、梁潮平被开除党籍",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-18T13:00:55.000Z",
+      "excerpt": "中新社北京12月18日电 中央纪委国家监委18日通报连打“虎”。其中，湖南省政协原副主席张灼华严重职务违法被开除公职，中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍。",
+      "section": "cn-news",
+      "rankScore": 0.702346
+    },
+    {
+      "id": "110a7b76b101671b",
+      "title": "美光科技、闪迪双双跌超11%",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LMUgwcVZsUEVBaTl2Q0thaHVCZDFTNkN1RHZDeHFnVW94blRCZEVtMjhkeHloaTV2Y3hlSUZ3YzloTm1PYUt0aEEwdEFJdUE0VzEwV19JN0M?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-18T15:32:42.000Z",
+      "excerpt": "美光科技、闪迪双双跌超11% Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.596813
+    },
+    {
+      "id": "1ab3abc9215edc32",
+      "title": "千岛群岛发生7.0级地震，我驻札幌总领馆提醒领区中国公民，特别是北海道、岩手县中国公民，高度警惕余震发生及次生灾害",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LUHdxdVA0bEU0S0VOaUN6T1hnaGR0cHg4R2pqUXZjdFltZk12dy1GSzJFXzg1T0o3NVNjWnlnTDVJbW5nSzhIcmgxeGJWekx2YTFZdFNJUWMzZElSNy0tSQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-18T14:33:00.000Z",
+      "excerpt": "千岛群岛发生7.0级地震，我驻札幌总领馆提醒领区中国公民，特别是北海道、岩手县中国公民，高度警惕余震发生及次生灾害",
+      "section": "cn-news",
+      "rankScore": 0.569259
+    },
+    {
+      "id": "aaed22a6ed9b8d6c",
+      "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-18T14:05:05.000Z",
+      "excerpt": "12月17日，极氪新一代四座超豪华旗舰——焕新极氪009光辉正式上市，共推出极氪009光辉、极氪009光辉典藏版、极氪009光辉敦煌限定版，售价分别为79.9万元、89.9万元、139.9万元。极氪携手敦煌官方深度共创的极氪009光辉敦煌限定版，是极氪品牌首款突破百万元级的车型，全球限量99台，其中，中国内地市场限量发售66台。购车权益方面，极氪用户及极氪009光辉用户下定焕新极氪009光辉，可享受至高价值12万元购车尾款减免，还可以享受多项专属礼遇。新车将于2027年1月陆续开启交付。",
+      "section": "cn-news",
+      "rankScore": 0.556375
+    },
+    {
+      "id": "7265cfa59b2f0f0b",
+      "title": "“中国雪乡”：冰雪旅游正火热",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORWw5c0oxY0hyMWZselFpTjMyTkp5U21wUWI5S2ZSdld3aUIyRzB0aHZoaU1KaTBRVjlWMjg4N1RFRlVNeGlFaGFVc1h6NGdGXzlXZVhnMTFyTVEzMThKTWY3UXF5VHNiWldqMzhFUTIzejY5N2lLZ1BzeVhqZXJ6RzNLbExMQQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-18T15:42:55.000Z",
+      "excerpt": "“中国雪乡”：冰雪旅游正火热 新华网",
+      "section": "cn-news",
+      "rankScore": 0.534692
+    },
+    {
+      "id": "e320fe6eca6b5655",
+      "title": "沙丘3電影服裝靈感來自達賴喇嘛 中國試映場取消",
+      "url": "https://www.cna.com.tw/news/acn/202612180346.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-18T15:20:30.000Z",
+      "excerpt": "（中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。",
+      "section": "cn-news",
+      "rankScore": 0.525496
+    },
+    {
+      "id": "7b6f61ec1970b58c",
+      "title": "长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kb1FwX1pRTjhTVGc0VzZQUkhPTTJSRFJlU2xtX1lHaUMzd0ZrTmotbnJsdE1xc29zZ3hveEVhTHhlWXNMbG5oOA?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-18T15:37:00.000Z",
+      "excerpt": "长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备 财联社 联讯仪器：拟通过股权转让方式对子公司引入员工持股平台 Sohu 联讯仪器(688808.SH)：拟通过股权转让方式对武汉联讯引入员工持股平台 AAstocks 联讯仪器子公司武汉联讯拟增资扩股，引入长鑫科技旗下长鑫芯越 中国基金报 联讯仪器：部分募投项目实施主体由全资子公司变更为控股子公司 大河财立方",
+      "section": "cn-news",
+      "rankScore": 0.465732
+    },
+    {
+      "id": "abcfb25ed201e8c3",
+      "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
+      "url": "https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-18T14:00:08.000Z",
+      "author": "Victoria Bela",
+      "excerpt": "China has officially begun work on a surface support mother ship for an underwater “space station” that it is planning for the South China Sea. Scheduled for completion around 2030, it will be the first deep-sea laboratory of its kind, hosting up to six scientists for up to a month at a time.",
+      "section": "cn-news",
+      "rankScore": 0.430959
+    },
+    {
+      "id": "7f6c9b2980e6d8c5",
+      "title": "邓超黄晓明在湖南跨年晚会上会有什么表演？",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVNNWTBhcXhhY2lZdjhMbFE3d1gzSlFnYVNFejBiZHFsMFQ3bGJOeklBdTZhTGsxaWhnYjFLX3VwUlVKd2w3Sks5dnZYTUh3YXFPVERoS29Yb2IzTE81MUtxTmFMR0F3TTlyRk0tdHpvS2s1TjRRQnEtdGMxUDIyaW1GSQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-18T16:11:02.000Z",
+      "excerpt": "邓超黄晓明在湖南跨年晚会上会有什么表演？ 手机新浪网 白小纯官宣湖南卫视跨晚黑西装持折扇登船|上星|阵容|状态_新浪娱乐_新浪新闻 新浪财经 湖南卫视跨年第一波阵容 回忆与期待交织 中华网娱乐 湖南卫视、芒果TV跨年演唱会发布首批嘉宾名单 Sohu 广州最南端，正在成为大湾区人的活动中心 21财经",
+      "section": "cn-news",
+      "rankScore": 0.40967
+    },
+    {
+      "id": "91881656d67137b9",
+      "title": "寒潮来袭 长江干线部分航段实施临时交通管制",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-18T14:02:10.000Z",
+      "excerpt": "中新网武汉12月18日电 (武一力 汤倩玲 刘庆峰)记者从长江海事局获悉，受新一轮寒潮影响，截至18日19时，长江干线安庆、芜湖段因江面能见度不良实施临时交通管制，长江黄石、九江段协助实施临时交通组织。当前，客(汽)渡线停航共15条。",
+      "section": "cn-life",
+      "rankScore": 0.740038
+    },
+    {
+      "id": "cd5a6c1b82745568",
+      "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
+      "url": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-18T16:00:56.000Z",
+      "excerpt": "牛肉堪称“天然补气食材”，其优质蛋白质含量高，有助于提高免疫力，且铁、锌、硒、B族维生素含量丰富，能补脾胃、强壮筋骨、安中益气。牛肉不同部位脂肪含量差异大，怎么选、怎么吃才更适合自己？一文了解↓↓",
+      "section": "cn-life",
+      "rankScore": 0.677604
+    },
+    {
+      "id": "2260f9ad30da8b6a",
+      "title": "应对雨雪冰冻 全力稳产保供护民生",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnQ1l5WTZTTkctTTZuM0lzcWdPM2RmbGw2WVZEUjkxTFBTaDFYLUR5TC1sc3FCWW5UcHBRekU2ejJKYk9UeTFwbk41RVhkeHc0aVZjZlVmRHQ5Rl9ZZ2s4QUxfUDhpOUsxU3BMYWpxemNKLWNrQWQxcQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-18T16:23:47.000Z",
+      "excerpt": "应对雨雪冰冻 全力稳产保供护民生 央视网",
+      "section": "cn-life",
+      "rankScore": 0.62039
+    },
+    {
+      "id": "bf4b6985718a2b7a",
+      "title": "会宁5.8级地震 | 医疗救治高效展开 伤员总体病情稳定无新增危重患者",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN1QzeUxWejBfMFo0anlqZDRlWU05V3FOc2QzOFFYaUVsZjFHRG1IUjBrc0R5NjdHTEp3VUtOdDYwYjJCOWRMbGZvZjRzSTZjZU0teUItQzV4N2laRnVZVkRLU21wbld3WkpjNGMySU1iclU?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-18T14:54:00.000Z",
+      "excerpt": "会宁5.8级地震 | 医疗救治高效展开 伤员总体病情稳定无新增危重患者 甘肃日报",
+      "section": "cn-life",
+      "rankScore": 0.578952
+    },
+    {
+      "id": "47e1949ca999def5",
+      "title": "总工程师兼办公厅主任",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWUExeUpPM3ZTSzMzT1lTRU9wTnR6UmxIb0VJTW9PVzE0dzR3X2ZCRGRHbkZCMXlIcXZMWXdWa3dCQ3VxMHpjRFpVLTA?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-18T15:17:46.000Z",
+      "excerpt": "总工程师兼办公厅主任 中华人民共和国生态环境部",
+      "section": "cn-life",
+      "rankScore": 0.524374
+    },
+    {
+      "id": "ef9c6389187da071",
+      "title": "福特因气囊缺陷召回34万辆Mustang，年内召回破1500万辆次",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SLUJRZlN1Z1BfVGxQYXkyS2xtTE0tdy1oUldMTHFKcW9VSjZwUHZNbHRkQlQ3MVF0YlRWVXJvX19TMEVLVVpKY2pfc0R4WHBZZDM1Z2FmNGYzcE0?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-18T16:33:21.000Z",
+      "excerpt": "福特因气囊缺陷召回34万辆Mustang，年内召回破1500万辆次 汽车之家",
+      "section": "cn-life",
+      "rankScore": 0.48596
+    },
+    {
+      "id": "0908b28c67211961",
+      "title": "中国医生改写美欧脑卒中治疗指南，抢救从急救车上降压开始",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QajhUZ0Q3eE1xVkpGSHU0Z1pVbXd0ZEdIN1JZTDQzV29odVFrMXlfLUM3bTc0NEFDdnVhcGR4d3kzcjJoanZVY1VDSVp2R0JOUE5najRaWkFIUHhzSkJzRg?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-18T14:14:09.000Z",
+      "excerpt": "中国医生改写美欧脑卒中治疗指南，抢救从急救车上降压开始 ThePaper.cn 抢救从急救车上降压开始！耗时八年研究，上海医生改写美欧脑卒中治疗指南 Sohu 救护车上先降压，来自中国上海的研究成果写入美国脑卒中指南 上观新闻 美国更新脑出血快速治疗指南——News-Medical UA.NEWS 脑出血抢救提前到救护车！中国教授研究被国际指南采纳，有望减少致残致死风险 上观新闻",
+      "section": "cn-life",
+      "rankScore": 0.435991
+    },
+    {
+      "id": "52baa80913896543",
+      "title": "秦海翔在市属高校调研并开展思政教育_ 榕城要闻",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBucjQ3c0ItVDJBd2h1OGMtVUx5NE1hVWpzcFJaSTg1M1RtQ0xnQ3pmZEYwQ3ExV09MRlM3M3I3ZE9fdTRaanZqalRLSmxuQUZLNWxMbkxtM3V2a0RGZjdndFN4RFVKQWsyZFNkT0NRUDZueWJVbFJ0VQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-18T14:42:00.000Z",
+      "excerpt": "秦海翔在市属高校调研并开展思政教育_ 榕城要闻 福州市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.382276
+    }
+  ],
+  "warnings": []
+}
