@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-19",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-19T14:57:58.738Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "42392899964f0d8c",
+      "title": "Create Avengers: Doomsday-Style AI Videos: Try This Viral Prompt and 5 Websites - Sakshi Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFlfRVQweC14ZXl5SFBxdU1jbjJGYU5VckxHVjZHRjlRVnEySURPdk1UV01kSlRORG5EalpaSWM4d3RRVjlZTEJ4VWU2cUdnTk9NRDdTS0doNThXSEljWk9RbEdTbkZnaWg3TjRMdGpyZmNDeW5hTEdxYlRtOHhtYXBZZmpOMjIyd1Z6QnZiaHJxMHBtRUdGNi1IVmpqcTlEWFpNekFCa1ZWUGpOc0dFSTk4Sm5jRVJqd0ludFFMRQ?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-19T04:21:15.000Z",
+      "excerpt": "Create Avengers: Doomsday-Style AI Videos: Try This Viral Prompt and 5 Websites Sakshi Post",
+      "section": "drama-news",
+      "rankScore": 0.611565,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "f46bbbc58329b12e",
+      "title": "TCL 正式亮出 AI 短剧出海布局，V‑Drama + VMagic 双产品亮相",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQZTBWaVpiRUJEb1RZY0pLSENRV005NTZxVEZUWEdiUk5Ua0hmSlZ3ajhZendWS25vREpQWkpWVnlIdUFpMTVESXpfNDE?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-19T01:58:22.000Z",
+      "excerpt": "TCL 正式亮出 AI 短剧出海布局，V‑Drama + VMagic 双产品亮相 www.itsdw.cn",
+      "section": "drama-news",
+      "rankScore": 0.591721,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "59f8133e42d403fc",
+      "title": "安权泳池派对 AI漫剧作品 含漂亮的恶意二创相关",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUaGpOakFYal9YY1FNMl9malRxV1hmZVBFTFdqT2pkeGZLNlJXTmJFLTUzY1o4cVJKUENYZFRaNUJ6VnlMWTBmSmMtMHBtVzh4RDNlQUEzQXVXN19sM0I5cFBRTExlT0J4ZlVn?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-19T00:27:01.000Z",
+      "excerpt": "安权泳池派对 AI漫剧作品 含漂亮的恶意二创相关 微博",
+      "section": "drama-news",
+      "rankScore": 0.579033,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "4806b6ca58fb4400",
+      "title": "果然，AI短剧火到公募圈！基金巨头试水AI投教短剧，业内直言：AI永远替代不了创作者的判断与责任 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbjBEU2R2U0hMdjhqSnptX0NhQ2lRZ3hjSGZ0YWk2WncyaFpmcENtcVRtUU9IR3NvdHg3b2JMeXpqX29hN00xcnlzUU9qOVljaEY3SWdiV3lwM0tKNGZiUzhfSWhiWFd4N0lCMWM5UVRkRlFIVkFpbVVIUnZFVTFyanhCb19CT0NV?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-18T13:15:00.000Z",
+      "excerpt": "果然，AI短剧火到公募圈！基金巨头试水AI投教短剧，业内直言：AI永远替代不了创作者的判断与责任 Sohu",
+      "section": "drama-news",
+      "rankScore": 0.485697,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "b4eb74935750195b",
+      "title": "《2026中国网络文学出海趋势报告》发布：网文海外市场规模倍增，AI漫剧成新增长点",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GeDNnbnEyNWFHU0JBbk9JUTRZV0U4YWczaTUtMUVVLWJ6NkxoUjZVZlVJWFZvYWZKa1FBNW5kVW1kSGFQamZnTVhRR2dMOTY2Ni1tM3BvR2ZPYnFGa0RaR1BkOA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-18T12:49:00.000Z",
+      "excerpt": "《2026中国网络文学出海趋势报告》发布：网文海外市场规模倍增，AI漫剧成新增长点 国际金融报",
+      "section": "drama-news",
+      "rankScore": 0.482086,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "84905fe2c770f483",
+      "title": "AI短剧制作平台创始人炮轰字节：既当裁判又当运动员，远离Seedance或是唯一出路- 产业链",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yZjR1ZnQtUzFKeE5qS2dqdDJoOVBzS2ttMllYbERfb3U5U1NmNVBOUG52Ny1IaGZQTGlKWlAwWEVwUmVDY2FwTV9EOWpkNmpnMVJEaUN4MA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-18T10:38:09.000Z",
+      "excerpt": "AI短剧制作平台创始人炮轰字节：既当裁判又当运动员，远离Seedance或是唯一出路- 产业链 光通信Pro",
+      "section": "drama-news",
+      "rankScore": 0.463913,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "347dbb1d09f943e1",
+      "title": "AI短剧里人脸被拿来卖钱，演员、模特单部授权约800至1000元，素人约200元用一年 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2SmhGRnVKN0cwNDB0WHZubFkza0M4Yzg0OFZ3N2dGNmR3UU4yTXhTaTRadGtWZlptRWhQU3NkdXdKQ2JSVTZ3NTlTR0xEWUZGTHkzMFhB?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-17T15:09:05.000Z",
+      "excerpt": "AI短剧里人脸被拿来卖钱，演员、模特单部授权约800至1000元，素人约200元用一年 QQ News",
+      "section": "drama-news",
+      "rankScore": 0.301542,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "7c0982224b909e49",
+      "title": "v0.49.3",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-18T19:03:43.000Z",
+      "author": "comfyanonymous",
+      "excerpt": "ComfyUI v0.49.3",
+      "section": "drama-tools",
+      "rankScore": 0.7638059,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 7/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
