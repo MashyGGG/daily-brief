@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-19",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-19T01:38:17.124Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "99aa843f5ec4cdf9",
+      "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
+      "url": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-19T01:08:15.000Z",
+      "author": "LIAM STACK",
+      "excerpt": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New York Times 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
+      "section": "news",
+      "rankScore": 0.760823
+    },
+    {
+      "id": "ff9f7444bbd78e29",
+      "title": "特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261218-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E6%94%BF%E6%B2%BB%E5%8A%9B%E9%87%8F%E9%87%8D%E6%96%B0%E5%88%86%E9%85%8D%E7%9A%84%E4%BF%A1%E5%8F%B7",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-18T23:51:52.000Z",
+      "author": "阿曼亭",
+      "excerpt": "周五出版的法国世界报国际版的重点是美国国会推翻特朗普的否决。该报指出，就爱泼斯坦案，特朗普的否决遭到国会推翻，共和党倒戈，总统的影响力明显衰退。",
+      "section": "news",
+      "rankScore": 0.670439
+    },
+    {
+      "id": "a174d5c876d5e67e",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-19T00:33:50.000Z",
+      "excerpt": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "section": "news",
+      "rankScore": 0.613887
+    },
+    {
+      "id": "5ebf6d86730c1e10",
+      "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-18T13:06:20.000Z",
+      "excerpt": "美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。",
+      "section": "news",
+      "rankScore": 0.589349
+    },
+    {
+      "id": "b010cd072efd207a",
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-19T01:34:42.000Z",
+      "excerpt": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "section": "news",
+      "rankScore": 0.559203
+    },
+    {
+      "id": "2ef00296d0193c92",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-19T01:17:07.000Z",
+      "author": "Guardian staff and agencies",
+      "excerpt": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more…",
+      "section": "news",
+      "rankScore": 0.555296
+    },
+    {
+      "id": "7db7f1812e8f36cf",
+      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-18T22:33:12.000Z",
+      "author": "Francesca Regalado",
+      "excerpt": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
+      "section": "news",
+      "rankScore": 0.51887
+    },
+    {
+      "id": "b96a59cc20f7beef",
+      "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-19T01:26:20.000Z",
+      "author": "David E. Sanger",
+      "excerpt": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
+      "section": "news",
+      "rankScore": 0.487676
+    },
+    {
+      "id": "aa747eea1ba700b0",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "source": "npr-news",
+      "publishedAt": "2026-12-18T23:47:40.000Z",
+      "author": "Matthew Brown",
+      "excerpt": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+      "section": "news",
+      "rankScore": 0.468491
+    },
+    {
+      "id": "716af2fc16ed7a6c",
+      "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+      "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-18T23:46:30.000Z",
+      "excerpt": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+      "section": "news",
+      "rankScore": 0.468264
+    },
+    {
+      "id": "0e590fc8643a57c7",
+      "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WcGhHN1h0d1NueXE0d0VmQ1dqdW9hSzctcnE2b1B2b0padUZBVVlhcGlPOFdrUmVTdTR1OTdxRnNydWMtUlRHZk9UTFRVd1I1UlZlZllVMENxd3lUa0lDajFrZWl4a29N?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-19T00:46:39.000Z",
+      "excerpt": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持 中国新闻网",
+      "section": "news",
+      "rankScore": 0.411394
+    },
+    {
+      "id": "0a131125bb31e549",
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "excerpt": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+      "section": "news",
+      "rankScore": 0.283619
+    },
+    {
+      "id": "277791dd81297baa",
+      "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-19T01:27:24.000Z",
+      "excerpt": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下：",
+      "section": "cn-news",
+      "rankScore": 0.836372
+    },
+    {
+      "id": "c48f3ec1743fe2ba",
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-19T01:18:15.000Z",
+      "excerpt": "日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+      "section": "cn-news",
+      "rankScore": 0.763878
+    },
+    {
+      "id": "354a108af0dfb897",
+      "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-19T00:58:32.000Z",
+      "excerpt": "什么是当代年轻人的松弛感？",
+      "section": "cn-news",
+      "rankScore": 0.620062
+    },
+    {
+      "id": "12ca0ecbd480deb9",
+      "title": "澎湃快讯｜实时新闻滚动更新",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVFJvOUZFQ2JHODFaa1JRbHNjQUVRamtvU3JsU2lLbEZtYlQ5Z3RkckE3ZXM5QUkxWU5waDNlX0phcFJKekNTakJxWkJZODZXenA5M2xXaXBMbkV5ZXRHc2VwNkI2aE95cHk4?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-18T23:58:23.000Z",
+      "excerpt": "澎湃快讯｜实时新闻滚动更新",
+      "section": "cn-news",
+      "rankScore": 0.605024
+    },
+    {
+      "id": "f88710acb88d7924",
+      "title": "伊朗称霍尔木兹海峡以东一艘油轮起火",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tRFkxMjNPR0tWT2VBQ0k0dEFCUmFHdFlMdWxZcnpnamI3OUZDdEg5TWJSRHBWWlJZVERFaUlWYUZmUEZBclNDUlcwRU93aDZuYzBnMlRfVVY?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-18T22:55:23.000Z",
+      "excerpt": "伊朗称霍尔木兹海峡以东一艘油轮起火 界面新闻",
+      "section": "cn-news",
+      "rankScore": 0.589274
+    },
+    {
+      "id": "2ac2aa47e5f02086",
+      "title": "2026年12月19日06时海洋天气公报",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzVWTFYwaWp6SEZVZXJtOFBiM3lnR0ZaMjhIWHFGdHF1QXpwT0R6VC15MDFRY1hiTkRUWmV1eGF2UmlEa1FtQW4xYmhuUjRUQUNrZkVFdnlsVWZnTlN3MUJSNjNqenJhNEY2TWxjSGJOOHdjbEFMQmlheS1TRkdlRU1EWDVGSVVCX0ZhR1FB?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-19T00:49:00.000Z",
+      "excerpt": "2026年12月19日06时海洋天气公报 中华人民共和国交通运输部 中央气象台：我国东部和南部海域将有7~8级风 Sohu 2026年12月18日18时海洋天气公报 中华人民共和国交通运输部 局部地区雷暴预警，近海海浪高达3米。 Vietnam.vn 2026年12月18日06时海洋天气公报 中华人民共和国交通运输部",
+      "section": "cn-news",
+      "rankScore": 0.549048
+    },
+    {
+      "id": "c7b00e0b2914f6c9",
+      "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mOGZBeGFyYnBoT0gtYWtlNVZpWENscFBlMVBKT014X1ItaDNDc2xMLTAzUm9jSHE2dlNxVjdyRGdMeEZXMi1fQUFVbXptb1JBWUVNU0hxVGtFVVBleVZTQjZCV3RQczdrOUdJSDYtV0k?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-19T00:37:49.000Z",
+      "excerpt": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单 中国科技网 2027年能源工作怎么干？这场会议划定重点 新浪财经 并网有了“明白账”，公平开放立起“硬规矩” ThePaper.cn 蓝佛安会见新开发银行行长罗塞芙 36Kr 今年中国风光装机预计超21亿千瓦 Sohu",
+      "section": "cn-news",
+      "rankScore": 0.478242
+    },
+    {
+      "id": "00d1e55d6d24dc96",
+      "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
+      "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-19T00:00:11.000Z",
+      "author": "Gabriel Dominguez",
+      "excerpt": "More than two years after a top US military commander outlined his vision of turning the Taiwan Strait into an “unmanned hellscape” for Chinese forces, Washington still faces industrial, technological and organisational challenges in making it a reality.",
+      "section": "cn-news",
+      "rankScore": 0.470925
+    },
+    {
+      "id": "fed599ad860c15a8",
+      "title": "南華早報：美中俄峰會爭辯二戰表述 美建議稱中華民國",
+      "url": "https://www.cna.com.tw/news/acn/202612180340.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-18T14:13:14.000Z",
+      "excerpt": "（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。",
+      "section": "cn-news",
+      "rankScore": 0.407766
+    },
+    {
+      "id": "ba349e99c33526f1",
+      "title": "中国电影博物馆：《沙丘3》超前点映场次取消，将为已购票观众办理退票",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNHQ1NXp1czNkOGpBMGdYdEk4WjEzcTRDcXE5VTBDazZOc3JBYi1zLWxzaW9DMmhPdG4wS1B1Q1Q0eGhXNVBkZHBUR1pjVkstSEpsNnVDZG1OS2FmVXF0SA?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-18T23:22:00.000Z",
+      "excerpt": "中国电影博物馆：《沙丘3》超前点映场次取消，将为已购票观众办理退票 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.397286
+    },
+    {
+      "id": "06cea3781b475f7f",
+      "title": "广西81条线路覆冰 电网维持三级应急响应抗冰保供电",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751456.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-19T00:48:51.000Z",
+      "excerpt": "中新网桂林12月19日电 (林艳华 陆冬琦 龙金迎)记者从南方电网广西电网公司获悉，截至12月18日16时，广西电网仍有81条10千伏及以上线路覆冰，累计完成融冰作业10条次。广西电网公司维持低温雨雪冰冻灾害三级应急响应，依托“立体观冰+科技融冰+网格化巡检”协同发力，守护电网安全与电力稳定供应。",
+      "section": "cn-life",
+      "rankScore": 0.823522
+    },
+    {
+      "id": "970f7521fa5647ff",
+      "title": "暴雪、冰冻等4预警，中央气象台：今早到明天，湖北、湖南、江西等地有大到暴雪，安徽、浙江等地部分地区有大暴雪(20～25毫米)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTlVIUXFxWVV4QzJjTE1LTE5UbHBGa29Uc2M1a3kzeHFWTWw2VHRuSkJSZkJJTFJTV0tDeEc5WmtZeGFqd01wZEVIampBZmd5elR4M3JVRXhCXzJQTlF6SVBpQXJRZnFZb2E0WDZfZjBoLWdSZU1QNmdUTmFweGJKNmRYaHNma3NDblduZUlmVFFuRnE2WDRNa2kydjN5LW1FNzdyYlBSaXhiZnFZWnVZV2F4SEo1cVlXSG4zdzdWbEk0NTgwNW9SRXFxbElJMXlXZDVqVjJFU1M?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-19T01:33:24.000Z",
+      "excerpt": "暴雪、冰冻等4预警，中央气象台：今早到明天，湖北、湖南、江西等地有大到暴雪，安徽、浙江等地部分地区有大暴雪(20～25毫米) 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.628779
+    },
+    {
+      "id": "7545792eae735fdb",
+      "title": "财政部、国家医保局印发新办法：城乡居民医保和长护险两笔补助合成一本，长护险补助2026年起下达 - AgeClub",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EQWE0Mk5ucURhdzhqaGhTNDkweGFtYmhxUFZLejdOTW9aclE2T1QtT3haclpUSzNlUWhKQTNHX3MxejlBRF9xa2RyWk9TdHl1NUd5V09jZw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-19T00:34:46.000Z",
+      "excerpt": "财政部、国家医保局印发新办法：城乡居民医保和长护险两笔补助合成一本，长护险补助2026年起下达 AgeClub",
+      "section": "cn-life",
+      "rankScore": 0.61412
+    },
+    {
+      "id": "8878dfba78446bc1",
+      "title": "2026福州温泉旅游节开幕_ 榕城要闻",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyWDFrbDVPcGl1THpadFhVUW9TeWhrckNmeWQtOVVnWkhqeFp6d3pIVnp2MEctS3B3ZnVSWXB3YXI5cnI5N3JjLUE5MzdOMXZtckF3Qi1JdVJuY20zOTA0OUctNjZzdVREVnhvandlWmRsUzVQamdwQw?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-19T00:18:00.000Z",
+      "excerpt": "2026福州温泉旅游节开幕_ 榕城要闻 福州市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.542159
+    },
+    {
+      "id": "d84b40f7c966b7e5",
+      "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xbW91S1NYYVR3YUpCMHZnYW94SmI4dG9LZkxwYWRYcVYwblc4MjBUSzY2VXFaejBSbjdkazhZWUZNX0x0ZUN3MFF6Qm1nR2MxTWE4TkhZYXFYTWMxTllsbQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-19T01:34:41.000Z",
+      "excerpt": "江淮汽车：诚恳接受调查结论，立即启动召回工作 ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.4893
+    },
+    {
+      "id": "d07a062d9101eae8",
+      "title": "基于GC-MS化学表征与in silico评价的Shorea robusta树脂渗出物靶向COX-2及NF-κB的抗炎活性研究",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XdzROSXNjOVZPU3BDczNxSTJQbTRURWkzYWxneEtkV1BsRE41eFBURnlNeUQ0VkZobFlOVC13d0gwa2g3Uk9iUGFjR19DZVFXUVdIY3JXN3dHZnJYWkFRdlpnaFloQ2V4UURIZlRB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-19T00:43:20.000Z",
+      "excerpt": "基于GC-MS化学表征与in silico评价的Shorea robusta树脂渗出物靶向COX-2及NF-κB的抗炎活性研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.479315
+    },
+    {
+      "id": "55752b5c9771fc7a",
+      "title": "新闻发布| 中央资金支持112个教育医疗养老托育项目，公共服务保障能力明显提高_全媒体报道_HRB蓝网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fT0otWVNVUnA4T045YjdYcDVzUU5YSUhUSVNFWjVpcXdCbHFWRVMyN05XWjk2dkZ6RE9ta212QWI0V0lkdkdXaXZnS3MxRW9VZ1MzQ3lYZjV4NVNsYmwxd0pscTI2Zw?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-19T01:27:58.000Z",
+      "excerpt": "新闻发布| 中央资金支持112个教育医疗养老托育项目，公共服务保障能力明显提高_全媒体报道_HRB蓝网 哈尔滨广播电视台",
+      "section": "cn-life",
+      "rankScore": 0.41828
+    },
+    {
+      "id": "892496293b902bc2",
+      "title": "中国这一顶尖名校 接连爆发学术诚信争议",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hRG1KdlpPTXp4NVU5SGdGU2FjVlFieW9NQlRwMVZfRTgwNHJrQWZrbWZOTHFBV2hCYWJxQWR0T2hoek1uY0k5ZXNDOFUweHhxT0RQaTR4cG14aGpOYjhnS3ZMNXFCUQ?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-19T00:05:50.000Z",
+      "excerpt": "中国这一顶尖名校 接连爆发学术诚信争议 万维读者网",
+      "section": "cn-life",
+      "rankScore": 0.337159
+    }
+  ],
+  "warnings": []
+}
