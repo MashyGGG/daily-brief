@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-19",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-19T01:12:30.625Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "edc39669740582c9",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-18T16:33:12.000Z",
+      "score": 599,
+      "author": "_hmj",
+      "excerpt": "599 points · 481 comments · https://news.ycombinator.com/item?id=50953587",
+      "section": "tech",
+      "rankScore": 0.954897
+    },
+    {
+      "id": "7dafbdba6815e010",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-18T16:12:00.000Z",
+      "score": 958,
+      "author": "stefaniaeth2",
+      "excerpt": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com — ★958",
+      "section": "tech",
+      "rankScore": 0.83983
+    },
+    {
+      "id": "54349fe1bb70e9ff",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-19T01:12:30.625Z",
+      "excerpt": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "c34d29b826854e5e",
+      "title": "byhand.website",
+      "url": "https://byhand.website/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-19T00:18:44.000Z",
+      "author": "byhand.website via FedericoSchonborn",
+      "section": "tech",
+      "rankScore": 0.667935
+    },
+    {
+      "id": "c0ff18c9cc1ed697",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "excerpt": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "section": "tech",
+      "rankScore": 0.60153
+    },
+    {
+      "id": "d792e8260971e900",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "source": "kubernetes",
+      "publishedAt": "2026-12-18T18:30:00.000Z",
+      "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
+      "section": "tech",
+      "rankScore": 0.588192
+    },
+    {
+      "id": "79f7e7e683f73ed8",
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "anthropic",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails…",
+      "section": "ai",
+      "rankScore": 0.778613
+    },
+    {
+      "id": "b2ae4ddfbffbf6d0",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open…",
+      "section": "ai",
+      "rankScore": 0.766163
+    },
+    {
+      "id": "0fe4e28a48280333",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "author": "Richard MacManus",
+      "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "section": "ai",
+      "rankScore": 0.637538
+    },
+    {
+      "id": "96ba28beb98b03a3",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "openai",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "section": "ai",
+      "rankScore": 0.589406
+    },
+    {
+      "id": "000c346d2a56c9be",
+      "title": "agent 开发就跟最开始的提示词工程一样搞笑",
+      "url": "https://www.v2ex.com/t/1265837",
+      "source": "v2ex",
+      "publishedAt": "2026-12-18T16:59:58.000Z",
+      "score": 7,
+      "author": "gitdoit",
+      "excerpt": "RT,大模型发展这么快这种快餐职业真的能长久吗",
+      "section": "cn-tech",
+      "rankScore": 0.668864
+    },
+    {
+      "id": "037954c1d6a5a9f3",
+      "title": "苹果限制账号换区",
+      "url": "https://www.solidot.org/story?sid=86208",
+      "source": "solidot",
+      "publishedAt": "2026-12-18T15:36:26.000Z",
+      "excerpt": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必须关联一个 +86 电话号码。验证码将发送至该号码。将国家或地区更改为中国大陆后，你必须等待 90 天才能再次更改你所在的地点。”",
+      "section": "cn-tech",
+      "rankScore": 0.593976
+    },
+    {
+      "id": "88db513d68b66790",
+      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+      "url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-18T14:31:16.000Z",
+      "author": "润竹",
+      "section": "cn-tech",
+      "rankScore": 0.521877
+    },
+    {
+      "id": "20832a558c64a1a1",
+      "title": "哪个好哥们给我刷完了，而且日志都给我清了，只有今天的日志了。。。",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sb0x4S1RpamJmb0k4TmExU2ZnNDd3TFJjNFdJUGRoMVpyMWI4Tjc5c2NTcUpneU55RVp2eWhaOFNpUXlvS2RsQlRKSlJYZGN4YlZ3?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-19T00:22:20.000Z",
+      "excerpt": "哪个好哥们给我刷完了，而且日志都给我清了，只有今天的日志了。。。 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.480243
+    },
+    {
+      "id": "826d9fb61f694f5f",
+      "title": "AI远征，蔡浩宇“急转身”",
+      "url": "https://www.36kr.com/p/4117679884603648",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-18T12:54:47.000Z",
+      "author": "猎云网",
+      "section": "cn-tech",
+      "rankScore": 0.445568
+    },
+    {
+      "id": "daba0e877f67b79e",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-18T17:45:31.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.",
+      "section": "security",
+      "rankScore": 0.575835
+    },
+    {
+      "id": "0414308d16161430",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "cisa-advisories",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "author": "CISA",
+      "excerpt": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and…",
+      "section": "security",
+      "rankScore": 0.479858
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
