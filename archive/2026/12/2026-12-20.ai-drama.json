@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-20",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-20T15:13:52.266Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 2,
+  "items": [
+    {
+      "id": "657c2e5952d7919b",
+      "title": "Andrew Garfield takes brutal swipe at AI filmmaking after unusual Hollywood experiment - The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3V5WF84S1NoaVliYzNRc3VOTTJfTWJwU1duNUg3TlVEQVhmdVJlRVo5UlJOaDJFYW5wX0txZWFRYklGWnl4d3N5QWZRY2gxRGZKOFNYY1RoUWdiekZuWURKVXdrdGV2eWh6UzFVdUt0Y0pzNk5zdlMwbHpkX2lsamY1Z1o1dEZsMWJmM05KdGFJZUM2ZGtxM3lhTmhMVHFVWlhIaERiTVh3LXRyY3UwZ3pScXhmUlE0NTVSS0RDdjHSAcgBQVVfeXFMTi1XQ01hcnZGZ2VOeTlBZ3JHUHlETjlqcHd2NzFoMHZxSE1rdUJsUkxqV0J2QlAtU3BOYndEYmljdWZ5ZnFwbkFoandVU1hIeGlfX1I0RFg5YnRjSWgzUWM0ODlFYnJ0Ulk5enVZeHVyS3Boa2RobEtidk5GNktpUTJBTnVtQWhDTTdtVEluWlRFVGdmdDhidm9SNEZscmRHa1ltME55NHRnQklUcjF3ZUhJeFhjcDNIOWdUaFZWLXJMZTk3WTZ6VXE?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2026-12-19T16:28:17.000Z",
+      "excerpt": "Andrew Garfield takes brutal swipe at AI filmmaking after unusual Hollywood experiment The Express Tribune",
+      "section": "drama-news",
+      "rankScore": 0.510335,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "43dc8d9272936d06",
+      "title": "AI短剧IP变现困局：98.7%新剧亏损，投流成本占流水70% - https://zgeo.net/",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3eGhYVzJaak1UbzJXOEFpRjZoeXNDcEpOV0FETkNsMW5ReldkM3d6cE9ERlpqZ3B4QkR1Tjkwbm1LMmk3VUNPM3J6WDlRVEgxQktCRUJReG5fQ2MxaEpkSEdjaVlOQ3VLOXRTSA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-19T09:49:07.000Z",
+      "excerpt": "AI短剧IP变现困局：98.7%新剧亏损，投流成本占流水70% https://zgeo.net/",
+      "section": "drama-news",
+      "rankScore": 0.29568175,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 0/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}
