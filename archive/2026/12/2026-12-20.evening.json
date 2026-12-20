@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-20",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-20T17:15:00.013Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "dc69662a0f548347",
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-20T17:15:00.013Z",
+      "score": 684,
+      "excerpt": "High performance self-hosted photo and video management solution.",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "6e41ee48004735c6",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-20T17:15:00.013Z",
+      "score": 656,
+      "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "section": "tech",
+      "rankScore": 1.065
+    },
+    {
+      "id": "bd1cd2aca6f79934",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hn-front",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "score": 973,
+      "author": "ashbreaker",
+      "excerpt": "973 points · 411 comments · https://news.ycombinator.com/item?id=50976255",
+      "section": "tech",
+      "rankScore": 0.996362
+    },
+    {
+      "id": "0431c1b6c32fa79c",
+      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+      "source": "lobsters",
+      "publishedAt": "2026-12-20T17:10:14.000Z",
+      "author": "phoronix.com via mrunix",
+      "section": "tech",
+      "rankScore": 0.680287
+    },
+    {
+      "id": "9428b6bf427566e1",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "verge",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "author": "Cameron Faulkner",
+      "excerpt": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
+      "section": "tech",
+      "rankScore": 0.425
+    },
+    {
+      "id": "dc3737fa431f42dd",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-20T12:05:36.000Z",
+      "author": "Shuang-Ye Wu, The Conversation",
+      "excerpt": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "section": "tech",
+      "rankScore": 0.386867
+    },
+    {
+      "id": "dd506ade3ec5f18d",
+      "title": "越来越多的欧美男性终身未婚",
+      "url": "https://www.solidot.org/story?sid=86216",
+      "source": "solidot",
+      "publishedAt": "2026-12-20T15:47:31.000Z",
+      "excerpt": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女性越来越倾向于寻找教育程度和社会经济地位相近的伴侣。教育程度较低、经济地位较弱的男性，可能因此面临更激烈的择偶竞争。",
+      "section": "cn-tech",
+      "rankScore": 0.724175
+    },
+    {
+      "id": "6062edc6e9ea3b62",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-20T15:33:42.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "section": "cn-tech",
+      "rankScore": 0.651762
+    },
+    {
+      "id": "306b7ecde8ff5d64",
+      "title": "GPT Pro 哪里买？Pockyt 没有货，是不是只能从苹果官网买礼品卡",
+      "url": "https://www.v2ex.com/t/1266081",
+      "source": "v2ex",
+      "publishedAt": "2026-12-20T10:07:14.000Z",
+      "score": 14,
+      "author": "wangrqt196",
+      "excerpt": "GPT 会员，我所知道就这俩靠谱的渠道，以前都是轮着买 后来苹果官网突然一直 404，只能去 Pockyt。最近 Pockyt 也没货了，但是有单独卖 GPT 虚拟卡的，没试过不知道咋样 大家都从哪儿买的呀？",
+      "section": "cn-tech",
+      "rankScore": 0.581671
+    },
+    {
+      "id": "b6f85dc2422ffb60",
+      "title": "c6 0.9.0 发布：C99 后端补齐全语言面，59 个 C 文件自举出 c6c",
+      "url": "https://www.oschina.net/news/504413",
+      "source": "oschina",
+      "publishedAt": "2026-12-20T13:41:43.000Z",
+      "excerpt": "12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0 版本（GitHub Release）。这一版把基于 std AST 的 public C99 后端从“覆盖常用扩展的子集”补齐到了完整的 c6 语言面，并首次用这个 public C99 后端多文件自举出了 c6c 自己；同时把模块导入改为声明-only 语义，标准库新增 RSA / ECDSA / X.509 / WebPKI 四个...",
+      "section": "cn-tech",
+      "rankScore": 0.538593
+    },
+    {
+      "id": "c6c098eae98a0028",
+      "title": "安娜档案馆落幕了，它曾是所有大模型的书库",
+      "url": "https://www.36kr.com/p/4120219809927173",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-20T07:49:56.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.387828
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
