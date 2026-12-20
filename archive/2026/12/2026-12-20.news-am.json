@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-20",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-20T01:24:27.986Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "08f8dad6719540f2",
+      "title": "三艘商船黑海遇袭 罗马尼亚谴责俄罗斯",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-19T22:52:51.000Z",
+      "author": "安德烈",
+      "excerpt": "罗马尼亚总统达恩周六指责莫斯科应对周五在黑海针对三艘商船的无人机袭击负责。欧盟方面表示正在制定应急方案。",
+      "section": "news",
+      "rankScore": 0.657884
+    },
+    {
+      "id": "019a0672a1bdec38",
+      "title": "一件长袍能气死中国？——『沙丘3』首映被取消引爆热议",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%80%E4%BB%B6%E9%95%BF%E8%A2%8D%E8%83%BD%E6%B0%94%E6%AD%BB%E4%B8%AD%E5%9B%BD-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%83%AD%E8%AE%AE",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-19T22:38:58.000Z",
+      "author": "安德烈",
+      "excerpt": "好莱坞大片『沙丘3』本应月底登陆中国，正式公映，这个周末先在北京、上海等地点映，周一周二举行首映礼，一切都安排停当，只因影片服装设计师提了一句：男主角保罗长袍的设计灵感来自达赖喇嘛，点映被撤了，首映礼被一锅端了，12月31日是否公映，许多中国影迷担心他们的希望恐怕要落空了。影片中国发行商传奇东方周六出面道歉，称设计师言论不代表片方立场，也无济于事了。",
+      "section": "news",
+      "rankScore": 0.654028
+    },
+    {
+      "id": "d7d492bdeaaef54f",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-20T01:15:27.000Z",
+      "excerpt": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "section": "news",
+      "rankScore": 0.627746
+    },
+    {
+      "id": "75f7f6838b8dee39",
+      "title": "Why are US servicemen leaving the military?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-20T01:12:41.000Z",
+      "excerpt": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "section": "news",
+      "rankScore": 0.557382
+    },
+    {
+      "id": "6d178dc2a8ee793f",
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-20T01:07:41.000Z",
+      "author": "Mark Colley",
+      "excerpt": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+      "section": "news",
+      "rankScore": 0.55627
+    },
+    {
+      "id": "2fdaa67c4b583cb5",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-20T00:29:45.000Z",
+      "author": "Kat Wong and Josh Taylor",
+      "excerpt": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the…",
+      "section": "news",
+      "rankScore": 0.547841
+    },
+    {
+      "id": "37bd69b0373e3f78",
+      "title": "梁傑財紐約舉殯，數百人出席悼念",
+      "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-19T09:25:34.000Z",
+      "excerpt": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
+      "section": "news",
+      "rankScore": 0.520367
+    },
+    {
+      "id": "4a54bf960a400079",
+      "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-20T01:05:48.000Z",
+      "author": "Ashley Southall and Claire Fahy",
+      "excerpt": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
+      "section": "news",
+      "rankScore": 0.48637
+    },
+    {
+      "id": "e9e3e0dacf3eacef",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "source": "npr-news",
+      "publishedAt": "2026-12-20T00:38:41.000Z",
+      "author": "Chandelis Duster",
+      "excerpt": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "section": "news",
+      "rankScore": 0.481098
+    },
+    {
+      "id": "2bf96edc709321e8",
+      "title": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EbGVYNm41VDhtNGxIUzVFMm9UUG5WNmxvcUduZDRodTFvV0x2OF9vSE92eVlxellsVS14QVB0YW0yT1d1OG9EX3JGQlRHbGg3Y25RU1FCQXBVUEN2aVFndGNtcTJERTh4?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-20T00:48:36.000Z",
+      "excerpt": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡 中国新闻网 美军在东太平洋打击一艘所谓“贩毒船” 凤凰网 美军称在加勒比海打击“贩毒船”，致3人死亡 新浪财经 突发，美军开火；多国联军，发动打击；美联储，加息大消息；《沙丘3》中国首映礼及相关活动，全部取消；尊界发布召回补偿方案丨每经早参 每日经济新闻 美军在加勒比海打击“贩毒船”致3人死亡 新华网",
+      "section": "news",
+      "rankScore": 0.414022
+    },
+    {
+      "id": "ec616ddc60dfdc97",
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "excerpt": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "section": "news",
+      "rankScore": 0.321909
+    },
+    {
+      "id": "5bf3d370fdf692f8",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "excerpt": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered.",
+      "section": "news",
+      "rankScore": 0.285922
+    },
+    {
+      "id": "9b6907a143069370",
+      "title": "全国大部地区气温持续偏低 东部南部海域有大风",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751834.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-20T00:35:17.000Z",
+      "excerpt": "中新网12月20日电 据中央气象台网站消息，昨日，安徽、浙江、湖北、湖南、江西等地出现强降雪。预计未来三天，南方大部地区气温偏低，关注对能源供应、人体健康、农林牧业生产等的影响。东部和南部海区作业平台、航行船舶等需关注大风影响。",
+      "section": "cn-news",
+      "rankScore": 0.823606
+    },
+    {
+      "id": "35ac9dc938ce78c7",
+      "title": "辽宁省委宣传部召开机关干部大会 许昆林出席会议并讲话",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751839.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-20T00:47:51.000Z",
+      "excerpt": "省委宣传部召开机关干部大会",
+      "section": "cn-news",
+      "rankScore": 0.758812
+    },
+    {
+      "id": "b3d55d36645e4acf",
+      "title": "奕境注册资本增至55亿元 战略加码落地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-20T01:11:21.000Z",
+      "excerpt": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
+      "section": "cn-news",
+      "rankScore": 0.626721
+    },
+    {
+      "id": "620883420cde5a46",
+      "title": "古巴国家主席：美国没有正当理由能对古发动军事攻击",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRjZBczR3RlhPaWRZVjg2S1BIX25SQnZMdXJqMWZSVnNCc2owUF9CM2dfWjc4N1M4YXZGRkZmeWhBUktQdDlLa0pUUkFMVjR2cXVITnlxZ3Q?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-20T00:04:58.000Z",
+      "excerpt": "古巴国家主席：美国没有正当理由能对古发动军事攻击 界面新闻",
+      "section": "cn-news",
+      "rankScore": 0.610125
+    },
+    {
+      "id": "b4fcc4cc79f32fa8",
+      "title": "《上海书评》周刊",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSUt4bjNqczJiWE9XYUwwTjMxeVJDTkRvd3c3WmlhYm9iR19uNlJxTzY2Y09faWpMc19nMC1JX2lUakpIZXpvVEtLUC1iZ1oydE1seEpqMks0YXdXdWFBMUFlaHBUQTVI?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-19T23:48:17.000Z",
+      "excerpt": "《上海书评》周刊",
+      "section": "cn-news",
+      "rankScore": 0.605954
+    },
+    {
+      "id": "8ebb3c324d6c77c6",
+      "title": "【8点见】哈尔滨市濒死病猪非法屠宰销售事件，最新通报！",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YZ2x2RlQ5YkFEdFc2T1pWT1dLV0Q2UUpoS1N1TnpZb3Q0Q1NUdUoza0w2UUhoblU2UzJScTBJa3lJWFlPSHNGT3ZMNlJiMHFzQnhiSFFHRV9vM3BkVGE2d1hydkFjNWdXUndsT04zYU9IQTVNU1V1bQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-19T23:59:20.000Z",
+      "excerpt": "【8点见】哈尔滨市濒死病猪非法屠宰销售事件，最新通报！ 央视网 哈尔滨曝违法屠宰销售濒死病猪丑闻，中国国务院4机构约谈市政府主要负责人 美国之音 病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满 RFI 病猪肉流入多省 新闻报道遭删除——中国四部门约谈哈尔滨官员，要求严惩违法行为 DW.com 国务院食安办等四部门约谈哈尔滨市人民政府主要负责人 新浪财经",
+      "section": "cn-news",
+      "rankScore": 0.541082
+    },
+    {
+      "id": "5c31272ee94dce4c",
+      "title": "人形机器人产业标准体系建设指南发布",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DUWo0c2U2MEtwMmlmV285emJ5c0NTd2E1NnJ3Z05wYVVQSkNxSjdkREZON0lsOW1VX19rakFiWG1DWEpKQUYwZ3RIS3lhRGVHNUwtSUI3bElzQW1WRmhHdW1mdGIwR0dwMGlMYkxB?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-20T00:27:00.000Z",
+      "excerpt": "人形机器人产业标准体系建设指南发布 人民网财经 九部门印发指南 人形机器人产业有了“标准路线图” 中国网新闻中心 人形机器人标准落地 中小供应商先付整改钱 同花顺 【风口研报】9部门联合印发产业标准! 行业再迎密集催化 人形机器人商业化加速落地 新浪财经_金融信息服务商 工信部等九部门，印发重要文件 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.478826
+    },
+    {
+      "id": "17b8f09312811bc1",
+      "title": "《复仇者联盟5》票房突破7亿元",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GRVJHUi1QYnR6SDhEVHRwa1VLNGVBOXlZWFlYNHBYOUNpN24tVG5valUxVVB2eXRYTjZUYVIxYV9kNlBnaTBxQk9LSGJEMTRqeWVqdG1ENTZoR2JlOUo1aUJPNA?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-20T00:20:16.000Z",
+      "excerpt": "《复仇者联盟5》票房突破7亿元 东方财富 选择困难症退场！《复联5》16日先上，《沙丘3》压轴跨年 新浪财经 最受期待的《复联5》，让观众的眼泪白流了 凤凰网 第一批《复联5》受害者，已经欲哭无泪 36Kr 《复联5》开分后评分一路下降，观众评价两极分化 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.4093
+    },
+    {
+      "id": "4a063550de58975a",
+      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-19T13:49:50.000Z",
+      "author": "Amber Wang",
+      "excerpt": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial Intelligence Cooperation Organisation (Waico) held its inaugural council meeting in Shanghai on Saturday.",
+      "section": "cn-news",
+      "rankScore": 0.354932
+    },
+    {
+      "id": "54d083a87a9dd8d4",
+      "title": "哈爾濱瀕死病豬流入市場 中國國務院約談地方政府",
+      "url": "https://www.cna.com.tw/news/acn/202612190095.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-19T06:17:14.000Z",
+      "excerpt": "（中央社記者李雅雯上海19日電）中國黑龍江省哈爾濱市發生瀕死病豬遭非法屠宰、銷售流入市場事件，中國國務院食安辦、公安部、農業農村部、市場監管總局等4部門約談地方政府，要求從嚴處理與追究責任。",
+      "section": "cn-news",
+      "rankScore": 0.305059
+    },
+    {
+      "id": "8581b45fdaef312f",
+      "title": "雨雪结束天晴≠回暖！明早全国多地气温将创新低",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-20T01:04:55.000Z",
+      "excerpt": "昨天(19日)，湖北东部、湖南、安徽南部、江西北部、江苏西南部、浙江北部等地部分地区出现中到大雪或雨夹雪，局地暴雪。预计今天(20日)，安徽、湖北、浙江等地仍将有雨雪天气，全国大部气温持续偏低。",
+      "section": "cn-life",
+      "rankScore": 0.833483
+    },
+    {
+      "id": "391960fb060e6fa1",
+      "title": "手机刷到什么程度，就需要警惕了？",
+      "url": "https://www.chinanews.com.cn/life/2026/12-20/10751842.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-20T00:52:30.000Z",
+      "excerpt": "熬到深夜",
+      "section": "cn-life",
+      "rankScore": 0.69112
+    },
+    {
+      "id": "b58c5a73759a0516",
+      "title": "20日9时起 长沙低温雨雪冰冻应急响应调整为四级",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JbGg1Q1JOTlRjcTIyOFNrWnViYmNiTEdiaFRCUjVnN1VqQVZSMWNtMVpCb1AtbmNBVDZvbFVDekFyQTBDU0NlMk1TZWRtbXc5SzJLcjBueUlBelJzanZYazd3?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-20T01:15:30.000Z",
+      "excerpt": "20日9时起 长沙低温雨雪冰冻应急响应调整为四级 湖南红网",
+      "section": "cn-life",
+      "rankScore": 0.627758
+    },
+    {
+      "id": "b0c5fb6ff0236362",
+      "title": "风雪映初心 一线护民生——重庆高海拔地区迎战冰雪天气保障民生",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG1RQmQyNVRIeW82OWUtUGV6WllIUXpFRzI5b2w1YkZHZHItLVVuaFc4UjFGX01KSVkzWjZiR2N4VjlVMV9CVjlGcFV5Qy0tcFo2XzhpZjAyWTB6RGx4TVFQeGtoNFVxb0V4VHI4OHJYdjJzNmJWbnc5ZFlsZUdmS1ZNYlgxeVBZRXg4R3RKcUt4R0lNR25IbA?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-20T00:41:22.000Z",
+      "excerpt": "风雪映初心 一线护民生——重庆高海拔地区迎战冰雪天气保障民生 七一网",
+      "section": "cn-life",
+      "rankScore": 0.619225
+    },
+    {
+      "id": "28895c389518638d",
+      "title": "公款姓公 不容挪用",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02YlBZMVZlejZ0UkNHblQ4Z2k5WWVpanYwUFRmR1Q3bUQtT0tMUzEyam9CM01GYy1TdWFfUm9rRjJsS0NybXppT25iOS1xRXlBZ3U2cnlNbHJwMklxTUFLMUFxNzRxQzNQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-20T01:19:35.000Z",
+      "excerpt": "公款姓公 不容挪用 南粤清风网",
+      "section": "cn-life",
+      "rankScore": 0.558915
+    },
+    {
+      "id": "3e3dfd86bda3e8e2",
+      "title": "超2.5万辆尊界汽车被召回！车评人闫闯公开道歉：肯定懂车帝专业监督",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Rzd4V1ZOcEtLOEtjc1pKcXZBRlNGM0Y1Rlk0RTFSVEs2RWdEVUU5MVYxRy1sbzk5VVNEaWp3WU9NQ1B4am5JYXdzc3lRWkNkRjVaMTA1eDE?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-20T01:03:00.000Z",
+      "excerpt": "超2.5万辆尊界汽车被召回！车评人闫闯公开道歉：肯定懂车帝专业监督 驱动之家",
+      "section": "cn-life",
+      "rankScore": 0.485826
+    },
+    {
+      "id": "1473e4b68a50bd7b",
+      "title": "居家检测结果到底准不准？如何读懂检测报告正确用药？ - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yZjR4NlNMNS1BU0t5OHY0ZndUWWNQZDBaeEZFUDlES2w5NEtTMGlqdWZSdFV2dHlTN29zVmtNM2hEdy1qZG11bGgwSmxjbEZNcHljVW9QckdWc19STEFfZDJ3cFBaak9temdTbF9R?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "excerpt": "居家检测结果到底准不准？如何读懂检测报告正确用药？ 人民网",
+      "section": "cn-life",
+      "rankScore": 0.485243
+    },
+    {
+      "id": "daf1cebecfea9c5c",
+      "title": "上澎湃新闻@国务院，为政府工作报告提建议_中国政库_澎湃新闻-The Paper",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GanVla1RUbUlpakswdElrYi1JWWZFWWJEQ2dPcE9wMF9rYlotWHk5N3hEVXphZkY4QVEyaFJzYk80VWtnczJIVllDendpTE9LNHZMM0xpTTkyN0hZdzNPWQ?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-20T01:10:26.000Z",
+      "excerpt": "上澎湃新闻@国务院，为政府工作报告提建议_中国政库_澎湃新闻-The Paper ThePaper.cn",
+      "section": "cn-life",
+      "rankScore": 0.417661
+    }
+  ],
+  "warnings": []
+}
