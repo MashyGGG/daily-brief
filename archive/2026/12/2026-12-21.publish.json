@@ -56,6 +56,76 @@
           "lastError": null
         }
       }
+    },
+    "daily": {
+      "sources": [
+        {
+          "date": "2026-12-21",
+          "slot": "morning"
+        },
+        {
+          "date": "2026-12-21",
+          "slot": "evening"
+        }
+      ],
+      "itemCount": 30,
+      "itemIds": [
+        "2b789d479794fe3b",
+        "92c50e20c95cf210",
+        "096a0e9bedca1ab6",
+        "328771f2898a4af6",
+        "d0cb075d73a5c2d3",
+        "08da2057e7b7a327",
+        "17061e4fcfa7493c",
+        "64dabd34c4d7e966",
+        "7d276d8d6274d2b4",
+        "05e01a51e4b6b721",
+        "7530ca45a1c93092",
+        "9cfd9f3b2547aeeb",
+        "b62bc71c70c739d0",
+        "2d970c7cb33d63bd",
+        "078fa5e7d82fca38",
+        "409481879d08081a",
+        "449302aeb4d87946",
+        "c377b1a9f9b922fa",
+        "d37579383a854d03",
+        "962f65799d246cf9",
+        "074df12c1c211862",
+        "00ee9a1649803e9c",
+        "dc164f05cf636e07",
+        "15a7fd944141e6c2",
+        "f2e31cd6d76ae0c9",
+        "8b39df1994b9b329",
+        "ccda3918f1a29301",
+        "c73eb8574febc776",
+        "3b72600261a4581e",
+        "d637c3205a8ae7ee"
+      ],
+      "contentHash": "cf275bd14b017344",
+      "targets": {
+        "notion-archive": {
+          "platform": "notion",
+          "status": "published",
+          "postId": "43d9696e-9c08-81c1-8f2b-fb0d92097ac5",
+          "url": "https://app.notion.com/p/2026-12-21-43d9696e9c0881c18f2bfb0d92097ac5",
+          "contentHash": "cf275bd14b017344",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-21T21:11:34.206Z",
+          "lastError": null
+        },
+        "juejin": {
+          "platform": "juejin",
+          "status": "draft",
+          "postId": "7721655856928276489",
+          "url": "https://juejin.cn/editor/drafts/7721655856928276489",
+          "contentHash": "cf275bd14b017344",
+          "attempts": 1,
+          "failStreak": 0,
+          "updatedAt": "2026-12-21T21:11:34.206Z",
+          "lastError": null
+        }
+      }
     }
   }
 }
