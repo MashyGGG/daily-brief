@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-21",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-21T01:31:26.687Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "c944fe20e110eaac",
+      "title": "我讓AI替我打電話，發現了什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-21T00:20:43.000Z",
+      "excerpt": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
+      "section": "news",
+      "rankScore": 0.816424
+    },
+    {
+      "id": "1e92e889bf2dadba",
+      "title": "美国国会能否堵死中国获取尖端芯片之路",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-20T22:27:23.000Z",
+      "author": "安德烈",
+      "excerpt": "英伟达丑闻推动美国国会加速立法，参议院周日通过三项法案，旨在更严格地限制中国获取先进芯片及相关设备。法新社分析认为，此举一方面可能引发北京方面的反制，并重新点燃两国之间的贸易冲突；另一方面三项法案也引发华盛顿盟友的担忧，其中一些限制措施可能会限制到他们头上。",
+      "section": "news",
+      "rankScore": 0.648872
+    },
+    {
+      "id": "0007e0673c14c889",
+      "title": "日本关西经济团体时隔两年20日赴北京访问",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E5%9B%A2%E4%BD%93%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B420%E6%97%A5%E8%B5%B4%E5%8C%97%E4%BA%AC%E8%AE%BF%E9%97%AE",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-20T21:27:44.000Z",
+      "author": "东京特约记者 楚良一",
+      "excerpt": "由日本关西经济团体高层等组成的访华团20日已从关西机场出发前往中国北京。访华团由关西经济联合会及3个商工会议所等6个团体的约80人组成。受高市首相有关“台湾有事”言论的影响，两地经济界交流陷入停滞。此次访华团原计划于10月成行，但此前被延期。这是时隔两年后，关西再次向中国北京派遣“关西财界访华代表团”。自1971年日中邦交正常化前首次派出代表团以来，关西经济界一直独自持续开展对华交流。在当前日中关系遇冷的背景下，中方将作出何种回应备受关注。",
+      "section": "news",
+      "rankScore": 0.632302
+    },
+    {
+      "id": "209b81f147cfa1fc",
+      "title": "中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%A0%A1%E6%8E%A8%E5%87%BA-%E5%AE%98%E6%96%B9%E7%BF%BB%E5%A2%99-%E6%9C%8D%E5%8A%A1-%E5%B8%88%E7%94%9F%E5%8F%AF%E5%AE%9E%E5%90%8D%E8%AE%BF%E9%97%AE%E8%B0%B7%E6%AD%8C%E5%AD%A6%E6%9C%AF%E5%92%8C%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-20T21:22:03.000Z",
+      "author": "安娜",
+      "excerpt": "中国高校正在推广“国际学术资源访问通道”，允许师生通过合规渠道实名访问谷歌学术、维基百科等在中国被封锁多年的网站，以解决学术界获取信息和开展国际交流面临的障碍。",
+      "section": "news",
+      "rankScore": 0.630724
+    },
+    {
+      "id": "737795a13fc859b2",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-20T22:19:15.000Z",
+      "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "section": "news",
+      "rankScore": 0.581951
+    },
+    {
+      "id": "5c68dc38b82b59d4",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-21T01:18:53.000Z",
+      "author": "Benita Kolovos and AAP",
+      "excerpt": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament.",
+      "section": "news",
+      "rankScore": 0.557209
+    },
+    {
+      "id": "4a4f8ed02fd97439",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-21T00:51:23.000Z",
+      "excerpt": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "section": "news",
+      "rankScore": 0.551097
+    },
+    {
+      "id": "9be9cb0a930c077a",
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-20T23:39:24.000Z",
+      "author": "Ephrat Livni",
+      "excerpt": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+      "section": "news",
+      "rankScore": 0.535101
+    },
+    {
+      "id": "39ca7f30d5debb09",
+      "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+      "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-21T01:10:52.000Z",
+      "author": "Madeleine Ngo, Zolan Kanno-Youngs and Lydia DePillis",
+      "excerpt": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
+      "section": "news",
+      "rankScore": 0.485999
+    },
+    {
+      "id": "194263ea0db93fbb",
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "source": "npr-news",
+      "publishedAt": "2026-12-21T00:08:55.000Z",
+      "author": "Jordan-Marie Smith",
+      "excerpt": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+      "section": "news",
+      "rankScore": 0.473953
+    },
+    {
+      "id": "ce89116c1d142ba1",
+      "title": "FirstFT: OpenAI faces harsher demands from lenders",
+      "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-20T21:59:56.000Z",
+      "excerpt": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
+      "section": "news",
+      "rankScore": 0.448873
+    },
+    {
+      "id": "91178c93e8035faf",
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-20T12:00:00.000Z",
+      "excerpt": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "section": "news",
+      "rankScore": 0.284759
+    },
+    {
+      "id": "fa5c13126c7c47d2",
+      "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-21T00:23:39.000Z",
+      "excerpt": "航司乘客信息、金融机构支付信息泄露，政府服务网站被迫下线……接连发生的网络安全事件，成为近期全球关注的焦点。从借助AI识别密码体系和防护系统的潜在漏洞，到依托AI实施更为精准、规模化的网络钓鱼与信息窃取，以AI为工具的网络攻击，正在给全球网络安全治理带来全新挑战。",
+      "section": "cn-news",
+      "rankScore": 0.817402
+    },
+    {
+      "id": "fe28fba94e3ea8f1",
+      "title": "美“星舰”第16次试飞被叫停 马斯克发声",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-21T00:11:52.000Z",
+      "excerpt": "中新网12月21日电 据美国有线电视新闻网(CNN)报道，当地时间20日，美国太空探索技术公司(SpaceX)取消了原定于当日进行的“星舰”第16次试飞。",
+      "section": "cn-news",
+      "rankScore": 0.813474
+    },
+    {
+      "id": "20012012462463d4",
+      "title": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752156.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-20T23:46:46.000Z",
+      "excerpt": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
+      "section": "cn-news",
+      "rankScore": 0.805107
+    },
+    {
+      "id": "b33e0f9181e876c6",
+      "title": "“80后死亡人数”刷屏 背后谁是推手？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752155.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-20T23:39:52.000Z",
+      "excerpt": "真相来了丨“80后死亡人数”刷屏 背后谁是推手？",
+      "section": "cn-news",
+      "rankScore": 0.802807
+    },
+    {
+      "id": "528035bd0e193e63",
+      "title": "日本多处住宅发生火灾 已致5人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-20T23:06:24.000Z",
+      "excerpt": "中新网12月21日电 据日本广播协会(NHK)报道，当地时间20日晚至21日凌晨，日本多地发生住宅起火事件，已致5人死亡。",
+      "section": "cn-news",
+      "rankScore": 0.791652
+    },
+    {
+      "id": "1c113f6689fc7381",
+      "title": "当AI接手基础工作，年轻人如何成长",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-21T01:28:21.000Z",
+      "excerpt": "◎本报记者 张盖伦 吴叶凡",
+      "section": "cn-news",
+      "rankScore": 0.769054
+    },
+    {
+      "id": "1165ccbba0f28b74",
+      "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-21T01:23:38.000Z",
+      "excerpt": "中新网12月21日电 据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+      "section": "cn-news",
+      "rankScore": 0.628047
+    },
+    {
+      "id": "5a1219af855d444f",
+      "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+      "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-21T01:00:10.000Z",
+      "author": "Phoebe Zhang",
+      "excerpt": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said.",
+      "section": "cn-news",
+      "rankScore": 0.483918
+    },
+    {
+      "id": "9d4004b612aaf487",
+      "title": "日媒：日方曾請求美國 安排高市早苗G20座位靠近習近平",
+      "url": "https://www.cna.com.tw/news/acn/202612200158.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-20T14:21:35.000Z",
+      "excerpt": "（中央社台北20日電）日本共同社今天引述日美外交消息人士透露，日本政府曾向20國集團（G20）峰會主辦國美國提出請求，希望安排日本首相高市早苗的座位靠近中國國家主席習近平。",
+      "section": "cn-news",
+      "rankScore": 0.411142
+    },
+    {
+      "id": "d7d7bb8eb73b6291",
+      "title": "上環醉娃拉開警車車門 網民笑謔：點解冇鎖門嘅",
+      "url": "https://hk.news.yahoo.com/%E4%B8%8A%E7%92%B0%E9%86%89%E5%A8%83%E6%8B%89%E9%96%8B%E8%AD%A6%E8%BB%8A%E8%BB%8A%E9%96%80-%E7%B6%B2%E6%B0%91%E7%AC%91%E8%AC%94%EF%BC%9A%E9%BB%9E%E8%A7%A3%E5%86%87%E9%8E%96%E9%96%80%E5%98%85-130415815.html",
+      "source": "yahoo-hk",
+      "publishedAt": "2026-12-20T05:04:15.000Z",
+      "excerpt": "社交平台流傳一段片段，顯示上月28日凌晨1時許，於上環威靈頓街與皇后大道中交界燈位對開，有一名身穿白裙的女子拖着一名身穿黑色長䄂外套、腳步浮浮的女子站在行車路中央，剛巧一輛警車停在燈位前。黑衣女子竟上前伸手拉開警車車門，向警車指手畫腳。車上一名警員見狀即時伸手制止並拉上車門，隨後3男1女警員即時落車，將該兩名女子帶上行人路截查，影片就此結束。",
+      "section": "cn-news",
+      "rankScore": 0.251379
+    },
+    {
+      "id": "10142827c0eb0a34",
+      "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T01:02:35.000Z",
+      "excerpt": "中新网12月21日电 据中央气象台网站消息，监测显示，今7时较昨7时，南方大部地区气温下降，江苏南部、上海、安徽东南部、江西中部、福建等地降温4℃以上。今晨，最低气温0℃线位于华南北部。预计今天，新疆北部、甘肃南部、川西高原北部、湖北西部、安徽中南部、浙江中南部、贵州东南部、湖南南部、江西南部、广西西北部和东部、广东北部、福建南部等地部分地区的日最低气温较历史同期偏低7℃以上；最低气温0℃线将位于云南北部、贵州南部、广西北部至广东北部、福建南部一带。中央气象台今晨发布低温蓝色预警。",
+      "section": "cn-life",
+      "rankScore": 0.83038
+    },
+    {
+      "id": "3353a648addf1964",
+      "title": "涵养克制使用AI的能力",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752177.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:54:39.000Z",
+      "excerpt": "涵养克制使用AI的能力(人民时评)",
+      "section": "cn-life",
+      "rankScore": 0.827735
+    },
+    {
+      "id": "41138eb7a56ea3db",
+      "title": "从创作生产到海外市场 一张小纸片“搓”出一条产业链",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752176.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:54:33.000Z",
+      "excerpt": "不用胶水、不用剪刀，一张贴纸就能“打造”出一个微缩世界。近来，“造景贴纸”等手工文创产品在年轻消费群体中持续走红。社交媒体上造景贴纸相关话题浏览量超30亿。这类视频还成了不少人的电子榨菜、助眠陪伴，播放量动辄几十万。",
+      "section": "cn-life",
+      "rankScore": 0.827702
+    },
+    {
+      "id": "109efa57c6ffb2f2",
+      "title": "电子公交站牌为何总“失灵”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:51:32.000Z",
+      "excerpt": "读者反映，吉林长春第一批电子公交站牌已经拆除，第二批建成3年频频出错——",
+      "section": "cn-life",
+      "rankScore": 0.826696
+    },
+    {
+      "id": "978509ece2c9ccee",
+      "title": "今晨全国多地气温创下半年新低 气温何时回升？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:51:08.000Z",
+      "excerpt": "中央气象台12月21日6时发布低温蓝色预警：受冷空气影响，预计12月21日8时至22日8时，新疆北部、西北地区东部、东北地区东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上。",
+      "section": "cn-life",
+      "rankScore": 0.826563
+    },
+    {
+      "id": "b8d6cf35c475af11",
+      "title": "我国大部未来三天以升温为主 中东部降水较少",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:46:44.000Z",
+      "excerpt": "中国天气网讯 今晨(12月21日)，我国南方多地气温创今年下半年来新低，寒意明显。未来三天，我国大部以升温为主，天气逐渐转暖，不过后期还将有冷空气影响，需注意防范。降水方面，我国中东部地区未来三天降水较少，新疆部分地区降雪频繁。",
+      "section": "cn-life",
+      "rankScore": 0.825096
+    },
+    {
+      "id": "00325216e586fdbb",
+      "title": "青岛邮政管理部门依法对虚假“海外直邮”涉事快递企业立案调查",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752171.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:26:39.000Z",
+      "excerpt": "记者日前从青岛市邮政管理局获悉，总台播出虚假“海外直邮”相关报道后，青岛市邮政管理部门迅速会同有关部门开展执法检查，初步发现涉事快递企业涉嫌存在虚构寄递流程信息行为，青岛市邮政管理局已依法对其立案调查。",
+      "section": "cn-life",
+      "rankScore": 0.818402
+    },
+    {
+      "id": "0a568a9119c23245",
+      "title": "短剧让年轻人“上头”，思政教育如何回应",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752169.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T00:20:40.000Z",
+      "excerpt": "前段时间，华中师范大学马克思主义学院教师张楠楠发表题为《刷剧为何停不下来？——当代青年“类麦当劳化”微短剧成瘾的逻辑探究》的论文。这项研究缘起于她的教学观察。在日常授课、课后谈心、主题班会里，她发现，部分大学生会在课间、睡前、排队、食堂吃饭等碎片化时间刷微短剧。有学生向她坦言，本来只想刷5分钟放松，结果一不小心两三个小时就消耗掉了；明明知道要写作业、备考，但有时还是控制不住点开App。",
+      "section": "cn-life",
+      "rankScore": 0.816407
+    }
+  ],
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted",
+    "source \"gn-world-zh\" failed: Error: HTTP 503",
+    "source \"jiemian\" failed: Error: HTTP 503",
+    "source \"thepaper\" failed: Error: HTTP 429",
+    "source \"gn-nation-zh\" failed: Error: HTTP 503",
+    "source \"gn-business-zh\" failed: Error: HTTP 503",
+    "source \"gnews-cn\" failed: Error: HTTP 503",
+    "source \"gn-minsheng\" failed: Error: HTTP 429",
+    "source \"gn-disaster\" failed: Error: HTTP 503",
+    "source \"gn-govcn\" failed: Error: HTTP 429",
+    "source \"gn-health-zh\" failed: Error: HTTP 503",
+    "source \"gn-food\" failed: Error: HTTP 503",
+    "source \"gn-edu\" failed: Error: HTTP 503",
+    "source \"gn-science-zh\" failed: Error: HTTP 503"
+  ]
+}
