@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-21",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-21T18:54:14.941Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "bf7bfa9ecd56b4a3",
+      "title": "浙广人工智能学院布局印尼AI短剧产业拓展东南亚市场吴一非院长：推动AI技术普及培育数字内容创作人才 - Shangbao Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUUwS3lpa3ZBWDFabWZRTnRhMFVjaHpmQ2FJTjZUaWRjTTlhNU9GYzA5TFluclVSdXdKQV9yby01aTJEbjlMdlVWZTUyMHdLUE5yeHdUOGNWa1dCOXBfUmliZ0hsZzBqdks3RVpyTHlWNFNuTVJhWktCeEZVQ2ZQOERHbnc?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-21T14:47:00.000Z",
+      "excerpt": "浙广人工智能学院布局印尼AI短剧产业拓展东南亚市场吴一非院长：推动AI技术普及培育数字内容创作人才 Shangbao Indonesia",
+      "section": "drama-news",
+      "rankScore": 0.66566,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "ca9ef882b7b26919",
+      "title": "AI短剧，正在给更多有想法的人，带来公平参与创作的机会",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zTFpZMmtxMWRRTzVWam5janp5RlBfVFZBNXdoN1lVX1JUV05MNGE5Q0FtTVRCbjdsb29nN2pKV1FqYlRnZllkcDFGMFFIeEFYcnA0?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-21T06:24:06.000Z",
+      "excerpt": "AI短剧，正在给更多有想法的人，带来公平参与创作的机会 网易新闻客户端",
+      "section": "drama-news",
+      "rankScore": 0.595813,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "1b0f766e6ae25039",
+      "title": "当一分钟报价跌到400元，AI短剧把出海当成第二曲线 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IeW9mMWdTdEo4Q2Y0djhLbnVqbm1zSFhQMFN2eHo5bWJNWW9Eb3psSUI2aWF2RVoxVk9fcWRiSFZWNXZFSlNpdDlKUC1VOU5XTUZGWGl2LVVCZExnbEE?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-21T06:22:07.000Z",
+      "excerpt": "当一分钟报价跌到400元，AI短剧把出海当成第二曲线 CSDN",
+      "section": "drama-news",
+      "rankScore": 0.595537,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "954f9141243f6a5c",
+      "title": "麦芽传媒梁彪：AI短剧 效率不是护城河",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ibTR5NDBHQ1VIb3V5TzliVUpkeGxsQWUwSG40VEhQNlhWOFdxNVRNWEF0T3M4d3BsX2JqWWpfZFJTeC0yLVZpUi1JdVRXakRENW9hNUtRcmM?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-21T02:53:00.000Z",
+      "excerpt": "麦芽传媒梁彪：AI短剧 效率不是护城河 驱动之家",
+      "section": "drama-news",
+      "rankScore": 0.36822045000000003,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "a37512a1a0011c0f",
+      "title": "What Is Seedance 2.6, and What Do We Know About Its Release So Far?",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tc2hZbWFmaUF0OXJsRWxFNVhHNDVmVzAzVXo2TVlaRUl6bkhkWGdOY3hUaEpkZnhaYUE3OTNhcnVPdkpSaXhVNFM4UUF5SHJoYUhkWWp3eVhYOF8tY1k4RjV2UlpGSjEwdjUyZGJoR3BPbE9BYnRXWlhYWQ?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-21T06:31:36.000Z",
+      "excerpt": "What Is Seedance 2.6, and What Do We Know About Its Release So Far? findarticles.com",
+      "section": "drama-tools",
+      "rankScore": 0.596854,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-tutorial\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 4/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
