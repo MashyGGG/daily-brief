@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-21T21:01:09.330Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "2b789d479794fe3b",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-21T21:01:09.330Z",
+      "score": 647,
+      "excerpt": "the LLM vulnerability scanner",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "d0cb075d73a5c2d3",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "source": "hn-front",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "score": 500,
+      "author": "warthog",
+      "excerpt": "500 points · 144 comments · https://news.ycombinator.com/item?id=50993391",
+      "section": "tech",
+      "rankScore": 0.945587
+    },
+    {
+      "id": "7d276d8d6274d2b4",
+      "title": "Fragments: December 21",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "source": "martinfowler",
+      "publishedAt": "2026-12-21T20:38:00.000Z",
+      "author": "Martin Fowler",
+      "excerpt": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy.",
+      "section": "tech",
+      "rankScore": 0.826768
+    },
+    {
+      "id": "b62bc71c70c739d0",
+      "title": "Using decision models with A2UI",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-21T21:01:09.330Z",
+      "excerpt": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "409481879d08081a",
+      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-21T18:20:00.000Z",
+      "author": "Michael Redlich",
+      "excerpt": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of…",
+      "section": "tech",
+      "rankScore": 0.670004
+    },
+    {
+      "id": "dc164f05cf636e07",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-21T18:07:50.000Z",
+      "excerpt": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…",
+      "section": "tech",
+      "rankScore": 0.617466
+    },
+    {
+      "id": "08da2057e7b7a327",
+      "title": "GPT-6.2 Cyber Investigate vulnerabilities in code and binaries, then verify fixes.",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "source": "openai",
+      "publishedAt": "2026-12-21T21:01:09.330Z",
+      "section": "ai",
+      "rankScore": 0.875
+    },
+    {
+      "id": "05e01a51e4b6b721",
+      "title": "v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "anthropic",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and…",
+      "section": "ai",
+      "rankScore": 0.823776
+    },
+    {
+      "id": "7530ca45a1c93092",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-21T20:27:51.000Z",
+      "excerpt": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can…",
+      "section": "ai",
+      "rankScore": 0.820968
+    },
+    {
+      "id": "2d970c7cb33d63bd",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "huggingface",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "section": "ai",
+      "rankScore": 0.697229
+    },
+    {
+      "id": "078fa5e7d82fca38",
+      "title": "有没有复刻 uu 远程的 P2P 连接方案的远程工具？tailscale 稳定打洞失败",
+      "url": "https://www.v2ex.com/t/1266441",
+      "source": "v2ex",
+      "publishedAt": "2026-12-21T13:51:41.000Z",
+      "score": 10,
+      "author": "Librola",
+      "excerpt": "uu 远程开始收费之后打算尝试寻找替代工具。 但是发现 tailscale 从家里连接公司的服务器和笔记本基本上稳定打洞失败，必走 DERP 同时，uu 远程连接基本上可以稳定延迟 10ms 以内。 所以想知道 uu 远程用的是什么高科技 P2P 方案，有没有第三方替代工具？",
+      "section": "cn-tech",
+      "rankScore": 0.68219
+    },
+    {
+      "id": "15a7fd944141e6c2",
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-21T17:50:48.000Z",
+      "author": "Tina",
+      "section": "cn-tech",
+      "rankScore": 0.609355
+    },
+    {
+      "id": "f2e31cd6d76ae0c9",
+      "title": "日本智能手机竞争法生效一年之后佣金下降",
+      "url": "https://www.solidot.org/story?sid=86225",
+      "source": "solidot",
+      "publishedAt": "2026-12-21T15:15:40.000Z",
+      "excerpt": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。",
+      "section": "cn-tech",
+      "rankScore": 0.58903
+    },
+    {
+      "id": "ccda3918f1a29301",
+      "title": "Observer家族新成员之CPU压力监测PressureObserver",
+      "url": "https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/",
+      "source": "zhangxinxu",
+      "publishedAt": "2026-12-21T11:48:51.000Z",
+      "author": "张 鑫旭",
+      "excerpt": "Observer家族又添老六新成员，乃PressureObserver，可以用来监控CPU压力，这在高计算高渲染Web场景下，对提升用户体验帮助很大。",
+      "section": "cn-tech",
+      "rankScore": 0.524397
+    },
+    {
+      "id": "d637c3205a8ae7ee",
+      "title": "cc4g v0.4.0 发布，Web图形化AI工作台",
+      "url": "https://www.oschina.net/news/504440",
+      "source": "oschina",
+      "publishedAt": "2026-12-21T14:16:34.000Z",
+      "excerpt": "cc4g v0.4.0 更新说明 cc4g是一个图形化工作台，本身不提供AI模型服务——AI能力来自Claude Code / Codex / OpenCode 这些AI编程引擎，需要你已有的账号或 第三方模型供应商。 支持在线安装Node.js、Claude Code、Codex、OpenCode，新手也能操作，简化AI引擎集成/部署。 ✨ 新功能 使用统计 设置菜单新增「使用统计」： ...",
+      "section": "cn-tech",
+      "rankScore": 0.456605
+    },
+    {
+      "id": "c377b1a9f9b922fa",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-21T18:53:31.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
+      "section": "security",
+      "rankScore": 0.63922
+    },
+    {
+      "id": "d37579383a854d03",
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-21T18:33:29.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+      "section": "security",
+      "rankScore": 0.62968
+    }
+  ],
+  "warnings": [
+    "source \"juejin\" failed: Error: HTTP 429",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
