@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-21",
+  "slot": "weekly",
+  "scheduleId": "weekly",
+  "generatedAt": "2026-12-21T02:15:24.339Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 168,
+  "itemCount": 20,
+  "items": [
+    {
+      "id": "dc69662a0f548347",
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-20T17:15:00.013Z",
+      "score": 684,
+      "excerpt": "High performance self-hosted photo and video management solution.",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "474690bcb41caae2",
+      "title": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-20T00:51:06.702Z",
+      "score": 382,
+      "excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "d386c93e5b038637",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "hn-front",
+      "publishedAt": "2026-12-16T23:28:40.000Z",
+      "score": 955,
+      "author": "pupppet",
+      "excerpt": "955 points · 433 comments · https://news.ycombinator.com/item?id=50927814",
+      "section": "tech",
+      "rankScore": 1.129912
+    },
+    {
+      "id": "0da3ef1e30b6eac3",
+      "title": "The End of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-16T18:58:40.000Z",
+      "score": 1046,
+      "author": "jarboot",
+      "excerpt": "1046 points · 245 comments · https://news.ycombinator.com/item?id=50924202",
+      "section": "tech",
+      "rankScore": 1.110561
+    },
+    {
+      "id": "ec486835e7090c2a",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-18T01:26:48.312Z",
+      "score": 1347,
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "section": "tech",
+      "rankScore": 1.11
+    },
+    {
+      "id": "17061e4fcfa7493c",
+      "title": "Compare models",
+      "url": "https://developers.openai.com/api/docs/models/compare",
+      "source": "openai",
+      "publishedAt": "2026-12-21T01:11:16.257Z",
+      "section": "ai",
+      "rankScore": 0.875
+    },
+    {
+      "id": "64dabd34c4d7e966",
+      "title": "View all",
+      "url": "https://developers.openai.com/api/docs/models/all",
+      "source": "openai",
+      "publishedAt": "2026-12-21T01:11:16.257Z",
+      "section": "ai",
+      "rankScore": 0.875
+    },
+    {
+      "id": "715d3d747edbc2f6",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "openai",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "section": "ai",
+      "rankScore": 0.84309
+    },
+    {
+      "id": "f03774602b3f0c40",
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "source": "anthropic",
+      "publishedAt": "2026-12-16T19:45:09.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.830337
+    },
+    {
+      "id": "6214000c6f5d7a4c",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.",
+      "section": "ai",
+      "rankScore": 0.826754
+    },
+    {
+      "id": "2a99364d638d12d8",
+      "title": "想知道以前古法编程大家在公司是怎么写代码的？",
+      "url": "https://www.v2ex.com/t/1265343",
+      "source": "v2ex",
+      "publishedAt": "2026-12-17T01:30:37.000Z",
+      "score": 22,
+      "author": "MUSEX",
+      "excerpt": "如题，本人自从进入职场后就基本上使用 AI 在写代码了，可以说是完全不了解之前公司手写代码的时代是如何写的，本帖主要就是了解一下以前大家是如何手写代码的，写不出来的时候怎么办的？以便自己以后真需要古法编程的时候也能上。",
+      "section": "cn-tech",
+      "rankScore": 0.858306
+    },
+    {
+      "id": "bd3d83191016b808",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-18T01:26:48.312Z",
+      "excerpt": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "60d35c9578caf4a2",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-17T17:53:36.488Z",
+      "excerpt": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "bfee13175bd991cf",
+      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-16T09:47:32.734Z",
+      "excerpt": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "a5a3fd87c50978ba",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-16T05:53:47.829Z",
+      "excerpt": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "0820b46a18e3a88d",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "krebs",
+      "publishedAt": "2026-12-16T03:00:29.000Z",
+      "author": "BrianKrebs",
+      "excerpt": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+      "section": "security",
+      "rankScore": 0.679217
+    },
+    {
+      "id": "d32bcbaf2d1f1517",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T14:27:17.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a…",
+      "section": "security",
+      "rankScore": 0.674346
+    },
+    {
+      "id": "6b10d6ec09515f64",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-16T19:26:51.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
+      "section": "security",
+      "rankScore": 0.655555
+    },
+    {
+      "id": "978fa16b4e2fcfe5",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.",
+      "section": "security",
+      "rankScore": 0.644545
+    },
+    {
+      "id": "e3119a4aeed18de8",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-16T18:49:03.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
+      "section": "security",
+      "rankScore": 0.637555
+    }
+  ],
+  "warnings": []
+}
