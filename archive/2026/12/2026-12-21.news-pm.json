@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-21",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-21T20:11:42.024Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "aed727495757c1db",
+      "title": "6名曾在马里遭绑架超过一年的中国公民获救",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261221-6%E5%90%8D%E6%9B%BE%E5%9C%A8%E9%A9%AC%E9%87%8C%E9%81%AD%E7%BB%91%E6%9E%B6%E8%B6%85%E8%BF%87%E4%B8%80%E5%B9%B4%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E6%95%91",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-21T19:56:31.000Z",
+      "author": "法广",
+      "excerpt": "根据路透社消息，6名在马里遭“伊斯兰国”附属组织绑架超过一年的中国公民，已于2026年12月20日（周日）被阿尔及利亚军方成功接管并获救。阿尔及利亚国防部证实了上述消息。",
+      "section": "news",
+      "rankScore": 0.692213
+    },
+    {
+      "id": "dbf48de0329691f2",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-21T19:12:03.000Z",
+      "excerpt": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "section": "news",
+      "rankScore": 0.602469
+    },
+    {
+      "id": "55e3127978067c8c",
+      "title": "威廉王子一家發放拖曳聖誕樹應節照片",
+      "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-21T13:35:40.000Z",
+      "excerpt": "這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。",
+      "section": "news",
+      "rankScore": 0.596287
+    },
+    {
+      "id": "e9bf803eacf26376",
+      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-21T20:00:50.000Z",
+      "excerpt": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+      "section": "news",
+      "rankScore": 0.555542
+    },
+    {
+      "id": "52888ffe0d4a0e67",
+      "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-21T19:43:25.000Z",
+      "author": "Léonie Chao-Fong (now); Lucy Campbell, Kirsty McEwen and Tom Ambrose (earlier)",
+      "excerpt": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report.",
+      "section": "news",
+      "rankScore": 0.548396
+    },
+    {
+      "id": "a0c9e6a375ecbb43",
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-21T18:39:12.000Z",
+      "author": "Megan Specia",
+      "excerpt": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
+      "section": "news",
+      "rankScore": 0.522051
+    },
+    {
+      "id": "8b63a6d4eb7a6220",
+      "title": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts",
+      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-21T20:02:59.000Z",
+      "author": "Theodore Schleifer",
+      "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+      "section": "news",
+      "rankScore": 0.486871
+    },
+    {
+      "id": "a6af490ad8da1c1e",
+      "title": "Do countries need their own AI models?",
+      "url": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-21T18:26:03.000Z",
+      "excerpt": "Non-US nations should look at sharing technology capabilities",
+      "section": "news",
+      "rankScore": 0.452074
+    },
+    {
+      "id": "291d651b0f01a376",
+      "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "excerpt": "联合国官员周一向安理会通报苏丹局势时表示，苏丹战事持续，无人机袭击不断扩大对平民和关键基础设施的破坏，冲突外溢风险上升，数百万民众面临饥饿和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
+      "section": "news",
+      "rankScore": 0.403061
+    },
+    {
+      "id": "f42c5d6372c1fe00",
+      "title": "乌克兰发动袭击后，俄罗斯暂停了刻赤大桥上的全面铁路运输",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHpRbkN0Q0tQam5QRTVvbzN1WXVYbEcyR2JTTThKWHViQVhDUURnSDF6a1lOaS15N3dTV0thcnRiVVA1Y09uQWRZVFdrSE1MaWdlUlRTNlE5RkFVdkdnZ0ZRRTRkdFlvUXhTRS1aVEdXQ0tSaFBKc2F4eUo3eG12d0pXc2hybFdEdlhqWXBzVnljOHhybVhjbDA5d1ZMWUpvRXJFN2RHZXFJNzR6RzBISlRZaS1WT2pnTlNCOFhwM1BDeVFM0gHHAUFVX3lxTE4zaGVtaEFRWDBBM093Qy1tZE5WR0VCNmh6M2cyUUtKdThla0xfb0lsd3V0dTZaMVJzLXk4VTBZZTFuQ3NNUTd4eWxXX21FdE44MHlLV0VJcVJaMkRNVm1MRUpLNTBzUXBqNjdVV213cmRaUnpqWmc5dHd4SVByTWp3SGpHM0dBZWhxaTFmSmtPa2F0a3FGR09hOW5wdGJsR25ZUkd0eElSdlZrS1JxWl84TDBZTEdPczhuWnZMQ1dhdm9nYl8zRUE?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-21T19:01:03.000Z",
+      "excerpt": "乌克兰发动袭击后，俄罗斯暂停了刻赤大桥上的全面铁路运输 美国之音",
+      "section": "news",
+      "rankScore": 0.398261
+    },
+    {
+      "id": "c794b0fd0fde97c1",
+      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "source": "npr-news",
+      "publishedAt": "2026-12-21T14:02:39.000Z",
+      "author": "Casey Morell",
+      "excerpt": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+      "section": "news",
+      "rankScore": 0.35752
+    },
+    {
+      "id": "15d7307d56bcf10c",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "excerpt": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges.",
+      "section": "news",
+      "rankScore": 0.268708
+    },
+    {
+      "id": "f00d2cf021b562b8",
+      "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-21T14:43:21.000Z",
+      "excerpt": "中新网北京12月21日电(钟兴真)媒体暗访曝光哈尔滨市濒死病猪非法屠宰销售事件后，12月19日，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
+      "section": "cn-news",
+      "rankScore": 0.637938
+    },
+    {
+      "id": "6c6601b33199b6de",
+      "title": "广东多举措做好今冬明春蓄水保供水",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752565.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-21T14:35:18.000Z",
+      "excerpt": "中新网广州12月21日电 (记者 王坚)据广东省水利厅21日消息，岁末年初，正值冬春水利建设黄金期，供水保障也进入关键期。该厅认真贯彻落实水利部和广东省委、省政府决策部署，持续研判今冬明春供水形势，扎实做好蓄水保供水各项工作。截至11月底，广东平均降雨量1890毫米，较常年偏多5%；广东大中型水库总蓄水量207亿立方米，较常年偏多9%，总可调水量131亿立方米，较常年偏多15%。",
+      "section": "cn-news",
+      "rankScore": 0.580236
+    },
+    {
+      "id": "494afb02f9f63014",
+      "title": "【法律术语“解惑铺”】诉讼中止：民事诉讼的 “暂停键”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0alNZR21tbkh4dWJLcTdlTXJ1ZzlYN2s2ZjktcWpUVDRwQXV6UE5xQWZGVEM2eFN0bjh6Y29zMkUyUlZKRVNQQzFZamduUExLYWFRTXY0WTRSUjRxZmJjaQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-21T16:17:16.000Z",
+      "excerpt": "【法律术语“解惑铺”】诉讼中止：民事诉讼的 “暂停键”",
+      "section": "cn-news",
+      "rankScore": 0.5218
+    },
+    {
+      "id": "e10a446911c88d8b",
+      "title": "好用吗？国行苹果AI功能体验",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Kd0ltLXBpVHdjVWpTS1dyWlluVDFVcU9tRGhiMHZNX2RKUUhUc0I0QklfWWRPYmE3S3Q1NWxLRncycmsxU1g1RWdQNktjY1Y1UDdKTWNsby0xblNiVkl1Yw?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-21T15:25:35.000Z",
+      "excerpt": "好用吗？国行苹果AI功能体验 界面新闻",
+      "section": "cn-news",
+      "rankScore": 0.497946
+    },
+    {
+      "id": "a484987fa0be9efa",
+      "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-21T15:11:29.000Z",
+      "excerpt": "央视网消息：近期，我国北方多地的中小学生先后放了雪假。雪假和寒假不同，它是部分地区嵌在教学安排里的地方性假期，多数为3个工作日与周末连休形成5天假期。雪假让学生们在课业中得到暂时放松，也打开了一扇消费窗口。",
+      "section": "cn-news",
+      "rankScore": 0.491438
+    },
+    {
+      "id": "6856fc0a61d33e4d",
+      "title": "伦敦股市21日上涨",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUMxMVFNaWliaWpRaHEtbGNnRlZpM25TTWVlS1JEYjJYeVVHVFUxaVQydlBxd2Q3LXduOWttelpXWkFvTksyY0l4dkNZVFBiaUMyejhNNmVoaUV6MUZJUERkc1F5dDlSczVfSEt3MlZrdnhBWWtoWmUxZXV2OWtFVll1VmZpb1Fw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-21T20:00:57.000Z",
+      "excerpt": "伦敦股市21日上涨 新华网 欧洲主要股指集体收涨 德国DAX30指数涨1.16% 腾讯新闻 英法德股市升近0.8%至逾1%收市 香港電台 欧股高开 经济观察网 德国股市上涨；截至收盘DAX 30上涨1.26% 提供者 Investing.com 英为财情 Investing.com",
+      "section": "cn-news",
+      "rankScore": 0.486141
+    },
+    {
+      "id": "744aab3a1ec25fe3",
+      "title": "US revokes visas of 9 Latin Americans accused of aiding Beijing’s interests",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-21T19:56:23.000Z",
+      "author": "Associated Press",
+      "excerpt": "The Trump administration has revoked the visas of nine former Latin American officials and current business executives from four countries who it says have been working with China and the Communist Party to undermine US national security interests in the western hemisphere.",
+      "section": "cn-news",
+      "rankScore": 0.484502
+    },
+    {
+      "id": "ceeff974d415c8fd",
+      "title": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xeFNvLVRzcDZGOXhaRFZMbDQxUUxoZTY4S0pqZFRkOXh3bjJyOFItclJkTWNtQmFiQy1vYmhqQVhvRFVxLWdTODA1Z2R2eFQ1N1RhMmZ2OWlaYXdxenpjZ0FRRjZXV3dYa1o5VGtlNXA?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-21T14:57:52.000Z",
+      "excerpt": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困 中华网 明天早晨更冷！ 新浪财经 东莞发布全市寒冷橙色预警 凤凰网 寒潮来袭，广州校园、医院如何守护民生温暖？记者实地走访 搜狐网 惠州寒冷预警升级！广东最低-6°C！强冷空气来了 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.431248
+    },
+    {
+      "id": "05c1a5437bfa94c8",
+      "title": "日經濟團訪中盼經貿正常化 何立峰：需良好政治基礎",
+      "url": "https://www.cna.com.tw/news/acn/202612210306.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-21T14:49:14.000Z",
+      "excerpt": "（中央社記者張淑伶北京21日電）中國國務院副總理何立峰今天在北京人民大會堂會見日本關西經濟界訪問團。關西訪問團希望以此次對話為契機，促成經貿關係正常化。何立峰說，加強經貿合作符合雙方共同利益，但需良好政治基礎。",
+      "section": "cn-news",
+      "rankScore": 0.427706
+    },
+    {
+      "id": "48ed3d8f3b6d2211",
+      "title": "吴宜泽苏格兰公开赛夺冠：中国德比胜出与职业第四冠解读 - Sina Sports",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwemlBbF9TT25GTnl2clR0cVZBTnJWNkVJeUVMSE14WnVfWnQxNkFGNllsRllIZ3hiRENEcEUtSmRReWxZbE9BZ0hES0ZVUGNEN0ZvcFZkNXVET1NEOXV3N2J3OWdTZmM1VE1iNnZrOUh0Tjk5dm9V?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-21T17:43:10.000Z",
+      "excerpt": "吴宜泽苏格兰公开赛夺冠：中国德比胜出与职业第四冠解读 Sina Sports 斯诺克——苏格兰公开赛：吴宜泽战胜周跃龙夺冠 新华网 一年七冠、包揽世界前二，中国斯诺克这一年风头正劲 ThePaper.cn 从 17 岁到50 岁，75 三杰33 年冠军纪录终结，首次自然年无冠|75 三杰|奥沙利文|威廉姆斯|希金斯|吴宜泽_新浪新闻 手机新浪网 吴宜泽称2027年要拿10冠【9-3战胜周跃龙，吴宜泽夺得斯诺克苏格 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.374297
+    },
+    {
+      "id": "f6b5b5878f532972",
+      "title": "冰雪微笑曲线丨林海踏雪行 多元体验擦亮冰雪名片",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752653.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-21T15:25:55.000Z",
+      "excerpt": "深冬时节，吉林延边大地银装素裹，广袤林海雪原尽显北国冬日韵味。12月18日至19日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动采访团沿延边一线走访，自龙井琵岩山温泉古村落启程，途经和龙老里克，抵达安图长白山雪岭。一路踏雪前行，能够清晰感受到当地冰雪旅游的全新变化。",
+      "section": "cn-life",
+      "rankScore": 0.664133
+    },
+    {
+      "id": "0b914878dc4c4c8c",
+      "title": "最新财新周刊｜2027年扩内需与就业优先并重",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82LWgxZTI3ZXRmS0lSWmVVSnUwZ1pEZXl6LUpjY2ItZ2JWOUJNVGt6WUtyR0JWSU9uTUl3LW1YS014cUFBMVpxTzZ3c0ItXzdJT1NFNDRVRTRqT2ttZmdhaw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-21T19:04:06.000Z",
+      "excerpt": "最新财新周刊｜2027年扩内需与就业优先并重 财新周刊",
+      "section": "cn-life",
+      "rankScore": 0.5988
+    },
+    {
+      "id": "5e2102ccf415eeb6",
+      "title": "7908人同步参训 夯实应急处置“最后一公里”",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PRnkzQkRlZFZRNmhvN0N0UWx3dkc2RkhveGZGd2lEN0c2dnN2YnlvaDRjTFJPa1ltUE94cTN3eWlsLUNzYnNSTlllTjREWU85VlVhUUk0djZkWTZVbmR1eVNXN0c0N2xLV0xqVm1zSUxWS19H?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-21T18:19:59.000Z",
+      "excerpt": "7908人同步参训 夯实应急处置“最后一公里” 张家口新闻",
+      "section": "cn-life",
+      "rankScore": 0.578438
+    },
+    {
+      "id": "e509df9e8aaa66bc",
+      "title": "冬至养生不等于大吃大喝 专家：作息运动饮食皆有度",
+      "url": "https://www.chinanews.com.cn/life/2026/12-21/10752613.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-21T14:05:46.000Z",
+      "excerpt": "中新网广州12月21日电 (记者 蔡敏婕)冬至是二十四节气中第22个节气，也是冬季第四个节气。民间素有“冬至大如年”的说法，这天阴气盛极而衰、阳气始发，即“冬至一阳生”，是顺应天时、固本培元的养生窗口期。",
+      "section": "cn-life",
+      "rankScore": 0.512342
+    },
+    {
+      "id": "a67be04110aa9d1a",
+      "title": "车主自称鸿蒙召回引关注，尊界V800贴标语拉板车",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GV1FpNzJBYzJOT1ZkQktPdFh6RUFfMVNIcDJidlhjYzhhTDFvUTlZSWo3QWNPT3daS1AxN2psRFhRaDV5MEJxUDJFcUpKN04tdWxfaldXdEZzWUJfOV95UkVnMXNBZnlLZXd1MEx4M1RaQQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-21T19:13:48.000Z",
+      "excerpt": "车主自称鸿蒙召回引关注，尊界V800贴标语拉板车 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.469215
+    },
+    {
+      "id": "8ab6e0e354726d1b",
+      "title": "卫生部门建议在冬季来临前接种流感疫苗",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidVRKTjNFeHkxc1dSSGY4aWhwWC0xaEljX2NTVXNPS3hiMmZ3eW9OaHRidmNtSW1Ja0tRelU3dEhhUW5hVnNrdnZqOFBYaVh3LTcxanVsazJMUHQ2Qm55NVNB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-21T18:57:11.000Z",
+      "excerpt": "卫生部门建议在冬季来临前接种流感疫苗 手机网易网",
+      "section": "cn-life",
+      "rankScore": 0.46325
+    },
+    {
+      "id": "e2bbb44a943c4bc9",
+      "title": "孔绍逊主持召开十四届省政府第146次常务会议",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40YkJQcjdrRk1qdXVFT0lyMXpBNUI4bHBHVWhqOXROd19tajFuYklRVjNROXRta2xWZEJJZVEwbExZbVhRZ2dPZkJLd3p1QkVaaExxNWZma1I?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-21T13:49:20.000Z",
+      "excerpt": "孔绍逊主持召开十四届省政府第146次常务会议 甘肃省人民政府",
+      "section": "cn-life",
+      "rankScore": 0.403131
+    },
+    {
+      "id": "3a734d3d2d67b403",
+      "title": "教师培训后,如何真正“学以致用”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdDA1V1hNcndUMzlTQnNNVDQybzVpSjFtVThlT2RER1F6cDRibmdrUkpzVG9wVDJuazUxY3gwNXB2NTB5ZlpuX3dVaUp1UXBGaTBWR1JHTVdvMW4xeDFOeg?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-21T17:50:00.000Z",
+      "excerpt": "教师培训后,如何真正“学以致用” 光明网",
+      "section": "cn-life",
+      "rankScore": 0.3764
+    }
+  ],
+  "warnings": []
+}
