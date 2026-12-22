@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-22",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-22T03:16:52.947Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "15e2fb04286b1ee4",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-22T03:16:52.947Z",
+      "score": 616,
+      "excerpt": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "31fd001e1df015a1",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "hn-front",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "score": 1013,
+      "author": "ubutler",
+      "excerpt": "1013 points · 325 comments · https://news.ycombinator.com/item?id=50999227",
+      "section": "tech",
+      "rankScore": 1.082617
+    },
+    {
+      "id": "c3fc5180605d7e4e",
+      "title": "C Appreciation: curl",
+      "url": "https://aartaka.me/curl.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-22T02:51:18.000Z",
+      "author": "aartaka.me via abhin4v",
+      "section": "tech",
+      "rankScore": 0.675571
+    },
+    {
+      "id": "3947ffd6c97bbb91",
+      "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+      "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-21T14:36:00.000Z",
+      "author": "Leela Kumili",
+      "excerpt": "Pinterest has rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for analytics, continuous event processing, and historical replay.",
+      "section": "tech",
+      "rankScore": 0.525292
+    },
+    {
+      "id": "eb3590f30018a6b5",
+      "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+      "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-21T16:07:31.000Z",
+      "author": "Erin Yepis",
+      "excerpt": "Before the new results drop, let's see what previous years looked like.",
+      "section": "tech",
+      "rankScore": 0.488362
+    },
+    {
+      "id": "df71fd48d1ba850b",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-21T22:11:56.000Z",
+      "author": "Nick Indge",
+      "excerpt": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "section": "tech",
+      "rankScore": 0.430704
+    },
+    {
+      "id": "04276bf6a3b1bd40",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "openai",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "section": "ai",
+      "rankScore": 0.598305
+    },
+    {
+      "id": "4ebabfe288e2c2b7",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "huggingface",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "section": "ai",
+      "rankScore": 0.597479
+    },
+    {
+      "id": "0bf1bad2196c66a8",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "author": "Latent.Space",
+      "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "section": "ai",
+      "rankScore": 0.563175
+    },
+    {
+      "id": "b4e8421e2f62969d",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "author": "Molly McHugh-Johnson",
+      "excerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "section": "ai",
+      "rankScore": 0.511977
+    },
+    {
+      "id": "9e86f986efa8a68f",
+      "title": "为什么非要用顶级模型？",
+      "url": "https://www.v2ex.com/t/1266504",
+      "source": "v2ex",
+      "publishedAt": "2026-12-22T01:18:55.000Z",
+      "score": 70,
+      "author": "skuuhui",
+      "excerpt": "如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了： 给老板赚更多的钱。 给老板换个老婆 把自己同事干掉 让美国人赚更多的钱 给自己不赚钱的玩具项目花更多的钱。 和别人炫耀你用的是什么高等模型。 解决电脑卡顿和杀毒。 到处找钉子。 在虚空中找寻自己的归宿。",
+      "section": "cn-tech",
+      "rankScore": 0.836759
+    },
+    {
+      "id": "79fd5d190e0339e9",
+      "title": "教授用Astra抢发博士生课题，伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "url": "https://www.36kr.com/p/4122789267132678",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-22T03:11:44.000Z",
+      "author": "量子位",
+      "section": "cn-tech",
+      "rankScore": 0.628713
+    },
+    {
+      "id": "8308b179ef0a29b1",
+      "title": "GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放",
+      "url": "https://www.oschina.net/news/504442/openai-voyager-gpt-ada",
+      "source": "oschina",
+      "publishedAt": "2026-12-22T02:48:23.000Z",
+      "excerpt": "OpenAI Voyager 官方主视觉 GPT-Ada 的官方发布页上，反复出现的入口是“Get in touch”和“Register your interest”。没有“立即试用”，也没有标价。OpenAI 在 12 月 21 日发布了这款新模型，先把它放进一个名为 Voyager 的计划：面向被选中的公司和研究组织，而不是所有 ChatGPT 用户。 GPT-Ada 的名字取自 Ada Love...",
+      "section": "cn-tech",
+      "rankScore": 0.622875
+    },
+    {
+      "id": "a83f0a4426c39827",
+      "title": "darktable 5.8.0 释出",
+      "url": "https://www.solidot.org/story?sid=86226",
+      "source": "solidot",
+      "publishedAt": "2026-12-21T16:27:57.000Z",
+      "excerpt": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks…",
+      "section": "cn-tech",
+      "rankScore": 0.571715
+    },
+    {
+      "id": "d9a524ad99d4aea1",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-21T17:42:01.000Z",
+      "author": "Tina",
+      "section": "cn-tech",
+      "rankScore": 0.540315
+    },
+    {
+      "id": "ea63873aaddfe7cf",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "krebs",
+      "publishedAt": "2026-12-21T23:05:56.000Z",
+      "author": "BrianKrebs",
+      "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
+      "section": "security",
+      "rankScore": 0.693321
+    },
+    {
+      "id": "7c8c184fac9c2384",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-22T02:39:40.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a…",
+      "section": "security",
+      "rankScore": 0.689662
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
