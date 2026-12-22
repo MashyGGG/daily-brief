@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-22",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-22T19:14:46.001Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "8a54ae0b5c8beb98",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-22T19:14:46.001Z",
+      "score": 2494,
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "4243481d73cdcde2",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "score": 746,
+      "author": "notfried",
+      "excerpt": "746 points · 144 comments · https://news.ycombinator.com/item?id=51008586",
+      "section": "tech",
+      "rankScore": 0.919648
+    },
+    {
+      "id": "4d025b699570a18c",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-22T19:14:46.001Z",
+      "excerpt": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "c10ed67ba96bf692",
+      "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+      "url": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-22T16:30:46.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’re going to look at this in detail.",
+      "section": "tech",
+      "rankScore": 0.684095
+    },
+    {
+      "id": "b196c7b9a995c51e",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-22T15:35:03.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
+      "section": "tech",
+      "rankScore": 0.65491
+    },
+    {
+      "id": "e5a7278df2ab153b",
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-22T18:05:54.000Z",
+      "author": "seanmonstar.com via dureuill",
+      "section": "tech",
+      "rankScore": 0.650526
+    },
+    {
+      "id": "4094dbfa3ad668f6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "openai",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "section": "ai",
+      "rankScore": 0.86621
+    },
+    {
+      "id": "d5d1c49b9dee7d2d",
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "source": "anthropic",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.85746
+    },
+    {
+      "id": "d8d81f0b17b3eb37",
+      "title": "v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "source": "anthropic",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.399395
+    },
+    {
+      "id": "7c46197fc0e2d2e7",
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "url": "https://www.solidot.org/story?sid=86234",
+      "source": "solidot",
+      "publishedAt": "2026-12-22T16:47:46.000Z",
+      "excerpt": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料不再被需要时，只需通过简单的浸泡处理，就能将其中固定的二氧化碳转化为石灰石。",
+      "section": "cn-tech",
+      "rankScore": 0.693
+    },
+    {
+      "id": "c5c38030d1b875c5",
+      "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+      "url": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-22T18:41:25.000Z",
+      "author": "陈姚戈",
+      "section": "cn-tech",
+      "rankScore": 0.684119
+    },
+    {
+      "id": "c5077d4baf76a09a",
+      "title": "做长中文文本 LLM 改写时，大家是怎么防数字/人名暗改和乱码漂移的？",
+      "url": "https://www.v2ex.com/t/1266653",
+      "source": "v2ex",
+      "publishedAt": "2026-12-22T06:59:13.000Z",
+      "score": 6,
+      "author": "dbjdgg200",
+      "excerpt": "最近在做中文长文本（单篇 3000–5000 字）的润色和风格改写，拿 30 篇多题材长章测了几款主流模型，遇到一个挺头疼的工程问题，想请教下 V 友在实际生产里怎么兜底。 即使在 system prompt 里把「禁止改动剧情、人名、时间、金额和数量」写得很死，让模型做整段或整章重写，跑完逐字 diff 还是会稳定出现几类静默破坏： 数字与单位漂移 ：金额、天数、年龄偶尔会被顺手四舍五入，或者漏掉一两个细节数值； 中英混杂的诡异 token 乱码 ：有一篇算账段落原文是「取了两千元现金」，模型改写完居然吐出了 compat两千元 这种完全无意义的前缀，混在四千字正文里肉眼几乎扫不到；…",
+      "section": "cn-tech",
+      "rankScore": 0.546193
+    },
+    {
+      "id": "e46e5cedc032c910",
+      "title": "盘点2026：人类拼尽全力，AI却成了年度最大赢家",
+      "url": "https://www.36kr.com/p/4123340421025801",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-22T14:02:09.000Z",
+      "author": "果壳",
+      "section": "cn-tech",
+      "rankScore": 0.496021
+    },
+    {
+      "id": "46d3400a81a32481",
+      "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
+      "url": "https://www.oschina.net/news/504473",
+      "source": "oschina",
+      "publishedAt": "2026-12-22T11:40:19.000Z",
+      "excerpt": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ...",
+      "section": "cn-tech",
+      "rankScore": 0.435236
+    },
+    {
+      "id": "635430be133cf9c2",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-22T17:42:41.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.",
+      "section": "security",
+      "rankScore": 0.656151
+    },
+    {
+      "id": "2f96c59bc00fdc85",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-22T17:31:20.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.",
+      "section": "security",
+      "rankScore": 0.650746
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
