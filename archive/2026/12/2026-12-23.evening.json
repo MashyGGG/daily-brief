@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-23",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-23T18:57:31.927Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "3ec18117b9073cfe",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-23T18:57:31.927Z",
+      "score": 1255,
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "60fbbd5fe7c7f5d5",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "hn-front",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "score": 520,
+      "author": "cromka",
+      "excerpt": "520 points · 155 comments · https://news.ycombinator.com/item?id=51022703",
+      "section": "tech",
+      "rankScore": 0.984244
+    },
+    {
+      "id": "2f9fefe21ef1a735",
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-23T17:31:31.000Z",
+      "author": "quin.fyi by Quin",
+      "section": "tech",
+      "rankScore": 0.642564
+    },
+    {
+      "id": "d047bc384aec4bc1",
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-23T16:59:22.000Z",
+      "author": "Eira May",
+      "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+      "section": "tech",
+      "rankScore": 0.611544
+    },
+    {
+      "id": "d61e9d8981bdc29a",
+      "title": "The Pragmatic Engineer in 2026",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-23T13:02:41.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "section": "tech",
+      "rankScore": 0.584127
+    },
+    {
+      "id": "8f3dc68809eea49b",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source": "verge",
+      "publishedAt": "2026-12-23T18:47:35.000Z",
+      "author": "Sheena Vasani",
+      "excerpt": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy.",
+      "section": "tech",
+      "rankScore": 0.486684
+    },
+    {
+      "id": "35f38d961a0e7d3d",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "section": "ai",
+      "rankScore": 0.417293
+    },
+    {
+      "id": "7d7db8f653f64b83",
+      "title": "我们开始像 AI 聊天机器人那样说话？",
+      "url": "https://www.solidot.org/story?sid=86242",
+      "source": "solidot",
+      "publishedAt": "2026-12-23T16:10:09.000Z",
+      "excerpt": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。",
+      "section": "cn-tech",
+      "rankScore": 0.682324
+    },
+    {
+      "id": "ca34aaea3cf23f32",
+      "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+      "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-23T18:00:00.000Z",
+      "author": "极客时间企业版",
+      "section": "cn-tech",
+      "rankScore": 0.672604
+    },
+    {
+      "id": "17bc17bbdd6a6282",
+      "title": "请不要在开源你那破代码了",
+      "url": "https://www.v2ex.com/t/1267081",
+      "source": "v2ex",
+      "publishedAt": "2026-12-23T12:50:22.000Z",
+      "score": 19,
+      "author": "draguo",
+      "excerpt": "ai 时代软件更追求的是定制化，可能一个软件只适合一个人使用，以后那种提高工作效率，不带核心功能的软件就没有开源的必要了，这类东西以后分享的更应该是整体思路，不要抱有幻想，更别觉得自己开发出来的东西能有几万人使用，付费率 100%，没有 ai 的时候都做不到的",
+      "section": "cn-tech",
+      "rankScore": 0.652643
+    },
+    {
+      "id": "b1ce4bb0d7fb02f1",
+      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "url": "https://www.oschina.net/news/504503/blood-lang",
+      "source": "oschina",
+      "publishedAt": "2026-12-23T12:11:43.000Z",
+      "excerpt": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包括以下特性： 内存安全没有垃圾回收器，也不需要手写生命周期标注。Blood 在编译期...",
+      "section": "cn-tech",
+      "rankScore": 0.456079
+    },
+    {
+      "id": "51b336598edf5353",
+      "title": "英伟达，今年豪掷700亿美元押注AI行业",
+      "url": "https://www.36kr.com/p/4124754627334663",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-23T12:10:10.000Z",
+      "author": "36氪的朋友们",
+      "section": "cn-tech",
+      "rankScore": 0.455415
+    },
+    {
+      "id": "3cbd0f94abeb7dec",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-23T16:50:51.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.",
+      "section": "security",
+      "rankScore": 0.639675
+    },
+    {
+      "id": "d2f117ad995cd5e3",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-23T16:09:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.",
+      "section": "security",
+      "rankScore": 0.619747
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
