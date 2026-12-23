@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-23",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-23T02:11:35.758Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "9289859e1e622187",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-23T02:11:35.758Z",
+      "score": 838,
+      "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "section": "tech",
+      "rankScore": 1.16
+    },
+    {
+      "id": "ec15f5ff02961cf7",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "hn-front",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "score": 1045,
+      "author": "iamronaldo",
+      "excerpt": "1045 points · 577 comments · https://news.ycombinator.com/item?id=51012156",
+      "section": "tech",
+      "rankScore": 0.974689
+    },
+    {
+      "id": "796c48063da3ce6a",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "google-developers",
+      "publishedAt": "2026-12-23T02:11:35.758Z",
+      "excerpt": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations…",
+      "section": "tech",
+      "rankScore": 0.7875
+    },
+    {
+      "id": "999ced175ec7dad1",
+      "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+      "url": "https://tufalabs.ai/research/tufazip/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-22T22:25:31.000Z",
+      "author": "tufalabs.ai via kerollmops",
+      "section": "tech",
+      "rankScore": 0.62127
+    },
+    {
+      "id": "bd776593ead7c2db",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "source": "github-changelog",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "excerpt": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.",
+      "section": "tech",
+      "rankScore": 0.54777
+    },
+    {
+      "id": "d5ac4f3475da7419",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "section": "tech",
+      "rankScore": 0.494676
+    },
+    {
+      "id": "9e175328846bea19",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "section": "ai",
+      "rankScore": 0.795246
+    },
+    {
+      "id": "1a6d0c6edae74787",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "section": "ai",
+      "rankScore": 0.793851
+    },
+    {
+      "id": "9e1a02e23bdd46ee",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "openai",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "section": "ai",
+      "rankScore": 0.579307
+    },
+    {
+      "id": "0f0ca5b8107035f1",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "section": "ai",
+      "rankScore": 0.350397
+    },
+    {
+      "id": "2fe26a8febe4c335",
+      "title": "你们真的分得清 ai 的强弱吗?",
+      "url": "https://www.v2ex.com/t/1266813",
+      "source": "v2ex",
+      "publishedAt": "2026-12-23T00:31:28.000Z",
+      "score": 74,
+      "author": "BruceXu",
+      "excerpt": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂八的 GLM,Qwen 之类,用下来真感受不到差距. 我是觉得网上的评分比个人主观评价有说服力得多. 难道 80 分能写的代码,60 分就写不了吗?",
+      "section": "cn-tech",
+      "rankScore": 0.844968
+    },
+    {
+      "id": "d1102f5a16e0736b",
+      "title": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
+      "url": "https://www.36kr.com/p/4124130597574278",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-23T01:46:51.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.623814
+    },
+    {
+      "id": "a6b6d5924bdfb360",
+      "title": "研究人员开发出最节能的大模型",
+      "url": "https://www.solidot.org/story?sid=86233",
+      "source": "solidot",
+      "publishedAt": "2026-12-22T16:26:47.000Z",
+      "excerpt": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic machine learning）取代矩阵乘法，同时减少了内存开销，能将信息压缩到一个紧凑空间内。",
+      "section": "cn-tech",
+      "rankScore": 0.591307
+    },
+    {
+      "id": "c4708c8a799675c9",
+      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+      "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-22T18:11:08.000Z",
+      "author": "火山引擎视频云",
+      "section": "cn-tech",
+      "rankScore": 0.566538
+    },
+    {
+      "id": "66b733abab8f01cb",
+      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "url": "https://sspai.com/post/121293",
+      "source": "sspai",
+      "publishedAt": "2026-12-23T00:18:43.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。",
+      "section": "cn-tech",
+      "rankScore": 0.534916
+    },
+    {
+      "id": "11c8b58760667fed",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-22T14:53:38.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
+      "section": "security",
+      "rankScore": 0.511677
+    },
+    {
+      "id": "b75c289598557eed",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for…",
+      "section": "security",
+      "rankScore": 0.463446
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
