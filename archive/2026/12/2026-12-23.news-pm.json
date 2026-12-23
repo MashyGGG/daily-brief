@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-23",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-23T17:52:23.492Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "3ed0232b440c6dc2",
+      "title": "塞尔维亚学生运动提名前央行行长绍什基奇任总理",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%AD%A6%E7%94%9F%E8%BF%90%E5%8A%A8%E6%8F%90%E5%90%8D%E5%89%8D%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%BF%E7%BB%8D%E4%BB%80%E5%9F%BA%E5%A5%87%E4%BB%BB%E6%80%BB%E7%90%86%EF%BC%8C%E6%89%A7%E6%94%BF%E9%9D%A2%E4%B8%B4%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-23T16:14:32.000Z",
+      "author": "呢喃",
+      "excerpt": "路透社12月23日报道，塞尔维亚学生运动已提名该国前央行行长德扬·绍什基奇出任总理。",
+      "section": "news",
+      "rankScore": 0.649816
+    },
+    {
+      "id": "4d1165a6e55446de",
+      "title": "法国2027总统选举提前一周举行",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261223-%E6%B3%95%E5%9B%BD2027%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E4%B8%BE%E8%A1%8C",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-23T15:14:33.000Z",
+      "author": "娜塔莎",
+      "excerpt": "法国总统府星期三宣布，将2027年总统选举提前一周举行，首轮投票定于4月11日，第二轮投票则在4月25日。",
+      "section": "news",
+      "rankScore": 0.619056
+    },
+    {
+      "id": "65ac79a7c4cfbe04",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-23T16:54:36.000Z",
+      "excerpt": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "section": "news",
+      "rankScore": 0.603327
+    },
+    {
+      "id": "21a6d8d7c232bce1",
+      "title": "Woman arrested after two alleged bleach attacks on New York subway",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-23T17:43:48.000Z",
+      "author": "Edward Helmore in New York",
+      "excerpt": "Davina Baldwin, 24, allegedly threw powder at pregnant reality TV star and another woman in attacks hours apart A 24-year-old woman has been arrested in New York City after allegedly throwing bleach powder in the face of a heavily pregnant reality TV star, and then later attacking another woman at…",
+      "section": "news",
+      "rankScore": 0.556475
+    },
+    {
+      "id": "a4411065802038a7",
+      "title": "Argentina approves tax breaks to attract AI data centre investment",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-23T17:36:55.000Z",
+      "excerpt": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+      "section": "news",
+      "rankScore": 0.553651
+    },
+    {
+      "id": "11b86148f862d6e9",
+      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-23T17:23:30.000Z",
+      "author": "Jason Horowitz",
+      "excerpt": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+      "section": "news",
+      "rankScore": 0.548147
+    },
+    {
+      "id": "39298070453a2feb",
+      "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-23T09:01:14.000Z",
+      "excerpt": "伊斯特伍德帶領西部片復興，並證明自己在幕後執導同樣成就斐然。",
+      "section": "news",
+      "rankScore": 0.513133
+    },
+    {
+      "id": "bf76f4498c28622f",
+      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-23T17:22:47.000Z",
+      "author": "Jenny Gross, Yeganeh Torbati, Peter Eavis and Lisa Friedman",
+      "excerpt": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+      "section": "news",
+      "rankScore": 0.479371
+    },
+    {
+      "id": "284cf1b5522913b8",
+      "title": "High PCE inflation reinforces hawkish Fed stance",
+      "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+      "source": "ft-world",
+      "publishedAt": "2026-12-23T15:53:20.000Z",
+      "excerpt": "Headline inflation was stronger than expected in November",
+      "section": "news",
+      "rankScore": 0.447261
+    },
+    {
+      "id": "4e34a7917abcf0cc",
+      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "source": "npr-news",
+      "publishedAt": "2026-12-23T15:15:40.000Z",
+      "author": "Dave Davies",
+      "excerpt": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+      "section": "news",
+      "rankScore": 0.43374
+    },
+    {
+      "id": "62a49fc37b1eb39c",
+      "title": "应对恶劣天气 美国新泽西州将进入紧急状态",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xUmFaUFAxUDRaOXV1bnhsQ2pLSG9pa3B3aFlzX1dMX2JmTDl1Q2ZFUHRZNTVlVktxazZOdUR4Y3NMMy1CbEFQUHFIclo5dzIxZU5UYjg5SjkwbTFzLTI5RjNsOEJoMGlf?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-23T17:34:14.000Z",
+      "excerpt": "应对恶劣天气 美国新泽西州将进入紧急状态 央广网",
+      "section": "news",
+      "rankScore": 0.414413
+    },
+    {
+      "id": "68e807244cd7eef0",
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "excerpt": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+      "section": "news",
+      "rankScore": 0.311572
+    },
+    {
+      "id": "86cec7cdfb412b1c",
+      "title": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-23T14:00:42.000Z",
+      "excerpt": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
+      "section": "cn-news",
+      "rankScore": 0.697421
+    },
+    {
+      "id": "94b03541be81878e",
+      "title": "中国发起并举办首次余震预测技术国际大赛",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-23T14:20:15.000Z",
+      "excerpt": "中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。",
+      "section": "cn-news",
+      "rankScore": 0.65033
+    },
+    {
+      "id": "f04afdc64f8daffc",
+      "title": "苏州美术馆展旅澳书法家作品",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zZHdwV0hsX3h5a3dDUmtsVHluTExsbnd5SFZtLThTdjdNSC1WZjhFZWozanJ1cjNjYjJWTDJ5VjlBZ0tlWDRBdnZfM2VoZUxGYkw3N3c5NnZtMlY0VEtGVQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-23T16:10:00.000Z",
+      "excerpt": "苏州美术馆展旅澳书法家作品",
+      "section": "cn-news",
+      "rankScore": 0.582742
+    },
+    {
+      "id": "543dfb5e0f6db69c",
+      "title": "上海出租车新规落地，网约车在线运力逐步回升",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94OUs5enM3aGQzWVJMWGw3MjZlNk12QkxaeFNiQ0l4TnF5NnFCSWloQURQa2lQOE1Pd3FNR3pOT3Y4NS1qQk51TnpXa0Fnbm1VVE5GazVxZWpkMHRYbHJ6aA?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-23T15:47:55.000Z",
+      "excerpt": "上海出租车新规落地，网约车在线运力逐步回升 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.57255
+    },
+    {
+      "id": "7e217b2fc024b1e1",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-23T15:32:58.000Z",
+      "excerpt": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "section": "cn-news",
+      "rankScore": 0.56565
+    },
+    {
+      "id": "25d9b6d2ac1b5aed",
+      "title": "愿更多文物早日回家！今天，一起重新认识它们",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnFMR20xY0pyWmpKZnAxTjVCRk5Ea2VXSFRwRlFzcDExZlRjX3dOV3ZGSXdjWVVra1BQdms4NHc3X0syNkt6dllJRmgzUFN6ZlFUTGRxaGhrU3JyTGJNMlBwQVhCWXltSEFEaXdtSWJjY1F1Z1JRY2V6RFUxLWZTNURKd2ZvYm5reGwxeUJFYWxuaHl0dnZjV1oyTUIyblB4V0c1UjJpNjZ6SDNWVUE?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-23T15:52:58.000Z",
+      "excerpt": "愿更多文物早日回家！今天，一起重新认识它们 北京日报",
+      "section": "cn-news",
+      "rankScore": 0.511005
+    },
+    {
+      "id": "f8dd990ed8481587",
+      "title": "中共高官接連被雙開 私看有嚴重政治問題書籍引熱議",
+      "url": "https://www.cna.com.tw/news/acn/202612230362.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-23T14:33:35.000Z",
+      "excerpt": "（中央社記者張淑伶北京23日電）最近幾天，前中共浙江省委書記易煉紅、前重慶市長胡衡華都被「雙開」（開除黨籍和公職），且皆被指「私自閱看有嚴重政治問題的書籍」，引發熱議。有中國媒體人分析，這些書籍可能和汙衊國家領導人及醜化國家形象等有關。",
+      "section": "cn-news",
+      "rankScore": 0.478438
+    },
+    {
+      "id": "35a27d701f4ebcac",
+      "title": "兄弟科技：全资子公司获甲磺酸沙非胺原料药上市批准",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTJHU3Q2US0xY0xESFBaaXR2eUltTGZqS2pCZGE4RFRPNDFMaS1ueThtMUVLZUZleWRVaUQ4WnJ5Q0pSWDhZVmRiMmkxVGlUdkFoclVJS25KQkdKbFExNzRkUmE0V2x6Nkl6aURHbllrbHlxd3ZsdGhPdUNYVUNGVER1c0RjbHFfTktFMzBvM2t6S3Vl?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-23T15:54:22.000Z",
+      "excerpt": "兄弟科技：全资子公司获甲磺酸沙非胺原料药上市批准 紫荆网 兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批 36Kr 鲁抗医药(600789):鲁抗医药关于控股子公司获得药品注册证书 中财网 鲁抗医药：甲磺酸沙非胺片、巴瑞替尼片获药品注册证书 证券之星 鲁抗医药(600789.SH)：巴瑞替尼片获得药品注册证书_公司公告_每日必读 证券之星",
+      "section": "cn-news",
+      "rankScore": 0.447632
+    },
+    {
+      "id": "bc781b0b4157dead",
+      "title": "Can China’s Y-20 and J-35 warplanes break into the global arms market?",
+      "url": "https://www.scmp.com/news/china/military/article/3379107/can-chinas-y-20-and-j-35-warplanes-break-global-arms-market",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-23T15:00:07.000Z",
+      "author": "Gabriel Dominguez",
+      "excerpt": "Foreign militaries are taking a closer look at China’s Y-20 heavy transport plane and J-35 stealth fighter, highlighting potential export opportunities in markets long dominated by Western and Russian suppliers, analysts say.",
+      "section": "cn-news",
+      "rankScore": 0.428158
+    },
+    {
+      "id": "4693c8669f98366b",
+      "title": "李乃文为何登上热搜？演讲暗示行业乱象引猜测",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qc04zWHBrOXRHQy1LMnJOZ0FnZkRGN1paMDd1RUVQMkw3Rk5xOU1Gczhsd2xpaGdHWnV6T0tHSHd1WDdsVmh0aDRIWGpaaFB3ZTItdzRoMlRKb2ZJSHg0a0tCTmxEeVN4azlxTW9EVVhSRFk?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-23T17:25:03.000Z",
+      "excerpt": "李乃文为何登上热搜？演讲暗示行业乱象引猜测 手机新浪网 行业反思何以成了“饭圈混战” 新浪财经 李乃文说有些演员不走戏惹争议，别把行业批评听成猜人游戏 搜狐网 新潮观鱼：盯着“李乃文在暗示谁”找答案，这场讨论已经跑偏了 观察者网 说行业真话的李乃文，何错之有？ 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.411587
+    },
+    {
+      "id": "4e8f4d1368704595",
+      "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-23T16:40:48.000Z",
+      "excerpt": "12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
+      "section": "cn-life",
+      "rankScore": 0.795944
+    },
+    {
+      "id": "da43479dde2110e8",
+      "title": "加拿大房价一直跌，民众却越来越买不起，最新报告：三季度买房成本占收入比升至52.7%，温哥华达83.6%；近三年住房改善趋势宣告结束",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00ejkxa0g4MmdrTFk3Y20teFY1eFZmci13Q2UwUFpaWVpYWENjRXpsWTR4MVEtalN3SUIwb2JKeWc0elE4VlphazFHRXVfb2hTaUd5WG5vdWk?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "excerpt": "加拿大房价一直跌，民众却越来越买不起，最新报告：三季度买房成本占收入比升至52.7%，温哥华达83.6%；近三年住房改善趋势宣告结束 经济观察网",
+      "section": "cn-life",
+      "rankScore": 0.578127
+    },
+    {
+      "id": "934706a5d132de7b",
+      "title": "甘肃会宁5.8级地震10日扫描：温暖与信心同在",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JMmYyWE96a1RydnJnVy1hRF9TeEFDUnB4WDhWS09KOVVMMEdqRnZ5Q3V3NVlFOHRMUzYxMWVQVU1nSTlFTkVGTGd2ZGZHLS1nSU5YUlZULUg1WUFxQWxjd2czRW55QTlCVE0zZWRWRmtQWDhyLUdR?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-23T15:39:47.000Z",
+      "excerpt": "甘肃会宁5.8级地震10日扫描：温暖与信心同在 新华网",
+      "section": "cn-life",
+      "rankScore": 0.568796
+    },
+    {
+      "id": "1b6371f1d7fb494e",
+      "title": "波兰低分化甲状腺癌队列中RAS pathogenic variants与远处转移及疾病特异性生存的关联",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yN29RTXdwWnplRHhPVDJURC0wZzFHU2hyVTE0NjBfbkdWdGtyQmxlTnV5eVlZRHdXeElIN0gySTRvRkN3ZWxBeG16ak5NNGxjeE9GM2JoaExwM3pOejR6VGtTM2xsUzJGRy1KTUdB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-23T17:30:14.000Z",
+      "excerpt": "波兰低分化甲状腺癌队列中RAS pathogenic variants与远处转移及疾病特异性生存的关联 生物通",
+      "section": "cn-life",
+      "rankScore": 0.482046
+    },
+    {
+      "id": "ad657757dad20409",
+      "title": "非洲八国药品安全警示与召回报告的跨国比较：成熟度达标后的信息缺口及大陆标准化需求",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PRmRZOW9teS1PYkFsSVhIeVFfSFpJSi13cFpxR3dma290bGtnLU14bVZ5VU9IRHdvV3gtckdIZU56WnJMUFh3SmJXMUpmLTNIQU5YQUhqVG9DS0pZQ3lrT25ZSVVhUXBpdHI2UlBR?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-23T17:30:14.000Z",
+      "excerpt": "非洲八国药品安全警示与召回报告的跨国比较：成熟度达标后的信息缺口及大陆标准化需求 生物通",
+      "section": "cn-life",
+      "rankScore": 0.482046
+    },
+    {
+      "id": "aafb7b0d0594f9e5",
+      "title": "天津证监局积极推进辖区机构间REITs稳步发展_天津监管局",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3RGszdlBVSFVNMmR5cXZNMDBJQjFMUWd3czNCSU5CQ0luRGVxTDYxcXFod0dTZ3BCbjhSOWk5NG1XSkpHbTRyT1dXYk1LRjFabV9EVTE3YXdSZTc0bUgxQ2RqM3FucDNjWUFHYTNNRQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-23T11:49:32.000Z",
+      "excerpt": "天津证监局积极推进辖区机构间REITs稳步发展_天津监管局 中国证券监督管理委员会",
+      "section": "cn-life",
+      "rankScore": 0.411135
+    },
+    {
+      "id": "ab38fd3acac74164",
+      "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UNFVGdVdNbXBIcGtxeDNOS21xdVJ1N0gyeTA3bnNYMlVZdEdwUjQ2S282OFpxb09xOGVYYmxsclB5S0d5eFJfMDlJc1ZyTzhmRUo4Ump4UTdWVGpwZFZ5eUFJZ0xiQWQtbHc?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-23T14:19:57.000Z",
+      "excerpt": "中国高等教育学会设计教育专业委员会2026学术年会举办 中国新闻网",
+      "section": "cn-life",
+      "rankScore": 0.354633
+    },
+    {
+      "id": "a306457d21c03875",
+      "title": "风速达每小时60公里 气象局证实基杜弄刮小型龙卷风 - 国内 - 即时国内 - Sin Chew Daily",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeE1DX2NGd2VqNWFoaUh1Vko2dlRBdnRyQWZ1YTBGNHN6eWNmeUtHd3QtUzByN1ZZd1dhb0tEZW5EaHA2YlRycXRTT2ZTcHlDSjh6VUlnVFlteGNWTlJfQjVCUHNuNk1teEpiXw?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-23T10:37:52.000Z",
+      "excerpt": "风速达每小时60公里 气象局证实基杜弄刮小型龙卷风 - 国内 - 即时国内 Sin Chew Daily",
+      "section": "cn-life",
+      "rankScore": 0.238583
+    }
+  ],
+  "warnings": []
+}
