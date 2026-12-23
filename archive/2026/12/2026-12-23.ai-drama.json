@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-23T16:34:49.787Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 3,
+  "items": [
+    {
+      "id": "353084d98a490850",
+      "title": "[流言板]张朝阳：搜狐不与AI短剧竞争，布局好莱坞老片版权",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81VDJMQVdYZURNSDVLT2lwZ3U3ekJJR1dCeGUyZ3RRd1ZPVU9PaV94VldhU0VkMHd0bkUzVlhlTzhiRkszVmVYTXIwNA?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-23T03:59:36.000Z",
+      "excerpt": "[流言板]张朝阳：搜狐不与AI短剧竞争，布局好莱坞老片版权 虎扑体育网",
+      "section": "drama-news",
+      "rankScore": 0.595107,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "1a3320ba9271813d",
+      "title": "AI漫剧爆款频出 创作者需要怎样的AIGC全能选手",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QYURudUc2TzJQUldYNWVaUkhwb2l5c0ZEaEU0bXpfSzZndFJmWGMxV0FIMllDcFk5U1FaWFZSeVNZTWxGRmU4VnVrVVFvNFhOLXI0X2RFYWs?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-23T03:03:00.000Z",
+      "excerpt": "AI漫剧爆款频出 创作者需要怎样的AIGC全能选手 驱动之家",
+      "section": "drama-news",
+      "rankScore": 0.587246,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "e57117867c293269",
+      "title": "Protoface Launches the Cheapest Seedance 2.6 API Supporting Native 4K, Video Editing, and Extension - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNakpDMzhjcGw5eVQ5SXk5NmhUOFItSlFvYmhnSEpfVTBpbmFra2VwYWIxUGRvcVRnRDRndkRjdEtJalp5NEx1QVdFZ25HUUppMHhGWC1ERVo1RVVacFZHV2JmRkhNZU80N2VmR2l4SDd3QUI2ek1iM2lUZlNfT3A3c2dpdDF5dkRYQVlRcC12cXlGNElKZGZGdnVVTUZFbF9wYUxselNnWmRWSU5HcjI2bVBEaHhWeW1aa3JkbHNhUU5aTFViZjQ0Q0FrMXVhZUJQN1JTOVptQnFfTkhWdVBQYW15Y0pCLWY3?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-22T20:22:09.000Z",
+      "excerpt": "Protoface Launches the Cheapest Seedance 2.6 API Supporting Native 4K, Video Editing, and Extension The Detroit News",
+      "section": "drama-tools",
+      "rankScore": 0.531572,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "AI短剧漫剧 · 国内外资讯与案例：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
