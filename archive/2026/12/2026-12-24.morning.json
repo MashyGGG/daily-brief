@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-24",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-24T02:28:30.139Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 15,
+  "items": [
+    {
+      "id": "a6ad3f89923e6f74",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-24T02:28:30.139Z",
+      "score": 851,
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "151e5acc9286f471",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "score": 947,
+      "author": "samwho",
+      "excerpt": "947 points · 133 comments · https://news.ycombinator.com/item?id=51025885",
+      "section": "tech",
+      "rankScore": 1.002242
+    },
+    {
+      "id": "961849629a1de288",
+      "title": "Idno 2.0: A community platform for the modern open web",
+      "url": "https://werd.io/introducing-idno-2-0/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-24T02:10:27.000Z",
+      "author": "werd.io via robalex",
+      "section": "tech",
+      "rankScore": 0.677611
+    },
+    {
+      "id": "d03712a37b3f9daa",
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.654406
+    },
+    {
+      "id": "3ee72dafe82a4d69",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "cloudflare",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "section": "tech",
+      "rankScore": 0.535641
+    },
+    {
+      "id": "c626952fe6553e14",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "verge",
+      "publishedAt": "2026-12-23T21:40:44.000Z",
+      "author": "Richard Lawler",
+      "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving…",
+      "section": "tech",
+      "rankScore": 0.434045
+    },
+    {
+      "id": "3759e78ac708d19b",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-23T23:55:15.000Z",
+      "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.",
+      "section": "ai",
+      "rankScore": 0.788916
+    },
+    {
+      "id": "7a925512e1c9feee",
+      "title": "v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "source": "anthropic",
+      "publishedAt": "2026-12-23T03:05:04.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "section": "ai",
+      "rankScore": 0.387696
+    },
+    {
+      "id": "07186003f146da44",
+      "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+      "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-24T02:28:30.139Z",
+      "excerpt": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "bad5c77f7fd11b4a",
+      "title": "以防你还不知道，现在的 Agent 已经可以轻松完成很多网页功能的自动化了",
+      "url": "https://www.v2ex.com/t/1267123",
+      "source": "v2ex",
+      "publishedAt": "2026-12-23T23:15:34.000Z",
+      "score": 19,
+      "author": "moonlord",
+      "excerpt": "以我自己常用的 360 极速浏览器和 Chrome 浏览器为例： 先加个启动参数 --remote-debugging-port=19222 然后就可以许愿了，让 Agent 来完成一系列的浏览器自动化操作（比如 V 站的签到） 只需要告诉 Agent: 使用 XX 浏览器的 19222 的 CDP 端口完成自动化操作，帮我在 XX 网站完成 XX 操作 不需要直接给账号密码 只要浏览器保持登录或者可以自动填充密码就行，还是相当丝滑的 当然，一些复杂验证码可能过不去……",
+      "section": "cn-tech",
+      "rankScore": 0.821766
+    },
+    {
+      "id": "ef683246c0753222",
+      "title": "香港金融业绸缪更换密码技术",
+      "url": "https://www.36kr.com/p/4125474960167426",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-24T01:49:27.000Z",
+      "author": "财经五月花",
+      "section": "cn-tech",
+      "rankScore": 0.620237
+    },
+    {
+      "id": "55315dfed25bcc8c",
+      "title": "SPL智能人力资源管理系统开源 v0.2.2",
+      "url": "https://www.oschina.net/news/504506",
+      "source": "oschina",
+      "publishedAt": "2026-12-24T01:18:59.000Z",
+      "excerpt": "SPL人力资源管理系统（以下简称 SPL）是一款面向企业人力资源全业务场景的一体化管理系统。 当前开源基线以绩效闭环为核心，已经具备组织权限、人事基础、流程表单、知识内容、AI 应用、搜索和系统管理等能力。未来，SPL 将持续扩展人力资源业务域，逐步形成覆盖员工全生命周期的一体化平台。 本仓库采用前后端分离 + 后...",
+      "section": "cn-tech",
+      "rankScore": 0.61262
+    },
+    {
+      "id": "a201b8150b4590e3",
+      "title": "循环神经网络又要回来了",
+      "url": "https://www.solidot.org/story?sid=86241",
+      "source": "solidot",
+      "publishedAt": "2026-12-23T15:16:11.000Z",
+      "excerpt": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。",
+      "section": "cn-tech",
+      "rankScore": 0.564569
+    },
+    {
+      "id": "48130222ef07a2fe",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-23T19:36:16.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.",
+      "section": "security",
+      "rankScore": 0.58549
+    },
+    {
+      "id": "53e75321c97502e5",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-23T15:43:25.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.",
+      "section": "security",
+      "rankScore": 0.52081
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
