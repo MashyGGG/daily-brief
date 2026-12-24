@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-24",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-24T16:27:04.291Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "e08238bfb673a8a0",
+      "title": "携手共建中原AI漫剧制作基地，郑州移动以数智底座赋能数字文化新赛道",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5U0ZMbW1YSm12N2ZxS3ZjT1Vra1ZtUTZoWHhPeEdRTk1telNaUWdjT2tiUE5kNjRKYnl0d2dRU0hJM09iek15UVhBX3lxTWdWLTN1M1FUNjM?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-24T13:48:00.000Z",
+      "excerpt": "携手共建中原AI漫剧制作基地，郑州移动以数智底座赋能数字文化新赛道 正观新闻",
+      "section": "drama-news",
+      "rankScore": 0.677907,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "b51ed71298a2e95d",
+      "title": "可灵AI 4.5 Preview模型登顶Artificial Analysis文生、图生视频双榜财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEt3WnFsaEJqbTRDNFp6YmtPMlI3MlNWVUFYNFFqWTFvYW9CTTRyaW0ySGpGNXFjSEl0UWY5dmNjZ1h5MEp0NVdtc2dGV28xR3Z3bXRDSk91cW41SzRfV2Q2TmpQRGxjcTNxbEprcW9YcnFRYXhSSnlRdUdEQXpxRVBiVkhDM2llNGtOTlNFWWpiUQ?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-23T03:48:00.000Z",
+      "excerpt": "可灵AI 4.5 Preview模型登顶Artificial Analysis文生、图生视频双榜财经新闻Financial News AASTOCKS.com",
+      "section": "drama-news",
+      "rankScore": 0.25647245,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "行业经营动态，作为背景参考。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "c6df4e1cdc7187b9",
+      "title": "v0.50.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "source": "drama-comfyui",
+      "publishedAt": "2026-12-23T23:44:35.000Z",
+      "author": "github-actions[bot]",
+      "excerpt": "What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templates to v0.11.136 by @comfyui-wiki in #18463 Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in #17581 Support bundled…",
+      "section": "drama-tools",
+      "rankScore": 0.8018946,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "来自已配置的官方技术来源。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "8c64a6c6888734fb",
+      "title": "豆包工作升级工作台，新增即梦短剧、营销增长等可视化面板",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYalpaSXR3TE13dnhDa0hYVTVMSVZ2WVpkTVhsZmdHdkdyWi12Q2tualhKa2FQOV95bEVXaWY0RTR4bC1pdXNSVzBrekxVUQ?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-24T08:52:57.000Z",
+      "excerpt": "豆包工作升级工作台，新增即梦短剧、营销增长等可视化面板 第一电动网",
+      "section": "drama-tools",
+      "rankScore": 0.636928,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    },
+    {
+      "id": "489a1f133aa7cbc1",
+      "title": "Picsart launches its own AI video model in two versions - Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3lSampFYjMyZnZyOFE3dmNQdTNzZHVFT3M5eUhlU1pmcjN3MHFPdnlyR3NCbnhPaWFnRkZtbDZ2Tzc3SFlBdktYc0wwVTByZ01ibS1NZWNrcjBaWVZmZ2JwN0Q1S2Jwd1lNR0Q0Tm84QWo2Zk5IYmpjLTdpRUpZS2NnRVhyVlVKbEpqREc3SWx1a0Q2TGZLanln?oc=5",
+      "source": "drama-en-models",
+      "publishedAt": "2026-12-23T14:12:45.000Z",
+      "excerpt": "Picsart launches its own AI video model in two versions Business Upturn",
+      "section": "drama-tools",
+      "rankScore": 0.481344,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "AI短剧漫剧 · 国内外资讯与案例：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 3/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}
