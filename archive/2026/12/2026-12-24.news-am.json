@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-24",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-24T02:54:10.271Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "7a4e0e27e34d8d61",
+      "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
+      "url": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-24T00:20:14.000Z",
+      "excerpt": "從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。",
+      "section": "news",
+      "rankScore": 0.788687
+    },
+    {
+      "id": "16267a9aec7d31bc",
+      "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
+      "url": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-24T01:58:46.000Z",
+      "author": "RICHARD GOLDSTEIN",
+      "excerpt": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。 Noriko Hayashi for The New York Times 青少年时期身着制服的海军飞行员大馆和夫。",
+      "section": "news",
+      "rankScore": 0.753071
+    },
+    {
+      "id": "ce50153734d53089",
+      "title": "美中两国将把互惠关税休战期延长至7月10日",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E7%BE%8E%E4%B8%AD%E4%B8%A4%E5%9B%BD%E5%B0%86%E6%8A%8A%E4%BA%92%E6%83%A0%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E6%9C%9F%E5%BB%B6%E9%95%BF%E8%87%B37%E6%9C%8810%E6%97%A5",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-23T21:53:35.000Z",
+      "author": "法广",
+      "excerpt": "美国财政部长斯科特·贝森特周三在社交媒体平台X上宣布，美中两国将把互惠关税休战期延长至7月10日。",
+      "section": "news",
+      "rankScore": 0.616503
+    },
+    {
+      "id": "7128f5bb0a830241",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-24T01:46:12.000Z",
+      "excerpt": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "section": "news",
+      "rankScore": 0.613007
+    },
+    {
+      "id": "486c5ade4c09933b",
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-24T02:24:32.000Z",
+      "author": "Aaron Boxerman",
+      "excerpt": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "section": "news",
+      "rankScore": 0.553414
+    },
+    {
+      "id": "5350cd1773187e53",
+      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-24T01:07:00.000Z",
+      "author": "Graham Readfearn",
+      "excerpt": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in…",
+      "section": "news",
+      "rankScore": 0.536184
+    },
+    {
+      "id": "0c2c9bd72a1c740b",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-24T00:30:20.000Z",
+      "excerpt": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "section": "news",
+      "rankScore": 0.528036
+    },
+    {
+      "id": "be00a448b2cb9cfa",
+      "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-24T01:57:22.000Z",
+      "author": "Farah Stockman",
+      "excerpt": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+      "section": "news",
+      "rankScore": 0.478955
+    },
+    {
+      "id": "199abd6f11b5aeb5",
+      "title": "Is this the end for Nvidia in China?",
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-24T01:04:15.000Z",
+      "excerpt": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "section": "news",
+      "rankScore": 0.468626
+    },
+    {
+      "id": "42b43331913c0825",
+      "title": "美军演习逼近古巴，哈瓦那战备：“准备好用牛群运输武器补给”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Cb1RoLWxuNl8yd283RjBwclBTaEtkajNFbHJYNDR1VUpCMVU1cEQ1a3hTeGtrYjRMR3JyWW84VVc1NVgtX19LTTBtM1J3bTZyQnhVa0k0TkNpSHRoR2hIMQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-24T02:31:40.000Z",
+      "excerpt": "美军演习逼近古巴，哈瓦那战备：“准备好用牛群运输武器补给” ThePaper.cn 特朗普淡化立即对古巴动武可能性 称外交努力仍在进行 手机新浪网 美国在古巴附近加勒比海域军演 古巴称已更新防御计划 财新 美军被曝加紧制定对古巴军事行动计划：或打击无人机编队、增兵关塔那摩 凤凰网 古巴：一边喊“人间地狱”一边说准备对话，引爆点是块年租金4085美元的美国租地 QQ News",
+      "section": "news",
+      "rankScore": 0.416249
+    },
+    {
+      "id": "d711a62b168388c3",
+      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "source": "npr-news",
+      "publishedAt": "2026-12-23T15:06:47.000Z",
+      "author": "Tom Vitale",
+      "excerpt": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+      "section": "news",
+      "rankScore": 0.352452
+    },
+    {
+      "id": "28aa1d5b1f103d88",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "excerpt": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+      "section": "news",
+      "rankScore": 0.270971
+    },
+    {
+      "id": "73c772017c3a716a",
+      "title": "平陆运河累计通航过货量超过500万吨",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753999.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-24T02:47:52.000Z",
+      "excerpt": "中新网南宁12月24日电 (杨政美 梁秀芳 林浩)广西壮族自治区发展和改革委员会24日介绍，截至23日，平陆运河开通运行99天来，累计通过船舶2217艘次，过货量超过500万吨，运河货源组织工作取得阶段性成效。",
+      "section": "cn-news",
+      "rankScore": 0.837898
+    },
+    {
+      "id": "ce93b000420bb8a6",
+      "title": "AI赋能基础教育的天津实践 | 新华智见",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753990.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-24T02:47:48.000Z",
+      "excerpt": "原标题：智能何以启迪智慧——AI赋能基础教育的天津实践",
+      "section": "cn-news",
+      "rankScore": 0.768053
+    },
+    {
+      "id": "a5dba426a3cf825b",
+      "title": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753991.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-24T02:35:35.000Z",
+      "excerpt": "中新社北京12月24日电 (记者 尹倩芸)中国商务部24日发布《2026年美国履行世贸组织规则义务情况报告》，表达对美国相关政策措施的严重关切。",
+      "section": "cn-news",
+      "rankScore": 0.625353
+    },
+    {
+      "id": "4dcbb6e3d05ed1fa",
+      "title": "物理AI概念持续走强，智微智能涨停",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCc1V3YlpWMzlNUlRnRkVvRDhUTEZLTmUxVGJrNzA1bUJ0cXdrczFJS2ZIMUNJaTdjVHFhak96bDBmTDB0UkN4YVBvUVYxa3pxWU1hOVdn?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-24T01:56:24.000Z",
+      "excerpt": "物理AI概念持续走强，智微智能涨停 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.615557
+    },
+    {
+      "id": "32be23e30c5af3a2",
+      "title": "受天气原因影响，黑龙江省部分高速封闭、限速限行",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpakVRYWx4NFBGaUptTUJORExsVGJnY0lTRzRMb3BGN0ppMUZsdEY4YTFyVzZmdUpCN3Y5cW9zVWl4dEU1Vm94QWNGTmx0aktUVTd4SzMxcDlmc0RNUnA4dQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-24T00:16:18.000Z",
+      "excerpt": "受天气原因影响，黑龙江省部分高速封闭、限速限行",
+      "section": "cn-news",
+      "rankScore": 0.590532
+    },
+    {
+      "id": "14edf4632d05c66f",
+      "title": "把握新一轮科技革命下经济发展主动权",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hc2hKSXNidms1ZEJQM0N1S1Zkc04zVDdfY200SlRFQ0ExUHExd3JnMnZkQXZaQXlXT3RJS0NhdnJQc09mY3N3TXNKNmwtWmU5SXlxN29Xd0RTXzdHRi1rWUFBXzhjT1NuWjVPNy1NWUgwd3JHU0x5OElfb0Q?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-24T01:58:46.000Z",
+      "excerpt": "把握新一轮科技革命下经济发展主动权 求是 在转型升级中“强筋壮骨” 光明网 中国经济关键词：创新驱动、绿色转型（经济形势理性看） 人民日报 【理响中国】如何把握建设现代化产业体系的基本要求 凤凰网 一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干 搜狐网",
+      "section": "cn-news",
+      "rankScore": 0.547688
+    },
+    {
+      "id": "96f7cafb13b82a73",
+      "title": "高市政府新年度预算案完整规模曝光：防卫费拟猛增近五成",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IcWhLd1lJNklWUDVQSUpKSUlLbHY2bDNKTTJmY2pNQVZmZUNOYnN3UkV4M0tZWW9EbkkzNGlmb08yTEc0Y1pwMm01TEhYb1FQX2xpZS1ueWo2X2EzaFJIWWpvalJGUnhwQm5EVWlScGQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-24T02:31:00.000Z",
+      "excerpt": "高市政府新年度预算案完整规模曝光：防卫费拟猛增近五成 观察者网 日媒：日本防卫预算将连续第15年创新高 新华网 日本军费暴涨！高超声速武器+核潜艇同步推进，究竟意欲何为？ 凤凰网 日本创纪录预算未引爆债市，高市的财政平衡术面临长期考验-市场参考 金十数据 日本大幅上调五年防卫预算，新版安保三文件探讨引进核潜艇 风闻",
+      "section": "cn-news",
+      "rankScore": 0.485494
+    },
+    {
+      "id": "4fe90b0073b4ea9b",
+      "title": "Pakistani astronaut reveals how much Chinese he needed to go into space",
+      "url": "https://www.scmp.com/news/china/science/article/3379164/pakistani-astronaut-reveals-how-much-chinese-he-needed-go-space",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-24T00:00:15.000Z",
+      "author": "Caroline Lin",
+      "excerpt": "Pakistani astronaut Muhammad Zeeshan Ali has told how he needed to master at least 1,000 Chinese words before his stint on the Tiangong space station.",
+      "section": "cn-news",
+      "rankScore": 0.456182
+    },
+    {
+      "id": "c0a367acff7c1d12",
+      "title": "ST华谊拟投拍AI电影《狄仁杰之持械入唐》，总投资不超2000万元",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UOGk0TkJUcTFtcTZFazBZUlBKQ01yOUI4T1RMcm13blR3REo0Z2IzZ3EtdU5zMnpUX0c3NXR0ZEZaaVBLeWhjdGd0S0FQdk5iMXdiYUxrX1VzelZjak1ONA?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-24T01:22:08.000Z",
+      "excerpt": "ST华谊拟投拍AI电影《狄仁杰之持械入唐》，总投资不超2000万元 ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.40466
+    },
+    {
+      "id": "587b1ef09c36a9a6",
+      "title": "沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換",
+      "url": "https://www.cna.com.tw/news/acn/202612230359.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-23T14:28:29.000Z",
+      "excerpt": "（中央社台北23日電）科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。",
+      "section": "cn-news",
+      "rankScore": 0.394292
+    },
+    {
+      "id": "645ac681ca939e8e",
+      "title": "年终报道｜词说·我们的2026",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-24T02:21:30.000Z",
+      "excerpt": "即将告别2026，岁序更替，华章日新，一些新鲜的词语加入我们的生活，一些日常用语更添深度。这一年里，你最感兴趣的是哪个词？",
+      "section": "cn-life",
+      "rankScore": 0.82911
+    },
+    {
+      "id": "ab9f5d82a402cdd9",
+      "title": "广东省检察机关深入开展“检护民生”工作 依法维护人民群众合法权益",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzB3WmsydFNVNXpodU5ObjhNR3phYk5ocFhUWHdSUGQ4ZmZrS1RUSnlodEFEdnA0bGhhZTBZMDI5M2JxWFZJU3NrV1pORXF5VExiYjJhNnlEbWZrbjRBUDI2Wm0zYzJ2a3lfa0syZzIxc1N0UDNZYXhmckpIY2pCa3dtZjc0Z1pCUnR6dDZ3cEFIVUVKbVJ4RllDTHlzNFhIV0txQWowQjlvZl9pVFk4emt5MDVxWlNXbGJ0S3daSXRFemlQUW9QTDd5RjZELTFSMDlVeHAzbw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-24T02:53:17.000Z",
+      "excerpt": "广东省检察机关深入开展“检护民生”工作 依法维护人民群众合法权益 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.629778
+    },
+    {
+      "id": "2ac8e8ac07c99e9c",
+      "title": "预警连发！山东今夜起寒潮来袭，明天最低温-12℃，烟台和威海持续降雪局地暴雪",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNTdkb01JRjBWQTZSUEdjTTJqN1IxODNGNUhiS2ZnYjZsc01EY21SbU13dS1yMzU2M1k5U3NwYVJRcy1GSFg1NWZ5X2ZGUHBObWplVnotRHhzWUs5eVdiSUJzbUJMaUpNTmpuYV9DQTh1a1NvbDNVd3cxWFdkQWNVdWRJVHJMRE5K?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-24T02:33:45.000Z",
+      "excerpt": "预警连发！山东今夜起寒潮来袭，明天最低温-12℃，烟台和威海持续降雪局地暴雪 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.624895
+    },
+    {
+      "id": "52ebfaf231e7b29f",
+      "title": "广州市公安局海珠分局冻结资金返还公示",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41R1F2dHM2czZWS3JyaTFMYVhpNm9yWXhJVDJkQkxFQlJtdkVxX0dFWUt0c2xjb3dPTUNyTUxOaDN3aWVWYzM0LVdEWlllY3VRcDVMZDVXb1BjMkZBS0htLW0tc0FXM0N4MGc?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-24T02:23:00.000Z",
+      "excerpt": "广州市公安局海珠分局冻结资金返还公示 广州公安",
+      "section": "cn-life",
+      "rankScore": 0.553073
+    },
+    {
+      "id": "e565cd051b8b3fd0",
+      "title": "丰田在美召回14.68万辆混动：发动机可能熄火",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Z2NCODU2YXNtYlVOd3FUcG5CalctQU42SUpPOTVXT21GTjhZZm95SVRSbVRPcUpRUjdVNW5ManpNaVI5ajRoVDZWR3N1VUNtMGw1eTN6ZVZPdzA?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-24T02:45:14.000Z",
+      "excerpt": "丰田在美召回14.68万辆混动：发动机可能熄火 汽车之家",
+      "section": "cn-life",
+      "rankScore": 0.488262
+    },
+    {
+      "id": "a81d05b98787bb1c",
+      "title": "全基因组测序揭示多发性硬化症诊断前 EBV DNA 阳性率升高及神经轴索损伤关联",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dzZUTUFudENkZW9seDJ1Xy1VUGVndW1PX0xvajg4TUtCbEZRcDgxRmRPVk1SelQyeVhqU1QxWG11ZXZYUGIweExWX0F0clJnaDhCYllnb2d3enlMaGQ4UjlmU0kxU2hrUzlyQ2FR?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-24T01:40:20.000Z",
+      "excerpt": "全基因组测序揭示多发性硬化症诊断前 EBV DNA 阳性率升高及神经轴索损伤关联 生物通",
+      "section": "cn-life",
+      "rankScore": 0.475643
+    },
+    {
+      "id": "b955bd1e49d44c67",
+      "title": "植保学院联合多学院专题学习《新时代高校教师职业行为十项准则》",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByRVhyTUt5U010NDhsQnRzVnpYVG41WnJ2WjFSYzY0dkt0MndURS1KNUxKUVB6VFR0NGFVTGxDSlVpbVcyLUp1N2h2R3BHQmhzLTF6OHpZQW9ZMG9yRHgtUW9kaHliOTlMdndHaTNmbllNaHM?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-24T02:47:05.000Z",
+      "excerpt": "植保学院联合多学院专题学习《新时代高校教师职业行为十项准则》 中国农业大学新闻网",
+      "section": "cn-life",
+      "rankScore": 0.418819
+    },
+    {
+      "id": "320920203d950dd2",
+      "title": "突发！山西一化工厂大爆炸",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlT2VMV0w5TER4OVFjVHFxRmticWx3czhxal9oSjdpRldMZF9Wd1JVb1VncXBqRS03M1NrRUw3YzF1amQwZFhxdHVsUklTSnN5ZHd4SUtxNkpxSVV3TGd4Z2owWU42Zw?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-23T19:31:05.000Z",
+      "excerpt": "突发！山西一化工厂大爆炸 焦点新闻",
+      "section": "cn-life",
+      "rankScore": 0.28846
+    }
+  ],
+  "warnings": []
+}
