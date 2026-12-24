@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-24",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-24T18:41:36.861Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "5501437f09a3cfe3",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-24T18:41:36.861Z",
+      "score": 3015,
+      "excerpt": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "28274000f7386330",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "hn-front",
+      "publishedAt": "2026-12-24T15:58:26.000Z",
+      "score": 396,
+      "author": "Bluestein",
+      "excerpt": "396 points · 117 comments · https://news.ycombinator.com/item?id=51039205",
+      "section": "tech",
+      "rankScore": 1.008572
+    },
+    {
+      "id": "ea6bc6eed120a690",
+      "title": "The Different Database Shapes and Why They Exist",
+      "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-24T16:30:54.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’re going to look at how different types of databases handle this type of problem.",
+      "section": "tech",
+      "rankScore": 0.701531
+    },
+    {
+      "id": "f9fa56a465fef4a7",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-24T16:20:18.000Z",
+      "author": "Erin Yepis",
+      "excerpt": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "section": "tech",
+      "rankScore": 0.601072
+    },
+    {
+      "id": "aa0f5b692670a525",
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "source": "lobsters",
+      "publishedAt": "2026-12-24T15:44:49.000Z",
+      "author": "by freddyb",
+      "excerpt": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+      "section": "tech",
+      "rankScore": 0.600415
+    },
+    {
+      "id": "d2227edb1c6ec6ee",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "author": "Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster",
+      "excerpt": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless…",
+      "section": "tech",
+      "rankScore": 0.516197
+    },
+    {
+      "id": "cf5ae3869dbb09d8",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "section": "ai",
+      "rankScore": 0.438674
+    },
+    {
+      "id": "73f485814457cb2d",
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-24T18:41:36.861Z",
+      "excerpt": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "f1e18f57d32cf5d0",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-24T18:13:11.000Z",
+      "author": "褚杏娟",
+      "section": "cn-tech",
+      "rankScore": 0.686461
+    },
+    {
+      "id": "737d8760057ed615",
+      "title": "荷兰禁售 Meta 智能眼镜",
+      "url": "https://www.solidot.org/story?sid=86250",
+      "source": "solidot",
+      "publishedAt": "2026-12-24T15:49:55.000Z",
+      "excerpt": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
+      "section": "cn-tech",
+      "rankScore": 0.680063
+    },
+    {
+      "id": "907a8319145bf418",
+      "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+      "url": "https://www.v2ex.com/t/1267393",
+      "source": "v2ex",
+      "publishedAt": "2026-12-24T14:32:08.000Z",
+      "score": 14,
+      "author": "chill777",
+      "excerpt": "AI 这么猛，感觉被裁只是时间问题，一直靠上班也不是个办法。想提前给自己找路子。 主要想知道各位做得什么类型产品？到可以稳定收入（连续 3 个月）花了多久时间？",
+      "section": "cn-tech",
+      "rankScore": 0.64308
+    },
+    {
+      "id": "3849e81c27c3cdbd",
+      "title": "海水淡化流量计：高盐、高压、腐蚀，电磁和科氏的边界",
+      "url": "https://www.oschina.net/news/504537",
+      "source": "oschina",
+      "publishedAt": "2026-12-24T14:16:43.000Z",
+      "excerpt": "海水淡化现场有三个特点：高盐、高氯、压力和温度变化。流量计选型，材质和电极比精度更先决定能不能用。 一、电磁流量计 海水导电，电磁流量计可以测；电极选钛、钽或哈氏合金，衬里选 PTFE/PFA，法兰和壳体按压力等级；高盐工况要注意电化学腐蚀和结垢。 二、科氏质量流量计 用于浓盐水、产水的质量/密度计量；316L/哈...",
+      "section": "cn-tech",
+      "rankScore": 0.516472
+    },
+    {
+      "id": "d989cd86b234805a",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-24T16:02:30.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.",
+      "section": "security",
+      "rankScore": 0.624231
+    },
+    {
+      "id": "108f290f7c64965e",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-24T14:09:37.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
+      "section": "security",
+      "rankScore": 0.570477
+    }
+  ],
+  "warnings": [
+    "source \"css-tricks\" failed: Error: HTTP 415",
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
