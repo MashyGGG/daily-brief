@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-25",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-25T18:40:46.996Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "8b905fc21c3697de",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-25T18:40:46.996Z",
+      "score": 2386,
+      "excerpt": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "section": "tech",
+      "rankScore": 1.155
+    },
+    {
+      "id": "f2c9f23352c34d91",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "hn-front",
+      "publishedAt": "2026-12-25T12:45:18.000Z",
+      "score": 664,
+      "author": "kyzo",
+      "excerpt": "664 points · 273 comments · https://news.ycombinator.com/item?id=51048937",
+      "section": "tech",
+      "rankScore": 0.906867
+    },
+    {
+      "id": "42be2507b0d6c31e",
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "source": "lobsters",
+      "publishedAt": "2026-12-25T18:02:55.000Z",
+      "author": "youtube.com by janiczek",
+      "excerpt": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want.",
+      "section": "tech",
+      "rankScore": 0.664919
+    },
+    {
+      "id": "7efe4c17b3cc0c9c",
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "author": "Ryan Donovan",
+      "excerpt": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "section": "tech",
+      "rankScore": 0.565122
+    },
+    {
+      "id": "86ff9586ddbcb514",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
+      "author": "Renato Losio",
+      "excerpt": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters.",
+      "section": "tech",
+      "rankScore": 0.398373
+    },
+    {
+      "id": "aaccd5518172916e",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "verge",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "author": "Allison Johnson",
+      "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe.",
+      "section": "tech",
+      "rankScore": 0.376406
+    },
+    {
+      "id": "e92ead5f5729cf21",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code.",
+      "section": "ai",
+      "rankScore": 0.594924
+    },
+    {
+      "id": "505aa0833a529b19",
+      "title": "好奇号漫游车创造火星表面运行时长记录",
+      "url": "https://www.solidot.org/story?sid=86259",
+      "source": "solidot",
+      "publishedAt": "2026-12-25T16:09:56.000Z",
+      "excerpt": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。",
+      "section": "cn-tech",
+      "rankScore": 0.690983
+    },
+    {
+      "id": "db388dbb37cb2e51",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "author": "极客时间企业版",
+      "section": "cn-tech",
+      "rankScore": 0.680579
+    },
+    {
+      "id": "b7097e9da15bab3b",
+      "title": "2026 年底的如今还需要人工维护内部文档吗",
+      "url": "https://www.v2ex.com/t/1267704",
+      "source": "v2ex",
+      "publishedAt": "2026-12-25T14:37:34.000Z",
+      "score": 8,
+      "author": "koukyo",
+      "excerpt": "说实话最近两年以来我已经没怎么手动写过文档了，全部由 ai 代劳帮忙维护在仓库里。但说实话，我几乎不看 ai 维护的文档，我不信任它。如果硬要读也得秉承着怀疑的眼光，还得接受一堆垃圾文字的洗礼。 那么到底还有没有手动维护文档的价值呢",
+      "section": "cn-tech",
+      "rankScore": 0.574855
+    },
+    {
+      "id": "5d246fb1bdc03956",
+      "title": "苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了",
+      "url": "https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/",
+      "source": "zhangxinxu",
+      "publishedAt": "2026-12-25T10:54:55.000Z",
+      "author": "张 鑫旭",
+      "excerpt": "移动端开发，有个最烦人千古难题，就是iOS端，尤其fixed吸底定位的输入框，在软键盘呼起的时候，fixed定位会失效，导致布局怪怪的，现在终于有了终极解决方案，iOS和Android最新版本浏览器都已经支持了。",
+      "section": "cn-tech",
+      "rankScore": 0.573791
+    },
+    {
+      "id": "d6c3dae505913056",
+      "title": "AI这一年，未来来过好几次：回望2026",
+      "url": "https://www.36kr.com/p/4127545692953092",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-25T13:11:52.000Z",
+      "author": "36氪的朋友们",
+      "section": "cn-tech",
+      "rankScore": 0.489036
+    },
+    {
+      "id": "1b01bfc2e8b38862",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-25T18:28:52.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
+      "section": "security",
+      "rankScore": 0.694325
+    },
+    {
+      "id": "aea963c4925df12e",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-25T17:19:21.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+      "section": "security",
+      "rankScore": 0.661222
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
