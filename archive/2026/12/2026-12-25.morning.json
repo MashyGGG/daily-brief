@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-25",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-25T02:27:37.681Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 15,
+  "items": [
+    {
+      "id": "1c63865641639e18",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-25T02:27:37.681Z",
+      "score": 1051,
+      "excerpt": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "section": "tech",
+      "rankScore": 0.975
+    },
+    {
+      "id": "f09a159a07f6c5e7",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "hn-front",
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "score": 451,
+      "author": "zacalot",
+      "excerpt": "451 points · 194 comments · https://news.ycombinator.com/item?id=51042083",
+      "section": "tech",
+      "rankScore": 0.938898
+    },
+    {
+      "id": "e19aaf969da1e0c1",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-25T02:27:37.681Z",
+      "score": 450,
+      "excerpt": "real time face swap and one-click video deepfake with only a single image",
+      "section": "tech",
+      "rankScore": 0.885
+    },
+    {
+      "id": "2bea50b56260c4cd",
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+      "source": "lobsters",
+      "publishedAt": "2026-12-24T23:47:34.000Z",
+      "author": "ziglang.org via FedericoSchonborn",
+      "section": "tech",
+      "rankScore": 0.63915
+    },
+    {
+      "id": "23f1701a7ed4191f",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-24T18:44:38.000Z",
+      "author": "Jennifer Ouellette",
+      "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "section": "tech",
+      "rankScore": 0.399973
+    },
+    {
+      "id": "74fc04c87085c9aa",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "verge",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "author": "Dominic Preston",
+      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "section": "tech",
+      "rankScore": 0.391295
+    },
+    {
+      "id": "28b0eb50f05a58f4",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+      "section": "ai",
+      "rankScore": 0.770207
+    },
+    {
+      "id": "2e84175fcf12c85b",
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "source": "anthropic",
+      "publishedAt": "2026-12-24T03:55:01.000Z",
+      "author": "claude-code-publisher[bot]",
+      "excerpt": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "section": "ai",
+      "rankScore": 0.405343
+    },
+    {
+      "id": "e04bbfa04d7ae754",
+      "title": "iPhone 做了 22 台复古相机，支持实况照片，送 5 个优惠码",
+      "url": "https://www.v2ex.com/t/1267468",
+      "source": "v2ex",
+      "publishedAt": "2026-12-25T01:47:18.000Z",
+      "score": 12,
+      "author": "xxxnull",
+      "excerpt": "自己又比较喜欢胶片和老 CCD 的色调，于是折腾了个相机 App，叫 Aurel。 目前做了 22 款不同风格的相机，支持胶片实况照片、电影感视频、RAW 拍摄，也可以导入相册里的老照片重新调色。 免费版有 5 款相机可以一直用，无广告、无水印，不用登录，完整版也支持买断。 下载地址： App Store 给 V 友准备了 5 个优惠码，放在一楼，先到先得。 一个人慢慢折腾出来的作品，欢迎大家试试，有什么不好用的地方也欢迎直接吐槽。",
+      "section": "cn-tech",
+      "rankScore": 0.856168
+    },
+    {
+      "id": "7bd8ff906484063d",
+      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+      "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-25T02:27:37.681Z",
+      "excerpt": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "512c0360fc44db01",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "source": "ruanyifeng",
+      "publishedAt": "2026-12-25T00:21:46.000Z",
+      "author": "阮一峰",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+      "section": "cn-tech",
+      "rankScore": 0.681664
+    },
+    {
+      "id": "0519219a597804ae",
+      "title": "2026十大AI事件回顾：AI闯出实验室，硅谷开始讲鬼故事",
+      "url": "https://www.36kr.com/p/4126974847836677",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-25T02:12:50.000Z",
+      "author": "锌产业",
+      "section": "cn-tech",
+      "rankScore": 0.626301
+    },
+    {
+      "id": "60a1269ba3be8c49",
+      "title": "主数据平台1.9.0发布，专注解决单点登录和开放平台",
+      "url": "https://www.oschina.net/news/504542",
+      "source": "oschina",
+      "publishedAt": "2026-12-25T01:54:29.000Z",
+      "excerpt": "MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md-event-api 提供的 EventPublisher，不再直接调用 Spring 工具类发布事件 事件统一封装为带事件 ID...",
+      "section": "cn-tech",
+      "rankScore": 0.621714
+    },
+    {
+      "id": "783ac32f8180e51a",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-24T14:06:20.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
+      "section": "security",
+      "rankScore": 0.494085
+    },
+    {
+      "id": "d13381706dce6a4d",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-24T09:24:19.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+      "section": "security",
+      "rankScore": 0.415747
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
