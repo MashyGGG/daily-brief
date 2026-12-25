@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-25",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-25T02:44:45.921Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "fdecc2311c493baa",
+      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
+      "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-25T00:27:51.000Z",
+      "excerpt": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
+      "section": "news",
+      "rankScore": 0.794362
+    },
+    {
+      "id": "4cb13ce5c3378e94",
+      "title": "芯片管制新法案：“不会动用总统否决权”",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-24T21:20:18.000Z",
+      "author": "法广",
+      "excerpt": "特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。",
+      "section": "news",
+      "rankScore": 0.609871
+    },
+    {
+      "id": "9bcbe7cfbb690eb6",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-25T01:21:15.000Z",
+      "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "section": "news",
+      "rankScore": 0.609121
+    },
+    {
+      "id": "a7284048152593a0",
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-25T02:23:50.000Z",
+      "author": "Ben Smee",
+      "excerpt": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search.",
+      "section": "news",
+      "rankScore": 0.555348
+    },
+    {
+      "id": "0206a88f03fc83a4",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-25T01:15:21.000Z",
+      "excerpt": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+      "section": "news",
+      "rankScore": 0.54013
+    },
+    {
+      "id": "9bfe2dada0ee9ffa",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-24T23:06:11.000Z",
+      "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
+      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "section": "news",
+      "rankScore": 0.511426
+    },
+    {
+      "id": "4405bd38efc91618",
+      "title": "Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died",
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-25T01:25:47.000Z",
+      "author": "Sam Roberts",
+      "excerpt": "He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.",
+      "section": "news",
+      "rankScore": 0.474642
+    },
+    {
+      "id": "dc354bbb01b5c689",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "source": "npr-news",
+      "publishedAt": "2026-12-24T21:27:24.000Z",
+      "author": "Emmanuel Igunza",
+      "excerpt": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "section": "news",
+      "rankScore": 0.42829
+    },
+    {
+      "id": "697338adc3bccb46",
+      "title": "签了！孟加拉国采购20架歼10CE 军工板块再迎军贸催化(附股)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KLXZjLWFVZ2Z6S0pjZFloeWptMm01QUdSZ1NNZTYzcDhvaE01MnYteW5oNm1LR1RldEVjSm0teW5GSlpUa0RZZThMR2RWZTJIc3BKaGdmQ0lCQ1lxZG8xNy1DVzdsZw?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-25T02:23:17.000Z",
+      "excerpt": "签了！孟加拉国采购20架歼10CE 军工板块再迎军贸催化(附股) 东方财富 签了！孟加拉国官宣采购歼-10CE 凤凰网 孟加拉成为中国歼-10CE战机最新买家 联合早报 签了！孟加拉国采购20架歼-10CE 新浪财经_金融信息服务商 原创 |中国军工再下一城！这笔大单，全球高端军贸格局要变天！ 风闻",
+      "section": "news",
+      "rankScore": 0.41642
+    },
+    {
+      "id": "7686b8a578830718",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-24T18:13:50.000Z",
+      "excerpt": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "section": "news",
+      "rankScore": 0.390652
+    },
+    {
+      "id": "42d758964aa9931e",
+      "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
+      "url": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-24T04:52:53.000Z",
+      "author": "《纽约时报》",
+      "excerpt": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非凡之旅。 我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。",
+      "section": "news",
+      "rankScore": 0.369147
+    },
+    {
+      "id": "24f346f5b122cfa0",
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "excerpt": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+      "section": "news",
+      "rankScore": 0.272539
+    },
+    {
+      "id": "0466fe84bdfe6f75",
+      "title": "石谋军同志任黑龙江省委副书记、省政府党组书记",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754595.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-25T02:25:37.000Z",
+      "excerpt": "日前，中共中央批准：石谋军同志任黑龙江省委委员、常委、副书记。黑龙江省委决定：石谋军同志任黑龙江省政府党组书记。",
+      "section": "cn-news",
+      "rankScore": 0.833617
+    },
+    {
+      "id": "34739ded216f1b49",
+      "title": "第21届联合国互联网治理论坛在内罗毕召开 武汉大学主办闪电分论坛推动AI治理从共识走向行动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754610.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-25T02:41:10.000Z",
+      "excerpt": "12月14日，第21届联合国互联网治理论坛(IGF2026)在肯尼亚内罗毕开幕。来自165个国家的5000余名代表线下参会，共商人工智能时代互联网治理责任，联合国秘书长古特雷斯发表视频致辞。",
+      "section": "cn-news",
+      "rankScore": 0.7689
+    },
+    {
+      "id": "6016645bd4ad2c3a",
+      "title": "销量或飙升500%！年夜饭“新宠”，是它→",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-25T02:37:20.000Z",
+      "excerpt": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可能会翻到平常的5倍。",
+      "section": "cn-news",
+      "rankScore": 0.628142
+    },
+    {
+      "id": "83e543b36c789d80",
+      "title": "特朗普称不会否决芯片管制法案，“可能引发诸多问题，但我会签”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmb2toRENCNURyRGdxNFFrQUxXWnRJTkVYN3pBQW5HX0xTRzgtSllndVBxZnR3NnVKRi1KTjJMampMRU1kd2I4Q0pJUnFNUHVaNE8wMlZuZkVZTDRGSzRjQw?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-25T01:54:54.000Z",
+      "excerpt": "特朗普称不会否决芯片管制法案，“可能引发诸多问题，但我会签” Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.617534
+    },
+    {
+      "id": "ef4c49bbc7b1c5a9",
+      "title": "专访｜张贞贞：从晴雯撕扇，重读《红楼梦》中她们的命运",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83eXNwclF1OE5WMGpFMnFER0VOUHlLV3EzN3hlR3ZubldoRmR0UFRqMkF5T0NLbVdSdl9Ndm90UHRLUm5XS3FFMFNaOEFKNXJpMDNocngzMWdrQUxMOGRUSA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-25T01:13:06.000Z",
+      "excerpt": "专访｜张贞贞：从晴雯撕扇，重读《红楼梦》中她们的命运",
+      "section": "cn-news",
+      "rankScore": 0.607084
+    },
+    {
+      "id": "bb10d4c3bd51b1a7",
+      "title": "[首都教育]首都高校思政工作十年“首善答卷”",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fYk1KM2xZd3RzTThHSFM4aUE5SkZxcEZhWUd4bnp4UUlSLUNsYVhhVUo2T2RpbC1qYkxkYi12WmoyZ1pORG1pdzhEYnI5TzlLNVVabUE3NW5IcjBZ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-25T01:59:47.000Z",
+      "excerpt": "[首都教育]首都高校思政工作十年“首善答卷” 人大新闻网 【大讨论】资产与实验室管理处开展思想政治工作研讨会 北航新闻网 校党委理论中心组扩大会议专题学习习近平总书记对高校思想政治工作的重要指示精神和全国高校思想政治工作会议精神 北京交通大学新闻网 人文学院党委、艺术学院党委、外国语学院党委联合相关部门举行学习交流会 南航新闻网 用总书记回信精神引领建设“三个课堂”全领域思政育人新格局 昆明信息港",
+      "section": "cn-news",
+      "rankScore": 0.550004
+    },
+    {
+      "id": "86fed57069c03ce5",
+      "title": "港媒：社群媒體誤傳上海市委前書記陳良宇逝世",
+      "url": "https://www.cna.com.tw/news/acn/202612250024.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-25T01:33:25.000Z",
+      "excerpt": "（中央社記者張謙香港25日電）香港明報今天報導，大陸社群媒體近日流傳中共上海市委前書記陳良宇「逝世」，但消息實為「誤傳」，去世的是陳良宇弟弟陳良亞。此外，陳良宇在服刑18年後已出獄並回到上海。",
+      "section": "cn-news",
+      "rankScore": 0.544145
+    },
+    {
+      "id": "460884c06b0aace5",
+      "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-25T02:00:12.000Z",
+      "author": "Albee Zhang",
+      "excerpt": "Despite four presidential summits in 2026, relations between Beijing and Washington face greater challenges following the profound shifts in both the global balance of power and the nature of modern warfare over the past 12 months.",
+      "section": "cn-news",
+      "rankScore": 0.481335
+    },
+    {
+      "id": "50da08293c9fb1e5",
+      "title": "加快推动产业基础向更高能级跃升",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmS21yelg0bFNPNHpGQUQwRFFqa19zY1F5VEZIQUlQWVZNMUlaMTlVTmVhelJXQmgwM05TRF9CMkNQUVJrZlZ2bVA4UERCd2kxZzV3TW1NVXAzdmx6RGpqUHhtNTNLcTNUM3daQU1kU3Q4bnNpZUw2LXd2VjM?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-25T01:38:47.000Z",
+      "excerpt": "加快推动产业基础向更高能级跃升 求是 【理响中国】如何把握建设现代化产业体系的基本要求 凤凰网 中国经济关键词：创新驱动、绿色转型（经济形势理性看） 人民日报 新旧动能转换需找准着力点 21财经 在转型升级中“强筋壮骨” 昆明信息港",
+      "section": "cn-news",
+      "rankScore": 0.47717
+    },
+    {
+      "id": "4c1ace81ae7a0bc4",
+      "title": "延安苹果的答卷 红旗渠畔的回响",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvelZyV002Z1lIVm03WG9jMncyVVV2REhzNjc1cUVRTDNjT1FzWlN1TXJXZ0hkWm8wUzlQRloyXzVNcFF6ZlQ5LVU3WVR3OXdhZXZwdW9wYXFXVTdKWHJJWUNwTkRoT3Roc0E?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-25T01:17:00.000Z",
+      "excerpt": "延安苹果的答卷 红旗渠畔的回响 中国共产党新闻网 以科技为笔 书写延安新篇章 中国互联网发展基金会",
+      "section": "cn-news",
+      "rankScore": 0.405372
+    },
+    {
+      "id": "49e95d27915a94e7",
+      "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754596.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-25T02:32:48.000Z",
+      "excerpt": "中新网合肥12月25日电 (记者 张强)记者25日从中国铁路上海局集团有限公司(以下简称“上铁集团”)获悉，2027年元旦假期运输期间，长三角铁路预计发送旅客超1650万人次。",
+      "section": "cn-life",
+      "rankScore": 0.836012
+    },
+    {
+      "id": "13b063dfa0853cdd",
+      "title": "办好民生微实事 最是平常暖人心",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94TU1NaEVWaHdkTkloaWZSU2NlbjNQbllyY1FUVmhEU0lFbDAyMzJGZzl4QTVqQkZ0ZC10VFlwVmdneURkX2M1ZTAtbkJESWhsUElPMWt1ZmNwUDFXRTV4QUtBaFpMVkdONXAydQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-25T02:41:19.000Z",
+      "excerpt": "办好民生微实事 最是平常暖人心 中国交通新闻网",
+      "section": "cn-life",
+      "rankScore": 0.629138
+    },
+    {
+      "id": "8734025da07ead7f",
+      "title": "门头沟区发布大风黄色预警",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzhNTW4wcHFKQ0dkc18yM3Z2UUpHMkVaOFlJZjlibzhQTlJBaG9CYjYxVXJMcXZXOTFjaVVLc0x6TUZCU2lGb1NSa0dCQnBHMVFDRzBNT3BUdFp4R0lYT0gxYUZDeFFGZmxUaVJZRWxDZV96LWVvUnFHYlBTMFItR3JxX3RoWGsyTm45ZDhrQVBwQ193akkwc2RCOER4TVhZVTlSYlUyRGw0LXJNdWc?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-25T02:33:59.000Z",
+      "excerpt": "门头沟区发布大风黄色预警 北京日报",
+      "section": "cn-life",
+      "rankScore": 0.627304
+    },
+    {
+      "id": "f33165d17d132d5a",
+      "title": "西城区12月欠缴道路停车费催缴公告（下半月）",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ITUR4RDVOU0syODZwR0pnZG8yYVRLRFFNS2liOUN5UHpzTjZtdDY5ZG92UmpOcnFvM2ttRGhqeFo2NXBraU5SaHdpMHdQVXhxejdod1k5TXloQjVjMzdVTDl1SQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-25T02:17:19.000Z",
+      "excerpt": "西城区12月欠缴道路停车费催缴公告（下半月） 北京市西城区人民政府",
+      "section": "cn-life",
+      "rankScore": 0.5539
+    },
+    {
+      "id": "7d064626536170cd",
+      "title": "流感退烧后，六岁孩子突然叫名字没反应？警惕病毒感染后的自身免疫性脑炎",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9veTJJV2hQSHpURnpOazhjV1AxWWxWRVFEclp6ZmkzSFl2LWt2VUdaTFBwdFZuTE9VbFM0YXJVeXBXNzFNWXNDT1NmMkNPYW9KNUhzMlgxTUxFZlZLVEppRWhZQjhxRldpV0JyaDg0cmJOTlYyX0E?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-25T01:48:09.000Z",
+      "excerpt": "流感退烧后，六岁孩子突然叫名字没反应？警惕病毒感染后的自身免疫性脑炎 杭州政协",
+      "section": "cn-life",
+      "rankScore": 0.478991
+    },
+    {
+      "id": "44583608d2e4486f",
+      "title": "温州食安十大创新案例发布 守护舌尖安全有“新招”",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2UUxscU1UZnhvbGZYMmFuSUZzaFlQQkxMOFc1UEhtTXNEN3I4NDNBWE9fSVVmSVAzcU05SnF3b2xwSlhrTThJT0k1em43RkF0TmJoVUdQang3UTY3QmJWN0JlQ21FUQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-25T01:26:42.000Z",
+      "excerpt": "温州食安十大创新案例发布 守护舌尖安全有“新招” 温州新闻网",
+      "section": "cn-life",
+      "rankScore": 0.474821
+    },
+    {
+      "id": "1c1e3bfd904db6c2",
+      "title": "【理论宣传研究】习近平党建思想对大学生理想信念教育的价值引领与育人功能实现——学习党的二十届五中全会精神的思考",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1USWU5THkyVUdueGFfYTMxQXhfR1dpRzRLX3p4TWZDUkVEeEVTQjlCQVVUVlFhZEJMWkVfbW1uRGNxTTRudWppUnh3RnBOWlVhT1JzbnNfYw?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-25T02:34:36.000Z",
+      "excerpt": "【理论宣传研究】习近平党建思想对大学生理想信念教育的价值引领与育人功能实现——学习党的二十届五中全会精神的思考 合肥工业大学新闻网",
+      "section": "cn-life",
+      "rankScore": 0.418306
+    },
+    {
+      "id": "db3ead1670d21a8a",
+      "title": "减肥新方向！通过这种办法，让你“吃慢一点”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfYUw2aVBxNVQ1WUp0TENsWFBkczBlMi1yMm9sNEtEUEZRN2o2VDlxV3RMaUdSMVNUanhSdDZmLWN6ZFdtNzZWbDFoT25UUlU0MUx6S0YtLUJvQlBMWHVqa0tBd28xak1K?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-24T16:16:18.000Z",
+      "excerpt": "减肥新方向！通过这种办法，让你“吃慢一点” 文学城",
+      "section": "cn-life",
+      "rankScore": 0.262713
+    }
+  ],
+  "warnings": []
+}
