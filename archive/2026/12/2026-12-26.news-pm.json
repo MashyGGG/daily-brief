@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-26",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-26T16:49:53.251Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "c369fad0c5d1d20d",
+      "title": "乍得军方宣布其巡逻队遭圣战组织博科圣地袭击 56军人丧生",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E5%86%9B%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%80%BB%E9%98%9F%E9%81%AD%E5%9C%A3%E6%88%98%E7%BB%84%E7%BB%87%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E8%A2%AD%E5%87%BB-56%E5%86%9B%E4%BA%BA%E4%B8%A7%E7%94%9F",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-26T16:23:56.000Z",
+      "author": "古莉",
+      "excerpt": "乍得军方周五晚间宣布，圣战组织“博科圣地”周四在乍得湖地区袭击了一支乍得军方巡逻队，随后爆发战斗，造成56名乍得军人死亡、145人受伤。乍得军方同时宣布他们击毙了200多名圣战分子。",
+      "section": "news",
+      "rankScore": 0.68669
+    },
+    {
+      "id": "ed21724b4fecedd0",
+      "title": "巴黎东郊Pantin双婴被抛3楼窗外惨案震惊法国 嫌凶被正式立案调查",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261226-%E5%B7%B4%E9%BB%8E%E4%B8%9C%E9%83%8Apantin%E5%8F%8C%E5%A9%B4%E8%A2%AB%E6%8A%9B3%E6%A5%BC%E7%AA%97%E5%A4%96%E6%83%A8%E6%A1%88%E9%9C%87%E6%83%8A%E6%B3%95%E5%9B%BD-%E5%AB%8C%E5%87%B6%E8%A2%AB%E6%AD%A3%E5%BC%8F%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-26T15:45:22.000Z",
+      "author": "古莉",
+      "excerpt": "博比尼检察院26日向法新社表示，涉嫌于周三在庞坦（Pantin 塞纳-圣但尼省）将其前伴侣的双胞胎女婴扔出窗外的48岁男，于周六因涉嫌谋杀及谋杀未遂两项控罪被正式起诉（立案审查）。这两项罪行最高可判处无期徒刑。",
+      "section": "news",
+      "rankScore": 0.666912
+    },
+    {
+      "id": "dcef871c3193a7f2",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-26T16:48:08.000Z",
+      "excerpt": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "section": "news",
+      "rankScore": 0.62919
+    },
+    {
+      "id": "1ff800c260d858de",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-26T16:39:26.000Z",
+      "excerpt": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "section": "news",
+      "rankScore": 0.555711
+    },
+    {
+      "id": "91a1e9432ea02f84",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-26T16:23:08.000Z",
+      "author": "William Christou",
+      "excerpt": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said.",
+      "section": "news",
+      "rankScore": 0.549024
+    },
+    {
+      "id": "eb09cbe7a9e1db4b",
+      "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-26T15:50:13.000Z",
+      "author": "River Akira Davis and Kiuko Notoya",
+      "excerpt": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+      "section": "news",
+      "rankScore": 0.53552
+    },
+    {
+      "id": "214a1d8f9ceb5176",
+      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-26T06:31:54.000Z",
+      "excerpt": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
+      "section": "news",
+      "rankScore": 0.4597
+    },
+    {
+      "id": "1909d66ef80a58ae",
+      "title": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "source": "npr-news",
+      "publishedAt": "2026-12-26T15:10:21.000Z",
+      "author": "Marc Silver",
+      "excerpt": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+      "section": "news",
+      "rankScore": 0.454269
+    },
+    {
+      "id": "e432d777a319ea07",
+      "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-26T15:00:30.000Z",
+      "author": "Michael Gold",
+      "excerpt": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
+      "section": "news",
+      "rankScore": 0.450733
+    },
+    {
+      "id": "a4ace50d7269242c",
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-26T14:00:09.000Z",
+      "excerpt": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+      "section": "news",
+      "rankScore": 0.429069
+    },
+    {
+      "id": "3320517a867f4969",
+      "title": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzR0ZqemNQRV8ybGFxZVFGVnAwV0I5aVNlN1V5X1M5SUpCaVdFanEtclpUM2F6UkRsY1ZnSWwwS1R1WGRrOUIybTIwQU1xemQ2bHNNOEVQc182bkVtdGtTM1B5bnZxQ0psMFdnSHluTWVMWFV6Um9nd3F5YlM2UQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-26T15:50:14.000Z",
+      "excerpt": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤 新华网 沙特称拦截胡塞武装导弹，碎片坠落致2死24伤 ThePaper.cn 各说各话！沙特联军：导弹拦下了；胡塞武装：三连击成了 观察者网 导弹拦下了，人心拦住了吗？沙特这场遭遇战还有三道关键难题 凤凰网 2026年如何暴露沙特阿拉伯的脆弱性，威胁到穆罕默德·本·萨勒曼的“2030愿景” Al-Monitor",
+      "section": "news",
+      "rankScore": 0.401645
+    },
+    {
+      "id": "13a473823cf853bd",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "excerpt": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "section": "news",
+      "rankScore": 0.330804
+    },
+    {
+      "id": "ede9fd83041e719b",
+      "title": "年底敬自己",
+      "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-26T16:07:30.000Z",
+      "excerpt": "中新网12月27日电 2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细碎欢喜。接纳所有不期而遇，来年继续从容向前。",
+      "section": "cn-news",
+      "rankScore": 0.813915
+    },
+    {
+      "id": "fdfd851d5f9640b4",
+      "title": "仓颉输入法发明人朱邦复离世 享年89岁",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-26T14:34:10.000Z",
+      "excerpt": "中新社台北12月26日电 综合台湾媒体26日报道，仓颉输入法发明人朱邦复25日凌晨离世，享年89岁。",
+      "section": "cn-news",
+      "rankScore": 0.69344
+    },
+    {
+      "id": "df35a2ecf6bfb30f",
+      "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhNW1rUnFCZXo0dk8wLTZ0TXRBRUhsSzEya1U4MlFOd2ZJOG9hOWZiQjluMWJZZmQzUTZOeVFUb01XWExmRHZrX0RpUE1tWHI0VmtCTDc0b1U?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-26T14:56:46.000Z",
+      "excerpt": "伊拉克与伊朗两国外长通话，强调避免局势升级 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.57779
+    },
+    {
+      "id": "7d067175b300cb1c",
+      "title": "男子多次追求女同事被拒后，换微信号充当情感军师“撮合”，关系亲近后编造给员工发工资、前未婚妻打胎等理由，骗走女同事6万元",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yR2NSN2pMZzZBbnd2V0pyZXM0bDVVeDV3YVdiTWpXQ2dkd0xoeXJLSVQtbDhJZ1hNelphaHNReXIzUzhFbEZTR2JSc2V1N096X1FWdkRVb2ZJbjBic3pORw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-26T14:41:47.000Z",
+      "excerpt": "男子多次追求女同事被拒后，换微信号充当情感军师“撮合”，关系亲近后编造给员工发工资、前未婚妻打胎等理由，骗走女同事6万元",
+      "section": "cn-news",
+      "rankScore": 0.570875
+    },
+    {
+      "id": "d920c048b1942b37",
+      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-26T14:35:58.000Z",
+      "excerpt": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+      "section": "cn-news",
+      "rankScore": 0.56819
+    },
+    {
+      "id": "adfb55a6e2228299",
+      "title": "未来十天将有两次强冷空气影响福建 农业寒冻害风险高",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tY0VRWlhPejFtSzIwUzZ1YXExWTBCUjg3S0NicUpaN3o1MDlaOWw5THI5d3VCVnpuRFNiNmRWZEFGRW5sTDlfMlJhVXkwT2l3MW9rejFXZWljTE9iNjl6LTNIZFp3QVVyNWJtcw?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-26T14:48:42.000Z",
+      "excerpt": "未来十天将有两次强冷空气影响福建 农业寒冻害风险高 东南网 福建省漳州市平和县发布降温蓝色预警信号 天气网 强冷空气今夜到访！未来几天南靖天气… 凤凰网 最低气温可达-6℃，福建发布寒潮警报！部分区域有结冰- 民生 东南网 福建周末雨停转晴年末寒潮来袭_福建新闻_福建频道_新闻中心 海峡都市报",
+      "section": "cn-news",
+      "rankScore": 0.510282
+    },
+    {
+      "id": "05ee997f1a10716c",
+      "title": "中國證監會央行聯手穩市 研究：成效取決於資金規模及基本面",
+      "url": "https://www.cna.com.tw/news/acn/202612260176.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-26T14:45:25.000Z",
+      "excerpt": "（中央社台北26日電）中國證監會主席吳清與中國人民銀行（央行）行長潘功勝日前罕見會談。中國媒體報導，此次會談被解讀為監管部委正深化「協同穩市」機制；穩市機制的有效性取決於資金規模、政策協同、基本面改善、央行角色及退場安排。",
+      "section": "cn-news",
+      "rankScore": 0.508935
+    },
+    {
+      "id": "b8a03a3823b446b9",
+      "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-26T14:00:08.000Z",
+      "author": "Khushboo Razdan",
+      "excerpt": "The year 2026 opened with cautious optimism for US-China relations. After more than a decade of tensions, Washington and Beijing anticipated a series of leader-level meetings.",
+      "section": "cn-news",
+      "rankScore": 0.429063
+    },
+    {
+      "id": "5477a6da84ebf01a",
+      "title": "福建首座超大容积LNG储罐气压顶升作业完成",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pYktkUTdQelFrYUhYc0tqMHJ1ektRSGN3cTJFU2VVWUI2eXZDTWc2YVEwYzFBSTY0eHpyc0RTdy1YdDF5bTFGdHdpWWh4QV9IdFdZUnBnTUdQdzJzRC1aUUNma0VIcENWWmZ4WW42X0JHMWlWQ1BF?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-26T13:21:42.000Z",
+      "excerpt": "福建首座超大容积LNG储罐气压顶升作业完成 新华网",
+      "section": "cn-news",
+      "rankScore": 0.415266
+    },
+    {
+      "id": "04d639768085a687",
+      "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pcHhNOUF0WnlJaGgwLXdWM3BPSFR1Y0tiNjJCUXhmekhxM0ZwRWpyWEFfRW9PdHBfekxuaEtkd1lCOXJ1TG55X2pOb1FaSzd3amJoX0NJYTRtR1NnNk04bWxwclhOMEppdmo0NWF0RzlRY0JpSmtGbDFGTGR0TEk?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-26T15:04:32.000Z",
+      "excerpt": "美联邦航空局对飞往迈阿密航班实施管制措施 新华网",
+      "section": "cn-news",
+      "rankScore": 0.387583
+    },
+    {
+      "id": "df72ba1e0fa9696a",
+      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-26T15:12:17.000Z",
+      "excerpt": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
+      "section": "cn-life",
+      "rankScore": 0.779936
+    },
+    {
+      "id": "cd69629b187be6cb",
+      "title": "居民钱袋子如何鼓起来？",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12TDNGM05qZ2JpZEVubXFncGt4ZFp4LXFMTDB3X1ZicGJtTFFtcEcyWDhfM0liRkNXdWZ0MTg1aVhOU1hrWjNUeDZLQ2UzRDZYRjIwU0ZVendfYU1mUHpvNW10NC1JMkM5enBab2JpM19kS2pLdkRRbQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-26T16:01:09.000Z",
+      "excerpt": "居民钱袋子如何鼓起来？ 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.607506
+    },
+    {
+      "id": "e166c3c1509a19be",
+      "title": "四川发生3.9级地震",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQnY3Zklka2MxWHdFb0ZlWFBoTlp2RVFyR1hacFliRjdjU3A4dnFOVFZpU1l1Z3JlN28tZ1l0RUpJd2FIamlHeW5ycWp4cDF6UnE5LWxzcXM1SWxnUHg2eVE1QVFtVl9XVE5RQWpkT1FVRzhxZ1B0N3JCZGludkV2ZnJxUGNzZ0RZNnNjWW5wVEJ2U1NfMXBxOEM3Qi1LNWIzTzNVTmprdzJOQlFpV1RQQWpHRVhTNmxNYUpKUkVPYTN5MWVVeXU1blY2TGpSUy1pM2lQWXBWVU8?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-26T15:07:56.000Z",
+      "excerpt": "四川发生3.9级地震 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.582944
+    },
+    {
+      "id": "7f0ae9d3c4ed39f1",
+      "title": "17场6次零封，阿森纳仍愿一月召回租借门将塞特福德",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SVXgwU0FaaWZpUXkybXRMcENJSG50T0Npc0V3QkNwT0tURFRkeXdfUm1ZYVdXejJIV3ljUzZDTXZlenR2MjNaNHlRZ3RPUQ?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-26T15:35:00.000Z",
+      "excerpt": "17场6次零封，阿森纳仍愿一月召回租借门将塞特福德 懂球帝",
+      "section": "cn-life",
+      "rankScore": 0.463117
+    },
+    {
+      "id": "f3378bcd582fab76",
+      "title": "闻不出味道，为何会和精神分裂症的面部识别困难有关？",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ubkxRM1VoellneDBtYUxHd2NhSUNySlE3Rm0ySjNRMmJiRW02TVJ0M0F1QmpSa0NBUTZRYmZkczh5bk9fVFdiNzB1RWwwV09kNlV0bnI4ZzVNUE40NEhZOC1n?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-26T15:04:31.000Z",
+      "excerpt": "闻不出味道，为何会和精神分裂症的面部识别困难有关？ 手机网易网",
+      "section": "cn-life",
+      "rankScore": 0.452175
+    },
+    {
+      "id": "eb47842690c66553",
+      "title": "努力让每一个孩子身上有汗、眼里有光",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ORmtPRngxaHlpV00yY0tUM1VYY1pkWjRvZVU2X016YUp2cTVzaHJWMVJzMU1WdVRRc2lvQmw5dEwtcUxNLWl3bGxieXIwN0x5cER4YmhkeUhrLWtHTDBYTmRfZWxmY09f?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-26T16:29:06.000Z",
+      "excerpt": "努力让每一个孩子身上有汗、眼里有光 央广网",
+      "section": "cn-life",
+      "rankScore": 0.413604
+    },
+    {
+      "id": "82a99509b7f75b85",
+      "title": "代理维权？涉恶违法犯罪“新套路”：软暴力手段强迫交易、恶意投诉勒索企业",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWDQyY241U0J1ZUxaMHZSMmZGUWJqWTF6YTVnczBTN1JpX3pYUTBqVGtRWFk2M0x3RjdGZkhrYUxGcm9SSnJzU1ZDWGZnZVFDckFvcE8tVGJoN1YwUS0xZWtYWnN0NF91QmdTaE00amlxVXA0MFBtSXlNUWdRb2pBb1ZRanhlT0NLTnc?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-26T10:24:00.000Z",
+      "excerpt": "代理维权？涉恶违法犯罪“新套路”：软暴力手段强迫交易、恶意投诉勒索企业 中国长安网",
+      "section": "cn-life",
+      "rankScore": 0.401687
+    },
+    {
+      "id": "48ae9f31959ce8f5",
+      "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
+      "url": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-26T05:20:07.000Z",
+      "excerpt": "你有没有这样的感觉，有些字看着眼熟，真要提笔，却未必能写对。比如手边有笔的朋友，可以试着写一写璀璨、干瘪、嶙峋，你能准确写出来吗？有没有哪个字，明明认识，一提笔却卡住了？",
+      "section": "cn-life",
+      "rankScore": 0.346271
+    }
+  ],
+  "warnings": []
+}
