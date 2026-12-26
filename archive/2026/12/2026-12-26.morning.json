@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-26",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-26T02:15:15.306Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "9f6e64e1069fc035",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-26T02:15:15.306Z",
+      "score": 469,
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "534b0d71c4bb23aa",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "score": 754,
+      "author": "theanonymousone",
+      "excerpt": "754 points · 251 comments · https://news.ycombinator.com/item?id=51052051",
+      "section": "tech",
+      "rankScore": 0.994021
+    },
+    {
+      "id": "656a3d7159df7bfd",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "source": "lobsters",
+      "publishedAt": "2026-12-25T16:41:37.000Z",
+      "author": "by caius",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "section": "tech",
+      "rankScore": 0.52714
+    },
+    {
+      "id": "74e28ef8b2dd554c",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-25T06:06:00.000Z",
+      "author": "Olimpiu Pop",
+      "excerpt": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression.",
+      "section": "tech",
+      "rankScore": 0.391403
+    },
+    {
+      "id": "443ca73490e14ed4",
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-25T05:40:00.000Z",
+      "author": "Ryan Donovan",
+      "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "section": "tech",
+      "rankScore": 0.33903
+    },
+    {
+      "id": "95eb3039fbff4cd9",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source": "verge",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "author": "Tim Stevens",
+      "excerpt": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year.",
+      "section": "tech",
+      "rankScore": 0.3237
+    },
+    {
+      "id": "ce783013f46af494",
+      "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
+      "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-26T02:15:15.306Z",
+      "excerpt": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "e9a018e7c5f6d07d",
+      "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
+      "url": "https://www.v2ex.com/t/1267730",
+      "source": "v2ex",
+      "publishedAt": "2026-12-26T01:10:08.000Z",
+      "score": 7,
+      "author": "TirionHo",
+      "excerpt": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。 让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不就用 VSCode 呢🤣",
+      "section": "cn-tech",
+      "rankScore": 0.69472
+    },
+    {
+      "id": "7fc48d6744a3b7a8",
+      "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+      "url": "https://www.36kr.com/p/4127652611070729",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-26T01:39:50.000Z",
+      "author": "定焦One",
+      "section": "cn-tech",
+      "rankScore": 0.621145
+    },
+    {
+      "id": "ac17e4743733310e",
+      "title": "肯德基日本 1700 万 App 会员信息泄漏",
+      "url": "https://www.solidot.org/story?sid=86258",
+      "source": "solidot",
+      "publishedAt": "2026-12-25T15:09:44.000Z",
+      "excerpt": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
+      "section": "cn-tech",
+      "rankScore": 0.566646
+    },
+    {
+      "id": "543462c94925e93f",
+      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-25T17:53:17.000Z",
+      "author": "王玮",
+      "section": "cn-tech",
+      "rankScore": 0.560563
+    },
+    {
+      "id": "51c2b3ad20bebdaa",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-25T22:10:54.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
+      "section": "security",
+      "rankScore": 0.632124
+    },
+    {
+      "id": "2e1e9d16aea6e629",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-25T15:53:47.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.",
+      "section": "security",
+      "rankScore": 0.527369
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
