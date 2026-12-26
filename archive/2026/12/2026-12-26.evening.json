@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-26",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-26T17:38:19.274Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "07d9af8761dca2b9",
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-26T17:38:19.274Z",
+      "score": 1526,
+      "excerpt": "收录某些奇怪的视频。",
+      "section": "tech",
+      "rankScore": 1.148571
+    },
+    {
+      "id": "2bdb436b3216a7ba",
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "hn-front",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "score": 381,
+      "author": "thelamer",
+      "excerpt": "381 points · 280 comments · https://news.ycombinator.com/item?id=51061881",
+      "section": "tech",
+      "rankScore": 1.079683
+    },
+    {
+      "id": "2500fd5f681d6054",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-26T17:38:19.274Z",
+      "score": 910,
+      "excerpt": "The Open Standard for Generative UI",
+      "section": "tech",
+      "rankScore": 1.045714
+    },
+    {
+      "id": "210aa8fb8d69b502",
+      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-26T16:40:00.000Z",
+      "author": "ralfj.de via robot_rover",
+      "section": "tech",
+      "rankScore": 0.655422
+    },
+    {
+      "id": "7e2072e6abf36aad",
+      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-26T07:07:00.000Z",
+      "author": "Olimpiu Pop",
+      "excerpt": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections.",
+      "section": "tech",
+      "rankScore": 0.429324
+    },
+    {
+      "id": "c416cd79aa27d78d",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "verge",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "author": "Justine Calma",
+      "excerpt": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
+      "section": "tech",
+      "rankScore": 0.397226
+    },
+    {
+      "id": "afc7dab94588fb4e",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-26T15:42:31.000Z",
+      "author": "陈姚戈",
+      "section": "cn-tech",
+      "rankScore": 0.644855
+    },
+    {
+      "id": "4769f2502d0540fc",
+      "title": "科学家发现幽门螺杆菌天然抗体",
+      "url": "https://www.solidot.org/story?sid=86263",
+      "source": "solidot",
+      "publishedAt": "2026-12-26T13:01:41.000Z",
+      "excerpt": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。",
+      "section": "cn-tech",
+      "rankScore": 0.625094
+    },
+    {
+      "id": "d86e4e09b7350ddd",
+      "title": "每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？",
+      "url": "https://www.v2ex.com/t/1267774",
+      "source": "v2ex",
+      "publishedAt": "2026-12-26T05:16:22.000Z",
+      "score": 68,
+      "author": "Capcom",
+      "section": "cn-tech",
+      "rankScore": 0.528019
+    },
+    {
+      "id": "777cf78ba41ca9af",
+      "title": "表格管客户、群聊催跟进： 小团队如何自己搭一个客户跟进工作台",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZTFaT3IzdjBtQWgzdFZVMGs3N204c1MxOTE3TExJNE5GVmRqV2NBdDB2UnlUZVZtZ3djWGxCNlFDRklUX252Vl9yTEdSNUtNT0JVbQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-26T16:36:41.000Z",
+      "excerpt": "表格管客户、群聊催跟进： 小团队如何自己搭一个客户跟进工作台 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.469454
+    },
+    {
+      "id": "827703602dfa24e9",
+      "title": "孙正义， 危如累卵",
+      "url": "https://www.36kr.com/p/4128888270037767",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-26T10:19:59.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.442141
+    },
+    {
+      "id": "910f63914d56a1d2",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-26T08:47:44.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.",
+      "section": "security",
+      "rankScore": 0.447339
+    },
+    {
+      "id": "34c3f50f60e2c52e",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-26T06:46:11.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.",
+      "section": "security",
+      "rankScore": 0.389458
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
