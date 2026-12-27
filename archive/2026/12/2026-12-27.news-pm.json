@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-27",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-27T17:20:54.416Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "6a53b059ada4eacf",
+      "title": "真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261227-%E7%9C%9F%E4%B8%BB%E5%85%9A%E8%AF%81%E5%AE%9E%E5%85%B6%E5%8F%82%E8%B0%8B%E9%95%BF%E5%91%A8%E5%85%AD%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F-%E8%AA%93%E8%A8%80%E7%BB%A7%E7%BB%AD%E5%AF%B9%E6%8A%97",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-27T15:58:34.000Z",
+      "author": "古莉",
+      "excerpt": "真主党周日警告称，其军事首领在以色列空袭中遇害一事将在黎巴嫩及该地区引发严重后果，并誓言将继续与政府对抗，后者正试图迫使其解除武装。",
+      "section": "news",
+      "rankScore": 0.657774
+    },
+    {
+      "id": "9d637c140732b717",
+      "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E6%95%B0%E5%8D%83%E7%A4%BA%E5%A8%81%E8%80%85%E6%8A%97%E8%AE%AE%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%9A%84%E6%96%B0%E6%94%BF%E5%BA%9C-%E4%B8%8E%E8%AD%A6%E6%96%B9%E5%8F%91%E7%94%9F%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-27T15:32:03.000Z",
+      "author": "古莉",
+      "excerpt": "以色列紧张局势不断加剧，原因是新政府在议会信任投票中，获得了以阿拉伯人为主的各党派的支持，而这些阿拉伯党派领导人拒绝将哈马斯定性为恐怖组织，因此成为敌意的焦点。",
+      "section": "news",
+      "rankScore": 0.644176
+    },
+    {
+      "id": "96f02f6758a84805",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-27T16:40:24.000Z",
+      "excerpt": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "section": "news",
+      "rankScore": 0.611304
+    },
+    {
+      "id": "886107514b107952",
+      "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-27T16:55:38.000Z",
+      "author": "Edward Helmore",
+      "excerpt": "‘I want to understand what’s going on,’ Gretchen Whitmer said in an interview when talking about 2020 kidnap plot Gretchen Whitmer, Michigan’s outgoing governor, said she would like meet the men who plotted to kidnap her in 2020 – but the Democrat has been advised not to do so until the appeals…",
+      "section": "news",
+      "rankScore": 0.549631
+    },
+    {
+      "id": "e4962e5db8024294",
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-27T16:54:42.000Z",
+      "author": "Andrew Higgins",
+      "excerpt": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "section": "news",
+      "rankScore": 0.549248
+    },
+    {
+      "id": "9cff97ef2fb90ea5",
+      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-27T16:36:01.000Z",
+      "excerpt": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+      "section": "news",
+      "rankScore": 0.541583
+    },
+    {
+      "id": "66adc86f3e3c8c80",
+      "title": "Kremlin’s war against Ukraine spills across borders",
+      "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-27T17:03:44.000Z",
+      "excerpt": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+      "section": "news",
+      "rankScore": 0.483835
+    },
+    {
+      "id": "8723caff674d683c",
+      "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+      "url": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-27T16:09:49.000Z",
+      "author": "Nicholas Bogel-Burroughs",
+      "excerpt": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
+      "section": "news",
+      "rankScore": 0.46448
+    },
+    {
+      "id": "42a06e4b6bdc9a9c",
+      "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-27T06:15:03.000Z",
+      "excerpt": "在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。",
+      "section": "news",
+      "rankScore": 0.430242
+    },
+    {
+      "id": "095f8c0a58a41fae",
+      "title": "苏丹安全与国防委员会举行会议 讨论国内安全局势",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PSEZEUjVYRnhrMExGR25lUUdXUHpuYU0xbF9yTlZGOC1hYmJwejBLTmY1b2ZZQUZybHBCOUEzZm55YkFTRXVwOGJfQ1hlMWpXZEJZZVQ3OFUwWG1KVDFzUQ?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-27T16:45:20.000Z",
+      "excerpt": "苏丹安全与国防委员会举行会议 讨论国内安全局势 东方财富 苏丹冲突双方连续两天在东部交火 浙江在线 苏丹军方表示，正与从埃塞俄比亚边境越境而来的反政府武装作战 美国之音 苏丹军方称已击退来自快速支援部队的大规模袭击 央视网 战火越境：苏丹东部边境，这场地区战争为何前所未有|快速支援部队|苏丹武装部队|埃塞俄比亚|地区战争_新浪新闻 新浪网",
+      "section": "news",
+      "rankScore": 0.409054
+    },
+    {
+      "id": "59a0884b10c6a568",
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+      "source": "npr-news",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "author": "Aaron Bolton",
+      "excerpt": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+      "section": "news",
+      "rankScore": 0.374803
+    },
+    {
+      "id": "61b1f43343bcfa74",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "excerpt": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "section": "news",
+      "rankScore": 0.321259
+    },
+    {
+      "id": "90e0428eb7cb82a0",
+      "title": "江西省委原常委任珠峰接受审查调查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-27T12:03:05.000Z",
+      "excerpt": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "section": "cn-news",
+      "rankScore": 0.644416
+    },
+    {
+      "id": "34ce16a3fe83a509",
+      "title": "2026年生态文明论坛在广西贺州举行",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755689.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-27T12:59:01.000Z",
+      "excerpt": "中新网广西贺州12月27日电 (记者 阮煜琳)12月26日至27日，2026年生态文明论坛在广西壮族自治区贺州市举行。本次论坛以“锚定‘十五五’发展目标 精准科学依法推进美丽中国建设”为主题，旨在交流研讨生态文明建设理论成果和实践经验，凝聚美丽中国建设合力。",
+      "section": "cn-news",
+      "rankScore": 0.622267
+    },
+    {
+      "id": "2e46326a93bf5fcd",
+      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-27T15:56:04.000Z",
+      "excerpt": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
+      "section": "cn-news",
+      "rankScore": 0.590843
+    },
+    {
+      "id": "8772943e3649c333",
+      "title": "带着不安情绪迎接2027年，美国民众大量抢购枪械武器与弹药，不少人选择自行武装，生存类物资销量同步走高",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93Y3pUa2JKekxNejlzblEzbWJRU0hmcnJaam9TWWtaS2duSHJmalZHR1QtVlVJMUhwOU5ZcWdtUENwaXhqOE1hc0g1Q2NkTFViQUFlOGFCNFpPclZKM1U1LQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-27T15:42:00.000Z",
+      "excerpt": "带着不安情绪迎接2027年，美国民众大量抢购枪械武器与弹药，不少人选择自行武装，生存类物资销量同步走高",
+      "section": "cn-news",
+      "rankScore": 0.584351
+    },
+    {
+      "id": "8ce681b07953206b",
+      "title": "个人所得税APP更名，国家税务总局回应",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RTjJwWUloRzNZbE9WMXVfczFacHBqUFJUYUwtelA3OF9wQUpXQW85OFFiTTlzRUdfMnRKT0M2ak9MOV9ZNUo5NmV0MldOSmlBMjAtSGZBUTk?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-27T13:33:02.000Z",
+      "excerpt": "个人所得税APP更名，国家税务总局回应 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.524828
+    },
+    {
+      "id": "066fc55e0bf45335",
+      "title": "深耕长效管护 筑牢良田根基",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpUi1qOWttaDNaNDJRUlVKZTlJX3BnWnZhOGtva0xVbWpTdXBDSG5ZVGludlhUdlRHT1ZXQ2dKcnRZWFMtWG03eHhVVzR5R2hZMEFLXzQyV1k5T2s2bVNuWE5qbTdaUE9zME1WWTduXzVaVGRvWGc?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-27T15:04:40.000Z",
+      "excerpt": "深耕长效管护 筑牢良田根基 央广网 萍乡市农村集体“三资”常态化监管现场会在萍乡武功山召开 中国日报网 “冬闲”地不“闲”农田建设忙 搜狐网 正风反腐在身边·记者百县行丨守护良田绘丰年 京报网 河北曲周:压实高标准农田管护责任 筑牢粮食安全根基 河北省纪委监委网站",
+      "section": "cn-news",
+      "rankScore": 0.504107
+    },
+    {
+      "id": "bd608c6f124f6c09",
+      "title": "北京上海高鐵一站直達列車 12/28上路",
+      "url": "https://www.cna.com.tw/news/acn/202612270172.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-27T14:53:10.000Z",
+      "excerpt": "（中央社台北27日電）中國鐵路自28日零時起實施2027年第一季列車運行圖。其中京滬高鐵將首次開行北京南站－上海虹橋站間往返的一站直達列車，北京－上海的高鐵交通時間縮短至4小時8分。",
+      "section": "cn-news",
+      "rankScore": 0.499389
+    },
+    {
+      "id": "0ad47f17b5c2106e",
+      "title": "德明利与宏祺芯签署战略合作协议 探索新型存储协同创新",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0X1FRNTNjS0F2MWFwSWtUVXJTQVRTdUxnenBhN0tWT3N6dHdtT19WNnkzTjNVbC1XS28zdFp4TmZhNUxOTkZqSGlPRWs3eVNHT2hZWnRnTHBDX2hnSW1ibw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-27T14:21:19.000Z",
+      "excerpt": "德明利与宏祺芯签署战略合作协议 探索新型存储协同创新 东方财富 德明利：与关联方共同投资宏祺芯暨战略合作获进展 新浪网 晚间公告丨12月27日这些公告有看头 搜狐网 德明利：增资宏祺芯已完成工商变更登记 公司持股7.05% 证券之星 德明利(001309):与关联方共同投资暨关联交易及签订《战略合作协议》的进展公告 中财网",
+      "section": "cn-news",
+      "rankScore": 0.425532
+    },
+    {
+      "id": "c9d9c478b662033a",
+      "title": "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
+      "url": "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-27T14:00:06.000Z",
+      "author": "Chao Kong",
+      "excerpt": "Ten pull-ups are enough to pass one part of the physical screening test for the US Navy Seals, one of the world’s most elite military forces. At a Chinese university, the same performance would earn a male student a bare pass in his first two years and a failing grade in his third.",
+      "section": "cn-news",
+      "rankScore": 0.417915
+    },
+    {
+      "id": "a81a59436db4b64c",
+      "title": "上海警方通报“16岁女生持刀伤人”",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xX1o1WDRpUmx5NlU0TGhLbmFuZU1INEl1NzFWcF9qR2txaHlleUxIWXFfUG44alFEaldEOWVfN1RUcW1iNDNOcko0X3BDXy1KQUJBYkQxc0ozZm1BSDRSUVpFX3VKVG5WSDlNc2NLT0xkZw?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-27T14:18:00.000Z",
+      "excerpt": "上海警方通报“16岁女生持刀伤人” 京报网",
+      "section": "cn-news",
+      "rankScore": 0.363721
+    },
+    {
+      "id": "99fa979ab95da6c2",
+      "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-27T16:10:41.000Z",
+      "excerpt": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县(北纬27.07度，东经101.36度)发生3.1级地震，震源深度9千米。",
+      "section": "cn-life",
+      "rankScore": 0.796785
+    },
+    {
+      "id": "c3b8e5f5dc90234a",
+      "title": "49个低温预警，雨水即将登场！随后强冷空气接棒，大风、降温都在路上，浙江人出门请提前准备",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMi1OQk85b25SclZuUUFnRTFTTmIxZUJiRWFwelVVcDBFcDRnLTJ3RVZva1kwc2ExVlpiM3F3bDl2QWJMQW5PTjRad0xnTVk3SHM4b0pYQ0RmX2NZRmJ6UENwV01HVWpuYi1hZmQ0cW92U29xSEthbFN0Xy10X3BtS2FrdUROOVFuVG5pZg?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-27T17:06:34.000Z",
+      "excerpt": "49个低温预警，雨水即将登场！随后强冷空气接棒，大风、降温都在路上，浙江人出门请提前准备 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.623381
+    },
+    {
+      "id": "0698f56e2295f921",
+      "title": "河南省医疗保障局发布重要通知",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeTBodHhQcjlONkd4bnFyTjdKVmxkUmFUdVk5dVJHVWdjaFp0blQ1R19lTmx1Uk80RzNrUE1fZml1MDF5NjBIZDhfOVlja3g0MEMtcnkxeXhjVzVrRTg3bmQwOUNMNWRGWTM2NGU4MDlYQ2FiZEliM0xoakJ5QXQ0NHY2WXFCVVJzeEdpVkNRLTZBREtZaXkzMkFJLUFScFVYVnJ3TXNEWXVJWEVWak02RmQtb0FQbVlUYnlMNTc4OW9xb012Wm5hUlI2QWdKQjNINDk5a1dSbw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-27T16:35:42.000Z",
+      "excerpt": "河南省医疗保障局发布重要通知 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.609135
+    },
+    {
+      "id": "92149f7c3f3b7586",
+      "title": "2027年广东如何拼经济？这场重磅会议释放三大重要信号",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55MkZKWjE5NlZ6WUxkeENTT1dSY3Q1WjhXamdrRXFrSDVRRXI4N0FoT0FiOHNEOUlCMnlCUFZqdjE5LTJYRHNEbENTN2Q3WmtrNmdXLWx0SUdUYWhLT21JdFgyYy0?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-27T16:43:42.000Z",
+      "excerpt": "2027年广东如何拼经济？这场重磅会议释放三大重要信号 广东省人民政府侨务办公室",
+      "section": "cn-life",
+      "rankScore": 0.544736
+    },
+    {
+      "id": "4eb7569929ecb53b",
+      "title": "肿瘤学中骨肌减少症的定义、预后价值、评估与管理策略：影像学骨肌减少症的综述",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RaWFKUk5PTVdYRWRrOTVFUzhiMU5XTm5ZZHdwNHNVN3dvOGtmMEc5cThsQ1ZuR0NRT0ExSW42YWh0bDR4SHhLMW9mZWJuUTZUSnFQZkpuRVU3TmEwRGZ3aVRuTGhGTVVFMGxj?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-27T16:54:21.000Z",
+      "excerpt": "肿瘤学中骨肌减少症的定义、预后价值、评估与管理策略：影像学骨肌减少症的综述 生物通",
+      "section": "cn-life",
+      "rankScore": 0.480467
+    },
+    {
+      "id": "b3b1f00f6fca6d68",
+      "title": "可能混入橙色塑料碎片，美国紧急召回25吨冷冻披萨！（美中报导）",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGV3MURQVHNqNGJCUUtId2E3NUp4RFdMWEg4SUx3M24zRmpqTllSTFFWeUZYb3ZULWtFLXdNZmxkYVBKWHRDYXVGZ1dJWVY3SUpOb0NIakxCQS1ocllGZUdSTDItN2ZyWi1kOHFwN3NVX3EzTW5pc3Zyb3RKWVBBLVUybkl4b2dxMlV1OXln?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-27T15:11:05.000Z",
+      "excerpt": "可能混入橙色塑料碎片，美国紧急召回25吨冷冻披萨！（美中报导） 美中報導",
+      "section": "cn-life",
+      "rankScore": 0.443397
+    },
+    {
+      "id": "aaec7932a193351f",
+      "title": "重庆教育发展“十五五”规划发布",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSV9lRzJKOGZ5WEFQUmNWTkFYTGR0RzZSXzBIZ0JXdnJpZkVaejRveWZYUllRWXBLU19FcXZWTFNLMnFvWXZpUmlfME1OWUlWSG16ZWFQZGYwQWtfZmJDNUVabnE0LWRrTGtLOWRfUXRYOGRWZk4wd0ZiN0dtbEc1LVRqdzBSQk9x?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-27T16:14:00.000Z",
+      "excerpt": "重庆教育发展“十五五”规划发布 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.399413
+    },
+    {
+      "id": "6835e2bcb6720400",
+      "title": "面对“唯一比他物理厉害”的中国好友，马斯克回复爱心表情",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95YktmcHlRNFRQSXBidTdBeU1HeVEzR0VsRHA1SVpoWFFFdGVjczNsYlpVR2ROLVFxcTNBSUtGLUZPQ0hucFRScVhjUWNsdXVFZzNpSjVmTDhOMHNUSm9MV18tbFBmR0xLZWR2ZVVmS0E0TG8?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-27T08:20:00.000Z",
+      "excerpt": "面对“唯一比他物理厉害”的中国好友，马斯克回复爱心表情 观察者网",
+      "section": "cn-life",
+      "rankScore": 0.211306
+    }
+  ],
+  "warnings": []
+}
