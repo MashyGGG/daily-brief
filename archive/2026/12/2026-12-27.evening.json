@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-27",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-27T18:00:21.807Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "a62a1e8f92b544aa",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-27T18:00:21.807Z",
+      "score": 1925,
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "407923d213474e4e",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-27T18:00:21.807Z",
+      "score": 962,
+      "excerpt": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "section": "tech",
+      "rankScore": 1.02
+    },
+    {
+      "id": "b837abe412a2a1a5",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "hn-front",
+      "publishedAt": "2026-12-27T11:10:56.000Z",
+      "score": 391,
+      "author": "quantumauditlab",
+      "excerpt": "391 points · 126 comments · https://news.ycombinator.com/item?id=51072633",
+      "section": "tech",
+      "rankScore": 0.93604
+    },
+    {
+      "id": "2bdc859919ac53f4",
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-27T17:05:54.000Z",
+      "author": "orlp.net via fanf",
+      "section": "tech",
+      "rankScore": 0.657213
+    },
+    {
+      "id": "ddaaf25de3b9333a",
+      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-27T11:18:00.000Z",
+      "author": "Bruno Couriol",
+      "excerpt": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal…",
+      "section": "tech",
+      "rankScore": 0.546528
+    },
+    {
+      "id": "2763d8f7899c1ad9",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "verge",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "author": "Cameron Faulkner",
+      "excerpt": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+      "section": "tech",
+      "rankScore": 0.409879
+    },
+    {
+      "id": "6d5de5a992b1e867",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP.",
+      "section": "ai",
+      "rankScore": 0.648602
+    },
+    {
+      "id": "c99cd01fd8202dd4",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
+      "section": "ai",
+      "rankScore": 0.630688
+    },
+    {
+      "id": "b0e2d24d5c790e07",
+      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+      "url": "https://www.solidot.org/story?sid=86270",
+      "source": "solidot",
+      "publishedAt": "2026-12-27T13:06:12.000Z",
+      "excerpt": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。",
+      "section": "cn-tech",
+      "rankScore": 0.615914
+    },
+    {
+      "id": "5f21fb9489486fb2",
+      "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+      "url": "https://www.oschina.net/news/504567",
+      "source": "oschina",
+      "publishedAt": "2026-12-27T17:02:59.000Z",
+      "excerpt": "Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各项目等待输入、待审批、失败与待验收事项，跳转处理后可以返回原分屏和阅读位置。 项目记忆与工作现场。在...",
+      "section": "cn-tech",
+      "rankScore": 0.605409
+    },
+    {
+      "id": "5e2935ef7fa076b3",
+      "title": "raycast 学生优惠咋用啊",
+      "url": "https://www.v2ex.com/t/1267937",
+      "source": "v2ex",
+      "publishedAt": "2026-12-27T06:19:01.000Z",
+      "score": 4,
+      "author": "vevlins",
+      "excerpt": "在免费试用期申请了学生优惠，邮件回复我通过了，但也没给我什么折扣码，说因为我已经是 pro plan 下个周期会自动优惠，今天发现过了试用期准备买，付款显示还是原价",
+      "section": "cn-tech",
+      "rankScore": 0.509423
+    },
+    {
+      "id": "ee85be1c6b1734ad",
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "author": "作者： Claudio Masolo",
+      "section": "cn-tech",
+      "rankScore": 0.499827
+    },
+    {
+      "id": "001fb5abe12a7ba4",
+      "title": "多人用AI写方案搭网页，怎么防止各改各的？",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DXzZjV1owWWo5cHI1c1BnWFlqb2RsQi1XZFRNb2Z1MjQ4TVFHMFZ1RTlKVHRUZHJyQmVGUURYTUtCWVRjYkJRRHNGSWdNcmZpM2xCSA?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-27T15:51:39.000Z",
+      "excerpt": "多人用AI写方案搭网页，怎么防止各改各的？ 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.447096
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
