@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-27",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-27T01:24:53.534Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 12,
+  "items": [
+    {
+      "id": "39e5640c01613b31",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-27T01:24:53.534Z",
+      "score": 906,
+      "excerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "section": "tech",
+      "rankScore": 1.11
+    },
+    {
+      "id": "c91c090a9af24525",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "hn-front",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "score": 766,
+      "author": "ksec",
+      "excerpt": "766 points · 323 comments · https://news.ycombinator.com/item?id=51062875",
+      "section": "tech",
+      "rankScore": 0.999194
+    },
+    {
+      "id": "145bef460283d464",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-26T15:33:02.000Z",
+      "score": 520,
+      "author": "Betelbuddy",
+      "excerpt": "520 points · 265 comments · https://news.ycombinator.com/item?id=51062162",
+      "section": "tech",
+      "rankScore": 0.945872
+    },
+    {
+      "id": "b3a2869a602ee412",
+      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-27T00:40:00.000Z",
+      "author": "Bruno Couriol",
+      "excerpt": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding…",
+      "section": "tech",
+      "rankScore": 0.739095
+    },
+    {
+      "id": "c289f8058ba4df70",
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "source": "lobsters",
+      "publishedAt": "2026-12-27T01:05:41.000Z",
+      "author": "hiddenpalace.org via FedericoSchonborn",
+      "section": "tech",
+      "rankScore": 0.677298
+    },
+    {
+      "id": "7100814614d7fab3",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "verge",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "author": "Andrew J. Hawkins",
+      "excerpt": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
+      "section": "tech",
+      "rankScore": 0.333493
+    },
+    {
+      "id": "e78abb68a4098c43",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "author": "Latent.Space",
+      "excerpt": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "section": "ai",
+      "rankScore": 0.739274
+    },
+    {
+      "id": "391632ac4433a424",
+      "title": "AI觉醒后的第一件事，居然是结婚生女？",
+      "url": "https://www.36kr.com/p/4129157165934087",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-27T01:12:45.000Z",
+      "author": "科技狐",
+      "section": "cn-tech",
+      "rankScore": 0.626964
+    },
+    {
+      "id": "d227855281742df1",
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-26T17:54:43.000Z",
+      "author": "李冬梅",
+      "section": "cn-tech",
+      "rankScore": 0.574951
+    },
+    {
+      "id": "8e61cd23f457d2ef",
+      "title": "兄弟们，我还是购买了 115 永 v",
+      "url": "https://www.v2ex.com/t/1267776",
+      "source": "v2ex",
+      "publishedAt": "2026-12-26T05:56:48.000Z",
+      "score": 39,
+      "author": "oldManNewThought",
+      "excerpt": "经过调查，发现先买够 5 年会员，开通长期高级会员只要 900。最终花费 167*5+900=1735.空间可以多 250T. 加上前两个月买的一年会员费，也就是差不多 2000 开了个 300 多 T 的永 v，可能最近人有点麻，会来搞这种东西",
+      "section": "cn-tech",
+      "rankScore": 0.562977
+    },
+    {
+      "id": "ba23a2b6ce9a43d0",
+      "title": "孟加拉国麻疹疫情致 1468 人死亡",
+      "url": "https://www.solidot.org/story?sid=86261",
+      "source": "solidot",
+      "publishedAt": "2026-12-26T09:47:36.000Z",
+      "excerpt": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。",
+      "section": "cn-tech",
+      "rankScore": 0.483605
+    },
+    {
+      "id": "00f78a132f7e3f10",
+      "title": "给 AI Agent 接入实时网页搜索与新闻检索：TUSKIN NETWORK REST / MCP 指南为AI Ag",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hS0tHakhfaGRCTlpXaExYQjdRTkRPZFJTZ1B5T08ydlpBUGVpUkFCTUZfOGpCUVlzWEx4NVJIM2pFc0x0UGZMdDBZUXU3ZElBZ2lfZg?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-26T16:24:38.000Z",
+      "excerpt": "给 AI Agent 接入实时网页搜索与新闻检索：TUSKIN NETWORK REST / MCP 指南为AI Ag 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.38495
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
