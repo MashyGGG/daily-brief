@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-27",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-27T01:52:30.721Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "9ae9709d1fd850e3",
+      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-26T21:48:37.000Z",
+      "author": "法广",
+      "excerpt": "长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。",
+      "section": "news",
+      "rankScore": 0.632251
+    },
+    {
+      "id": "23d2555f05cafb02",
+      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-26T21:31:36.000Z",
+      "author": "安娜",
+      "excerpt": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "section": "news",
+      "rankScore": 0.627524
+    },
+    {
+      "id": "1daa00846594b7f7",
+      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-26T21:28:20.000Z",
+      "author": "安娜",
+      "excerpt": "刚果民主共和国（刚果（金））历史上死亡人数最多的一次埃博拉疫情仍在蔓延。在这个饱受武装冲突困扰的中部非洲大国，累计确诊病例已接近1.4万例，死亡人数超过7000人。",
+      "section": "news",
+      "rankScore": 0.626617
+    },
+    {
+      "id": "ab04421345d34cab",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-27T00:38:41.000Z",
+      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "section": "news",
+      "rankScore": 0.611543
+    },
+    {
+      "id": "ab113fcbb43ad95f",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-27T00:12:17.000Z",
+      "excerpt": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "section": "news",
+      "rankScore": 0.537727
+    },
+    {
+      "id": "249ac4d59fa67457",
+      "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-26T23:44:34.000Z",
+      "author": "Keely Aouga in Washington",
+      "excerpt": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive holiday.",
+      "section": "news",
+      "rankScore": 0.531568
+    },
+    {
+      "id": "4cccedd591d090c4",
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-26T20:45:09.000Z",
+      "author": "Abdi Latif Dahir",
+      "excerpt": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+      "section": "news",
+      "rankScore": 0.491697
+    },
+    {
+      "id": "fa9ea9ff0bf1bd6f",
+      "title": "Pepper Spray Is Now Easier to Buy in New York",
+      "url": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-27T00:47:41.000Z",
+      "author": "Miles G. Cohen",
+      "excerpt": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
+      "section": "news",
+      "rankScore": 0.477394
+    },
+    {
+      "id": "b04cd40375cb9b11",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "source": "npr-news",
+      "publishedAt": "2026-12-26T23:30:51.000Z",
+      "author": "Chandelis Duster",
+      "excerpt": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "section": "news",
+      "rankScore": 0.462455
+    },
+    {
+      "id": "656cadd31e5b34fd",
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-26T05:21:50.000Z",
+      "excerpt": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
+      "section": "news",
+      "rankScore": 0.429774
+    },
+    {
+      "id": "4ab68b8f9ef362d7",
+      "title": "俄称打击乌设施乌称发生74次战斗 前线激战持续",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XNUc5RkZRV1hGMFdlTTVjOER4LXA3VGprd2VsR1RZRVZRTjhuSHRMcXkwY09wQVB3X3VFR1B5SDdpbFhKNkRSRFlBRUxBZE5jOTFsdnotajRpVmdnU2U5aVRTZzBpRUhUNmw5TDVGSng?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-27T00:49:17.000Z",
+      "excerpt": "俄称打击乌设施乌称发生74次战斗 前线激战持续 中华网新闻 俄罗斯国防部：随着停火期限结束，俄军使用陆基高精度武器对乌克兰实施集群打击 搜狐网 484架无人机飞往莫斯科！其中大部分在远距离被摧毁_上观新闻 上观 俄军126架无人机一夜袭乌，113架换装喷气动力，扎波罗热伤亡惨重 腾讯新闻 俄称打击乌能源设施 乌称打击俄纵深目标 - 中国评论新闻 中國評論新聞",
+      "section": "news",
+      "rankScore": 0.409462
+    },
+    {
+      "id": "7f018b6fcea18155",
+      "title": "The evolution of music mogul Lyor Cohen",
+      "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-26T11:00:09.000Z",
+      "excerpt": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+      "section": "news",
+      "rankScore": 0.316485
+    },
+    {
+      "id": "25e4097b4f44ba64",
+      "title": "我国成功发射吉利星座07组卫星",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-27T01:31:58.000Z",
+      "excerpt": "中新网北京12月27日电 (马帅莎 李宸)北京时间12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "section": "cn-news",
+      "rankScore": 0.833152
+    },
+    {
+      "id": "9249b7c4b8a98bb8",
+      "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-27T01:33:34.000Z",
+      "excerpt": "中新网12月27日电 据国家统计局网站消息，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
+      "section": "cn-news",
+      "rankScore": 0.625264
+    },
+    {
+      "id": "1cdd49f7a7aad697",
+      "title": "4架无人机抬棺，3分钟费用1.6万元，官方最新回应",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WdUktckpOMDI5clU5ZVRXejdOMzNDUXV0N0lZOXdKQnJSWDdHT0xYaXNMMm5IZlh5eTd6azd6cXVKSm8zRlcwQnZlXy16SFpQZ1laMWNFOUpQS0MzQy1yUA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-27T00:38:00.000Z",
+      "excerpt": "4架无人机抬棺，3分钟费用1.6万元，官方最新回应",
+      "section": "cn-news",
+      "rankScore": 0.611372
+    },
+    {
+      "id": "784f9417ea25895f",
+      "title": "南苏丹一军用直升机坠毁致15人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Hdy0yc3B3R2R5SnRCRzhmSWlmQl9OeDBIOGdIWTBwcnY2Z0ljdnE0M3R0Rl91TUM2WlRCRHN6ZWZiZ19QZGw4YmU0bGFtdkdVZXJka3RMQTk?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-27T00:06:56.000Z",
+      "excerpt": "南苏丹一军用直升机坠毁致15人死亡 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.603605
+    },
+    {
+      "id": "c716ef617133378c",
+      "title": "1318公里，中途不停！明天起，京沪高铁一站直达！",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkhUUnRYQW5seGxYX012VFdtMFZPYXhidUJSNHhuYWx3d3Z1V0I1M0tCODZkdERBX2cyQmxfdEFoc2Nvc1FNRkxwbGxxTk9xREJTQWR2SXo3a3JOTnNWcHpKc3ZBbVJqck5hTzV0MFBUMEY4WWV3RTBVcUg4VlBITmZRMWhrQ3ZjNnJIU2lYTU1vNDd5SmlkN2tKa1FvM3MwNEN3dDdsUGd4cTJPbHc?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-27T01:26:00.000Z",
+      "excerpt": "1318公里，中途不停！明天起，京沪高铁一站直达！ 北京日报 28日零时起实行，徐州、徐州东最新调整！ ThePaper.cn 12月28日起统一调整为K字头！海南环岛高铁有新变化 凤凰网 夕发朝至睡一觉就到！继苏州南站后，从苏州北站也可高铁往返香港啦 搜狐网 元旦前后宁波站增开多趟列车，T字头动车来了 浙江新闻",
+      "section": "cn-news",
+      "rankScore": 0.554108
+    },
+    {
+      "id": "cea4d63bf27d0742",
+      "title": "中国成功发射遥感五十六号04-09星",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-26T13:29:24.000Z",
+      "excerpt": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "section": "cn-news",
+      "rankScore": 0.542938
+    },
+    {
+      "id": "67b0446845d446a2",
+      "title": "权威数读·观中国【12月20日-12月26日】",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTg5RFhIU1BmaHQ4VFFNQWIwSHZtUDVGVGxkX1NmUFhpTG5yVTdnOEZZckx4VUxUV0ZvU1FwWEYzalAzSmlsMm9Vc3BoeTFOUWhRN29ySGFGNUdhVFR1X3VJM3U2cVZyVGxSbVV3TGt1OElpbHc3LUZPVHNiMThhb3NrYzF0UEhtYjdsZEZjM2VjdktibjJLQjV3?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-27T01:30:18.000Z",
+      "excerpt": "权威数读·观中国【12月20日-12月26日】 新华网客户端 截至今年9月中国网民规模达11.34亿人 人民日报 11.34亿！你是其中之一🤗 ThePaper.cn 我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 上海热线 恭喜你！参加了1134000000人的大项目 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.485681
+    },
+    {
+      "id": "a3ccfc474b2b8189",
+      "title": "Escaping to the Chinese countryside to feel we have arrived",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-27T01:30:07.000Z",
+      "author": "Lijia Zhang",
+      "excerpt": "The movement of shang shan xia xiang – “up to the mountains and down to the countryside” – shaped millions of lives during the Cultural Revolution. From 1968, chairman Mao Zedong sent urban youngsters, including Red Guards, to be “re-educated” by peasants.",
+      "section": "cn-news",
+      "rankScore": 0.485645
+    },
+    {
+      "id": "2bd1ecf8a37b98f2",
+      "title": "山东魏桥8比4胜黄石东楚晋级男团决赛 将与上海地产集团争乒超冠军",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ITEswSk5sVWt4TC1GcjNZc2FrbWM0RmZnel9PSGxfN2VzYXA4Tm1DSF9YczJ1bzlWbzduOFdTS1NVUndUdXNHU0xRSkV1ZEJteTQ3VFdlci1tMU01UWV5MTRxSzl6cnN1?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-27T01:33:00.000Z",
+      "excerpt": "山东魏桥8比4胜黄石东楚晋级男团决赛 将与上海地产集团争乒超冠军 紫牛新闻 王楚钦率魏桥挺进乒超男团决赛 新浪新闻_手机新浪网 乒超总决赛男团半决赛：王楚钦2-1战胜向鹏，王楚钦/梁靖崑2-1温瑞博/向鹏，山东魏桥晋级决赛，将与林诗栋领衔的上海地产集团队争冠 ThePaper.cn （体育）乒乓球——乒超联赛男子团体半决赛：山东魏桥·向尚运动胜黄石东楚 搜狐网 乒超总决赛：12月26日赛程出炉！王楚钦等7位世界冠军剑指决赛 腾讯新闻",
+      "section": "cn-news",
+      "rankScore": 0.416748
+    },
+    {
+      "id": "e58d4efc26195da7",
+      "title": "中國結束侵擾台灣東部海域 海巡署：全程監控反制",
+      "url": "https://www.cna.com.tw/news/acn/202612260162.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-26T12:46:49.000Z",
+      "excerpt": "（中央社記者劉建邦台北26日電）中國23日啟動所謂的「第2次台灣島以東海域海上交通專項執法」，今天宣布結束，期間全程遭海巡艦艇監控。海巡署指出，中國3艘公務船25日在台灣東部限制水域外向北航行，其中1艘曾對商貨輪廣播，海巡艦艇立即廣播反制，並提醒商貨輪保持正常航行，不必理會也不必做任何回應。",
+      "section": "cn-news",
+      "rankScore": 0.385401
+    },
+    {
+      "id": "7003eab29d880988",
+      "title": "广西桂林会仙板鸭美食圩启幕",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-27T01:16:57.000Z",
+      "excerpt": "中新网桂林12月27日电(杨宗盛 王妍妍)2026年会仙板鸭美食圩26日在广西桂林市临桂区会仙镇沐宦头村玻璃田景区启幕。活动以会仙板鸭非遗腌制技艺为主线，融合徐霞客文化、八仙民俗和本地农文旅资源，设置民俗巡游、美食品鉴、产业对接、游园体验等内容。",
+      "section": "cn-life",
+      "rankScore": 0.828146
+    },
+    {
+      "id": "9ce9ceb94c240cd4",
+      "title": "暖身不“玩火” 冬季取暖这些坑一定要避开",
+      "url": "https://www.chinanews.com.cn/life/2026/12-27/10755447.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-27T00:51:55.000Z",
+      "excerpt": "一条电热毯用了近十年，一台新电暖器开机 20 分钟就冒烟……冬季气温走低，空调、电暖器、电热毯、煤炉炭火一起“上岗”，用火、用电、用气进入一年中的高峰。近期，多地也接连发生因取暖设备使用不当而引发的火灾。冬季防火到底有哪些误区，怎样取暖才安全？",
+      "section": "cn-life",
+      "rankScore": 0.683168
+    },
+    {
+      "id": "9246331ff37df7ea",
+      "title": "依托数字模型，上海法院追回2477万医保基金 | 政法之力护航城市治理",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Y0pQaTRRN29pR1Racm1EQm56QTlQdS1fNTBjQ0pCdUh6WGNfcUZSdlB6cFItY0lQeU9PVU91NDBZTTdCdUhCUUwyT2JLVTNIYjIwNHppT1ZBZw?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-27T01:44:00.000Z",
+      "excerpt": "依托数字模型，上海法院追回2477万医保基金 | 政法之力护航城市治理 上观",
+      "section": "cn-life",
+      "rankScore": 0.627872
+    },
+    {
+      "id": "fcc45718fb3b2f4e",
+      "title": "【关注会宁5.8级地震】安置点里的“三味”生活",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VczhQejIzamtfalA3Zm5qNlBnNU0wWEszQnBDNmo2Q2kxOEkwbm1TZlpTeXpabmxwMGlEQlF2UnI4NXNSQ3pXNFU1cEhBX0JlTUc5cV9RYi13NWZpRTliNF9kNEZrQzFLSC1qTjl2YzZPbGc?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-27T00:54:00.000Z",
+      "excerpt": "【关注会宁5.8级地震】安置点里的“三味”生活 甘肃日报",
+      "section": "cn-life",
+      "rankScore": 0.615372
+    },
+    {
+      "id": "6d7e14fab7125233",
+      "title": "广州最大公园式商场开业",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55dlFCLWhBcTVRZnUybEl4MjV3TlZ2WUszcDBXYVVPbTlJYVdMY2Q2ZWtmRVRSUGJWZVVmRS1xSDBwYU85czNJMzhBS1Y5eHlhaFpzUE9VZjU4czhBanBmVW1JdWdvc3l4Tk1DYXEyUEY?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-27T01:40:51.000Z",
+      "excerpt": "广州最大公园式商场开业 广州市人民政府",
+      "section": "cn-life",
+      "rankScore": 0.557408
+    },
+    {
+      "id": "2bacbc7a9fb6e738",
+      "title": "Alpine A390起火隐患紧急召回，48万级豪华电车停驶",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NMEJPSHVKR1lCczFvR1U5RXh4MzlGZDMybGFvSzNhU0pmX1ludXBLdUVhV21DdzhhZjFOMzhNSnNsQ2dMa3ZSaTJwTUdKaTNtMWcyQm1IODJhTHc?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-27T01:28:35.000Z",
+      "excerpt": "Alpine A390起火隐患紧急召回，48万级豪华电车停驶 汽车之家",
+      "section": "cn-life",
+      "rankScore": 0.485347
+    },
+    {
+      "id": "ef059b14cfa6f18e",
+      "title": "不同遗传型自闭症可能共享发育性生物学联系 ｜#科学资讯# #遗传学# #发育干预#",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0hCUjZiTTh4RlhyenlxMVVETlpBak5WUXhCQnhTMXItUFo5cS1kWVdjVkMtRnV3UldoQmRIalcyeHNKRTk1b2NjNEtsRVlzekozMUFsNnhLczlLMjFXa1pPTHNRLUlaTFM1c01yRVZ5aVc0cElBWWUzcVVlRFJnMEFoS2huTXdSMXpYUA?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-27T01:04:35.000Z",
+      "excerpt": "不同遗传型自闭症可能共享发育性生物学联系 ｜#科学资讯# #遗传学# #发育干预# 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.480681
+    },
+    {
+      "id": "90ff4e7611fbeb69",
+      "title": "习近平主席促进中外人民友好事业谱新篇",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HeFVtV2ItQkMzbWhIX2dPdVJta05JRElndU9OX0c3WGdjdVFUVzRBaHJWQXpSeUZXSENNZVlTczdKLW9XWmoxR2phXzBRQWszM0t2ZWtwM0h5aExLTDhSd2lUVWlQa2JFekhMTE5fWmsxYnVO?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-27T01:12:54.000Z",
+      "excerpt": "习近平主席促进中外人民友好事业谱新篇 中国教育新闻网",
+      "section": "cn-life",
+      "rankScore": 0.413398
+    }
+  ],
+  "warnings": []
+}
