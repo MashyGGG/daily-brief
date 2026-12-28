@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-28",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-28T19:59:01.368Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 4,
+  "items": [
+    {
+      "id": "2868753bc65ef940",
+      "title": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44X2lGZW1tTjRRUmhsYmg2N0h3YUUxNFVSTXJPbGk4ZUk5OTA3WUc3ZzRGaWFsVUg0ajJpZ0Nna0w5U0JZdHlnT2VSTWFIMmd1a1l5clpGTkpmXzZf?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-28T12:24:49.000Z",
+      "excerpt": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 虎嗅网",
+      "section": "drama-news",
+      "rankScore": 0.636916,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "8f0835f4e94259cb",
+      "title": "最高奖励万元！春申数曜杯·AI数字内容创作大赛（AI短剧季）即将开启报名",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SFdWR1VTb0pEMzd3YUk5bnVtOThsaWNWRFFYQXdPb3VWVm52RWdpVGxwdE0wd2hXb2llOW5fM01WUm9jUnZ3NVlhbk03WFRHX2FHNHE2RFN2QQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-28T10:58:00.000Z",
+      "excerpt": "最高奖励万元！春申数曜杯·AI数字内容创作大赛（AI短剧季）即将开启报名 上观",
+      "section": "drama-news",
+      "rankScore": 0.624858,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "01c6e580cc54c09b",
+      "title": "新黄果AI短剧开放创作推广与全球合作- 科技快讯",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieFJqSkhpVHJhd0tTU1FqY2RUQTBqa1hxb0Z6NWUxRGV5ck5hVFQ3U3NlT1A1M0VfNTg3YUFuNi1UWGZ3TjZTSXItMkxFSlVrRVd6Mm01cGY?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-28T10:21:10.000Z",
+      "excerpt": "新黄果AI短剧开放创作推广与全球合作- 科技快讯 智电网",
+      "section": "drama-news",
+      "rankScore": 0.619742,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "1a7d9c7ce0ecd645",
+      "title": "视频AI公司探索竞合与业务边界：可灵API收入占比升至60%，Runway接入多模型，Higgsfield延伸广告服务",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KbEx6YUVRcmM5NUVnYWhlakhvX0Y0VFc5VXJiYmZWUkk2eEFLa09XZEhwU0hTek5WNTQ4RFR2dnNFeXliYmpBZmdfeHhDdTNIejdjaQ?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-28T00:52:58.000Z",
+      "excerpt": "视频AI公司探索竞合与业务边界：可灵API收入占比升至60%，Runway接入多模型，Higgsfield延伸广告服务 虎嗅网",
+      "section": "drama-tools",
+      "rankScore": 0.540826,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-ltx\" looks stale: newest item is 34 days old (budget 30d)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 3/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "分镜先于精细画面",
+      "url": "https://runway.com/resources/ai-storyboard",
+      "task": "写一个原创小故事，用粗图排出 6 个分镜。",
+      "doneWhen": "不依赖旁人解释也能顺序看懂故事。"
+    }
+  }
+}
