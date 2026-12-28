@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-28",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-28T02:03:31.409Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "efcf732c9cd6c047",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-28T02:03:31.409Z",
+      "score": 770,
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "section": "tech",
+      "rankScore": 1.128
+    },
+    {
+      "id": "4f515acbfac0cc47",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-28T02:03:31.409Z",
+      "score": 675,
+      "excerpt": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "section": "tech",
+      "rankScore": 0.984
+    },
+    {
+      "id": "70331038ee6b86cc",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "score": 1064,
+      "author": "joshstrange",
+      "excerpt": "1064 points · 487 comments · https://news.ycombinator.com/item?id=51074546",
+      "section": "tech",
+      "rankScore": 0.958527
+    },
+    {
+      "id": "6bdc0f5d522e8087",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "score": 465,
+      "author": "matthewmatthew",
+      "excerpt": "465 points · 87 comments · https://news.ycombinator.com/item?id=51075712",
+      "section": "tech",
+      "rankScore": 0.909943
+    },
+    {
+      "id": "e656dca40382d5c9",
+      "title": "Vistara: Making CXL Real",
+      "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+      "source": "lobsters",
+      "publishedAt": "2026-12-27T21:23:09.000Z",
+      "author": "assets.kad8.com via ahelwer",
+      "section": "tech",
+      "rankScore": 0.606566
+    },
+    {
+      "id": "bb26cb923fa0f112",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "verge",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "author": "Andrew J. Hawkins",
+      "excerpt": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
+      "section": "tech",
+      "rankScore": 0.325982
+    },
+    {
+      "id": "009ef808655f9711",
+      "title": "现在还有纯人工写的技术文章 blog 吗",
+      "url": "https://www.v2ex.com/t/1268063",
+      "source": "v2ex",
+      "publishedAt": "2026-12-28T01:36:08.000Z",
+      "score": 11,
+      "author": "intome",
+      "excerpt": "前 ai 时代我折腾各种东西（nas，外设），最后产出几篇高质量博文的时候心情最快乐，别人给我正反馈的时候更快乐 去年的这时候已经不人工编码了，但我还需要在记事本记一些基础的命令和方法，用来手工迅速操作环境之类的，还能产出一些人工排障流程的博客，虽然也没人看.. 今年...ai 能把排障流程直接固化进记忆或者成 skill，调教好之后现在完全知道无数个集群和环境，能自己去操作了 然后看了看自己多年前写的技术博文，相比 ai 给出的无数种解决方案好像都显得很菜，于是默默都删了，最后博客里只留了一些纯人类手写的情感思考 最顶级的那些博客 比如各种大佬规范整理的技术教学早就成 ai 养料了…",
+      "section": "cn-tech",
+      "rankScore": 0.803152
+    },
+    {
+      "id": "f35862ff6bfc07a7",
+      "title": "爆仓300亿后，25岁「AI股神」再放暴论：2027过后，人类再无正常日子",
+      "url": "https://www.36kr.com/p/4131047153116677",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-28T01:59:11.000Z",
+      "author": "爱范儿",
+      "section": "cn-tech",
+      "rankScore": 0.628915
+    },
+    {
+      "id": "b35771ac244ff30d",
+      "title": "Meerkat v1.0.0 正式版发布，服务器集群实时监控平台",
+      "url": "https://www.oschina.net/news/504570",
+      "source": "oschina",
+      "publishedAt": "2026-12-28T00:52:27.000Z",
+      "excerpt": "Meerkat（狐獴）服务器集群实时监控平台的首个正式版本。Agent 部署在客户机上主动采集指标，经 mTLS gRPC 上报 Collector，汇聚存储后在 Web Dashboard 集中展示与告警——指标不经 Telegraf 直写 InfluxDB。 演示网站： https://monitor.phpframe.org/ 官方网站： https://monitor.fssadmin.net/index.html 核心能力 ...",
+      "section": "cn-tech",
+      "rankScore": 0.612232
+    },
+    {
+      "id": "7a8626262f266f03",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-27T20:26:01.000Z",
+      "author": "飞野",
+      "section": "cn-tech",
+      "rankScore": 0.606248
+    },
+    {
+      "id": "8b70fad7120b406f",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "url": "https://sspai.com/post/121734",
+      "source": "sspai",
+      "publishedAt": "2026-12-27T23:21:09.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章",
+      "section": "cn-tech",
+      "rankScore": 0.523917
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
