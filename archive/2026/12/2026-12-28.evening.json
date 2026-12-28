@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-28",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-28T22:21:28.446Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 15,
+  "items": [
+    {
+      "id": "226eb9c9c73e9855",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-28T22:21:28.446Z",
+      "score": 1547,
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "a17f3c4e2f458e0c",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "score": 528,
+      "author": "hdjY28",
+      "excerpt": "528 points · 98 comments · https://news.ycombinator.com/item?id=51093837",
+      "section": "tech",
+      "rankScore": 1.088367
+    },
+    {
+      "id": "60c026c2141930a0",
+      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "author": "Michael Redlich",
+      "excerpt": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and…",
+      "section": "tech",
+      "rankScore": 0.649364
+    },
+    {
+      "id": "24ccf4019edad5c5",
+      "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+      "url": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-28T20:23:17.000Z",
+      "author": "liljedue.dk via athas",
+      "section": "tech",
+      "rankScore": 0.627626
+    },
+    {
+      "id": "a061750046d5883c",
+      "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+      "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "author": "Dan Moore",
+      "excerpt": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+      "section": "tech",
+      "rankScore": 0.465286
+    },
+    {
+      "id": "3ef9545753c7fe43",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-28T21:06:04.000Z",
+      "author": "John Timmer",
+      "excerpt": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "section": "tech",
+      "rankScore": 0.464864
+    },
+    {
+      "id": "ff8f5bc3155b4d32",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "author": "Meg Tanaka",
+      "excerpt": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "section": "ai",
+      "rankScore": 0.538752
+    },
+    {
+      "id": "e31032ab48b730a8",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "author": "Blog Team",
+      "excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "section": "ai",
+      "rankScore": 0.518346
+    },
+    {
+      "id": "81c801f9426cf664",
+      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
+      "url": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-28T22:21:28.446Z",
+      "excerpt": "知识库评测的价值不止于打分，更在于驱动持续运营。美团闪购商家 AI 助理将知识库评测嵌入日常迭代，形成运营闭环：每轮产出整改清单与双周报告，错题分节点归因到知识、检索或生成，修复后以原问复测验收，入库并生成贡献卡并配套小组激励。半年间问答可用率从 59.3% 升至 95.3%，知识库覆盖率从 66.1% 升至 96.7%。本文介绍这套机制的搭建过程与实际效果。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "f7c2e292d0dbf8c1",
+      "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
+      "url": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-28T18:36:52.000Z",
+      "author": "火山引擎视频云",
+      "section": "cn-tech",
+      "rankScore": 0.593044
+    },
+    {
+      "id": "cca4b0c6ffa6aa2e",
+      "title": "OpenSSH 10.7 释出",
+      "url": "https://www.solidot.org/story?sid=86280",
+      "source": "solidot",
+      "publishedAt": "2026-12-28T15:54:00.000Z",
+      "excerpt": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并新增了对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。",
+      "section": "cn-tech",
+      "rankScore": 0.567037
+    },
+    {
+      "id": "95492d66db27774d",
+      "title": "AI 做软件越来越多，可我却越来越不想看新项目了",
+      "url": "https://www.v2ex.com/t/1268296",
+      "source": "v2ex",
+      "publishedAt": "2026-12-28T13:13:33.000Z",
+      "score": 7,
+      "author": "sunxfancy",
+      "excerpt": "感觉以前每天最喜欢干的事情就是从 Github explore 下面翻其他人写的新项目。 但随着 AI 能力的加强，我感觉根本看不过来了，而真正有价值的东西淹没在了茫茫信息海洋里。 说到底，原来专业程序员才能干的事情，被 AI 一锤子砸成了白菜价，那么泛滥了的想法就会不断堆满本就逼近饱和的软件市场。而且有了 AI，越来越多的人从软件的贡献者，变成了自己主导设计的人，那么原本相互协作的氛围就会不知不觉间消散了。 希望开发者们别再只盯着简单好做的东西，而是针对不同的细小领域挖掘，做出一些对行业更有价值的东西。",
+      "section": "cn-tech",
+      "rankScore": 0.530175
+    },
+    {
+      "id": "173639591236a409",
+      "title": "日本企业为了卖楼，开始“表演”冲击AI",
+      "url": "https://www.36kr.com/p/4131757190260228",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-28T13:46:10.000Z",
+      "author": "道总有理",
+      "section": "cn-tech",
+      "rankScore": 0.409154
+    },
+    {
+      "id": "6c02ca1ec8ada912",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-28T17:00:39.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages?",
+      "section": "security",
+      "rankScore": 0.547227
+    },
+    {
+      "id": "7f6f409092f9214b",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-28T16:27:40.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.",
+      "section": "security",
+      "rankScore": 0.53152
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
