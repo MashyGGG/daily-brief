@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-28",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-28T21:27:47.642Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "b63dbb376ca38520",
+      "title": "俄导弹被芬兰击落：普京承认有责，并称是“技术故障”",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%A2%AB%E8%8A%AC%E5%85%B0%E5%87%BB%E8%90%BD-%E6%99%AE%E4%BA%AC%E6%89%BF%E8%AE%A4%E6%9C%89%E8%B4%A3%EF%BC%8C%E5%B9%B6%E7%A7%B0%E6%98%AF-%E6%8A%80%E6%9C%AF%E6%95%85%E9%9A%9C",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-28T20:49:19.000Z",
+      "author": "阿曼亭",
+      "excerpt": "就12月23日俄罗斯导弹被芬兰击落一事，俄罗斯总统普京周一承认，俄罗斯对此事件负有责任。",
+      "section": "news",
+      "rankScore": 0.680268
+    },
+    {
+      "id": "4e06496417269f71",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-28T20:28:25.000Z",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "section": "news",
+      "rankScore": 0.602595
+    },
+    {
+      "id": "2433aef23b714225",
+      "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+      "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-28T14:43:16.000Z",
+      "excerpt": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+      "section": "news",
+      "rankScore": 0.59106
+    },
+    {
+      "id": "1efc43db5101eb31",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-28T21:19:24.000Z",
+      "author": "Sam Jones, David Smith in Washington and Julian Borger in London",
+      "excerpt": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
+      "section": "news",
+      "rankScore": 0.556556
+    },
+    {
+      "id": "2091d74209ba3e39",
+      "title": "Unclear What Comes Next For Cuba’s Leaders",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-28T21:02:41.000Z",
+      "author": "David C. Adams",
+      "excerpt": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
+      "section": "news",
+      "rankScore": 0.549698
+    },
+    {
+      "id": "1fadf1765f28d0e6",
+      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-28T20:42:01.000Z",
+      "excerpt": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+      "section": "news",
+      "rankScore": 0.54122
+    },
+    {
+      "id": "467af3db22de0ffd",
+      "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+      "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-28T20:54:24.000Z",
+      "author": "Johnny Diaz",
+      "excerpt": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
+      "section": "news",
+      "rankScore": 0.478012
+    },
+    {
+      "id": "76694f451f4c716a",
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "source": "npr-news",
+      "publishedAt": "2026-12-28T19:34:09.000Z",
+      "author": "Scott Neuman",
+      "excerpt": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "section": "news",
+      "rankScore": 0.449205
+    },
+    {
+      "id": "b5132ea339c594e9",
+      "title": "墨西哥总统：支持就当前古巴局势召开联合国安理会会议",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pLW1wT0VTYnFma0NGZ2ZYYmw3OVl3ck0zeXV1VFYwRzFqTnBkV1pkZU5zN1NnUkF5MzdTc1R1bk9VVlFzS0pqdnZVblh4cXdGY1FJLU5XcVhwVGdaaTFsNg?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-28T21:11:00.000Z",
+      "excerpt": "墨西哥总统：支持就当前古巴局势召开联合国安理会会议 东方财富",
+      "section": "news",
+      "rankScore": 0.414833
+    },
+    {
+      "id": "5c1ced005ff9a33c",
+      "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143420",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "excerpt": "联合国秘书长古特雷斯周一对有关苏丹准军事组织快速支援部队从埃塞俄比亚对苏丹盖达雷夫州境内目标发动跨境地面进攻和无人机袭击的报道表示严重关切，并对交火对边境两侧社区造成的影响深感忧虑。",
+      "section": "news",
+      "rankScore": 0.367941
+    },
+    {
+      "id": "78599bdba3915925",
+      "title": "The Cuban drones that the US claimed were a threat",
+      "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-28T15:46:07.000Z",
+      "excerpt": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+      "section": "news",
+      "rankScore": 0.367347
+    },
+    {
+      "id": "201d3e0b81d5c2de",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "excerpt": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+      "section": "news",
+      "rankScore": 0.245294
+    },
+    {
+      "id": "668727d1c4132eb8",
+      "title": "陕西：城乡融合重塑区域发展格局",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-28T16:06:22.000Z",
+      "excerpt": "关中的县城园区里，配套生产线正在调试；在秦巴山区，村集体资产在交易平台上挂牌成交；黄土高原的乡镇卫生院里，老人不出镇就能看上县级医院专家门诊……在三秦大地，资金、技术、人才和服务，正沿着一条条制度通道，从城市流向乡村。",
+      "section": "cn-news",
+      "rankScore": 0.588682
+    },
+    {
+      "id": "b2ce09062fd56706",
+      "title": "“土崖扔妻案”一审宣判，丈夫张某被判死刑，被害人家属：会继续跟进，“直到尘埃落定”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uT2VFdU9Lai1yTEZUNHNDd04wM0hCaU81OTI4X01uMURnakNEVlVSYTJrU20xOVN1cnprM2ItZUtuejBfX2NFM2d0T2JvTzZHdHQ5TmVqZ0w4NXZuQTVOcQ?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-28T16:58:36.000Z",
+      "excerpt": "“土崖扔妻案”一审宣判，丈夫张某被判死刑，被害人家属：会继续跟进，“直到尘埃落定” Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.505757
+    },
+    {
+      "id": "76a0d9b783749d0d",
+      "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-28T21:09:39.000Z",
+      "author": "Reuters",
+      "excerpt": "The US is ⁠removing Chinese memory chipmaker CXMT from ⁠a Pentagon list of companies accused of aiding ⁠China’s military, handing one of Beijing’s leading chipmakers a victory just as Washington tries to tighten curbs on access to advanced technology.",
+      "section": "cn-news",
+      "rankScore": 0.483487
+    },
+    {
+      "id": "370abd59aa65b05a",
+      "title": "国际油价28日下跌",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9saDh6NU55QzVjVDJxZHRTN2stRVlkNTBZazI1bU5ubFpwYlQ2TjZLbXRqdWIzQTIteHJtNnlJSHNYMXNsREtKOXVQMXdiQjN2RXlmT202MDk1TjEyT3daTmpCWGFRZVRFZG5NN1lCWGFsdFNFYkVJTnZhWG9IQQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-28T21:00:28.000Z",
+      "excerpt": "国际油价28日下跌 新华网 国际油价短线下挫，美油逼近80美元，黄金白银齐跌 新浪财经 布伦特原油为何跌破90美元 供应过剩预期主导市场 中华网新闻 霍尔木兹海峡接连有船只遇袭，布油为何却跌破90美元？ 上海有色金属网 穆杰塔巴万万没料到，美军在第三国报复伊朗，国际油价突然下跌3% 搜狐网",
+      "section": "cn-news",
+      "rankScore": 0.48019
+    },
+    {
+      "id": "18e03b32614b7ea8",
+      "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-28T15:58:29.000Z",
+      "excerpt": "央视网消息(新闻联播)：今年以来，我国深入实施深海工程，感知深海、探索深海的装备越来越丰富，推动海洋资源开发能力同步提升。",
+      "section": "cn-news",
+      "rankScore": 0.47801
+    },
+    {
+      "id": "cbfa21a739736bda",
+      "title": "特朗普改口：可能对古巴发动更多军事打击；美国民主党人要求特朗普政府解释对古巴动武缘由",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zdS1QV0JzTkRwNlpIVHkzd1Z5dTFNdXF1V2sxLUVYMzI5emkzMjFfR3JSaGxpZ1QzWl9PWmVHSmRiZ2wyUzZRWkRnSUVscGxhNmxXUGFMTkdtNGZjd212NA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-28T15:57:27.000Z",
+      "excerpt": "特朗普改口：可能对古巴发动更多军事打击；美国民主党人要求特朗普政府解释对古巴动武缘由",
+      "section": "cn-news",
+      "rankScore": 0.477534
+    },
+    {
+      "id": "7758b4dd0ff80157",
+      "title": "破浪入海，奔赴人生下半场——专访香港艺人方力申",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756166.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-28T10:44:37.000Z",
+      "excerpt": "中新社香港12月28日电 题：破浪入海，奔赴人生下半场——专访香港艺人方力申",
+      "section": "cn-news",
+      "rankScore": 0.444199
+    },
+    {
+      "id": "0c51e9fd12ead068",
+      "title": "铁路今起实行新列车运行图丨早读四川",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmJyNUdaYWFHRlRWVHgxbXVRcUh1TE5Oa1VYNUY2S2Rwb3p4bUtNVjFabFR3V19QUnVzaFU3elpuQVN5SkRIcXRWSS1pVjFscmJUdmhNUmNLSXBiTV8ydnFBNDZoX1dZaDF0dDVPVU5iSzlpbzIxX1BOQl93dHdCMEJ1S3Nvb0p5eG4ydzFlaVJmeU9FRGpSNENWQ29VV2FIamU4cHNvZ1BRaVRCSmI1dTc5MkdSdktiSG1sazdOY1BHUG9yWHBmaDZyQ1N5SkYtSlkzUFlicng?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-28T20:05:15.000Z",
+      "excerpt": "铁路今起实行新列车运行图丨早读四川 新浪财经",
+      "section": "cn-news",
+      "rankScore": 0.394602
+    },
+    {
+      "id": "017388911e1890ad",
+      "title": "中國建商萬科處理境內債 陸媒：二次展期不順利",
+      "url": "https://www.cna.com.tw/news/acn/202612280314.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-28T14:28:54.000Z",
+      "excerpt": "（中央社台北28日電）經歷一年多單筆債務展期後，國際信評機構惠譽信評日前將中國大型住宅建商萬科公司長期發行人違約評等調降至RD（限制性違約）。萬科今晚公告表示為妥善處理境內債券，正積極研究解決方案。但陸媒報導，萬科二次展期不順利。",
+      "section": "cn-news",
+      "rankScore": 0.388146
+    },
+    {
+      "id": "1ebae84c31da51be",
+      "title": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界RX 是完全没问题的！ - IT之家",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3VtNjFPNHp4OERVLTc3dk1uY29nUGstOERITVRWQzMtdDl1MW9EWGdZU1k4aGlUTmN0V19XRlo5VllJaWR6NlNqUXM?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-28T14:12:48.000Z",
+      "excerpt": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界RX 是完全没问题的！ IT之家 【网通社快报】智界郭锐回应海口马拉松计时车起跑滞留：系工作人员不熟悉卡片钥匙操作方式 凤凰网汽车 智界 RX计时车起跑滞留，官方致歉将整改 汽车之家 两万人的起跑卡在一张卡片上，一句道歉补不上演练的缺口|海口马拉松|观察者网|组委会|智界RX|计时车_新浪新闻 新浪网 2026海口马拉松开跑 选手风采尽显 中华网新闻",
+      "section": "cn-news",
+      "rankScore": 0.381541
+    },
+    {
+      "id": "edfa9bf6643f5bc0",
+      "title": "在青河县感受边境小城的“热”雪沸腾",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-28T16:30:21.000Z",
+      "excerpt": "热雪新疆e起来·冰雪丝路向未来丨在青河县感受边境小城的“热”雪沸腾",
+      "section": "cn-life",
+      "rankScore": 0.656958
+    },
+    {
+      "id": "5a7b23991a922bce",
+      "title": "快递小哥当“社区体验官”，新就业群体从客人变主人｜讲堂视频",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yVWNNbWpNTjJOdVBaUkdhdG9YcWNCTG05aE1sX3RUN1RNRk54WEsyejVGTnFvNHZXOXl5NlJmbUNZVWtuWUhQbjZ4Nm9UTnQ3MTN3ZmhUbXoyUQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-28T21:06:00.000Z",
+      "excerpt": "快递小哥当“社区体验官”，新就业群体从客人变主人｜讲堂视频 上观",
+      "section": "cn-life",
+      "rankScore": 0.619941
+    },
+    {
+      "id": "76df2e5587b0a976",
+      "title": "优化工作机制强化科技赋能 不断提升财会监督工作质效",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAycW5hTTV3eS15NWpIVk1YclczY0F6eVpCMUd1UnBldjJvTmpkX0IwbzFaYVJGM1NZcldnSlVNMHlQQ09nV1R0LTQ3RjNCMzNlYkU4UjFHQW4wWUlPN3VGV0k3TnBydw?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-28T18:45:00.000Z",
+      "excerpt": "优化工作机制强化科技赋能 不断提升财会监督工作质效 中华人民共和国财政部",
+      "section": "cn-life",
+      "rankScore": 0.493213
+    },
+    {
+      "id": "4347861ecbc6215f",
+      "title": "昌吉州应急管理局公布4起安全生产违法行为典型案例",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GZnNjUTBGQTZPX2d3NHE1NFYyS3poNG1nbWtVSzZNWXBDbEc3NnZmZUo4VmZsNlBsandXY1dsdlVCOXRrbFB4VWk2bEFpYzV3d0tjN2FoZW90bzhHWkdBbXk5MVBDRkVfczhDNy1KNVRaUl9zMzhqU2lFX2xmc1E?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-28T16:01:00.000Z",
+      "excerpt": "昌吉州应急管理局公布4起安全生产违法行为典型案例 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.479172
+    },
+    {
+      "id": "032e9fcb873aca25",
+      "title": "新技术首发车型敢买吗？从投诉榜、召回数据和首批车风险分级看选购结论+FAQ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OSkh1TFozemdRelZvUFdlTDhxVUNNMWZpdGhKNXNGVGxNTnVLZ3lqM2w0Y0hBRk9TTTFDcmFwb3U1NTZVT25WWjg1QnFraXVHWHRWM0hTRHBRYmNrVi1r?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-28T20:08:51.000Z",
+      "excerpt": "新技术首发车型敢买吗？从投诉榜、召回数据和首批车风险分级看选购结论+FAQ 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.461661
+    },
+    {
+      "id": "af4b1a883a7617b9",
+      "title": "2026年刚果民主共和国邦迪布焦病毒疫情期间，孕产妇和新生儿的奥尔托埃博拉病毒感染情况",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91NTBtVDkxSDdHSjl1X1B2emVjWTNQYTI2dFlucUdydTJpbENpQXVtbkZ4aUQycWFxT216SzZ0TzZwcmI2ZHRVNy16UlpJOGZhR3JZOXRYanVSNU81Z09UTktKVVhxQkJsRVJZ?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-28T16:38:22.000Z",
+      "excerpt": "2026年刚果民主共和国邦迪布焦病毒疫情期间，孕产妇和新生儿的奥尔托埃博拉病毒感染情况 生物通",
+      "section": "cn-life",
+      "rankScore": 0.386103
+    },
+    {
+      "id": "1931832726075411",
+      "title": "2026教育答卷这样书写",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjd0hVS05UMTE5ejhwV3hqdGt2SVA5RFJIWFJZMTB3ZHVkUi1JRFF2bFBoLU9IY2s0Wm5SakV1MTkyWnpPLVB5eFhXclJrTUhKQjVFeklxcG1wS1ZRcXBOVw?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-28T19:10:00.000Z",
+      "excerpt": "2026教育答卷这样书写 光明网",
+      "section": "cn-life",
+      "rankScore": 0.377602
+    },
+    {
+      "id": "c723e2deb801f882",
+      "title": "他用《西游记》告诉你，什么是真正的智能",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5abGlRWkl3LVg1cHhkZ2xnNjl1VWo3Rmp3anRsYUFoZzItMWpEOXpidWtkRF8wX0ZoRGJUalVmd0VHYVhqVzZvMEtUeF9tWmliMmVLRkQweS1VV3o3NENRb3U2Q0k2UlB6RGFMQXFLNzV5b3M?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-28T17:57:53.000Z",
+      "excerpt": "他用《西游记》告诉你，什么是真正的智能 文学城",
+      "section": "cn-life",
+      "rankScore": 0.296177
+    }
+  ],
+  "warnings": []
+}
