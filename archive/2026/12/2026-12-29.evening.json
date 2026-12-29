@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-29",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-29T19:53:48.483Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "39f6c9d081d48f42",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-29T19:53:48.483Z",
+      "score": 1875,
+      "excerpt": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "section": "tech",
+      "rankScore": 1.02
+    },
+    {
+      "id": "93e052fd8704d8c3",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "score": 1165,
+      "author": "acossta",
+      "excerpt": "1165 points · 609 comments · https://news.ycombinator.com/item?id=51104011",
+      "section": "tech",
+      "rankScore": 0.981586
+    },
+    {
+      "id": "547a57a16cd37041",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "hn-front",
+      "publishedAt": "2026-12-29T14:26:54.000Z",
+      "score": 722,
+      "author": "mudil",
+      "excerpt": "722 points · 315 comments · https://news.ycombinator.com/item?id=51104148",
+      "section": "tech",
+      "rankScore": 0.936053
+    },
+    {
+      "id": "4016c405933d6189",
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-29T17:59:41.000Z",
+      "author": "mjcachon.com via LolPython",
+      "section": "tech",
+      "rankScore": 0.629514
+    },
+    {
+      "id": "3b3bf7671a0d78d8",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-29T18:10:01.000Z",
+      "author": "Jennifer Ouellette",
+      "excerpt": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "section": "tech",
+      "rankScore": 0.455403
+    },
+    {
+      "id": "3e718b313631f2ae",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "verge",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "author": "Sheena Vasani",
+      "excerpt": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy.",
+      "section": "tech",
+      "rankScore": 0.422064
+    },
+    {
+      "id": "3052b8aaf55f6ec9",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "author": "News from Google Team",
+      "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "section": "ai",
+      "rankScore": 0.560091
+    },
+    {
+      "id": "6f487f3c94e0d0fe",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "google-ai",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "author": "News from Google Team",
+      "excerpt": "Here are Google’s latest AI updates from December 2026",
+      "section": "ai",
+      "rankScore": 0.560091
+    },
+    {
+      "id": "55288cb3c82895db",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "section": "ai",
+      "rankScore": 0.347561
+    },
+    {
+      "id": "a5a3fd87c50978ba",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-29T19:53:48.483Z",
+      "excerpt": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "997d286b9980731f",
+      "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+      "url": "https://www.solidot.org/story?sid=86292",
+      "source": "solidot",
+      "publishedAt": "2026-12-29T16:00:01.000Z",
+      "excerpt": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。",
+      "section": "cn-tech",
+      "rankScore": 0.647538
+    },
+    {
+      "id": "83ad80b0c7126af3",
+      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
+      "url": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-29T17:15:11.000Z",
+      "author": "康悦Rita",
+      "section": "cn-tech",
+      "rankScore": 0.624464
+    },
+    {
+      "id": "14e585b77fea3304",
+      "title": "纸质书在 AI 时代送都没人要了吧",
+      "url": "https://www.v2ex.com/t/1268555",
+      "source": "v2ex",
+      "publishedAt": "2026-12-29T09:41:12.000Z",
+      "score": 30,
+      "author": "nomisk",
+      "excerpt": "不如买个订阅",
+      "section": "cn-tech",
+      "rankScore": 0.610454
+    },
+    {
+      "id": "39e8bbd07399217a",
+      "title": "只专精一门技术的时代结束了，AI比你学得更快，Wolfram劝年轻人：照需求写代码的程序员正被替代",
+      "url": "https://www.36kr.com/p/4133249729996293",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-29T13:05:09.000Z",
+      "author": "AI科技大本营",
+      "section": "cn-tech",
+      "rankScore": 0.454861
+    },
+    {
+      "id": "92a21ddd61d9fa7a",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-29T16:11:48.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.",
+      "section": "security",
+      "rankScore": 0.594282
+    },
+    {
+      "id": "3fac62368185ea9d",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-29T16:07:53.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.",
+      "section": "security",
+      "rankScore": 0.592417
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
