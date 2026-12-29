@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-29",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-29T04:23:51.314Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "5e13585e8c531ee1",
+      "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+      "url": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-29T00:27:11.000Z",
+      "excerpt": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
+      "section": "news",
+      "rankScore": 0.761109
+    },
+    {
+      "id": "c84e390570dbac0f",
+      "title": "关于美国对古巴的军事打击，你需要了解些什么",
+      "url": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-29T03:08:54.000Z",
+      "author": "CLAIRE MOSES,VICTOR MATHER",
+      "excerpt": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
+      "section": "news",
+      "rankScore": 0.747097
+    },
+    {
+      "id": "1a377f52023d2c8f",
+      "title": "习近平变了：越来越不愿容忍不同的声音，也越来越自信",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261228-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%98%E4%BA%86-%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%B8%8D%E6%84%BF%E5%AE%B9%E5%BF%8D%E4%B8%8D%E5%90%8C%E7%9A%84%E5%A3%B0%E9%9F%B3%EF%BC%8C%E4%B9%9F%E8%B6%8A%E6%9D%A5%E8%B6%8A%E8%87%AA%E4%BF%A1",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-28T23:19:08.000Z",
+      "author": "阿曼亭",
+      "excerpt": "法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？",
+      "section": "news",
+      "rankScore": 0.615355
+    },
+    {
+      "id": "a0264f73fb6be5ee",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-29T00:08:40.000Z",
+      "excerpt": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "section": "news",
+      "rankScore": 0.566203
+    },
+    {
+      "id": "281c3bf9e585cd9a",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-29T03:57:13.000Z",
+      "excerpt": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "section": "news",
+      "rankScore": 0.55408
+    },
+    {
+      "id": "b8b8a90ff09321dd",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-29T03:55:55.000Z",
+      "author": "Cait Kelly and Australian Associated Press",
+      "excerpt": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone.",
+      "section": "news",
+      "rankScore": 0.553791
+    },
+    {
+      "id": "c641068f43bbbd2a",
+      "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-29T03:03:12.000Z",
+      "author": "Charlie Smart",
+      "excerpt": "Two planes were especially close to the Cuban capital, according to the data.",
+      "section": "news",
+      "rankScore": 0.542077
+    },
+    {
+      "id": "1df0180a314bfef0",
+      "title": "The six leaders running Cuba",
+      "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-29T02:22:58.000Z",
+      "excerpt": "Communist regime’s complex power structure has hampered negotiations with the US",
+      "section": "news",
+      "rankScore": 0.466494
+    },
+    {
+      "id": "2ef5b89ff86e668b",
+      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+      "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-29T01:09:43.000Z",
+      "author": "Tiffany Hsu and Christopher Smith",
+      "excerpt": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+      "section": "news",
+      "rankScore": 0.452251
+    },
+    {
+      "id": "0d8253b6dcb5aa41",
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "source": "npr-news",
+      "publishedAt": "2026-12-28T21:59:07.000Z",
+      "author": "Carrie Kahn",
+      "excerpt": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "section": "news",
+      "rankScore": 0.41519
+    },
+    {
+      "id": "1d19105462204fdd",
+      "title": "一财主播说|普京确认导弹误入芬兰领空并道歉: 非蓄意！想拦截已来不及 会彻查",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95WFBkdEJvNi1SemoxTFItbUlfS3dnOXk2czJoOGNybVNiWnpYSzF3ZVJUdFhDMXdtSnhwWFM3Mi1HZHA5QkptTzdSbkR3WXFJUGc?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-29T03:36:08.000Z",
+      "excerpt": "一财主播说|普京确认导弹误入芬兰领空并道歉: 非蓄意！想拦截已来不及 会彻查 第一财经 普京确认俄导弹飞入芬兰与斯图布通话说明技术故障 新浪财经_金融信息服务商 给俄罗斯上眼药？芬兰战斗机击落巡航导弹，外媒：俄战略核轰投射 凤凰网 芬兰总统与乌克兰总统通话 讨论俄巡航导弹事件 搜狐网 芬兰突发导弹事件，北约急忙定性都怪俄罗斯，闭口不提第五条款 腾讯新闻",
+      "section": "news",
+      "rankScore": 0.412046
+    },
+    {
+      "id": "9efc0e7c747a6288",
+      "title": "世卫组织警告东地中海区域卫生资金短缺威胁民众生命",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143421",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "excerpt": "世界卫生组织周一表示，东地中海地区日益加剧的资金危机正迫使医疗机构关闭或缩减服务，导致民众无法获得基本医疗护理，并削弱疾病监测和紧急情况应对能力。",
+      "section": "news",
+      "rankScore": 0.384036
+    },
+    {
+      "id": "75e26e8db609e990",
+      "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-29T03:40:06.000Z",
+      "excerpt": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
+      "section": "cn-news",
+      "rankScore": 0.825415
+    },
+    {
+      "id": "d587653f29bb253c",
+      "title": "“大陆是最好的出口市场”——走访台湾台东果农",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-29T04:02:21.000Z",
+      "excerpt": "新华社台北12月28日电#8195;题：“大陆是最好的出口市场”——走访台湾台东果农",
+      "section": "cn-news",
+      "rankScore": 0.763429
+    },
+    {
+      "id": "9ce113180d9f685d",
+      "title": "从出海追光到太空造星：浙商书写全球化新叙事",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756493.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-29T04:18:32.000Z",
+      "excerpt": "中新网杭州12月29日电 (奚金燕)全球最好的太阳能资源，大量集中在非洲。这片赤道横贯的大陆，年均日照超过3000小时，阳光几乎是取之不尽的馈赠。然而，资源富集与能源基础设施短缺长期并存，恰恰为嗅觉敏锐的追光者留出了巨大的想象空间。",
+      "section": "cn-news",
+      "rankScore": 0.62867
+    },
+    {
+      "id": "8e2f3c17fe6ce99d",
+      "title": "边界智控完成超亿元B+轮融资，将杭州落地首个生产基地",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vVlV0S2tUZXNPZ3hNTHdUeUo1dk1IR1lrd1M2a2JnZy0tTFZITzJoQlRGcjJPNFNrQXlHR3ZIbk1fb1BhczEzMTdLN0cyY0dMTFVJckU3Mlc?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-29T03:12:54.000Z",
+      "excerpt": "边界智控完成超亿元B+轮融资，将杭州落地首个生产基地 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.612261
+    },
+    {
+      "id": "09bcf006b8029cef",
+      "title": "从胃炎到胃癌，仅需要4步！3个伤胃最狠的习惯，你可能天天在做",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93TDByRm1Gb2p2V2x4TmxJeDNLRXpnb3BPS2xmcURiRmIwQy1Qc0s4cUJLeENFU09KcjZhYlNWclRrbXZSX1hyT1BHc0ZDT1pXaS1UMmRQSWl5M2o5YkJjYw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-29T03:03:26.000Z",
+      "excerpt": "从胃炎到胃癌，仅需要4步！3个伤胃最狠的习惯，你可能天天在做",
+      "section": "cn-news",
+      "rankScore": 0.609895
+    },
+    {
+      "id": "6dc16d0ea59d0c9d",
+      "title": "李强会见缅甸总统敏昂莱",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVHN2SUJkcXpCMi1KY3MtY0t3MmwwZmxzU09udUs5aktFeHJZMkxZa0lNTHdIOGhrQ0QwbGE4YjV5SzlldlU0bnVRODN6R29TQllfMFBKV3FqaVBydmpJbTFoai1QWS1YZ3VrVnBob0FOWWJZUnNr?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-29T03:59:55.000Z",
+      "excerpt": "李强会见缅甸总统敏昂莱 新华网 总台纪录片《共赴新澜湄》：讲好“金色样板”故事 央视网 李强出席澜沧江—湄公河合作第五次领导人会议 中国共产党新闻网 缅甸总统为何半年两度访华 寻求经济复苏与安全治理支持 中华军事 全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年 昆明信息港",
+      "section": "cn-news",
+      "rankScore": 0.55468
+    },
+    {
+      "id": "a04e1bed7ec19a6c",
+      "title": "中國公布關稅調整方案 2027年ECFA繼續實施",
+      "url": "https://www.cna.com.tw/news/acn/202612290069.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-29T03:18:55.000Z",
+      "excerpt": "（中央社記者呂佳蓉台北29日電）中國國務院關稅稅則委員會28日公布「2027年關稅調整方案」，從明年1月1日起，對936項商品實施低於最惠國稅率的進口暫定稅率。海峽兩岸經濟合作架構協議（ECFA）仍列入協定稅率實施範圍，部分早收清單商品明年續享零關稅。",
+      "section": "cn-news",
+      "rankScore": 0.545569
+    },
+    {
+      "id": "cd8e9401ad589de2",
+      "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-29T03:34:46.000Z",
+      "author": "Carol Yang",
+      "excerpt": "Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law.",
+      "section": "cn-news",
+      "rankScore": 0.480455
+    },
+    {
+      "id": "fbd6326bda9df24a",
+      "title": "中际旭创获融资资金买入近10亿元丨资金流向日报",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84UVJqNGI2c2dMNlhQMEhkMGUzakZuWmVjanVJV3M2WkxQcUREclFMV09tcVcwZk5ILXNmckJzM1JxWkFmQzhpcng2TEVocG1pel92dExja3lvaVNZRjlITWQwdFltZw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-29T03:01:46.000Z",
+      "excerpt": "中际旭创获融资资金买入近10亿元丨资金流向日报 东方财富 这些股票，融资客逆势加仓 同花顺财经 融资资金出逃股曝光（附名单） 凤凰网 中际旭创：12月25日融券卖出1.99万股，融资融券余额162.23亿元 搜狐网 中际旭创上周获融资资金买入99.36亿元丨资金流向周报 网易新闻客户端",
+      "section": "cn-news",
+      "rankScore": 0.474038
+    },
+    {
+      "id": "7e3831faeadd037f",
+      "title": "2027贺岁档电影片单在京发布",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52eWc1N0M0Tk82SEt1VzA1V29hQTJGRnlTdDdibllkanpOZ1NZYXhITER2bWVHajItcElvZGdKSm5UdlNJVFpkMWptV2dpTmp4VDFRdmxCdVBLajBIanFTUzdhcE1tdV9STTRXbHVHZjRJMEU1?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-29T02:53:10.000Z",
+      "excerpt": "2027贺岁档电影片单在京发布 日照新闻网 跨年观影不纠结，这份片单请收好！ 新浪财经_金融信息服务商 迎新消费热潮涌动 节前市场购销两旺 央视网 光影迎新春！2026贺岁档2027元旦档电影片单发布 搜狐网 国产贺岁片走过近30年，中国电影如何迎接2027年开门红？ 每日经济新闻",
+      "section": "cn-news",
+      "rankScore": 0.404885
+    },
+    {
+      "id": "d39ef90fabcc3108",
+      "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-29T04:05:27.000Z",
+      "excerpt": "这个冬天，多地气温接连探底。但寒冷挡不住流动的“鲜”，一张跨越南北的农产品供应网络依然奔流不息，为冬日餐桌带来丰富口味。冬季南北温差拉大，当北方气温降到零下，餐桌靠什么不断档？",
+      "section": "cn-life",
+      "rankScore": 0.833865
+    },
+    {
+      "id": "83cc1a568392ae4e",
+      "title": "2027年日历为何与2021年“一模一样”？",
+      "url": "https://www.chinanews.com.cn/life/2026/12-29/10756486.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-29T03:56:57.000Z",
+      "excerpt": "元旦临近，有网友发现：2027年的公历日期、星期排布，居然和2021年一模一样，直接“复刻”。为什么隔上几年，公历日历就会重复呢？",
+      "section": "cn-life",
+      "rankScore": 0.692526
+    },
+    {
+      "id": "c2a7da186f2b64d1",
+      "title": "‌今年新建2002个 新疆新就业群体友好场景累计达2.56万个 - https://www.tlfw.net/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1VGdUQS1JMVRmSHNyUHVHZXNwNzR3OHJ5bjdtMlFXeUY3RFRSTm9zT1RlWUx3WFAySEI5UmI5REZzTFJnampLM1kxWVlOQTE3QmJvaGZvcFlSQ2JhdEVzU0N3Y2o?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-29T04:14:45.000Z",
+      "excerpt": "‌今年新建2002个 新疆新就业群体友好场景累计达2.56万个 https://www.tlfw.net/",
+      "section": "cn-life",
+      "rankScore": 0.627724
+    },
+    {
+      "id": "b5a9eb267296579b",
+      "title": "西藏那曲市巴青县发生3.1级地震，震源深度10千米",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdmxjcU42cHVVUGZQM19MVTllZU82eTItdF9YdDBrcEVCWXlBaUZEanZTazFuVVY0NmxwS2s4OWQ2R21aTVFFLXZYYnJwck5yRXoxTFVkOEFXNEVqOGh0X2NwZDdrZ05KUHI4OFVuWThsZldsSlU4Tg?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-29T03:52:12.000Z",
+      "excerpt": "西藏那曲市巴青县发生3.1级地震，震源深度10千米 央视网",
+      "section": "cn-life",
+      "rankScore": 0.622086
+    },
+    {
+      "id": "11af174fe769f3fd",
+      "title": "雄安，纳入全国试点城市！",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YS2hFdnZ2c3lGd1BPU0E1Y2hEYXEzZGc2QzBEUUgtWXVhb0hhV0xXTFllVldVOVNicVNVdE9JUWtlTVREd1h0N0ZwVHI4TmRWNFdjYmVhUElISWJMOElYMkZDY1g2NkxEcnNzY3ZxZlNxVUpfWFIwR1VFRVBBbTA?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-29T04:18:03.000Z",
+      "excerpt": "雄安，纳入全国试点城市！ 中国雄安官网",
+      "section": "cn-life",
+      "rankScore": 0.55871
+    },
+    {
+      "id": "a36b80cba2d73642",
+      "title": "2026 年中国召回 1,080 万辆，比去年多近 400 万，特斯拉占一半",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzTFZTNU1CeDN0bDVoZUJQV1J0ZzRxZ1BnQVQ3SzZzRnJBRHpXZjFWak55VXhYYk1QZGdFeHR4LVJtNXJob0pvTUtLTGpWWkFBM09qblhrQlRrakVIVnNaNS1qMXR0VkVZNGhHVFFLMzFzLUk?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-29T02:16:54.000Z",
+      "excerpt": "2026 年中国召回 1,080 万辆，比去年多近 400 万，特斯拉占一半 中华网财经",
+      "section": "cn-life",
+      "rankScore": 0.465314
+    },
+    {
+      "id": "3dc21afe17132bc0",
+      "title": "从斑马鱼到小鼠，科纽斯CNS情绪鱼油抗衰老研究取得新进展 - TOM",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wbThDSEJKeWFwcUloN0dQSGpZcXc0SXREV2xZZEs1X3NyNkIyNjJ3UTlIZ3Q4Qmc5eHNMTnZnRTYxaHk1QnVyLUl6bEpSM0lhTXQyTFVB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-29T02:11:00.000Z",
+      "excerpt": "从斑马鱼到小鼠，科纽斯CNS情绪鱼油抗衰老研究取得新进展 TOM",
+      "section": "cn-life",
+      "rankScore": 0.464167
+    },
+    {
+      "id": "ffd97cc9d7764cd5",
+      "title": "《创设促进人口战略目标实现的学校文化倡议》在天津大学发布",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92SkFKLTBrRFBfQUJGSGhmREY5YUdZUjBhMzlScDVnRnhJS3h1cWxLa3NPWGhyUDhwVXZ4TzhfNVNoTlFZYy1Wcy1MU3duNURKSndJYjNtSmRfRjl1dmo5UVBuZXVJbXpmSlE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-29T03:41:00.000Z",
+      "excerpt": "《创设促进人口战略目标实现的学校文化倡议》在天津大学发布 中国教育在线",
+      "section": "cn-life",
+      "rankScore": 0.412857
+    }
+  ],
+  "warnings": []
+}
