@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-29",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-29T18:46:07.323Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "0ae60eb812344d0d",
+      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+      "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-29T14:28:49.000Z",
+      "excerpt": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
+      "section": "news",
+      "rankScore": 0.681658
+    },
+    {
+      "id": "d83a014c2b6808c0",
+      "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+      "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-29T13:59:03.000Z",
+      "excerpt": "貝安德稱，英國政府尚未看到足以證明美國採取軍事行動有正當理由的證據。",
+      "section": "news",
+      "rankScore": 0.66334
+    },
+    {
+      "id": "7dc52eed528de798",
+      "title": "世界上最后几个共产主义国家",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%90%8E%E5%87%A0%E4%B8%AA%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%9B%BD%E5%AE%B6",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-29T17:12:41.000Z",
+      "author": "古莉",
+      "excerpt": "法新社12月28日巴黎讯：除古巴外（美国周一对该国发动了袭击），全球尚有四个共产主义国家：中国、老挝、越南和朝鲜。",
+      "section": "news",
+      "rankScore": 0.652083
+    },
+    {
+      "id": "c7ccafed16ff27db",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-29T18:33:55.000Z",
+      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "section": "news",
+      "rankScore": 0.624367
+    },
+    {
+      "id": "c837316195da4e6d",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-29T17:54:00.000Z",
+      "excerpt": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "section": "news",
+      "rankScore": 0.605944
+    },
+    {
+      "id": "d2b6c56c7d8df544",
+      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-29T18:36:36.000Z",
+      "author": "The New York Times",
+      "excerpt": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+      "section": "news",
+      "rankScore": 0.556094
+    },
+    {
+      "id": "c4af2fc756e6dd2b",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-29T17:22:00.000Z",
+      "author": "Keely Aouga",
+      "excerpt": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading,…",
+      "section": "news",
+      "rankScore": 0.525488
+    },
+    {
+      "id": "697869b88c53aa1c",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-29T17:04:51.000Z",
+      "excerpt": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+      "section": "news",
+      "rankScore": 0.518452
+    },
+    {
+      "id": "751ec216ffddb68c",
+      "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
+      "url": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-29T18:44:40.000Z",
+      "author": "M. Gessen",
+      "excerpt": "Sisterhood is powerful.",
+      "section": "news",
+      "rankScore": 0.489478
+    },
+    {
+      "id": "86a5c77531327567",
+      "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-29T18:00:09.000Z",
+      "excerpt": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+      "section": "news",
+      "rankScore": 0.473497
+    },
+    {
+      "id": "72534f583eb5ec4e",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "source": "npr-news",
+      "publishedAt": "2026-12-29T17:36:55.000Z",
+      "author": "The Associated Press",
+      "excerpt": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "section": "news",
+      "rankScore": 0.465157
+    },
+    {
+      "id": "8a0ae11d496b2335",
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "excerpt": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+      "section": "news",
+      "rankScore": 0.295039
+    },
+    {
+      "id": "4f7ea47b6df2018a",
+      "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-29T16:35:55.000Z",
+      "excerpt": "新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案",
+      "section": "cn-news",
+      "rankScore": 0.696551
+    },
+    {
+      "id": "a815d0e0d6ef53a9",
+      "title": "细节里有温度 2026我们这样走过",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-29T16:34:04.000Z",
+      "excerpt": "财经老王丨细节里有温度 2026我们这样走过",
+      "section": "cn-news",
+      "rankScore": 0.569051
+    },
+    {
+      "id": "dc28391c80f4fe5b",
+      "title": "单抗类生物药首次全国集采 临床主流产品普遍中选",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756763.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-29T10:31:46.000Z",
+      "excerpt": "新华社合肥12月29日电(记者彭韵佳、谭鑫)单抗类生物药首次全国集采12月29日在安徽合肥开标，8个单抗类注射剂品种全部采购成功。全国共7000余家医药机构参与，采购需求量1460多万支，25家企业的50个产品投标，24家企业的45个产品拟中选。",
+      "section": "cn-news",
+      "rankScore": 0.535781
+    },
+    {
+      "id": "ceb34a7b89d807d1",
+      "title": "普京与古巴国家主席通话，就“美国违反国际法准则的行为”表明原则立场",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tY3NTcFg2SmVleDQtdDF6UWg5RUd4bmltTE1aby11eDBwd2ctNUhUeWhxY0JxTm9QOWVKWVE1MWV4TmxFbWRkbEcxa2Y3eWlwU0c3dVFid1o?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-29T14:50:43.000Z",
+      "excerpt": "普京与古巴国家主席通话，就“美国违反国际法准则的行为”表明原则立场 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.521351
+    },
+    {
+      "id": "5ea6843a76a2af85",
+      "title": "中国航天装置艺术展展现艺术与科技交融之美",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmdSUFExbUlLTmZ4cU9sbng4T0FzMDJpNVNmWVVGSlZLazJiVlZkN3ZFdUNDV3ZYWDVQbUxySlgxZ0JBVk1iTjFZNFE5YjFGdi0zS05xbU9VaFNzSEdxa05nbF9JQThiSUtWbkF4dEU3bFhMdTV3TDJZRm5YV0RWMUxuWQ?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-29T16:44:38.000Z",
+      "excerpt": "中国航天装置艺术展展现艺术与科技交融之美 新华网",
+      "section": "cn-news",
+      "rankScore": 0.510158
+    },
+    {
+      "id": "e3478bc5611de024",
+      "title": "2027年“两新”政策出炉！（附消费品以旧换新补助标准）",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sTHc2WVhkUzdYZGFlMEhLX0JSQlNrV19KM2IwcmhXRDBZTjNsVVd0eHA3MGcyN1YtczNhOS1pX21ENHk5Rkp4T2pxZHF6empOUE9UdUozUEFSa0NGSmctag?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-29T13:37:07.000Z",
+      "excerpt": "2027年“两新”政策出炉！（附消费品以旧换新补助标准）",
+      "section": "cn-news",
+      "rankScore": 0.487382
+    },
+    {
+      "id": "90f653027d2c06dd",
+      "title": "四季度以来宽基ETF累计净流入突破万亿元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51cDNxMEZfYVQ1R09KSHRIeEd2bnU0YThla2hpMV9sUFVXMTVXeVlEcHBmRmhVck1DVW1IdkFCejRURW5XQldLdlh0RlV1dmtVNHRLWXBXVTBPM1ZvZTVscFVicHlCQQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-29T18:06:58.000Z",
+      "excerpt": "四季度以来宽基ETF累计净流入突破万亿元 东方财富 稳市机制持续发力 本轮借道ETF入市资金已逾万亿 新浪网 这个方向，资金大幅涌入 同花顺财经 【ETF观察】12月28日宽基指数ETF净流入204.76亿元 搜狐网 大机构已出资多少？宽基ETF净流入1.3万亿已回补七成，成本约在3708点 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.475944
+    },
+    {
+      "id": "7e60f79fb6007307",
+      "title": "王毅譴責美襲古巴同時讚中美關係 歐媒關注北京立場",
+      "url": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-29T15:00:56.000Z",
+      "excerpt": "（中央社台北29日電）中國外交部長王毅今天譴責美國任意對古巴動武，但同時說今年是中美關係史上「歷史性、標誌性」的年分。英、德、法媒體都在報導中關注北京立場，認為中國既譴責動武，也穩住對美關係。",
+      "section": "cn-news",
+      "rankScore": 0.467615
+    },
+    {
+      "id": "44e213e9c735456b",
+      "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wQ2g1N3k5aER5LXd3OE1XV2dJM3AtYlBhdjdCQnNiWU9lZGNRZUZOOGxlTzZxME5OcWFVU1Y3eFJfY1R2ZWpxSmc4aWcwZlZDZDFBQmZ4c3Y1ZFlJWHRXSWtGRVp5V29ZYUxJVTFsenZCSmczQWpfX1lhaFc0QQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-29T17:04:29.000Z",
+      "excerpt": "中方在联合国安理会强烈谴责美国军事打击古巴 新华网 特朗普选择有限度空袭古巴，但下一步行动仍不明朗 BBC 联合国紧急公开会上，中方强烈谴责！ 凤凰网 英国首相：不支持美国对古巴军事行动 ThePaper.cn 古巴驻华大使白诗德：美国不能孤立古巴，也不能在经济上把古巴扼杀 观察者网",
+      "section": "cn-news",
+      "rankScore": 0.388727
+    },
+    {
+      "id": "adb3d2f3a2150799",
+      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-29T14:00:15.000Z",
+      "author": "Li Hang",
+      "excerpt": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian channels rather than direct military involvement, according to analysts.",
+      "section": "cn-news",
+      "rankScore": 0.387379
+    },
+    {
+      "id": "f2baf907c8aec4c3",
+      "title": "这样的“保险”很有风险！警惕几类骗局→",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-29T17:40:01.000Z",
+      "excerpt": "今日，中国保险行业协会发布关于警惕冒用保险机构及从业人员名义开展非法金融活动的风险提示。",
+      "section": "cn-life",
+      "rankScore": 0.79932
+    },
+    {
+      "id": "a1d747316968f368",
+      "title": "蔚来推送追尾碰撞预警及避让辅助功能，主动安全从被动防御迈向主动避险",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T1AyQ0lVOUVodm9QMXNmYlk2TXA1blRqOWtDNDhZVkVvQ2FmUFNQb3pjVG5fejN0N1k1bVhiWnFtZkNvWEt5bDlsdS1DNnJ1UUtOTnRNSjBNMDQ?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-29T17:46:11.000Z",
+      "excerpt": "蔚来推送追尾碰撞预警及避让辅助功能，主动安全从被动防御迈向主动避险 网通社汽车",
+      "section": "cn-life",
+      "rankScore": 0.602336
+    },
+    {
+      "id": "76393bd2dafc3089",
+      "title": "和AI协作 新就业形态劳动者在江苏宿迁转型",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RazQteFMzajRMbDJOSTdNSk1hb1FTSzEwNjgwOHcwLXRudzlSaGRnb2V5MldIdW15cHA3NVduS2x4eWR4SW9NZmhXQWR0ei11dlA5bUVwdTc4VTBHTmhFS25BOE9xZ2NjU0FmSkVUbnQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-29T14:49:59.000Z",
+      "excerpt": "和AI协作 新就业形态劳动者在江苏宿迁转型 中国科技网",
+      "section": "cn-life",
+      "rankScore": 0.521013
+    },
+    {
+      "id": "04c1b6a5bad9bdf5",
+      "title": "铂智三X泊车软件召回：免费升级怎么核验",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNmZwcFNyTkU0SldjU2R0Nkk3cUZ2UTREblJrZjZJMUEwTkFhT2R3cVI4RTVmdjJuSkRVZVRrbVNGekNZQW9pMjV3a0twN2lCSHdiY3V5Ml9tdlU?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-29T18:36:43.000Z",
+      "excerpt": "铂智三X泊车软件召回：免费升级怎么核验 汽车之家",
+      "section": "cn-life",
+      "rankScore": 0.486624
+    },
+    {
+      "id": "a804d26d52fdce02",
+      "title": "应急管理部党委理论学习中心组 举行集体学习",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ3BmYnV5RDFlakV2OUNuT2R3QnczN0dNaDlQSS1XR2E3el9LS1MyUWNxTFp1amh6MWFDRW1RUEswREVkUWwzb0ZlUS1Vczg1T05rU3UzdEhLTHRNUFlnVGNqMFR0ZEVJQWF6LVZoaHQ1ZFJZZ1pNVTB5bEIyRm1uMnBn?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-29T14:27:00.000Z",
+      "excerpt": "应急管理部党委理论学习中心组 举行集体学习 国家矿山安全监察局",
+      "section": "cn-life",
+      "rankScore": 0.453694
+    },
+    {
+      "id": "048bf570808c8d33",
+      "title": "TNFAIP3介导ARRDC3的K48连接型泛素化降解抑制线粒体ROS–铁死亡依赖性细胞衰老促进甲状腺癌转移的机制研究",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWmZTdVRtNTZOUUNjWlotZUhxUy1od2dRZjJJME1RYVl6UURYYW9EbkRQdnZIV1haRmQtZm1XdWdBNzlLX24xR1VTT2JkTFJNb1lJekpDVDgyeC12OGZIQkxtN1FJT29pZWlB?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-29T16:19:54.000Z",
+      "excerpt": "TNFAIP3介导ARRDC3的K48连接型泛素化降解抑制线粒体ROS–铁死亡依赖性细胞衰老促进甲状腺癌转移的机制研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.43751
+    },
+    {
+      "id": "2fef80109577c5fc",
+      "title": "青海省全面普及中小学人工智能通识教育",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tSmZteTFFODNJTjh6cy00MVpiSEwyS19rNGNvdXEwWFFFZlNsTGZGYUJLNTdpMGVCcWVxY3FCWnZwNUx4eEdaVU81WVpTdTZ4NkNGbk1fbU80OFlRWmdpdnlIV0dSUWFDeEdJMjJJTTJ0emhG?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-29T14:56:11.000Z",
+      "excerpt": "青海省全面普及中小学人工智能通识教育 青海新闻网",
+      "section": "cn-life",
+      "rankScore": 0.34925
+    },
+    {
+      "id": "f5fa68889b61e8a8",
+      "title": "俄国爆疫情 单周病例破110万 564所学校停课",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95Y3BKdDN6NXhyeVJRUmFEQ0hnbEZiYnpOeHl6NXBxRW4zQmNSczRFanpMWUtLbm03NmlZNkU0azJsTHFDTER1b20xSWVOcEpBSG9QaHpIZjFYNW5GU2lwdkYzem5SQQ?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-29T15:42:38.000Z",
+      "excerpt": "俄国爆疫情 单周病例破110万 564所学校停课 焦点新闻",
+      "section": "cn-life",
+      "rankScore": 0.302952
+    }
+  ],
+  "warnings": [
+    "source \"gn-world-zh\" failed: Error: HTTP 429"
+  ]
+}
