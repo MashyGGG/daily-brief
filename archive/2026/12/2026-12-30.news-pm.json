@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-30",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-30T18:24:21.957Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "6439e5484e444bea",
+      "title": "法国气象局警告冬季风暴来袭，新年期间多地将遭遇强风和降水，铁路交通受阻",
+      "url": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20261230-%E6%B3%95%E5%9B%BD%E6%B0%94%E8%B1%A1%E5%B1%80%E8%AD%A6%E5%91%8A%E5%86%AC%E5%AD%A3%E9%A3%8E%E6%9A%B4%E6%9D%A5%E8%A2%AD%EF%BC%8C%E6%96%B0%E5%B9%B4%E6%9C%9F%E9%97%B4%E5%A4%9A%E5%9C%B0%E5%B0%86%E9%81%AD%E9%81%87%E5%BC%BA%E9%A3%8E%E5%92%8C%E9%99%8D%E6%B0%B4%EF%BC%8C%E9%93%81%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%8F%97%E9%98%BB",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-30T18:20:25.000Z",
+      "author": "左依",
+      "excerpt": "法国气象局周三（12月30日）警告称，风暴“埃里克”（Eric）将至，预计本周五，法国多地将遭遇强风和降水天气，导致部分列车停运，多地传统的新年冬泳活动也被迫取消。",
+      "section": "news",
+      "rankScore": 0.697975
+    },
+    {
+      "id": "36772149f8a8f6b4",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-30T18:02:06.000Z",
+      "excerpt": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "section": "news",
+      "rankScore": 0.619723
+    },
+    {
+      "id": "4d32261caae30770",
+      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-30T18:08:23.000Z",
+      "author": "Anna Bawden and Denis Campbell",
+      "excerpt": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian…",
+      "section": "news",
+      "rankScore": 0.553443
+    },
+    {
+      "id": "8614283f9f3d83a0",
+      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-30T17:42:11.000Z",
+      "excerpt": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+      "section": "news",
+      "rankScore": 0.542694
+    },
+    {
+      "id": "afe63be6d27737d7",
+      "title": "「極度失望」還是「充滿期待」：美國民眾如何看待轟炸古巴？",
+      "url": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-30T10:13:04.000Z",
+      "excerpt": "部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。",
+      "section": "news",
+      "rankScore": 0.537662
+    },
+    {
+      "id": "2ca2c385e092339b",
+      "title": "Long Before Castro, Dictators Ruled Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-30T16:39:10.000Z",
+      "author": "Ephrat Livni",
+      "excerpt": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
+      "section": "news",
+      "rankScore": 0.516841
+    },
+    {
+      "id": "ed668a78a41044c3",
+      "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+      "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-30T18:18:42.000Z",
+      "author": "Erin McCann",
+      "excerpt": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+      "section": "news",
+      "rankScore": 0.487966
+    },
+    {
+      "id": "f2030c135e980bb2",
+      "title": "Cuba’s ‘reopening’ trade is not for the faint of heart",
+      "url": "https://www.ft.com/content/63a2e1ad-1f5b-4ed8-b84a-5360de71f20b?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-30T17:41:05.000Z",
+      "excerpt": "Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year",
+      "section": "news",
+      "rankScore": 0.474463
+    },
+    {
+      "id": "509478fa07427d4e",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "source": "npr-news",
+      "publishedAt": "2026-12-30T17:31:40.000Z",
+      "author": "Jane Arraf",
+      "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "section": "news",
+      "rankScore": 0.471082
+    },
+    {
+      "id": "f806a568e2bbbb9a",
+      "title": "Cartoon: A looming threat for 2027",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027",
+      "source": "economist-week",
+      "publishedAt": "2026-12-30T13:58:07.000Z",
+      "excerpt": "A lighter take on the news",
+      "section": "news",
+      "rankScore": 0.394423
+    },
+    {
+      "id": "60d08dcc23917629",
+      "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01d1lxU1lhaEpkQmgycVdxWU12ZHlya09fTGlVLVJqOFF4LXlBRi1IUVJBbEJyWHpKeXJoVEwxc1ZVY3FBUlkyM0R5SDQ2N29WNjk2cmdJS3Q0LXVMakdDRVZUOG1CR1Bu?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "excerpt": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事 央广网 特朗普：我与普京就乌克兰问题通电话，强烈感到他希望结束这场战争 凤凰网 普京：俄方寻求持久、全面、和平解决乌克兰问题 新浪网 特朗普称其与普京通话 讨论俄乌战事 双方寻求和平解决 中华网 特朗普与普京通电话 搜狐网",
+      "section": "news",
+      "rankScore": 0.386221
+    },
+    {
+      "id": "373779425ead72ef",
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "excerpt": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
+      "section": "news",
+      "rankScore": 0.301734
+    },
+    {
+      "id": "023de80e29b9bfe6",
+      "title": "少年志｜我们的足球梦",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757551.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-30T14:30:11.000Z",
+      "excerpt": "新疆喀什的绿茵场上，一个足球转动少年的梦想。2014年，习近平总书记来到疏附县托克扎克镇中心小学，听孩子们朗读课文，在操场上同师生合影。如今，当年的土操场变成了标准足球场，旧平房翻建为新教学楼；课间，孩子们在绿茵场上奔跑传球，欢呼阵阵。体育运动强健体魄，也教会少年协作与担当。这群像石榴籽一样紧紧抱在一起的新时代少年，正以同心同向的姿态，奔向德智体美劳全面发展的广阔天地。",
+      "section": "cn-news",
+      "rankScore": 0.637897
+    },
+    {
+      "id": "7937e6f2215ccc56",
+      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-30T17:02:27.000Z",
+      "excerpt": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。",
+      "section": "cn-news",
+      "rankScore": 0.592193
+    },
+    {
+      "id": "50b5ebf9366eb161",
+      "title": "警惕 | 小红书：有账号仿冒姜昆、王刚引流！",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzVUNEQ29fa0lrNGE4b2JSQ3VsRjlsTmI4R0UydnYzeHRWZzFQWFQwcWZlcUlwTVdUd3UtTEhWUEdROGd2QV92LWFHeC1WWk5odVZJbHcyQTlFdWRtQWJjSA?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-30T15:59:00.000Z",
+      "excerpt": "警惕 | 小红书：有账号仿冒姜昆、王刚引流！",
+      "section": "cn-news",
+      "rankScore": 0.562908
+    },
+    {
+      "id": "b5b56e2540557c18",
+      "title": "北京感恩公益基金会拟向谭秦东家属捐69.5万，“为众人抱薪者，不可使其冻毙于风雪”",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LaHROWVFReHdGRy1OSEVabzRYQzdKZGxCYzNOd1c1RzZsZUotbmRnYUg2Um9XZlJXWG0tZ1haV01IQVdIRk9vREhhY0d3cEJnQi1ucUwzbjVnVnFkRGc?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-30T15:22:53.000Z",
+      "excerpt": "北京感恩公益基金会拟向谭秦东家属捐69.5万，“为众人抱薪者，不可使其冻毙于风雪” Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.546239
+    },
+    {
+      "id": "d6026378822a37de",
+      "title": "云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757406.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-30T09:32:46.000Z",
+      "excerpt": "中新网12月30日电 据“大理发布”微信公众号消息，12月30日，大理州联合调查组发布情况通报，具体内容如下：",
+      "section": "cn-news",
+      "rankScore": 0.512862
+    },
+    {
+      "id": "75bbb224ea4c8e51",
+      "title": "中國將推行反間諜實施條例 納入利用AI無人機危害國安行為",
+      "url": "https://www.cna.com.tw/news/acn/202612300317.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-30T14:25:54.000Z",
+      "excerpt": "（中央社台北30日電）中國公布將於2027年2月1日起實施「反間諜法實施條例」，細化涉及間諜行為及間諜行為以外的危害國家安全行為，當中包括利用網路、數據、人工智慧（AI）或無人駕駛航空器（無人機）等危害國家安全；以及對海外中國機構、組織、公民的安全和正當權益實施侵害的行為。",
+      "section": "cn-news",
+      "rankScore": 0.462168
+    },
+    {
+      "id": "44433dcb667eac6a",
+      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单｜一张处方的“破冰之旅”——“十五五”开局之年脑机接口商业化探路记",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qZjlvWmJIa0JWV3hOek1xV2FHbHh4cFZDUUx5ZlVnNE85ZEJwX19DdEczOTctSndCOGItVzBqMVZwVjdkSWJvRjNqSFFxcV9TcGVXcjV1cDRZLWpfT2ZTZ1gySzA3VUFhblgzcXplY2tCelRISkVr?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-30T16:46:33.000Z",
+      "excerpt": "新华社旗下四大财经媒体看“十五五”开局成绩单｜一张处方的“破冰之旅”——“十五五”开局之年脑机接口商业化探路记 新华网 湖北出台脑机接口行动计划和政策措施，打造国家脑机接口医工交叉转化枢纽 凤凰网 中国脑机接口从概念走进现实｜回望2026 新浪财经_金融信息服务商 不靠大额融资、不在核心圈层，这座三线城市的脑机接口“同城闭环”能走多远？ 搜狐网 《湖南省脑机接口科技和产业协同发展行动方案（2026－2030年）》印发 投资界",
+      "section": "cn-news",
+      "rankScore": 0.454887
+    },
+    {
+      "id": "16e198258b732a69",
+      "title": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTXpSblhMZERpQ0RhUXRzWFJ4dE9hR3JXaWZIc1VhVWZWWnd1eHR4d2R4TGN3ZWdDckh5dXVrNm5sQkxzeFZITUdHSkhQMzZ6dXQzU3VGQ0VjclNwN01PUw?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-30T13:50:05.000Z",
+      "excerpt": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？ ThePaper.cn 一文看懂：美国芯片出口管制法元旦生效后将如何影响中国和全球 美国之音 “最严禁令”面前，何以不慌张 凤凰网 331票对0票后，中国智驾最需要补的一课 新浪财经 【外媒瞧一瞧】美国芯片管制再升级，先“卡”住了谁？ 中国日报网",
+      "section": "cn-news",
+      "rankScore": 0.447474
+    },
+    {
+      "id": "db54cab89532990e",
+      "title": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-30T14:00:19.000Z",
+      "author": "Lexi Tian",
+      "excerpt": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave.",
+      "section": "cn-news",
+      "rankScore": 0.395213
+    },
+    {
+      "id": "fe85df10f6929621",
+      "title": "2026年终盘点｜从宁忠岩到张展硕，中国健儿的破纪录时刻 - Olympic Channel",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDAxaldNcXJOZzZ4dnpDbGV5T0NUdjRqLWdNNkp2UFk2djdWNXFxa0ota3FaSnkzRnI3VWFmM0JoWmtHazhuMGRTVVFwb2xNd1doX3hBSm1WVnJIUzJMbUxKNWFhcHlNTWRaMWNFeWE5eGNINVJYdG82bUFIMmtoYl9uVDMxbllfTnRfekg3VQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-30T14:50:00.000Z",
+      "excerpt": "2026年终盘点｜从宁忠岩到张展硕，中国健儿的破纪录时刻 Olympic Channel 2026中国体育十大新闻出炉！国字号多线突破，中国体育留下高光一年 ThePaper.cn 新华社出图丨2026体坛有多燃？100张照片告诉你 新华网 这一年，中国体育澎湃向前 光明网 (10)新华社体育部评出2026年中国体育十大新闻之十：中超联赛大连英博神奇逆转夺冠 凤凰网",
+      "section": "cn-news",
+      "rankScore": 0.354041
+    },
+    {
+      "id": "e9092c81a299060d",
+      "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-30T16:42:47.000Z",
+      "excerpt": "2026年12月30日是香港艺人梅艳芳逝世23周年，挚友刘培基及香港组合“草蜢”成员先后在社交平台发文，以旧照、影片寄托哀思。",
+      "section": "cn-life",
+      "rankScore": 0.777488
+    },
+    {
+      "id": "5c6f91cd4bc9781b",
+      "title": "新版医保目录扩容51种创新药，学前免保教费育儿补贴落地",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1udWtlZ1RKcjhkVUQxUTY5Sm1VbHk3Uy1HQ0Q1MGVWUFhqTHdQS0dNMEJkdWRJWkVnYkNiQW9HYm1rZk5qLVhlcXlzY1QtTHBKd3l0OHJtTXJCbDMxZDBtQm9rWFRoOURiUnRTWEc2RVFGdDg?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-30T17:40:25.000Z",
+      "excerpt": "新版医保目录扩容51种创新药，学前免保教费育儿补贴落地 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.609716
+    },
+    {
+      "id": "e9b2520808a54188",
+      "title": "卡巴斯基预警：伪装VPN的安卓恶意软件可利用漏洞获取Root权限并窃取加密钱包私钥 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LazVrTjhtWHJwdm5lbXI3Nkt1OHhMQl9wSW1RVkJKTHRTRi15d0U3VFhSZ2JVYVRTQTZ1bGxoSnZhQXV3OWRyWWdLWU5ncEJLX250dDVUNHdvSlFpOXZJOUhZYi1JZw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-30T15:11:28.000Z",
+      "excerpt": "卡巴斯基预警：伪装VPN的安卓恶意软件可利用漏洞获取Root权限并窃取加密钱包私钥 TradingView",
+      "section": "cn-life",
+      "rankScore": 0.54097
+    },
+    {
+      "id": "71801fa8283561bc",
+      "title": "杨瀚森卡尔森被召回当天双赛，开拓者胜篮网两人未出场",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53YTZrcHF4cFFxZjZTQWk5RXRFSHAtNk55ZjdYTnlma2E0WU1FZldfcU9aSmswaFdHajA5ZnBxTDhPbUtQMG00eVl3LXlQZGxwRHEyODFTWnhfbkNaOTNEbW1KUkhiUzVMT3hvUXBXQ0o0dw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-30T17:26:40.000Z",
+      "excerpt": "杨瀚森卡尔森被召回当天双赛，开拓者胜篮网两人未出场 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.469287
+    },
+    {
+      "id": "b15ac25bf1e23463",
+      "title": "脑转移瘤切除术后辅助立体定向放射外科（SRS）未接受治疗：术后恢复与竞争性死亡的作用",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMejBpaEFKQWRKT09udnVTYnVDSUp2Tzg4UW4wYjJ1dXNsZl9Jc0NVNk8wNFljX2RWeG9QYmZTQW9CYkxnU1ZreFJHYjNhd1FGTkl2MUg0d1ZWTnl0eVljSWpFX1A5WTZYMmsw?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-30T16:02:56.000Z",
+      "excerpt": "脑转移瘤切除术后辅助立体定向放射外科（SRS）未接受治疗：术后恢复与竞争性死亡的作用 生物通",
+      "section": "cn-life",
+      "rankScore": 0.439229
+    },
+    {
+      "id": "5ef6a725993f210b",
+      "title": "人工智能时代 教育要给孩子留下什么？",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ibTJnOGZQUFZIekhuYTlQc08yb21peWRXU1NMS1I0RnhUV2pCUDRhUjEzbHFzMnA3X3NPUUxvMnJDaDdON09SMFBsOHBIQlQ3SGlxTFl5eUZHMndJeTNETDJPNGJSU3YwSnVUMkJlX0Q?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-30T17:06:00.000Z",
+      "excerpt": "人工智能时代 教育要给孩子留下什么？ 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.395887
+    },
+    {
+      "id": "249e33a40283400e",
+      "title": "关于妈湾19单元02街坊08地块项目占用城市绿地、迁移城市树木事宜的公众意见征询",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MUVZJcURncDdJY1FfWEZkMGRELVpCcUszT3VUbjVxaHlkc2Fmd3JzSGMtaE12d1QxMzFKYUthTFNHY0xPWU43dDJIZ3pmWlk3OWdLNVBkVHRJVkd6Rlg1Y1dHUzRFOXdyclJrVVlwRDd0NXdlWGdhdzlR?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-30T10:51:26.000Z",
+      "excerpt": "关于妈湾19单元02街坊08地块项目占用城市绿地、迁移城市树木事宜的公众意见征询 深圳市南山区人民政府",
+      "section": "cn-life",
+      "rankScore": 0.374181
+    },
+    {
+      "id": "3dbf2908d219ca19",
+      "title": "斯坦福中国籍博士生获重大成果 有望破芯片瓶颈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRWUFKZnB0eFJ2UVg5dVpYeW5ldXF0c1RTTGw1b29HV2RzUDZyRmE2NFpKcjRNcXpaMURqbGZkZm9LZW1PcFlza205LVVKZjA3QkxteU9Zb1FicHJEcTNiMUduTjNqSW9P?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2026-12-30T16:48:45.000Z",
+      "excerpt": "斯坦福中国籍博士生获重大成果 有望破芯片瓶颈 文学城",
+      "section": "cn-life",
+      "rankScore": 0.325483
+    }
+  ],
+  "warnings": []
+}
