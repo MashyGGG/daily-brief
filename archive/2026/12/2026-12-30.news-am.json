@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-30",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-30T02:58:15.603Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "d4657e4d79c62e4c",
+      "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+      "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-30T01:53:25.000Z",
+      "excerpt": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
+      "section": "news",
+      "rankScore": 0.818386
+    },
+    {
+      "id": "38123ac17730398e",
+      "title": "习近平党内清洗给中国带来日益严重的风险",
+      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-30T02:39:14.000Z",
+      "author": "JULIAN GEWIRTZ",
+      "excerpt": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。 Maxim Shemetov/Reuters",
+      "section": "news",
+      "rankScore": 0.764186
+    },
+    {
+      "id": "e81d8a3a5ab1d5fa",
+      "title": "白宫面临新的压力，被要求提供古巴构成严重的威胁证据",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261229-%E7%99%BD%E5%AE%AB%E9%9D%A2%E4%B8%B4%E6%96%B0%E7%9A%84%E5%8E%8B%E5%8A%9B%EF%BC%8C%E8%A2%AB%E8%A6%81%E6%B1%82%E6%8F%90%E4%BE%9B%E5%8F%A4%E5%B7%B4%E6%9E%84%E6%88%90%E4%B8%A5%E9%87%8D%E7%9A%84%E5%A8%81%E8%83%81%E8%AF%81%E6%8D%AE",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-29T23:09:06.000Z",
+      "author": "安东尼",
+      "excerpt": "周二，白宫面临新的压力，被要求提供证据，证明古巴构成的威胁严重到足以成为美国周一发动空袭的理由。与此同时，美国民主党人对特朗普总统的论据提出质疑，美国的盟友则呼吁各方保持克制。",
+      "section": "news",
+      "rankScore": 0.636344
+    },
+    {
+      "id": "c22cd1dc020350fd",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-30T02:07:18.000Z",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "section": "news",
+      "rankScore": 0.61726
+    },
+    {
+      "id": "261658ccb4b1bc42",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-30T02:19:40.000Z",
+      "excerpt": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "section": "news",
+      "rankScore": 0.551424
+    },
+    {
+      "id": "9ada17380765c3e4",
+      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-30T02:12:43.000Z",
+      "author": "James Wagner",
+      "excerpt": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+      "section": "news",
+      "rankScore": 0.549879
+    },
+    {
+      "id": "e6fd6dd3d4bec167",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-30T00:59:01.000Z",
+      "author": "Petra Stock",
+      "excerpt": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in…",
+      "section": "news",
+      "rankScore": 0.533501
+    },
+    {
+      "id": "1970abd5d2ab41eb",
+      "title": "Trump says US in ‘extremely good talks’ with Cuba",
+      "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-30T02:07:42.000Z",
+      "excerpt": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+      "section": "news",
+      "rankScore": 0.480169
+    },
+    {
+      "id": "f4525dab244992c4",
+      "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+      "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-30T00:21:26.000Z",
+      "author": "Brooks Barnes",
+      "excerpt": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+      "section": "news",
+      "rankScore": 0.459506
+    },
+    {
+      "id": "234cfca8f7a62ea0",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "source": "npr-news",
+      "publishedAt": "2026-12-29T22:08:49.000Z",
+      "author": "Scott Maucione",
+      "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "section": "news",
+      "rankScore": 0.433719
+    },
+    {
+      "id": "d6f77d3c2f4dff53",
+      "title": "古巴国家主席感谢巴西总统声援",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkdFeDFfZEI3YnJFMnhSWnBxQjRzcGNSNVVlMVN5YzVMR2s5WW9IdnEzSkpqWlFxMmVVVHhVSklXb2dWcEZDWWRnZTRZdHhINlFJdDBtYlZHbVpqS2NxNGExeGJGOGZneGlMQ0o0UUtBV29sUTRla1d6dE4yc2tRNHFLdlhrd2VCaEtNSEtFajZpRE5mZ19MUldR?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-30T02:26:15.000Z",
+      "excerpt": "古巴国家主席感谢巴西总统声援 新华网客户端",
+      "section": "news",
+      "rankScore": 0.414665
+    },
+    {
+      "id": "4e2d5a88230deebe",
+      "title": "全球林产品贸易结束下滑，市场逐步回稳",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143424",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "excerpt": "联合国粮食及农业组织周二发布的《2025年全球林产品事实与数据》显示，2025年全球林产品贸易趋于稳定，结束了疫情后的下滑态势。全球木材、纸浆和纸制品国际贸易额增长0.3%，达到4890亿美元，但仍低于2022年创下的5490亿美元历史最高纪录。",
+      "section": "news",
+      "rankScore": 0.405435
+    },
+    {
+      "id": "f29625ba1aaacbff",
+      "title": "我国平台经济领域首个强制性国家标准发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-30T02:28:12.000Z",
+      "excerpt": "中新网12月30日电 据“市说新语”微信公众号消息，为进一步压实网络交易平台在平台内经营者资质审核与公示等方面的主体责任，规范平台内经营者的经营行为，维护广大消费者和经营者合法权益，近日，市场监管总局委托全国平台经济治理标准化技术委员会(SAC/TC611)研制的《网络交易平台履行主体资质审核公示义务基本要求》(以下简称《基本要求》)强制性国家标准发布，此项标准为我国平台经济领域第一个强制性国家标准。",
+      "section": "cn-news",
+      "rankScore": 0.82998
+    },
+    {
+      "id": "a3ad79dd9116f4b8",
+      "title": "大国外交2026｜多边主义",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757057.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-30T02:43:41.000Z",
+      "excerpt": "百年变局下，世界何去何从？中国理念一脉相承：以开放纾发展之困，以创新聚增长之势，以合作谋共享之福。大国之大，大在责任，重在担当。回望2026年，中国多边外交推动国际社会以治理之力因应时代之变，不断写下璀璨新篇。",
+      "section": "cn-news",
+      "rankScore": 0.765546
+    },
+    {
+      "id": "f9399320211a8fb0",
+      "title": "“世界动荡，中国不慌”，凭什么",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757073.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-30T02:39:38.000Z",
+      "excerpt": "即将过去的2026年，世界在变局中震荡。地缘冲突此起彼伏，能源价格剧烈波动，通胀压力反复拉扯，不少国家经济运行失序，全球增长动能总体偏弱。",
+      "section": "cn-news",
+      "rankScore": 0.625343
+    },
+    {
+      "id": "23aa2462fcad4687",
+      "title": "115亿元！引汉济渭三期工程启动建设",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TVThCcXBEWHJxU0QxR0Q2Mm00MG81UHAzeHk3UVZpbFNKaTdzcE9jVWpqdkZaTTlHVkdEbHlucGtYMk1ObEJyczhDdDZ0RHNyOWdhVVRobFJwM0pFT0ltXw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-30T02:29:51.000Z",
+      "excerpt": "115亿元！引汉济渭三期工程启动建设",
+      "section": "cn-news",
+      "rankScore": 0.622897
+    },
+    {
+      "id": "e2e5637df954d73c",
+      "title": "芯片算力主题ETF选哪个？芯片ETF景顺(159560)标的指数重仓半导体，聚焦国产算力自主可控| 界面新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVXJ3U3pZMURrNHh3UVdYR25Tb0k1dHk4YmoyTmF4MWJ4SGM3TzJyb29RRW14UGlFcTFoTU5ZeUdTc0xTLTlSaUJOUWF3R1NYeHNJSDU5QXk?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-30T01:58:06.000Z",
+      "excerpt": "芯片算力主题ETF选哪个？芯片ETF景顺(159560)标的指数重仓半导体，聚焦国产算力自主可控| 界面新闻 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.61496
+    },
+    {
+      "id": "490af7ce2b7bf8ad",
+      "title": "梅州大埔：打造农村“三资”监管样板",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ER1NOZXhTYmN3NHVWSnpZeUtVWmhDZ010R1dJM096YWY4bnJ5ZjhSOElxTzNZbW9RS2hNbDByRzcxSzZKMWNhek9kV1VIR3IxY21leXpwb0hLZXdUaGR4Ym1NM1daWDhK?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-30T01:47:50.000Z",
+      "excerpt": "梅州大埔：打造农村“三资”监管样板 南粤清风网 江西德安：水塘租金去向“码上查”，集体收益晒出明白账 凤凰网江西 德阳广汉：三资亮在阳光下 让村民分红拿得明明白白 搜狐网 闭环整治守好集体家底机制固本激活振兴动能——永州市农村集体“三资”管理突出问题三年整治行动综述 湖南红网 宜昌点军：家底晒在阳光下，沉睡资源变“活钱” 央广网",
+      "section": "cn-news",
+      "rankScore": 0.54435
+    },
+    {
+      "id": "db4146a9560d97fb",
+      "title": "电力领域新业态并网规范出台",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYklLei1YeGdMd3d3c1NKYlotOGNrbHJ0RGFicXZWVWRJd01fRzZhbzNoaE1rbDBqb3drckx1T0txN1NHNlI2UXlGVVhYVmx6d1UzWDl6UC1JX3F4SkhKeU5jYXQtTVp1ZFpiWFhXWGZzRUFyMVBORUhHaVFBZnhVOQ?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-30T02:33:58.000Z",
+      "excerpt": "电力领域新业态并网规范出台 新华网 国家能源局规范电力新业态并网，明确接入流程和投资运营管理要求 36Kr 电力新业态并网统一规范出台，首次明确项目变更退出路径 搜狐网 电力新业态并网规范发布 流程时限首次明确 www.itsdw.cn 国家能源局有关负责同志就《电力领域新业态并网技术经济规范（暂行）》答记者问 证券之星",
+      "section": "cn-news",
+      "rankScore": 0.485276
+    },
+    {
+      "id": "665f0bd772faf3aa",
+      "title": "Cuba, Iran and Venezuela: 3 US attacks and what it means for China",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-30T02:00:08.000Z",
+      "author": "Li Hang",
+      "excerpt": "The US air strikes on Cuba may not affect China directly but they do have implications for Beijing in defence, economic security and diplomacy, according to observers. The attack on a military facility and naval shipyard in Havana’s port on Monday was the third major American intervention this year.",
+      "section": "cn-news",
+      "rankScore": 0.478698
+    },
+    {
+      "id": "f452a8abb9ac0c76",
+      "title": "收视破0.6%登顶！《美顺与长生》凭啥让观众挪不开眼",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45SnFjcm9WTEhBbDYxeko1eUd2eW5kWTYxMjFoNlpXemJGZG1sbUZxemkzVlpIandvbzd5alF6RzdRNk1GNnRUU2ZEV0N0NXNmbFBrcHJPZEljeGFfaGptcFlrSFZna0FRWDFVT18wTnFtdDQ?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-30T02:28:43.000Z",
+      "excerpt": "收视破0.6%登顶！《美顺与长生》凭啥让观众挪不开眼 新浪网 陈鲁豫：毛建军的故事终于被看见 生前遗憾得以弥补 中华网娱乐 《美顺与长生》温暖开播 黄轩刘浩存共谱岁月真情故事 凤凰网 瓶什么指挥我 新浪网 《美顺与长生》首播热度走高，“不对等的婚姻”持续引发讨论 搜狐网",
+      "section": "cn-news",
+      "rankScore": 0.415076
+    },
+    {
+      "id": "f61bd2c51264f6d0",
+      "title": "中國穩股市 國資委將指導央企加大股票回購增持力度",
+      "url": "https://www.cna.com.tw/news/acn/202612290342.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-29T14:52:51.000Z",
+      "excerpt": "（中央社台北29日電）中國近日接連釋放穩市訊號。中國國務院國有資產監督管理委員會表示，會指導中央企業展開常態化穩市工作，包括加大股票回購增持力度、支持地方國有企業穩市等。",
+      "section": "cn-news",
+      "rankScore": 0.398798
+    },
+    {
+      "id": "fcc59095d6752183",
+      "title": "去墨脱奔赴“冬日暖阳”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-30T02:50:29.000Z",
+      "excerpt": "新华社拉萨12月28日电 题：去墨脱奔赴“冬日暖阳”",
+      "section": "cn-life",
+      "rankScore": 0.837408
+    },
+    {
+      "id": "f4b9fd47e318f10a",
+      "title": "河北定兴：驻村深耕民生事 暖餐普法润民心",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkFOLXdpT2NzdGQyS1pyQTZFeUdEQW1rcWpvTVJXelFTaTFfa055Rk5tcFNkMlJ1ZmpjSWJBcnYxNDNmekpKLXBOMkJRYlVYQlJ4aERuaUdQVkFqak5hVWJqc1V4a1ZjLS1UWWpSTFloUUpuU0J2cE5iT1p0a3lJa0hYQ28yT3c4?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "excerpt": "河北定兴：驻村深耕民生事 暖餐普法润民心 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.627935
+    },
+    {
+      "id": "6cb0213b3ec24712",
+      "title": "济南发布寒潮和低温预警",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVJlUXFEYklGaWtLenpRSnBEVS1uOU5LNGpwZ193MnpEUHBnUHdGNUNOUzFTVk9tNnVmZEY0TXZMNGNYQkRkanVESlJ3VENySlo3b21rOXZSMFdtNTZNV091RG03dWw4MThBQ1I4Q1hESlVwRUxzNXJBb3RLMnQ5U0Jn?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-30T02:32:09.000Z",
+      "excerpt": "济南发布寒潮和低温预警 新华网",
+      "section": "cn-life",
+      "rankScore": 0.623472
+    },
+    {
+      "id": "1a8f0d0153acf47b",
+      "title": "《怀柔区“十五五”时期科技创新发展规划》政策解读材料",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aeC1lbDFTTlVfQlhYVFh4V0hOdjRhSEQybzRTUHZOS1VWRDBucUhtZXhCYlE1T0J0Si1RYW1jc1doN3VqSGJkQkJOSWpuNVhFanBSNDdzdkxici1FMlctZnBHUTlMQllodE5peGU4aWg?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-30T02:46:57.000Z",
+      "excerpt": "《怀柔区“十五五”时期科技创新发展规划》政策解读材料 国际科技创新中心",
+      "section": "cn-life",
+      "rankScore": 0.557487
+    },
+    {
+      "id": "0c0792e451cd4341",
+      "title": "腾挪资产收拢主线，人福医药把重心放在药品创新上",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2U3WHZtNW5vYnBrSU1KV2pYM21lNjR2bldEWmd2ZVlwSy1feHFJbnVCTjd3ZUpiZFlkMElVRW1pS3JoZFlMdzlYdXhMWGhlRk1HaTBKcUZING9WTE9wVHVYcnowQTdBUjAyTEF6c3l2aG8ycFpFYldJcDFzSHZzMURmUGdhTHVz?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-30T02:45:07.000Z",
+      "excerpt": "腾挪资产收拢主线，人福医药把重心放在药品创新上 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.487444
+    },
+    {
+      "id": "90658e70f04553f9",
+      "title": "厘清感冒误区 科学守护呼吸道健康",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qWnAyWjl6TDM4NktPNXB4UnBkWU00SzRDZ0V0cHJWVmtqOXhNRFlBWE00Z0dlX2hUU01wU1JlSTlxem9jQ0VnaWpPN3U0bWVfYW5Wek5KeV8zUVpvbnRqMjdCWXpIb3YxNXJ6R1Q0UXRBUQ?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-30T02:25:30.000Z",
+      "excerpt": "厘清感冒误区 科学守护呼吸道健康 www.aksxw.com 感冒是“冻”出来的？这两个误会，该说清了 QQ News",
+      "section": "cn-life",
+      "rankScore": 0.48363
+    },
+    {
+      "id": "d70cbe4d4e426b31",
+      "title": "一起来看济宁学院的“沙画表演”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XME83TUhBa2U0OFF1TlZ0WUZMc1Myb0FGLXh5dkFrRk95c0c5eUZwNndPNHRvNHJyUXVoY3YtSmZqR3RmOFRWOURSZTAyTHZiOXlvZzhXbDlDaW02WW1Fd0xDSzlvb1RoZjYw?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-30T02:48:00.000Z",
+      "excerpt": "一起来看济宁学院的“沙画表演” 中国教育在线",
+      "section": "cn-life",
+      "rankScore": 0.41829
+    },
+    {
+      "id": "a6eb80039b235baf",
+      "title": "“千万别穿珊瑚绒睡衣做饭”， 冲上热搜",
+      "url": "https://www.chinanews.com.cn/life/2026/12-29/10756510.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-29T05:33:09.000Z",
+      "excerpt": "近日，话题“千万别穿珊瑚绒睡衣做饭了”登上热搜，引发网友热议。",
+      "section": "cn-life",
+      "rankScore": 0.343025
+    }
+  ],
+  "warnings": []
+}
