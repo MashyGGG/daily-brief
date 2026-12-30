@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-30",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-30T02:38:15.581Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 16,
+  "items": [
+    {
+      "id": "012fdef86b5d5e6f",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "hn-front",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "score": 780,
+      "author": "MrFinch",
+      "excerpt": "780 points · 306 comments · https://news.ycombinator.com/item?id=51109070",
+      "section": "tech",
+      "rankScore": 1.053347
+    },
+    {
+      "id": "2bcd06b7abb5027f",
+      "title": "FogTsuchikage/Lossless-Scaling-Desktop",
+      "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-29T21:05:14.000Z",
+      "score": 1108,
+      "author": "FogTsuchikage",
+      "excerpt": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★1108 · HTML",
+      "section": "tech",
+      "rankScore": 0.908991
+    },
+    {
+      "id": "bbf96e050a0e0bea",
+      "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-dolby/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-30T02:23:47.000Z",
+      "author": "jbkempf.com via gnafuthegreat",
+      "section": "tech",
+      "rankScore": 0.678579
+    },
+    {
+      "id": "788702dfc79be72d",
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "source": "kubernetes",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck.",
+      "section": "tech",
+      "rankScore": 0.564372
+    },
+    {
+      "id": "6ead18ef7300977a",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "verge",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "author": "Richard Lawler",
+      "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+      "section": "tech",
+      "rankScore": 0.444582
+    },
+    {
+      "id": "1b6ec10df0939ae9",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-29T20:41:40.000Z",
+      "author": "John Timmer",
+      "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "section": "tech",
+      "rankScore": 0.420662
+    },
+    {
+      "id": "4796f598fc97604b",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "section": "ai",
+      "rankScore": 0.816641
+    },
+    {
+      "id": "2700a2d915a66d9e",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "simonwillison",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+      "section": "ai",
+      "rankScore": 0.715441
+    },
+    {
+      "id": "1ccf6968650ea069",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "author": "Latent.Space",
+      "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "section": "ai",
+      "rankScore": 0.68409
+    },
+    {
+      "id": "790293bf947e6fd6",
+      "title": "请教一下大家，使用 AI 开发时，是怎么使用会话的，每个新功能一个新会话，还是一个会话用到底",
+      "url": "https://www.v2ex.com/t/1268645",
+      "source": "v2ex",
+      "publishedAt": "2026-12-30T01:05:36.000Z",
+      "score": 23,
+      "author": "KaneW95",
+      "excerpt": "我使用反重力开发，习惯一个新功能开一个新会话，但是每开一个新会话都会重新读取当前项目的架构，现在的做法是有联系的功能还是在老会话中继续，几乎不怎么开新会话了",
+      "section": "cn-tech",
+      "rankScore": 0.846835
+    },
+    {
+      "id": "bfee13175bd991cf",
+      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-30T02:38:15.581Z",
+      "excerpt": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "846274ea14b188f6",
+      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+      "url": "https://www.36kr.com/p/4124254097051912",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-30T01:55:22.000Z",
+      "author": "黄 楠",
+      "section": "cn-tech",
+      "rankScore": 0.619277
+    },
+    {
+      "id": "4f04564ace3c889d",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "url": "https://www.solidot.org/story?sid=86291",
+      "source": "solidot",
+      "publishedAt": "2026-12-29T15:02:49.000Z",
+      "excerpt": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+      "section": "cn-tech",
+      "rankScore": 0.557504
+    },
+    {
+      "id": "8b755392377af9e8",
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-29T16:11:28.000Z",
+      "author": "王玮",
+      "section": "cn-tech",
+      "rankScore": 0.525891
+    },
+    {
+      "id": "6c2ecc41b09e7362",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-29T12:46:39.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
+      "section": "security",
+      "rankScore": 0.468997
+    },
+    {
+      "id": "6474b39f06a6f529",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-29T12:15:11.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools.",
+      "section": "security",
+      "rankScore": 0.460257
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
