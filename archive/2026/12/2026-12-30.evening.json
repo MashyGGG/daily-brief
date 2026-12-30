@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-30",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-30T19:26:57.815Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "f9617a3002742fd1",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-30T19:26:57.815Z",
+      "score": 1217,
+      "excerpt": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "section": "tech",
+      "rankScore": 1.164
+    },
+    {
+      "id": "19c811a38d36b307",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "score": 485,
+      "author": "frabjoused",
+      "excerpt": "485 points · 197 comments · https://news.ycombinator.com/item?id=51120999",
+      "section": "tech",
+      "rankScore": 1.07044
+    },
+    {
+      "id": "f233eee18d4eda9d",
+      "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+      "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-30T16:31:00.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+      "section": "tech",
+      "rankScore": 0.677829
+    },
+    {
+      "id": "922af610bfef038a",
+      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process.",
+      "section": "tech",
+      "rankScore": 0.677269
+    },
+    {
+      "id": "2a42f51aba191282",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-30T16:11:37.000Z",
+      "author": "Gergely Orosz",
+      "excerpt": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "section": "tech",
+      "rankScore": 0.667675
+    },
+    {
+      "id": "e0007e508fddf0a6",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-30T17:33:10.000Z",
+      "author": "projectzero.google via madsmtm",
+      "section": "tech",
+      "rankScore": 0.629666
+    },
+    {
+      "id": "5519a1f6fd3a5c35",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 29, 2026 — CFP closes tomorrow!",
+      "section": "ai",
+      "rankScore": 0.494033
+    },
+    {
+      "id": "fbebf5e126dad1aa",
+      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
+      "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-30T18:31:13.000Z",
+      "author": "王玮",
+      "section": "cn-tech",
+      "rankScore": 0.673454
+    },
+    {
+      "id": "bdfd1a92aa4d14e3",
+      "title": "哈勃发现一颗正被母星磁虹吸的行星",
+      "url": "https://www.solidot.org/story?sid=86301",
+      "source": "solidot",
+      "publishedAt": "2026-12-30T16:01:27.000Z",
+      "excerpt": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+      "section": "cn-tech",
+      "rankScore": 0.66235
+    },
+    {
+      "id": "3b4acc08f75fbcf6",
+      "title": "问问有没有人想写游戏引擎和基础 C++库玩",
+      "url": "https://www.v2ex.com/t/1268879",
+      "source": "v2ex",
+      "publishedAt": "2026-12-30T13:17:32.000Z",
+      "score": 9,
+      "author": "sunxfancy",
+      "excerpt": "我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引擎这件事，多少有点吃力不讨好。市面上已经有了 Unity、Unreal、Godot，开源的游戏引擎也有一大堆。自己花几年时间写出来的东西，可能还不如人家十年前的版本。 但我一直想要一款适合自己的游戏引擎。 我很喜欢 LÖVE（Love2D）。作为一个程序员，我觉得它的设计非常舒服。打开自己喜欢的代码编辑器，写几行 Lua，加载一张图片，处理一下键盘输入，一个简单的游戏就跑起来了。 游戏怎么组织，用什么架构，怎么管理资源，都由我自己决定。 可惜 LÖVE 主要面向 2D 游戏。",
+      "section": "cn-tech",
+      "rankScore": 0.651673
+    },
+    {
+      "id": "4c56a6de54c95ff5",
+      "title": "OpenAI 2026：赚到400亿，却失去“第一”",
+      "url": "https://www.36kr.com/p/4134345520849411",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-30T12:47:54.000Z",
+      "author": "Tech商业",
+      "section": "cn-tech",
+      "rankScore": 0.458973
+    },
+    {
+      "id": "7e6e4a9723510e45",
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "source": "oschina",
+      "publishedAt": "2026-12-30T11:22:10.000Z",
+      "excerpt": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+      "section": "cn-tech",
+      "rankScore": 0.42223
+    },
+    {
+      "id": "15fcba0d14fe1c5a",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-30T15:18:58.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+      "section": "security",
+      "rankScore": 0.581906
+    },
+    {
+      "id": "cd4f9e6e7244d6d7",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-30T15:07:26.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+      "section": "security",
+      "rankScore": 0.576414
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
