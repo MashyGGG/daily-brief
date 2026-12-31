@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-31",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2026-12-31T18:39:11.442Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "9fea2ad18deff048",
+      "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+      "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-31T15:58:46.000Z",
+      "excerpt": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
+      "section": "news",
+      "rankScore": 0.741278
+    },
+    {
+      "id": "541f40760c1329d8",
+      "title": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E7%BE%8E%E4%B8%AD%E5%85%B3%E7%B3%BB2026%E5%B9%B4%E5%9B%9E%E9%A1%BE-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9B%9B%E5%BA%A6%E4%BC%9A%E9%9D%A2-%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E9%9A%BE%E6%8E%A9%E6%88%98%E7%95%A5%E5%88%86%E6%AD%A7",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-31T18:30:16.000Z",
+      "author": "华盛顿特约记者 陈米亚",
+      "excerpt": "美国与中国2026年继续在竞争与合作之间寻求平衡。",
+      "section": "news",
+      "rankScore": 0.695424
+    },
+    {
+      "id": "b02dfaf1b49d3ebe",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-31T17:53:40.000Z",
+      "excerpt": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "section": "news",
+      "rankScore": 0.608989
+    },
+    {
+      "id": "fae1b62c507bb7b1",
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-31T18:14:48.000Z",
+      "author": "David M. Halbfinger and Johnatan Reiss",
+      "excerpt": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+      "section": "news",
+      "rankScore": 0.549994
+    },
+    {
+      "id": "d2adeb08959892c1",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-31T18:13:52.000Z",
+      "excerpt": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+      "section": "news",
+      "rankScore": 0.549611
+    },
+    {
+      "id": "f4ecd5e7be4ebd6d",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-31T18:09:38.000Z",
+      "author": "Nadeem Badshah",
+      "excerpt": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.",
+      "section": "news",
+      "rankScore": 0.547874
+    },
+    {
+      "id": "2b3d3d889bfd0611",
+      "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+      "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-31T18:09:44.000Z",
+      "author": "Brian M. Rosenthal",
+      "excerpt": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
+      "section": "news",
+      "rankScore": 0.479426
+    },
+    {
+      "id": "b3242ee998394eb2",
+      "title": "Canada faces looming Trump tariff deadline",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-31T18:05:18.000Z",
+      "excerpt": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+      "section": "news",
+      "rankScore": 0.477834
+    },
+    {
+      "id": "8faa8f2c0d722ba2",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "source": "npr-news",
+      "publishedAt": "2026-12-31T17:31:03.000Z",
+      "author": "John Ruwitch",
+      "excerpt": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "section": "news",
+      "rankScore": 0.465539
+    },
+    {
+      "id": "245b30de2f63c497",
+      "title": "联大通过33.9亿美元的2027年精简预算",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143434",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "excerpt": "在持续推进改革和面临财政限制的背景下，联合国大会于周三深夜通过了一项33.9亿美元的2027年精简预算，此前其预算委员会经过多次通宵达旦的“艰苦谈判”后达成了共识。",
+      "section": "news",
+      "rankScore": 0.445758
+    },
+    {
+      "id": "a12211bcbc42fb71",
+      "title": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ueF9uU1NVLUUySkxqTUZpWWVRNFBTNTVPc1gxQ2UxSWpKSE5ncEQyU01wNUM0bnc3VDdxSFZUWVNGbDMybDlYYTdSU0wwWnBMdDdXdExqVlc3N183aWU2NnBkTHY4U0xL?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-31T17:39:42.000Z",
+      "excerpt": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹 央广网",
+      "section": "news",
+      "rankScore": 0.401695
+    },
+    {
+      "id": "1b9437513f2c008f",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "excerpt": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
+      "section": "news",
+      "rankScore": 0.297172
+    },
+    {
+      "id": "020632fc0462abef",
+      "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-31T16:24:07.000Z",
+      "excerpt": "中新网北京1月1日电(记者 李京统)2027年的大幕今日拉开。这一年，党的二十一大将要召开，一些特殊时间节点也值得铭记。",
+      "section": "cn-news",
+      "rankScore": 0.693804
+    },
+    {
+      "id": "8c1eb59973d85b53",
+      "title": "【独家】“百万元”CAR-T抗癌药首张医保处方在上海瑞金医院开出",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IeVFtd3ZFR0RNajNfbVQ5a25NcVFzdFhVWmw5ZmVIcnpBNC0yOGtUTW5YeGxEZDFvdG9fUlBxblBlQjZPVEpPM0ZxaDRueVEyLWZCd3Y3RjY?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2026-12-31T16:19:22.000Z",
+      "excerpt": "【独家】“百万元”CAR-T抗癌药首张医保处方在上海瑞金医院开出 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.565466
+    },
+    {
+      "id": "76a2fedfb0728de7",
+      "title": "积聚奋发向上力量携手创造美好未来——习近平总书记二〇二七年新年贺词激励全国人民带着热爱和期许走好新的征程",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sSHhuX2tELWppbjVENzVMRlRKMzltYXBKdXlkc2tPTDJFeHRRci1iQ1FRZ0N2cjloeDVMMUc5N3QyZkNfT2F2UHJZTlFuM1JkNlRRajN4UVZKeTk1TG9SMFAxcWZud3loSmpOUE1PblFuMHJKeFZN?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-31T18:20:34.000Z",
+      "excerpt": "积聚奋发向上力量携手创造美好未来——习近平总书记二〇二七年新年贺词激励全国人民带着热爱和期许走好新的征程 新华网",
+      "section": "cn-news",
+      "rankScore": 0.552359
+    },
+    {
+      "id": "e8c62b4358d93307",
+      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-31T15:21:27.000Z",
+      "excerpt": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
+      "section": "cn-news",
+      "rankScore": 0.538735
+    },
+    {
+      "id": "73875def6931f8ac",
+      "title": "（年终特稿）A股2026年红盘收官 机构看好明年走势",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758066.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-31T10:08:37.000Z",
+      "excerpt": "中新社北京12月31日电 (记者 陈康亮)中国A股2026年“收官战”12月31日落下帷幕，主要股指悉数飘红。截至当天收盘，上证指数报3610点，涨幅为0.76%；深证成指报10497点，涨幅为1.68%；创业板指报2227点，涨1.45%。",
+      "section": "cn-news",
+      "rankScore": 0.525801
+    },
+    {
+      "id": "72b1a82d9f246bbe",
+      "title": "刚刚，青岛下雪了：鹅毛那么大，下到模糊！市南、市北、李沧等发布最新预警信号→",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14T3NGcmtzZmxOY0RCNDhZbklkQjRvUkxDbHBDX04zVjgzeGkwRE96alpWVnpOZnpnS3VGSXVjaFl0UGZJdHFsRV9BWGhyWExyYk5IN0RPZ2pwQlhURERJVQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-31T14:27:32.000Z",
+      "excerpt": "刚刚，青岛下雪了：鹅毛那么大，下到模糊！市南、市北、李沧等发布最新预警信号→",
+      "section": "cn-news",
+      "rankScore": 0.51385
+    },
+    {
+      "id": "de3153631d1b6be7",
+      "title": "連兩年升值 人民幣全年升值4.58%",
+      "url": "https://www.cna.com.tw/news/acn/202612310314.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-31T14:28:50.000Z",
+      "excerpt": "（中央社記者李雅雯上海31日電）2026年最後一個交易日，人民幣兌美元即期匯率收盤報6.66880，全年升值4.58%，這是人民幣兌美元即期匯率連續兩年升值。",
+      "section": "cn-news",
+      "rankScore": 0.457289
+    },
+    {
+      "id": "87d4f1ca56094d01",
+      "title": "中国科学院院士马大为：AI难撼动新药研发底层逻辑 “从功能倒推靶点”或成中国原创突破口",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZNTBNVVg4S1kwdGRpVTZyUklKQ1ZhWDJlcHRXbkFqZDlqbmhteldwakl0el9UeHJ3VjM3QkZyNVFKYmJqSHY0WVJMOTcyMkpES29PaWU0OGZiSGlJbFFlQWhiV21lZw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-31T16:56:37.000Z",
+      "excerpt": "中国科学院院士马大为：AI难撼动新药研发底层逻辑 “从功能倒推靶点”或成中国原创突破口 东方财富 未来十年中国新药研发有望产出重要成果 从跟踪创新到差异化突破 中华网 中国科学院院士马大为：AI 短期内难给新药研发带来根本性革命 搜狐网 AI生物医药真正产生价值，还有哪些挑战？ 凤凰网 年度观察｜人工智能赋能应用实践 创新发展“烟火”升腾 苏州工业园区管理委员会",
+      "section": "cn-news",
+      "rankScore": 0.453179
+    },
+    {
+      "id": "51ce8cdcae90fc85",
+      "title": "湖南跨年演唱视频在哪看？完整回放与片段渠道解析",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xNzFYNzJ5THlReWtEUm5MdEw4N1J1Y2VGSDFVMWpDa0J2SGZLLThQdFZudUR5djNsZFVJUHRRei1RTktWVTlVVFFwLVk2YTlLVU5HOERXVENMaWNLMkh1ajBiZmt3bGdyVGY2R19sZllxNG8?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-31T17:55:51.000Z",
+      "excerpt": "湖南跨年演唱视频在哪看？完整回放与片段渠道解析 新浪网 零点时刻的三首歌压轴，华晨宇把跨年仪式感唱进歌里|芒果 TV|湖南卫视|华晨宇|节目单|跨年_新浪新闻 新浪网 湖南卫视跨年演唱会节目单来了，你最想期待哪个？ 凤凰网 线上线下联动破圈，华为视频携手芒果跨年晚会 “热浪同行” 搜狐网 湖南台跨年：谢娜缺席、沈梦辰顶替，嘉宾没看点，真没意思 手机网易网",
+      "section": "cn-news",
+      "rankScore": 0.406664
+    },
+    {
+      "id": "9ab6566921e040c6",
+      "title": "What do the US military’s 2026 advances mean for its arms race with China?",
+      "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-31T14:30:07.000Z",
+      "author": "Gabriel Dominguez",
+      "excerpt": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and Beijing.",
+      "section": "cn-news",
+      "rankScore": 0.400589
+    },
+    {
+      "id": "2e035f69647b80b9",
+      "title": "2027年的第一篇推文，写给你",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-31T16:54:17.000Z",
+      "excerpt": "现在是1月1日0时，崭新的2027年如约而至。",
+      "section": "cn-life",
+      "rankScore": 0.775442
+    },
+    {
+      "id": "4eaf464d5c39718e",
+      "title": "民生留言板|加塞变道加剧拥堵，济南凤鸣路早高峰乱象盼整治",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWF6djFUc0RMN3oyMWlZWnItck1NcEdmRXlMdFdHcFFOemljWjB5SUNDV1F0cjhXUUg0UkhLcVZpWTZacmpBaU5va0xYQVNleDFiSnVKanhaT3JuQXlhb1A5MXF6cm1YZExKLXpfdVpRNzU4dVltcWdWeWxMMG9DellVazNpY0NGMDgtVA?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-31T18:13:21.000Z",
+      "excerpt": "民生留言板|加塞变道加剧拥堵，济南凤鸣路早高峰乱象盼整治 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.618074
+    },
+    {
+      "id": "e7bb6a53e0b6aaa7",
+      "title": "2027年广东汛期或提前|应急管理厅|厄尔尼诺现象|广东省|旱涝急转|台风_手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHFORURiZ1lyMmkwQ04xRkpoY1NudUlPdjRfTkt6a1hZV1hYZ3lydDJOeGswNURjbzB0NTNJcEtiMnNKdWRXbzRwbzFMYXlJYmVmcXNwWkZzZWlOR0JhYTRzcXp5ZEtyU1V6N1lsYkpvcTdHUndBamZVbTdsTDhqNVAtZ05kYmlnOXNmVzAybDJnMGswR3dmeWdwQmhBbmRvWDA1QkV6M3cxNlRlWWUxQjBKUVdGa0hPWFlPM0YtRmstSk5fOFE3bl9zMWNfNnBkaGFIT29xbm03R1RaekE?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-31T18:08:12.000Z",
+      "excerpt": "2027年广东汛期或提前|应急管理厅|厄尔尼诺现象|广东省|旱涝急转|台风_手机新浪网 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.615697
+    },
+    {
+      "id": "18ed45560321c8a1",
+      "title": "循环炎症细胞因子与线粒体功能障碍同创伤性脑损伤后早期认知障碍的关联",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3Q09tVEtPODFINWkybjRsS2FkaTlEVEFpYWJaX296MjdtNE5LUHlxak55aDl1NUhZMllwZ1NJNTNQaU1FaUFJSk01WC05cE94MGpHYUtrQ1ZFR0UzM2huX0diYW1XaXRWQWc?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-31T18:25:13.000Z",
+      "excerpt": "循环炎症细胞因子与线粒体功能障碍同创伤性脑损伤后早期认知障碍的关联 生物通",
+      "section": "cn-life",
+      "rankScore": 0.484984
+    },
+    {
+      "id": "bd8b1ed94599506f",
+      "title": "诺里紧急召回杨瀚森和卡尔森，不会真要打成一天双赛吧？这操作让人有点看不懂",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTDVxTGI1eUxNQ1dPVUtLb196YUJ0c3huUlI5QlZfOG4zSTQ5SUtkd01EdlZTcTMtd1NVZ0l1bnE0dGY0ZE0yMlRub2NtTmJqdEFZMDlnVmtLTzlHQi12bHZVSHR3WVVLRVlvR0NTTXVFbnM?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-31T16:57:36.000Z",
+      "excerpt": "诺里紧急召回杨瀚森和卡尔森，不会真要打成一天双赛吧？这操作让人有点看不懂 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.453532
+    },
+    {
+      "id": "d269adf20013332b",
+      "title": "政府网站与政务新媒体检查情况通报",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLXhaaU9qdnBKTDZKZXNaTWc0TE8tT0NITTY0UWE3ajJYS3BRT3ZMWjdjcGJXYUtZZC1oWVNBSk4zeTdnc0pWS2RROUw1ZXRncW53S1NDa2NYdHVYTEQtRU5QTEVVQkNzdVU5RVpNckZCSHhjVTh5U1pHb2NYb2dja2JkaUo3N19kaUtXWlJGRQ?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-31T12:33:00.000Z",
+      "excerpt": "政府网站与政务新媒体检查情况通报 国家矿山安全监察局",
+      "section": "cn-life",
+      "rankScore": 0.409768
+    },
+    {
+      "id": "83dd11c0810e8d76",
+      "title": "【聚力开新局】中法工程师学院：拓展国际合作新空间 谱写中法教育合作新篇章",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kZHZzaTU1RGd4S2lUUHItRUZTMktjYjVwUUhPUkticnI4UzFEZVFxVEdibF9lMEktRVRwVXNSSTVicWRtUVdZcXRWU0pfV01IYnRtOU9R?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-31T15:39:48.000Z",
+      "excerpt": "【聚力开新局】中法工程师学院：拓展国际合作新空间 谱写中法教育合作新篇章 北航新闻网",
+      "section": "cn-life",
+      "rankScore": 0.364803
+    },
+    {
+      "id": "1429f0037e82da6e",
+      "title": "止咳祛痰、抗氧化，这颗小酸果竟是“维生素C宝库”！但这些人不适合吃→",
+      "url": "https://www.chinanews.com.cn/life/2026/12-31/10757908.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-31T06:24:59.000Z",
+      "excerpt": "沙棘果实小巧",
+      "section": "cn-life",
+      "rankScore": 0.323483
+    }
+  ],
+  "warnings": []
+}
