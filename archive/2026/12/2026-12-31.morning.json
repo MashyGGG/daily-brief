@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-31",
+  "slot": "morning",
+  "scheduleId": "morning",
+  "generatedAt": "2026-12-31T02:31:54.726Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "bea1f0b610ca15ed",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-31T02:31:54.726Z",
+      "score": 2574,
+      "excerpt": "Cursor plugin specification and official plugins",
+      "section": "tech",
+      "rankScore": 1.167273
+    },
+    {
+      "id": "2fb9a93658d99e2e",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hn-front",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "score": 766,
+      "author": "jonathanhuang",
+      "excerpt": "766 points · 165 comments · https://news.ycombinator.com/item?id=51120884",
+      "section": "tech",
+      "rankScore": 0.94819
+    },
+    {
+      "id": "03ee49e172d5e912",
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "source": "lobsters",
+      "publishedAt": "2026-12-31T02:27:41.000Z",
+      "author": "alexalejandre.com by veqq",
+      "section": "tech",
+      "rankScore": 0.681355
+    },
+    {
+      "id": "5c80fbfdde8e80fd",
+      "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+      "url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-30T14:49:00.000Z",
+      "author": "Leela Kumili",
+      "excerpt": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding…",
+      "section": "tech",
+      "rankScore": 0.542603
+    },
+    {
+      "id": "b8f4b78848f40602",
+      "title": "Building shared coding guidelines for AI (and people too)",
+      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "author": "Ryan Donovan",
+      "excerpt": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+      "section": "tech",
+      "rankScore": 0.482412
+    },
+    {
+      "id": "70e73d061da6d1a5",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "verge",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "author": "Justine Calma",
+      "excerpt": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
+      "section": "tech",
+      "rankScore": 0.448623
+    },
+    {
+      "id": "40210e744970fc9a",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-30T22:45:31.000Z",
+      "author": "Basil Chatha",
+      "excerpt": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "section": "ai",
+      "rankScore": 0.700824
+    },
+    {
+      "id": "60d35c9578caf4a2",
+      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+      "source": "meituan-tech",
+      "publishedAt": "2026-12-31T02:31:54.726Z",
+      "excerpt": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+      "section": "cn-tech",
+      "rankScore": 0.84
+    },
+    {
+      "id": "f7147147ec57a8bd",
+      "title": "做个验证码识别的小接口，AI 不给我干。",
+      "url": "https://www.v2ex.com/t/1268925",
+      "source": "v2ex",
+      "publishedAt": "2026-12-31T00:40:04.000Z",
+      "score": 13,
+      "author": "tuutoo",
+      "excerpt": "刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。 我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制. 说如果识别到是验证码，就返回 restricted_image 的错误。。。。 连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。 看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。 开始用的 Gemini，后来 Orca 转交到 Astra，同样不肯干。",
+      "section": "cn-tech",
+      "rankScore": 0.838289
+    },
+    {
+      "id": "e797e774f93a45fd",
+      "title": "告别2026，2027十大产业将重新洗牌",
+      "url": "https://www.36kr.com/p/4135376728237568",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-31T01:54:54.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.620747
+    },
+    {
+      "id": "00825953d16366de",
+      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-30T20:30:14.000Z",
+      "author": "李冬梅",
+      "section": "cn-tech",
+      "rankScore": 0.599534
+    },
+    {
+      "id": "06e7e18e2705ce22",
+      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+      "url": "https://www.oschina.net/news/504669",
+      "source": "oschina",
+      "publishedAt": "2026-12-30T23:44:15.000Z",
+      "excerpt": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。 从 V5.4.1 升级时，请同步更新前后端和 Composer 依赖。本次更新还限制了可上传的文...",
+      "section": "cn-tech",
+      "rankScore": 0.588084
+    },
+    {
+      "id": "8da88807c62f16e0",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T02:17:50.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027.",
+      "section": "security",
+      "rankScore": 0.696089
+    },
+    {
+      "id": "7a3d6c48c4f52add",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T01:18:44.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.",
+      "section": "security",
+      "rankScore": 0.679673
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
