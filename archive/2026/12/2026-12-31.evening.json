@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-31",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2026-12-31T19:47:14.900Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "886ed9773424852b",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "gh-trending",
+      "publishedAt": "2026-12-31T19:47:14.900Z",
+      "score": 1192,
+      "excerpt": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "section": "tech",
+      "rankScore": 1.14
+    },
+    {
+      "id": "d57690a4c77f7e4d",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hn-front",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "score": 1039,
+      "author": "ff00rr",
+      "excerpt": "1039 points · 375 comments · https://news.ycombinator.com/item?id=51133672",
+      "section": "tech",
+      "rankScore": 1.020304
+    },
+    {
+      "id": "f3395f0e67a0b9d4",
+      "title": "The Hidden Infrastructure of the Internet",
+      "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-31T16:31:08.000Z",
+      "author": "ByteByteGo",
+      "excerpt": "In this article, we’re going to look at this hidden layer in detail.",
+      "section": "tech",
+      "rankScore": 0.667273
+    },
+    {
+      "id": "e5061cbaee595e09",
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+      "source": "infoq-arch",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "author": "Sergio De Simone",
+      "excerpt": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+      "section": "tech",
+      "rankScore": 0.666885
+    },
+    {
+      "id": "7d6939aab9c33635",
+      "title": "Ruby 4.1 changes",
+      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+      "source": "lobsters",
+      "publishedAt": "2026-12-31T18:26:15.000Z",
+      "author": "rubyreferences.github.io via squadette",
+      "section": "tech",
+      "rankScore": 0.644894
+    },
+    {
+      "id": "c71a5f89b50420d8",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "source": "ars-technica",
+      "publishedAt": "2026-12-31T13:00:55.000Z",
+      "author": "Jacek Krywko",
+      "excerpt": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "section": "tech",
+      "rankScore": 0.354556
+    },
+    {
+      "id": "ba58f984fce61083",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-31T06:33:49.000Z",
+      "author": "swyx .ai",
+      "excerpt": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "section": "ai",
+      "rankScore": 0.354393
+    },
+    {
+      "id": "39b577891a929a87",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2026-12-31T19:18:43.000Z",
+      "author": "Tina",
+      "section": "cn-tech",
+      "rankScore": 0.686413
+    },
+    {
+      "id": "23c340d33d60cb6b",
+      "title": "4chan 全站限制色情内容",
+      "url": "https://www.solidot.org/story?sid=86312",
+      "source": "solidot",
+      "publishedAt": "2026-12-31T15:10:56.000Z",
+      "excerpt": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
+      "section": "cn-tech",
+      "rankScore": 0.625264
+    },
+    {
+      "id": "5a82576ad8265f14",
+      "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+      "url": "https://www.v2ex.com/t/1269061",
+      "source": "v2ex",
+      "publishedAt": "2026-12-31T06:22:34.000Z",
+      "score": 48,
+      "author": "OkayBroker",
+      "section": "cn-tech",
+      "rankScore": 0.510136
+    },
+    {
+      "id": "09f629ac82b01acb",
+      "title": "马斯克和杨立昆吵了三天：AI 都能替人类审稿了，文凭和论文还有用吗？",
+      "url": "https://www.36kr.com/p/4136059412702722",
+      "source": "36kr-ai",
+      "publishedAt": "2026-12-31T12:55:29.000Z",
+      "section": "cn-tech",
+      "rankScore": 0.453529
+    },
+    {
+      "id": "0cdbe00938f603de",
+      "title": "写了个 JSON-LD 字段校验脚本：4 类字段错误会让解析器整段忽略",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqb0NCUXpnQ2JoTUxyZ05wNUpZSmstcUs3TDZUb2hQV2NXMUN3Q1ZpU3p6d0w0dkNmMlZ3d2pHNnBjd1R6T2NPMWVqV1dqbXhEOG53Xw?oc=5",
+      "source": "juejin",
+      "publishedAt": "2026-12-31T15:49:02.000Z",
+      "excerpt": "写了个 JSON-LD 字段校验脚本：4 类字段错误会让解析器整段忽略 掘金",
+      "section": "cn-tech",
+      "rankScore": 0.410595
+    },
+    {
+      "id": "fdaedee153048c90",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T15:17:26.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+      "section": "security",
+      "rankScore": 0.571517
+    },
+    {
+      "id": "155823fe7cb8451b",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2026-12-31T11:54:01.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+      "section": "security",
+      "rankScore": 0.474652
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
