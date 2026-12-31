@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-31",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2026-12-31T17:09:00.618Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 3,
+  "items": [
+    {
+      "id": "7221f7513082eb52",
+      "title": "微短剧迎政策东风！AI视频应用提速 这6股业绩倍增可期(名单)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmZVNLMjQ2MGk2NlFzUGpFUmVjVEtVdWsteDZhWTRkQW1TdUdZTklZV0xFbEhwZVdwY3A5WFYxYVBfdTctV2h2VlFESDl1YWNhU1BtM0lEa1NIdG9PUmZIRQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-31T02:32:38.000Z",
+      "excerpt": "微短剧迎政策东风！AI视频应用提速 这6股业绩倍增可期(名单) 东方财富",
+      "section": "drama-news",
+      "rankScore": 0.578281,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "4ac2d3994643ce52",
+      "title": "文投控股12月30日回应AIGC话题：AI漫剧业务加速投产上线，联合出品作品获腾讯视频AIGC奖项",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hdm9rSEozQ05zdGtHRWlncjU3QlJDNVdXMEZKMWdWdGpJamc0MWtVdjVZbTZTc3V4R2ZQNFZoTmhyU0pXTTFITWhidGVseTVCdUVkTjNfeVNTQVJrdHBJZ1pB?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2026-12-30T23:04:16.000Z",
+      "excerpt": "文投控股12月30日回应AIGC话题：AI漫剧业务加速投产上线，联合出品作品获腾讯视频AIGC奖项 证券之星",
+      "section": "drama-news",
+      "rankScore": 0.549341,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "4233580b11857d7a",
+      "title": "每日速览 · 12月29日：\"可灵4.5预览版图生视频支持最多9张参考图\" 等4条 - Buttondown",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlh0Z0FuWFZzN3VMU19RdGRSUWlockQ2ay1fSE9LYkRENGY3UVN1S2RpblpGdE1NY0YxYUl0QTc3alphNUVWNFptTHlELU84OFRCME8wTWVfdkVWLUd2Wi1pSm5BcVUtVGV1SUIzdnV5b01ZTktSRkRPYjVka0RPVWdsaVRJSGRRbFFzLVZjLUI?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2026-12-29T21:58:56.000Z",
+      "excerpt": "每日速览 · 12月29日：\"可灵4.5预览版图生视频支持最多9张参考图\" 等4条 Buttondown",
+      "section": "drama-tools",
+      "rankScore": 0.340267,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-en-models\" failed: Error: HTTP 429",
+    "source \"drama-ltx\" looks stale: newest item is 37 days old (budget 30d)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 2/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 0/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
