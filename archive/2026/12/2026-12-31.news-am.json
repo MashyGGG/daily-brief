@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-31",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2026-12-31T03:00:24.527Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "2d57f24ec34b2ca1",
+      "title": "李敖故居清拆前 走進台北書房閱讀他的爭議人生",
+      "url": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2026-12-31T02:46:05.000Z",
+      "excerpt": "李敖逝世八年後，他生前位於台北市大安區、收藏大量書籍與史料的書房即將因都市更新走入歷史。兒子李戡近年整理父親留下的藏書、手稿與文件，並首度開放故居參觀，希望讓更多人認識「真實的李敖」。",
+      "section": "news",
+      "rankScore": 0.835225
+    },
+    {
+      "id": "01d54722e6e05b7d",
+      "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
+      "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
+      "source": "nyt-cn",
+      "publishedAt": "2026-12-31T02:47:41.000Z",
+      "author": "MICHAEL S. SCHMIDT,ADAM GOLDMAN,JULIAN E. BARNES",
+      "excerpt": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
+      "section": "news",
+      "rankScore": 0.766112
+    },
+    {
+      "id": "4a3b9ddff9f55b49",
+      "title": "华为法国崭新工厂挂牌出售，中国汽车制造商的日子很不好过",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261230-%E5%8D%8E%E4%B8%BA%E6%B3%95%E5%9B%BD%E5%B4%AD%E6%96%B0%E5%B7%A5%E5%8E%82%E6%8C%82%E7%89%8C%E5%87%BA%E5%94%AE%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%88%B6%E9%80%A0%E5%95%86%E7%9A%84%E6%97%A5%E5%AD%90%E5%BE%88%E4%B8%8D%E5%A5%BD%E8%BF%87",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-30T23:48:22.000Z",
+      "author": "阿曼亭",
+      "excerpt": "欢迎收听法国世界报摘要节目，今天，主要摘播该报刊出的两篇和中国有关的经济类文章。 第一篇文章事关华为在法国的一座全新的工厂正在挂牌出售。第一篇文章讲的是，2026年底，中国汽车制造商的日子很不好过。",
+      "section": "news",
+      "rankScore": 0.646655
+    },
+    {
+      "id": "3d08de6971191c86",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2026-12-31T02:19:56.000Z",
+      "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "section": "news",
+      "rankScore": 0.619881
+    },
+    {
+      "id": "60b758b83a045a71",
+      "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2026-12-31T02:33:12.000Z",
+      "excerpt": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+      "section": "news",
+      "rankScore": 0.553954
+    },
+    {
+      "id": "7ab7b172cfeb52d8",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "guardian-world",
+      "publishedAt": "2026-12-31T02:29:02.000Z",
+      "author": "Guardian staff and agencies",
+      "excerpt": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba.",
+      "section": "news",
+      "rankScore": 0.553028
+    },
+    {
+      "id": "f254c344ff9ecfab",
+      "title": "Who’s in Charge in Cuba",
+      "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+      "source": "nyt-world",
+      "publishedAt": "2026-12-31T01:57:12.000Z",
+      "author": "Jack Nicas, Leila Medina, Rebecca Suner, Joey Sendaydiego and Coleman Lowndes",
+      "excerpt": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+      "section": "news",
+      "rankScore": 0.545954
+    },
+    {
+      "id": "a6debd0cbb7e06e5",
+      "title": "Trump Weighing New Round of Major Strikes Against Iran",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "source": "nyt-home",
+      "publishedAt": "2026-12-31T02:52:05.000Z",
+      "author": "David E. Sanger, Eric Schmitt and Ronen Bergman",
+      "excerpt": "Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.",
+      "section": "news",
+      "rankScore": 0.488381
+    },
+    {
+      "id": "d52d787ed00ad314",
+      "title": "What next for India’s ‘cockroach’ youth movement",
+      "url": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2026-12-31T00:11:17.000Z",
+      "excerpt": "Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change",
+      "section": "news",
+      "rankScore": 0.457114
+    },
+    {
+      "id": "dc2c46138cc17e61",
+      "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYXpjcF80aU81TloxejFrWkYxOWFXSnFjZ3BpLVVFUDRmQWhvS0lVUUg3bzlvMERzX0NEbmpPZ2E3eWpxdHFJSWp2b196MERQMFF6VXhmdVItQmY4SGZLdEZfU2N0Q0lIY1YyNUJUdWgxY0NaemFRLWZoaDF3dHRrbWpWalMwVi12dW5QOG1VbTlIVHdRWDQwR0c4V3Nnb3h2UUg1Rmt0MHNuUDZfS0E?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2026-12-31T02:17:45.000Z",
+      "excerpt": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯 北京日报 金正恩：将在政治和军事上继续全力支持俄罗斯 新京报 金正恩向普京致贺电：2026年意义重大，两国在实现理想与目标过程中，展现了真正同盟的力量与活力 搜狐网 朝中社：金正恩誓言支持俄罗斯清除发生乌克兰冲突的原因 捍卫国家主权 风闻 朝鲜Kim Jong Un承诺向Putin“提供所有可能的支持” 아시아경제",
+      "section": "news",
+      "rankScore": 0.41289
+    },
+    {
+      "id": "34df12113e0154fc",
+      "title": "难民署：2026年全球至少4400人在海上迁移中死亡或失踪",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143428",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "excerpt": "联合国难民署周三发布数据显示，2026年全球六条主要海上迁移航线上至少有4400名难民和移民死亡或失踪，平均每周近90人。尽管经海路抵达的人数有所减少，但部分航线的死亡和失踪人数仍在上升。难民署指出，实际伤亡人数可能更高。",
+      "section": "news",
+      "rankScore": 0.404898
+    },
+    {
+      "id": "f195a062a14abb8f",
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "source": "npr-news",
+      "publishedAt": "2026-12-30T17:16:54.000Z",
+      "author": "Luke Garrett",
+      "excerpt": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+      "section": "news",
+      "rankScore": 0.37654
+    },
+    {
+      "id": "0f60f7d8b656944b",
+      "title": "12月份中国制造业采购经理指数为49.5%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757705.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-31T02:31:23.000Z",
+      "excerpt": "中新网12月31日电 据国家统计局网站消息，国家统计局31日发布2026年12月中国采购经理指数运行情况。",
+      "section": "cn-news",
+      "rankScore": 0.830325
+    },
+    {
+      "id": "069589a3d3c0aadf",
+      "title": "2026国际风云十大瞬间：变局、危机、考验、革新与告别",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757737.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2026-12-31T02:29:02.000Z",
+      "excerpt": "中新网12月31日电 题：2026国际风云十大瞬间：变局、危机、考验、革新与告别",
+      "section": "cn-news",
+      "rankScore": 0.829542
+    },
+    {
+      "id": "c67394b8080a0ee6",
+      "title": "两部门督导车企规范账期 助力供应商及时回款",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757777.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2026-12-31T02:48:50.000Z",
+      "excerpt": "针对汽车企业存在的账期过长、变相拖欠供应商账款等问题，最近，工业和信息化部、市场监管总局联合开展了汽车行业优化账期督导调研行动，督促解决拖欠账款问题，破解企业回款难题。",
+      "section": "cn-news",
+      "rankScore": 0.766463
+    },
+    {
+      "id": "70a4ff731ff5b607",
+      "title": "商务部公告2026年第74号 公布调整对加拿大反歧视措施",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757784.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2026-12-31T02:57:10.000Z",
+      "excerpt": "2025年3月8日，商务部(以下称调查机关)发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。现将有关事项公告如下：",
+      "section": "cn-news",
+      "rankScore": 0.629189
+    },
+    {
+      "id": "d8430f22d90fe36b",
+      "title": "2026年，你记得哪些文学事件？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6Qm9HZ2R5UDdfLUZlQ0NFZ3pmN0pCeDVBU2l0d05OanhybEVHcm5fMlk2WWd6S2I4UzNsS0ExOUVFSDc4dzNqbTZ3S2t0NjZTVHM1V2tPNnYzWDZmbUprNg?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2026-12-31T01:32:38.000Z",
+      "excerpt": "2026年，你记得哪些文学事件？",
+      "section": "cn-news",
+      "rankScore": 0.608056
+    },
+    {
+      "id": "d2d660dd01bd3326",
+      "title": "国家主席习近平将发表二〇二七年新年贺词",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdWlDM3ZfV0s5NmtnWlJoamc1M3d3N0hWTEdlcnZTVlhpQ0tfUllJeEkwOUo2QlBOSUdCcmcwZjFrQS05S3J3RkRxNXppaUw3bmc?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2026-12-31T02:27:57.000Z",
+      "excerpt": "国家主席习近平将发表二〇二七年新年贺词 习近平系列重要讲话数据库",
+      "section": "cn-news",
+      "rankScore": 0.552787
+    },
+    {
+      "id": "f30ebfcb40319ae0",
+      "title": "質疑藥酒虛假宣傳醫生病逝 中國民間掀悼念潮",
+      "url": "https://www.cna.com.tw/news/acn/202612310030.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2026-12-31T01:38:32.000Z",
+      "excerpt": "（中央社記者張謙香港31日電）多年前撰文質疑某藥酒虛假宣傳的中國醫生譚秦東曾遭跨省拘捕，據報導，譚秦東日前病逝後，民間掀起悼念潮，要求還其公道。",
+      "section": "cn-news",
+      "rankScore": 0.541805
+    },
+    {
+      "id": "443b6e60cb9a88df",
+      "title": "川财证券陈雳：创业板引入做市商制度，优质中小市值创新企业有望率先受益",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YdWRFTGl0Rk5uTmRfSWk3clhsX3REWjlya3VxdjE0WkhsSTlUZTNVeHF3TjZKSFBOV3BHRVdKeUpaRHdQWWVPN0VrT0diZWcxWW9XbmRoampvNXNnYzJCYVJLS3E2Zw?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2026-12-31T02:23:53.000Z",
+      "excerpt": "川财证券陈雳：创业板引入做市商制度，优质中小市值创新企业有望率先受益 东方财富 凤凰网深圳财经早闻｜深交所发布创业板股票做市交易业务规则及配套业务指南 凤凰网深圳 华泰证券：创业板做市落地夯实稳市基础，券商板块具备投资机会 36Kr 上交所、深交所，同日发布 搜狐网 创业板引入做市商制度，流动性、定价效率与稳市功能将如何体现？ ThePaper.cn",
+      "section": "cn-news",
+      "rankScore": 0.482898
+    },
+    {
+      "id": "86cc4fad32f0d013",
+      "title": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+      "source": "scmp-china",
+      "publishedAt": "2026-12-31T00:00:16.000Z",
+      "author": "Carol Yang",
+      "excerpt": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot does not guarantee the power to define the endgame,” according…",
+      "section": "cn-news",
+      "rankScore": 0.454972
+    },
+    {
+      "id": "4e3cf20849552f0f",
+      "title": "美顺与长生作者没等到开播 遗憾的错过",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KRlNJUG9YSndSU2E5bk13LVZWeld4d2ZubG5wVEx4aEZxSUVqclBxMU1RTnN4SzRfcEUtRDFlSlQySW4zbFV1bUpuelhRcGVUU193STRROUJjM3NXS2tKaEhzOV81SWZXZmMzSmd1clpKa2Zj?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2026-12-31T02:00:38.000Z",
+      "excerpt": "美顺与长生作者没等到开播 遗憾的错过 中华网娱乐 《美顺与长生》首播热度走高 新浪财经_金融信息服务商 鲁豫谈《美顺与长生》：情感成立了，一切就都成立了 ThePaper.cn 求求编剧下凡吧！年代剧中大山沟里的“穷人”，为什么这么洋气？ 网易新闻客户端 [流言板]被拐卖家属发文抵制《美顺与长生》，称剧集与母亲经历雷同 虎扑体育网",
+      "section": "cn-news",
+      "rankScore": 0.410037
+    },
+    {
+      "id": "7baf8c705c3df6d7",
+      "title": "甘肃定西冬日温度：燃冰雪激情 享温泉康养",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757769.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2026-12-31T02:46:11.000Z",
+      "excerpt": "中新网兰州12月31日电 (刘薛梅)岁末寒冬，漫步洮河之畔，畅游渭河源头，沐浴通渭温泉，甘肃定西市把冰雪、温泉资源转化为优质文旅产品，迎远客，启冬游。",
+      "section": "cn-life",
+      "rankScore": 0.835258
+    },
+    {
+      "id": "f82793bda53023af",
+      "title": "冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
+      "url": "https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-30T23:26:51.000Z",
+      "excerpt": "真相来了丨冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
+      "section": "cn-life",
+      "rankScore": 0.640678
+    },
+    {
+      "id": "3eaf4fa963d23200",
+      "title": "施小琳召开安全风险感知“一张网”建设和超强厄尔尼诺防范应对专题会",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek5kY24zMVRjNTN5YVRDNjBuTDB4cmFYSnJVM09HR2VYaFRENVhZai0xY2JrSmRnYnY3bjhvTTJ5NVVqN3JfVUIxSURkOE1ic2dhU3pzVXlUWEw2Q1RGbjFQSVNtWTZENGQ4cHkxSEtiVW52Z3prbDI5SVVLNGVvMmdMVEdkQnQxU0gxVGVUeVQxODBKT2Z2eHZjVHNua2NZbldMTlFTNl9SMHpiUDV4OHE1S2tqeHhiX1J5NHdZNDRVa0g0TnA1VVZSQ1RWUUt0UFFYNlVXOUM?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2026-12-31T02:51:56.000Z",
+      "excerpt": "施小琳召开安全风险感知“一张网”建设和超强厄尔尼诺防范应对专题会 新浪财经",
+      "section": "cn-life",
+      "rankScore": 0.627881
+    },
+    {
+      "id": "4126195a1dde1dd1",
+      "title": "预警241万余次、缩减不合理费用1316万余元，临川医保监管见实效",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tWmpvQ2FrN0dfTFVOdVIzVHUtR3JvYXdNWjhGbXJUdEp0TjdnQ19aNU5RRmJVUk5UWDFYdXc0Rm85V3d2V0xYSjdB?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2026-12-31T02:13:06.000Z",
+      "excerpt": "预警241万余次、缩减不合理费用1316万余元，临川医保监管见实效 凤凰网江西",
+      "section": "cn-life",
+      "rankScore": 0.618173
+    },
+    {
+      "id": "c731bb62b4acff3f",
+      "title": "海南大学团队发现富氧水体产甲烷新机制",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uMHpOaXRFdGoxMU1fanNlSFBoYmc1bkdkTWdZaUpGX2xjd1RKV0xRS3c4bGhNUW5SeHI1MldGc3ZYc1RSQ2RzOW9walRTdW1wcXBiWUV0UGNBMEc0MExpazhDeTJXRU83MGkzWnBFeEU?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2026-12-31T02:51:04.000Z",
+      "excerpt": "海南大学团队发现富氧水体产甲烷新机制 国际科技创新中心",
+      "section": "cn-life",
+      "rankScore": 0.557924
+    },
+    {
+      "id": "50d2cd038996d142",
+      "title": "操作失误！官方回应智界RX滞留事件",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1relppYTVibXhHQjdweU9iRTVpN3czWUNBTFVaLWpvenFfak1mVXBvU1VtTWpoMzFiZHZIOGc2TU9PSTRMbWs1bkxoMlhoaHZadF9jdC1HLTVrTUoyQm40Vl9FSnpFcXlCLXdFcUtZeG1yUHhFMmNWZzBOd19fZw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2026-12-31T02:44:15.000Z",
+      "excerpt": "操作失误！官方回应智界RX滞留事件 杭州网",
+      "section": "cn-life",
+      "rankScore": 0.486858
+    },
+    {
+      "id": "023bdf9f323879a7",
+      "title": "毛主席一直活到83岁，可他的保健医生却说：其实主席根本不具备长寿的条件。1976年他走的时候已是83岁高龄，而在那之前，保健医生就不止",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDZtbkRqNmFhRmlRTlF5Z0hmNERCaXNoWnF2U0ZscjVSUFEwdF9XbkJaLWVlSXB4RXk0cU0zR0tTUnhTTTcxQ0dwcG9pR0t4V1p6NFFrM3NyLTU4Nklod2Q5ckduay0tZm5GYkppVkdJNFBvcmVJQ1dxMjdWUXhERHZR?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2026-12-31T01:30:00.000Z",
+      "excerpt": "毛主席一直活到83岁，可他的保健医生却说：其实主席根本不具备长寿的条件。1976年他走的时候已是83岁高龄，而在那之前，保健医生就不止 网易新闻客户端",
+      "section": "cn-life",
+      "rankScore": 0.472421
+    },
+    {
+      "id": "f51fb6b648cf178f",
+      "title": "我校3个来华留学项目入选教育部典型案例",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vb2ZVeHg3bjFTazN4b2tfZTVKbmd0Q3psMEYyeUQxQ29hOVhMaTQ3cWlEWFdqNWZVYUU4ZjVFbm1yN2g4MFFLOVgxZDBnYjRzVmZYZnpTTGk?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2026-12-31T02:53:39.000Z",
+      "excerpt": "我校3个来华留学项目入选教育部典型案例 对外经济贸易大学新闻网",
+      "section": "cn-life",
+      "rankScore": 0.418874
+    }
+  ],
+  "warnings": [
+    "source \"jiemian\" returned 0 items (HTTP was fine — the feed itself is empty or unparseable)"
+  ]
+}
