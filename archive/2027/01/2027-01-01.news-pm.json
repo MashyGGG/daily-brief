@@ -1,0 +1,320 @@
+{
+  "date": "2027-01-01",
+  "slot": "news-pm",
+  "scheduleId": "news-pm",
+  "generatedAt": "2027-01-01T18:50:00.531Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 13,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "0383fcb0216c770c",
+      "title": "风暴“埃里克”来袭：法国两省发布最高级别红色预警，约40万户家庭停电",
+      "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E9%A3%8E%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E6%9D%A5%E8%A2%AD-%E6%B3%95%E5%9B%BD%E4%B8%A4%E7%9C%81%E5%8F%91%E5%B8%83%E6%9C%80%E9%AB%98%E7%BA%A7%E5%88%AB%E7%BA%A2%E8%89%B2%E9%A2%84%E8%AD%A6%EF%BC%8C%E7%BA%A640%E4%B8%87%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%81%9C%E7%94%B5",
+      "source": "rfi-zh",
+      "publishedAt": "2027-01-01T18:26:51.000Z",
+      "author": "左依",
+      "excerpt": "2027年刚刚开年，法国便遭遇恶劣天气。风暴“埃里克”周五（1月1日）席卷法国大部分地区，尤其是西部沿海地区，带来狂风、暴雨以及山区降雪。道路封闭、列车取消或延误、大范围停电……截至周五下午，约40万户家庭断电，然而正值年末假期，民众出行受到严重影响，当局呼吁民众减少出行。",
+      "section": "news",
+      "rankScore": 0.688124
+    },
+    {
+      "id": "40475e455110ae4e",
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2027-01-01T13:44:55.000Z",
+      "excerpt": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
+      "section": "news",
+      "rankScore": 0.652251
+    },
+    {
+      "id": "662928347558d64e",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2027-01-01T17:37:50.000Z",
+      "excerpt": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "section": "news",
+      "rankScore": 0.596688
+    },
+    {
+      "id": "65055ea3289f38cb",
+      "title": "辞旧迎新之际，中美台三方互动寻找可能的平衡点",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20270101-%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E7%BE%8E%E5%8F%B0%E4%B8%89%E6%96%B9%E4%BA%92%E5%8A%A8%E5%AF%BB%E6%89%BE%E5%8F%AF%E8%83%BD%E7%9A%84%E5%B9%B3%E8%A1%A1%E7%82%B9",
+      "source": "rfi-zh",
+      "publishedAt": "2027-01-01T14:59:40.000Z",
+      "author": "瑞迪",
+      "excerpt": "世界告别2026年，迈进2027年之际，台海议题在节日庆典中重回中美台三方互动的中心。台海两岸领导人的新年贺词都不同程度谈及两岸关系，而美国总统特朗普近期将台湾与中国混为一谈的表述引发对美国对台政策出现调整的疑虑之际，白宫网站12月30日宣布，总统特朗普签署了被称作“豪猪法案”的文件，美国对台军售审批程序将因此而加快。中国国防部31日在例行记者会上特别就此做出回应，强调任何阻挠统一的图谋都不会得逞。",
+      "section": "news",
+      "rankScore": 0.581876
+    },
+    {
+      "id": "d54b4a932f4eba47",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "source": "nyt-world",
+      "publishedAt": "2027-01-01T18:40:55.000Z",
+      "author": "Abdi Latif Dahir",
+      "excerpt": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "section": "news",
+      "rankScore": 0.55627
+    },
+    {
+      "id": "b8a705b212434082",
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "source": "guardian-world",
+      "publishedAt": "2027-01-01T18:28:40.000Z",
+      "author": "Reuters",
+      "excerpt": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of casualties…",
+      "section": "news",
+      "rankScore": 0.551244
+    },
+    {
+      "id": "84a18dc6d18ef34b",
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2027-01-01T18:19:04.000Z",
+      "excerpt": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "section": "news",
+      "rankScore": 0.547306
+    },
+    {
+      "id": "b68a1f5f1420584c",
+      "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "source": "nyt-home",
+      "publishedAt": "2027-01-01T18:46:27.000Z",
+      "author": "Maia Spoto",
+      "excerpt": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+      "section": "news",
+      "rankScore": 0.488722
+    },
+    {
+      "id": "0b06f05159edd973",
+      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2027-01-01T18:31:22.000Z",
+      "excerpt": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+      "section": "news",
+      "rankScore": 0.483308
+    },
+    {
+      "id": "665fbec4c84ce773",
+      "title": "从委内瑞拉到古巴：特朗普政府强化“门罗主义”，谋求重塑西半球秩序",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTlNeGZTc3dLRzlpeWF3a0VCcTVSSXItdHZwWXdkUE92QUREbU5mWE1ER25SZE5iNG80VHcyRThlOWtmMXU4ek8zVXJ0b2N2djRRMDR2N1FwT2xJMDNBMFpuT3dyNTV3ek5tVDl6QXFTdDAzdGx0VTRqRjFoQ0pmVWMxX0J6TkxMUTF3eUJ0SThyWmRQS0E2S3M2OUJmYnNVeWxHLW9MUTNSS1gwRGk2TGZWYWpKRXdLMG000gG-AUFVX3lxTFBrYkw5MEFZZ2ZlOXhyOEVvaWctLW11ZkluSFBPbHR1bnhUb2R4dmtqc29TU0w3UVl0c2E1a0dzR2tZQmZiN2RCdG1lV2JmNlJoakZic0t1ZE5KV3J4ZzljTnRfSHhvak1heGRtTUk5cWlHcUp3eTlzZk5oQy01dG9xbXp1eURPTWZCdlUwcDYteWttQ0lJck1DTUNIV1RQazZZTWtXNEV5MmtCd3R6eDZmV2VTS2VubzFoakk1OXc?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2027-01-01T18:23:50.000Z",
+      "excerpt": "从委内瑞拉到古巴：特朗普政府强化“门罗主义”，谋求重塑西半球秩序 美国之音 【国际3分钟】美国追求的，到底是“安全”，还是“霸权”？ 中国网 连航母都抽不出，特朗普对古巴动武，早就露了底牌 凤凰网 美国袭击古巴会引发蝴蝶效应吗 大国博弈下的国际秩序挑战 中华网 华府预警：特朗普有帝国主义扩张野心，古巴又小又穷，照要不误 搜狐网",
+      "section": "news",
+      "rankScore": 0.411946
+    },
+    {
+      "id": "e85ffd2d5db911cd",
+      "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+      "url": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
+      "source": "economist-week",
+      "publishedAt": "2027-01-01T12:49:54.000Z",
+      "excerpt": "An exclusive look at how we designed our cover",
+      "section": "news",
+      "rankScore": 0.36073
+    },
+    {
+      "id": "d74c713378e12e1b",
+      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+      "source": "npr-news",
+      "publishedAt": "2027-01-01T09:17:40.000Z",
+      "author": "Rachel Treisman",
+      "excerpt": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+      "section": "news",
+      "rankScore": 0.284544
+    },
+    {
+      "id": "3e8e9d9145ef5899",
+      "title": "中国卓越工程热物理学家徐建中院士逝世",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2027-01-01T13:01:37.000Z",
+      "excerpt": "中新网北京1月1日电 (记者 孙自法)中国科学院工程热物理研究所1月1日发布讣告：中国科学院院士、卓越的工程热物理学家、中国科学院工程热物理研究所研究员徐建中因病医治无效，于当天清晨在北京逝世，享年86岁。",
+      "section": "cn-news",
+      "rankScore": 0.625605
+    },
+    {
+      "id": "90de65009f49ad46",
+      "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2027-01-01T14:27:06.000Z",
+      "excerpt": "中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+      "section": "cn-news",
+      "rankScore": 0.621692
+    },
+    {
+      "id": "2bad0adb88931031",
+      "title": "关于2027年商洛市汽车以旧换新工作的公告",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYXM0QWdmckJtZjdGZVVma0RjaDJ1Rl9Gbm1lcldWWFVqQjZ3ZWU4eURIbE5FbGZvVDhaZThrQWZTdVR1QklIOTRsczZ0NURaOG15em1MeWJyUUpfRWRkYQ?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2027-01-01T17:05:19.000Z",
+      "excerpt": "关于2027年商洛市汽车以旧换新工作的公告",
+      "section": "cn-news",
+      "rankScore": 0.581681
+    },
+    {
+      "id": "ed28c1035a80c821",
+      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2027-01-01T15:48:13.000Z",
+      "excerpt": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
+      "section": "cn-news",
+      "rankScore": 0.546096
+    },
+    {
+      "id": "e84a40c25856b833",
+      "title": "2027元旦节票房1.85亿",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NeVVYNmdXeTFIbXFVSFVuUF9JWGMwUE5SajE3c2hSZGREOWFHNENyM0J3Q1daUzRhQUZHVGhVbUFBbUFzQS1vRUhtNVRMZWdxMllYeWp6NVM?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2027-01-01T13:07:45.000Z",
+      "excerpt": "2027元旦节票房1.85亿 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.472034
+    },
+    {
+      "id": "816c4cb3c6465fb5",
+      "title": "中國2026年房市 百城新屋微漲、中古屋跌",
+      "url": "https://www.cna.com.tw/news/acn/202701010226.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2027-01-01T14:59:38.000Z",
+      "excerpt": "（中央社台北1日電）中指研究院今天公布2026年全年中國百城平均房價，新建住宅價格微幅上漲，中古住宅價格則下跌逾6%。",
+      "section": "cn-news",
+      "rankScore": 0.465487
+    },
+    {
+      "id": "1f96025b2f05d1b4",
+      "title": "180米爬升，18层终点，2027上海长滩观光塔登高赛完赛",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVWFBNWRlcFc3LTZ1YnNuRmZ3Mk5YeHJNRk92ajNpOVZlZWR2Smg0bS1Gall3RDhkYUhrU0R2M3JTTDdUN0pHcmRyQXNPT0VEMUctakJPYkhKZw?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2027-01-01T14:17:00.000Z",
+      "excerpt": "180米爬升，18层终点，2027上海长滩观光塔登高赛完赛 上观 在上海定制新年｜非遗展演亮相546米高空，海上日出映照金山海岸 搜狐网 登高逐光！跑向崭新一年 凤凰网 跟着赛事打卡上海！我们为你精选了这些赛事！ ThePaper.cn 登高启新岁 奋进向未来 2027上海市民东方明珠元旦登高祝福跑鸣枪开跑 腾讯新闻",
+      "section": "cn-news",
+      "rankScore": 0.447996
+    },
+    {
+      "id": "b6a32dfece60d828",
+      "title": "2026年新势力销量：零跑首超百万断层领先，腰部聚拢至40万辆上下",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KUjlpSnNJWjBNMmEza0hDRzhMbUVmM3V4d1otUVNXYjkxcU9qOFJZZXAydGUxY1BKZ2xVbG5wUmNqWXdlekMydE1ZdE9kZHd5?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2027-01-01T15:24:00.000Z",
+      "excerpt": "2026年新势力销量：零跑首超百万断层领先，腰部聚拢至40万辆上下 第一财经 6大新势力年销超40万！三家出海翻番，零跑极氪狂飙 凤凰网汽车 零跑1月购车季重磅开启 世界模型蓄势焕新 汽车之家 新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高 ThePaper.cn 新势力交付榜：零跑破百万后，谁还在靠堆车型硬撑？|零跑汽车|鸿蒙智行|小米汽车|理想汽车_新浪新闻 新浪网",
+      "section": "cn-news",
+      "rankScore": 0.416048
+    },
+    {
+      "id": "8ba0eba5302f3f3c",
+      "title": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
+      "source": "scmp-china",
+      "publishedAt": "2027-01-01T14:00:26.000Z",
+      "author": "Khushboo Razdan",
+      "excerpt": "In early December, as Donald Trump rolled out the red carpet for visiting world leaders and welcomed Xi Jinping to a private dinner at the Trump Doral club in Miami, changes were already rippling through his administration and inner circle.",
+      "section": "cn-news",
+      "rankScore": 0.38605
+    },
+    {
+      "id": "32c468e15ad02fdb",
+      "title": "西安2027斯诺克大师挑战赛：特鲁姆普取得两连胜",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3dnUVkyYzA4ZXU2Q2d3a2hqdm81R2lTeFMtZXJVZVFfLXhhcldhamtyRkFiZHhiY2Y0N09KZ05VbzRwZlBkZ25Cbmo1TkJVLVJ2WGhyWEVRZ1dXeXRMWE95ckFpdlhEcktxZU1wSTk1OGgtcV94T1MxeUNiMG1sOFJNX1ROanFN?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2027-01-01T15:52:01.000Z",
+      "excerpt": "西安2027斯诺克大师挑战赛：特鲁姆普取得两连胜 搜狐网 赛事方回应吴宜泽身体不适退赛 新浪新闻_手机新浪网 吴宜泽退出西安斯诺克大师挑战赛，父亲回应 凤凰网 吴宜泽身体不适退出西安表演赛，无缘战奥沙利文，遭网暴倍感压力 腾讯新闻 吴宜泽因身体不适退出西安斯诺克大师挑战赛 观察者网",
+      "section": "cn-news",
+      "rankScore": 0.365233
+    },
+    {
+      "id": "007a2c024195978a",
+      "title": "军属电子凭证让优待服务和实惠触手可及",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2027-01-01T15:39:40.000Z",
+      "excerpt": "为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。",
+      "section": "cn-life",
+      "rankScore": 0.722866
+    },
+    {
+      "id": "851cfcf4f343eb58",
+      "title": "百万元抗癌药正式开启医保报销 临床医生：咨询变多，但医患对CAR-T还需更多学习了解",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6cDBpY0pDVGRhWDloYmE2Vk9vdWhtbHFpTEhLbGxkU2ZOT3k3TW5XRXJaalBhVk55c3d0bkxwR0p1aWRfY0FOQnJpek16cVhBTVJCRTFYWmtIV2MxR0VKX3dnV1FDQQ?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2027-01-01T16:51:13.000Z",
+      "excerpt": "百万元抗癌药正式开启医保报销 临床医生：咨询变多，但医患对CAR-T还需更多学习了解 东方财富",
+      "section": "cn-life",
+      "rankScore": 0.575173
+    },
+    {
+      "id": "5897e7872e0f2e71",
+      "title": "能登半岛地震发生三周年 逾万人仍住在临时安置房",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3R2Z6TmFXamFsVXhBMy1nTVRzMDdrUEpJUlFqYkU5OWxJc18zZXhUUmJ0OVlZM05SbUwxV21fOHJtWFRoMzhHeE44dU5XOGk5V2V3SzhuZw?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2027-01-01T16:43:43.000Z",
+      "excerpt": "能登半岛地震发生三周年 逾万人仍住在临时安置房 共同网",
+      "section": "cn-life",
+      "rankScore": 0.571711
+    },
+    {
+      "id": "a569fddc2109758c",
+      "title": "宝马奔驰召回超70万辆，在华销量双双下滑",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzJNR21vamczRjF0RUh6cFJhWXI3UTBHUTRtU2pPUTQ1UzlBZGdBVFdRRmZOZ1NYOENtQVo2LS1tcnRBSzA3YmJVaXRUczBMYmRYNmhNeC1jYmY2YVNZZ1JPbkhYSXBZYmVNVE96TUhpYXVJZXBDa1E3dExuWWFOM0pMYw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2027-01-01T18:20:54.000Z",
+      "excerpt": "宝马奔驰召回超70万辆，在华销量双双下滑 新浪网",
+      "section": "cn-life",
+      "rankScore": 0.479551
+    },
+    {
+      "id": "ac5154cc18275295",
+      "title": "蒙特利尔急诊室再现爆满多家医院超负荷严重 - VanPeople",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNUFB3cnpIa00yU1c4dzB1Mk9QSUUxcVYzSW5FYU9QOHphRDFuQ3JybXcxM1dnWXBSdDB3dE5KUG1EaFdBMWs1SE94eEFZeWhU?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2027-01-01T15:56:01.000Z",
+      "excerpt": "蒙特利尔急诊室再现爆满多家医院超负荷严重 VanPeople",
+      "section": "cn-life",
+      "rankScore": 0.427541
+    },
+    {
+      "id": "467fba218c776d0f",
+      "title": "中巴建交75周年征文和短视频比赛颁奖仪式在巴基斯坦高等教育委员会举行",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CbURDNzlNbkVuNXBFNXY2VTk3M2o4d0ZsSUtiUWIzRHN0YUx4RVNBcWlFaGZZdWRxWHlFb0I3Z2tQZWsyMEh0a0ZpdFBuN3pqWXZ3ZzFESmt1WWZ2eHpCTHNuSDdaRWEzalg1a19NSm9IT2xT?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2027-01-01T17:26:00.000Z",
+      "excerpt": "中巴建交75周年征文和短视频比赛颁奖仪式在巴基斯坦高等教育委员会举行 中国驻巴基斯坦大使馆",
+      "section": "cn-life",
+      "rankScore": 0.394151
+    },
+    {
+      "id": "08676b765e2825e0",
+      "title": "陈爱林检查调度元旦假期值班值守与安全稳定工作",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeksyUE03YWtKYzVDbUo5RnZmamhuaUFUWGxvZDNqVHpaVXd4akRnZEg1bVVxU1ZPWjVQQlhsVXBJQ1ZSbjQ0dUdVcEFLWjNvRFdwZUlXMVZRRHRhaXNfLW1PTXhIcWJrSnNDOE1GdUYtWmNaSlBfUGdLOFFxRHZvMkk5VkRpVVk?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "excerpt": "陈爱林检查调度元旦假期值班值守与安全稳定工作 永州市政府",
+      "section": "cn-life",
+      "rankScore": 0.391791
+    },
+    {
+      "id": "2ffb5a05d6cde0ff",
+      "title": "研究人员：火星生命或藏于地表下仅一两毫米处",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pSFhwQmQ1aWhPckRsU0RuaXZXVDZaWmFvTVVqTFdqTnluWHFWZlctb2dCZTlVenVtOF9vOVJEdnZzYXlyeExzZi1yQUdKdUV3YXdVY1NLdGQtWHVRaXRMdXRyQm41S2lLYlVvYThqTnF4aTQ?oc=5",
+      "source": "gn-science-zh",
+      "publishedAt": "2027-01-01T12:34:00.000Z",
+      "excerpt": "研究人员：火星生命或藏于地表下仅一两毫米处 观察者网",
+      "section": "cn-life",
+      "rankScore": 0.253587
+    }
+  ],
+  "warnings": []
+}
