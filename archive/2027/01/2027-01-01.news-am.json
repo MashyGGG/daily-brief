@@ -1,0 +1,321 @@
+{
+  "date": "2027-01-01",
+  "slot": "news-am",
+  "scheduleId": "news-am",
+  "generatedAt": "2027-01-01T03:10:26.605Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 24,
+  "itemCount": 30,
+  "items": [
+    {
+      "id": "34a6aeb0ef610114",
+      "title": "印控克什米爾雪崩造成嚴重傷亡",
+      "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-zhongwen",
+      "publishedAt": "2027-01-01T02:36:29.000Z",
+      "excerpt": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
+      "section": "news",
+      "rankScore": 0.82868
+    },
+    {
+      "id": "488c19ff360773cd",
+      "title": "美国空袭古巴：以中俄情报基地为由，但缺乏确凿证据",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261231-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E4%BB%A5%E4%B8%AD%E4%BF%84%E6%83%85%E6%8A%A5%E5%9F%BA%E5%9C%B0%E4%B8%BA%E7%94%B1%EF%BC%8C%E4%BD%86%E7%BC%BA%E4%B9%8F%E7%A1%AE%E5%87%BF%E8%AF%81%E6%8D%AE",
+      "source": "rfi-zh",
+      "publishedAt": "2026-12-31T23:39:39.000Z",
+      "author": "阿曼亭",
+      "excerpt": "美国以中俄在古巴运营间谍基地为理由，为空袭古巴辩护。但法国世界报周四表示，这是缺乏确凿证据的。",
+      "section": "news",
+      "rankScore": 0.641446
+    },
+    {
+      "id": "cdd703981e969c76",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc-world",
+      "publishedAt": "2027-01-01T02:52:11.000Z",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "section": "news",
+      "rankScore": 0.625435
+    },
+    {
+      "id": "77f99cb9bdfef1e4",
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "source": "nyt-world",
+      "publishedAt": "2027-01-01T03:04:45.000Z",
+      "author": "Victor Mather",
+      "excerpt": "See how people across the globe ushered in the new year.",
+      "section": "news",
+      "rankScore": 0.558735
+    },
+    {
+      "id": "0a6ebbbba4ef7f55",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "source": "guardian-world",
+      "publishedAt": "2027-01-01T02:26:31.000Z",
+      "author": "Achol Arok",
+      "excerpt": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident…",
+      "section": "news",
+      "rankScore": 0.550239
+    },
+    {
+      "id": "f8f2fa7f66d9d364",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "source": "aljazeera",
+      "publishedAt": "2027-01-01T02:18:25.000Z",
+      "excerpt": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "section": "news",
+      "rankScore": 0.548438
+    },
+    {
+      "id": "a09d3a65559fc810",
+      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+      "url": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+      "source": "nyt-home",
+      "publishedAt": "2027-01-01T03:09:19.000Z",
+      "author": "Zane Irwin and Tara Terranova",
+      "excerpt": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
+      "section": "news",
+      "rankScore": 0.489781
+    },
+    {
+      "id": "5e353d6ef464a968",
+      "title": "Why China is worried about AI’s encryption threat",
+      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "source": "ft-world",
+      "publishedAt": "2027-01-01T01:00:17.000Z",
+      "excerpt": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "section": "news",
+      "rankScore": 0.464691
+    },
+    {
+      "id": "e1286cc4ffb1d01d",
+      "title": "劳尔·卡斯特罗致信古巴人民：团结一致继续前进",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZQm5CNUtzZkE4SEVtZU1aY29lSGFBbThGZGgydkNFRzFXSzFBNWQyNVJVQ3VEUzBfTUNtbmhVTFZrUWE3a2FqM3hxNFJuVWhKSmVQeUo0NU04Z1lONG1hX2dnTC15NjYxT3huRVBVSzlzc3VBdXNGMktodE14djA?oc=5",
+      "source": "gn-world-zh",
+      "publishedAt": "2027-01-01T02:40:02.000Z",
+      "excerpt": "劳尔·卡斯特罗致信古巴人民：团结一致继续前进 新华网 古巴遭袭后劳尔·卡斯特罗发声：坚信团结的古巴将克服一切障碍 凤凰网 古巴军警在哈瓦那部署武装军用车辆 加强新年安保 新浪网 美国空袭让古巴人不安中迎新年 军方高度戒备 诗华日报 美国袭击古巴后哈瓦那加强军事戒备 革命广场部署防空火炮 旅日侨网",
+      "section": "news",
+      "rankScore": 0.414932
+    },
+    {
+      "id": "82a0497b24bed65d",
+      "title": "世卫组织通报中国新疆3例中东呼吸综合征病例：1例死亡，感染源尚不明确",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143436",
+      "source": "un-news-zh",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "excerpt": "世界卫生组织周四发布最新一期《疾病暴发通报》，介绍中国新疆乌鲁木齐报告的3例中东呼吸综合征冠状病毒感染病例的调查进展。",
+      "section": "news",
+      "rankScore": 0.402389
+    },
+    {
+      "id": "f1444c0fefff9ca3",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "source": "npr-news",
+      "publishedAt": "2026-12-31T17:24:51.000Z",
+      "author": "Demetrios Ioannou",
+      "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "section": "news",
+      "rankScore": 0.376135
+    },
+    {
+      "id": "3adea800afcfd469",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "source": "un-news-en",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "excerpt": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "section": "news",
+      "rankScore": 0.268259
+    },
+    {
+      "id": "199855636dda2feb",
+      "title": "我国2026年电影总票房超341亿元",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758352.shtml",
+      "source": "chinanews-import",
+      "publishedAt": "2027-01-01T02:12:48.000Z",
+      "excerpt": "国家电影局1月1日发布数据，我国2026年电影总票房超341亿元。《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。",
+      "section": "cn-news",
+      "rankScore": 0.820786
+    },
+    {
+      "id": "53332703894e0445",
+      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+      "source": "chinanews-china",
+      "publishedAt": "2027-01-01T02:48:04.000Z",
+      "excerpt": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电。",
+      "section": "cn-news",
+      "rankScore": 0.763163
+    },
+    {
+      "id": "fa183f74ca92d662",
+      "title": "中国机遇清单",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+      "source": "chinanews-finance",
+      "publishedAt": "2027-01-01T02:40:15.000Z",
+      "excerpt": "微视频丨中国机遇清单",
+      "section": "cn-news",
+      "rankScore": 0.622452
+    },
+    {
+      "id": "9fc785f6fbb58de1",
+      "title": "理想汽车：2026年全年交付新车409264辆",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4waW45SkFuT0VCaTBTRVBDbkc1OHhPd3ZFWnpIUDlfZ3hOekdYcFFOcG9fTmw5T1pTOVZ4dXY1U0VmS1NyM0p2X251bkowSnh0SVJYbzBtR0o?oc=5",
+      "source": "jiemian",
+      "publishedAt": "2027-01-01T02:33:35.000Z",
+      "excerpt": "理想汽车：2026年全年交付新车409264辆 Jiemian.com",
+      "section": "cn-news",
+      "rankScore": 0.620785
+    },
+    {
+      "id": "16e981ee1b68109d",
+      "title": "空中客车拟用十年整合百余套SAP系统并迁移至主权云",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CV1liQ0lmTWZDOXRTcmxsN3d0OTBKbmNzb25vYVNJQWphd2M4N0M5XzFkQ0xFcXN5ZW5ndlZYTGpPckxOZzY3cVFxX0pvVjNCaVR3TzAtNmtjamtRTW40dmV6RGVjU1pqSmEwN3ZhLVdxdw?oc=5",
+      "source": "thepaper",
+      "publishedAt": "2027-01-01T00:46:28.000Z",
+      "excerpt": "空中客车拟用十年整合百余套SAP系统并迁移至主权云",
+      "section": "cn-news",
+      "rankScore": 0.594006
+    },
+    {
+      "id": "381d2b8708f7ed5c",
+      "title": "解放军报社论：奋力实现建军一百年奋斗目标 开创国防和军队现代化新局面",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FdzFwZ0lYdDdlRFdScEF1RVpKdXdKVzc3Tm9weEhxSG1nUGdLa2w2SzE5WURRU2UyYmo1VnFJSlB6ZG5wUkRGTENJeUZQTE5GcEprc292TXp5X3ZUTWFSOHlCUXc2UDlXYmh5U0xqZnEzZU1pU3ZWc0pWMDA?oc=5",
+      "source": "gn-nation-zh",
+      "publishedAt": "2027-01-01T02:49:08.000Z",
+      "excerpt": "解放军报社论：奋力实现建军一百年奋斗目标 开创国防和军队现代化新局面 求是 解放军报元旦社论：奋力实现建军一百年奋斗目标，开创国防和军队现代化新局面 ThePaper.cn 回望2026，致敬可爱的老兵 光明网 国防部发言人送新年祝福 回顾与展望强军之路 中华网 视频丨有一种安全感，叫“人民子弟兵”！ 昆明信息港",
+      "section": "cn-news",
+      "rankScore": 0.555264
+    },
+    {
+      "id": "301975bc005228fb",
+      "title": "2026年金門小三通旅客近230萬人次 台籍占近8成",
+      "url": "https://www.cna.com.tw/news/acn/202701010055.aspx",
+      "source": "cna-zh",
+      "publishedAt": "2027-01-01T02:07:12.000Z",
+      "excerpt": "（中央社記者吳玟嶸金門1日電）根據金門縣政府統計，2026年經由金門往返中國廈門、泉州航線出入境旅客累計逾228萬人次，其中以台籍為主、占78.8%，大陸港澳籍占19.9%。",
+      "section": "cn-news",
+      "rankScore": 0.545946
+    },
+    {
+      "id": "fbbc8540485ff813",
+      "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
+      "source": "scmp-china",
+      "publishedAt": "2027-01-01T02:00:35.000Z",
+      "author": "Lexi Tian",
+      "excerpt": "A full reversal in US-China ties is unlikely in 2027, but friction and periodic volatility will be hard to avoid, veteran Peking University academic Wang Jisi predicts.",
+      "section": "cn-news",
+      "rankScore": 0.476416
+    },
+    {
+      "id": "64923833095a3e57",
+      "title": "法院裁定：恒大地产集团破产",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDJsc05sSE1uRUdhYmpuVDM0RzdfZ3VxS3BqZHVtTmVTMnBzMGdtNXZkVjBzSDFXaHpUeEFCQTRnLVFIb0M0S0dOSThIQTVrQVpUVmg1UG53Q3BvelI2elRQU0lOTUpfbloxYTdIT2dDR1h5ei1peHZpV0ZuZWI2NDY4Z2ttUmd1X3FmekozUU15NzViS2x4a25pOS0xTVBwemhNWWxsYVZLejF3ZVE?oc=5",
+      "source": "gn-business-zh",
+      "publishedAt": "2027-01-01T01:40:48.000Z",
+      "excerpt": "法院裁定：恒大地产集团破产 北京日报",
+      "section": "cn-news",
+      "rankScore": 0.472569
+    },
+    {
+      "id": "3a1b38b9bdb55d08",
+      "title": "新华社权威快报丨我国2026年电影总票房为341.1亿元",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBScFBEMGFNcGhEa3VkVlFldmhQbVVmZHhEWU1JUFBQTjI0M1Y0OC1uQ1UwOVc5VFBIdmxuR0twcGdmYXZpUEhNenlVTTU0NFR1cUFyWFJXVElmWmpmSE84U2t6c1Z3ekFJRUNxTzlmZ2p0LUg1SFdV?oc=5",
+      "source": "gnews-cn",
+      "publishedAt": "2027-01-01T02:19:56.000Z",
+      "excerpt": "新华社权威快报丨我国2026年电影总票房为341.1亿元 新华网 票价降至39.25 元，341 亿票房背后，你走进影院了吗|飞驰人生3|欢迎来龙餐馆|国家电影局|功夫女足_新浪新闻 新浪网 文化新观察｜现实题材影片闪耀2026年银幕 新华网 2026年度电影总票房破340亿！“电影+”打开新消费空间 中国青年网 浪潮退去后，电影人坚守阵地 光明网",
+      "section": "cn-news",
+      "rankScore": 0.411582
+    },
+    {
+      "id": "b403fd18a2a893b3",
+      "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
+      "source": "chinanews-society",
+      "publishedAt": "2027-01-01T02:26:26.000Z",
+      "excerpt": "中新网舒城1月1日电 (彭旭升 刘鸿鹤)沉浸式多维湖岛幻境喜宴剧场《小乔初嫁了》新闻发布会暨超前走读活动2026年12月31日在安徽舒城县万佛湖景区举行。",
+      "section": "cn-life",
+      "rankScore": 0.82533
+    },
+    {
+      "id": "beaa33f05ae60f26",
+      "title": "告别百万元定价 “抗癌针”医保支付新标准落地实施",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFl6bHBuYkpnQ1BBTGpPN2VjSlFHZDRxaWxOY0RzNUdSX0E5SGRmTzJvZ0pQc3ZObFU4cVJfNzhYaHBDbmIzMEhMUkV5RXRnSDNPS3d1a1ZiR2ItS2tFb3g4dTNCcHhiUlhwajY4SEN0Y0RHQUU3TGQ1aVBwNklGNm1MV0lYS0p0?oc=5",
+      "source": "gn-minsheng",
+      "publishedAt": "2027-01-01T02:54:34.000Z",
+      "excerpt": "告别百万元定价 “抗癌针”医保支付新标准落地实施 搜狐网",
+      "section": "cn-life",
+      "rankScore": 0.626031
+    },
+    {
+      "id": "c81b45027c5b7660",
+      "title": "宁夏固原原州区发生4.1级地震，工作队已赴震区",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RM3JKVDd2d0pPTzNLWld5a3VlcnpCV1FHTWlzdnpoTC1XQXhiZmdZVXdORnBTXzlRM2hnbVZjbG14M3Y0QjV3UzhKSEhLY0FEZWdHcnNnVXF0dGVMTDRwc1BSazA?oc=5",
+      "source": "gn-disaster",
+      "publishedAt": "2027-01-01T01:32:43.000Z",
+      "excerpt": "宁夏固原原州区发生4.1级地震，工作队已赴震区 新京报",
+      "section": "cn-life",
+      "rankScore": 0.605568
+    },
+    {
+      "id": "b0f93ba2621ddd5c",
+      "title": "德州2026，在寻常中发现美好",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwamF0VHJ4WHNXTVM1bUNEMjFCam1DOXV6VEwzZ0xnZkpSa0NuSFRxRmVhaFlQRW0yNnBVWVhxeWR3WkJVNXhnVHNIQjBFLVJZV3g4TU0tYnh6ZG1LYU9GTGpwa0x5ZDdXVGV3LThR?oc=5",
+      "source": "gn-govcn",
+      "publishedAt": "2027-01-01T02:44:00.000Z",
+      "excerpt": "德州2026，在寻常中发现美好 山东宣传网",
+      "section": "cn-life",
+      "rankScore": 0.554124
+    },
+    {
+      "id": "316d8b2ec489f126",
+      "title": "全网浏览量突破5000万次！珠海高新区持续擦亮“唐家肴”品牌 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNUFFWVJBUmxJam1wV19LWS1yVDJLSm1YWWh2bmoxSnhFaGw0enRwaUZBTzExWWV1cjZGT1l2a3dPaVVXZlZZUnR5Y3NzTFhwZk1ldkV4a1NhR1NncHduRGNqX0ZsNkhQcnFjX0JIaEJscFNlYWVUTTRMUjhrNXZCUzdFUDdrdTdXb2UyQw?oc=5",
+      "source": "gn-food",
+      "publishedAt": "2027-01-01T02:24:00.000Z",
+      "excerpt": "全网浏览量突破5000万次！珠海高新区持续擦亮“唐家肴”品牌 21财经",
+      "section": "cn-life",
+      "rankScore": 0.480969
+    },
+    {
+      "id": "b199192b4eb79736",
+      "title": "人膀胱癌神经支配减少与恶性组织病理表型相关：交感、副交感和感觉神经纤维的免疫荧光研究",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LTEVqZ3NydHRwQndOOE50RlpsNnhxZGwyNXVYOW9TUy1tOWJfMHRLNG00SHZVcFVLNUhFM2U2SXh3N0xFRVk2ZzkxUkJlTFgydkxfbU1OWk1BZUl4RDBmM1U0a2ZGdE0taXc?oc=5",
+      "source": "gn-health-zh",
+      "publishedAt": "2027-01-01T01:21:54.000Z",
+      "excerpt": "人膀胱癌神经支配减少与恶性组织病理表型相关：交感、副交感和感觉神经纤维的免疫荧光研究 生物通",
+      "section": "cn-life",
+      "rankScore": 0.468894
+    },
+    {
+      "id": "7d4b22284fc08ebe",
+      "title": "这是高等教育的矛盾之年，根基被严重动摇",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EcXZhQ3VzYTl3U2g2N3lmZDNSN3pfM3hFQ2tnMTB2QmhTUERIT25Wc0NZTVdJRERJNDd5VHYwSFRfR2dRQUtwX01EcFE?oc=5",
+      "source": "gn-edu",
+      "publishedAt": "2027-01-01T00:58:44.000Z",
+      "excerpt": "这是高等教育的矛盾之年，根基被严重动摇 凤凰网",
+      "section": "cn-life",
+      "rankScore": 0.398048
+    },
+    {
+      "id": "d30371c648c5b1d2",
+      "title": "科学认识沐浴油 理性看待“以油养肤”",
+      "url": "https://www.chinanews.com.cn/life/2026/12-31/10757810.shtml",
+      "source": "chinanews-life",
+      "publishedAt": "2026-12-31T03:29:12.000Z",
+      "excerpt": "每到冬季，脸上明明还在冒油，为什么小腿却干得起皮掉屑？植物油、矿物油、甘油等不同种类的沐浴油有什么区别？沐浴油不起泡才说明含油量高？用完沐浴油还用再涂身体乳吗？这些看似简单的问题，背后其实藏着不少皮肤科学知识。",
+      "section": "cn-life",
+      "rankScore": 0.30521
+    }
+  ],
+  "warnings": [
+    "source \"nyt-cn\" failed: AbortError: This operation was aborted"
+  ]
+}
