@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-01",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2027-01-01T19:46:07.706Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "ca031dec5cf24fbd",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "source": "gh-trending",
+      "publishedAt": "2027-01-01T19:46:07.706Z",
+      "score": 683,
+      "excerpt": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "section": "tech",
+      "rankScore": 1.16
+    },
+    {
+      "id": "909f5227281f323b",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "hn-front",
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "score": 695,
+      "author": "michalc",
+      "excerpt": "695 points · 147 comments · https://news.ycombinator.com/item?id=51146184",
+      "section": "tech",
+      "rankScore": 0.937522
+    },
+    {
+      "id": "f5704bb1fe969297",
+      "title": "Lisp interpreter in SQL",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "source": "lobsters",
+      "publishedAt": "2027-01-01T18:54:41.000Z",
+      "author": "explainextended.com via squadette",
+      "section": "tech",
+      "rankScore": 0.658615
+    },
+    {
+      "id": "23c363ef7656dc53",
+      "title": "No Dumb Questions: What is an MCP server and why do I care?",
+      "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "author": "Phoebe Sajor",
+      "excerpt": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.",
+      "section": "tech",
+      "rankScore": 0.535561
+    },
+    {
+      "id": "ec4782b36af71bc4",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "ars-technica",
+      "publishedAt": "2027-01-01T19:01:50.000Z",
+      "author": "Jacek Krywko",
+      "excerpt": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "section": "tech",
+      "rankScore": 0.475235
+    },
+    {
+      "id": "2291b81c9943c6a5",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "verge",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "author": "Emma Roth",
+      "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "section": "tech",
+      "rankScore": 0.455802
+    },
+    {
+      "id": "2afdb5cf61cf5370",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "source": "solidot",
+      "publishedAt": "2027-01-01T15:07:41.000Z",
+      "excerpt": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，能在几小时甚至几分钟内发现并修复 Bug，还能处理版本控制，管理持续集成/持续部署管线。写代码成为了最轻松的工作。",
+      "section": "cn-tech",
+      "rankScore": 0.624148
+    },
+    {
+      "id": "2d2069b1f98081ef",
+      "title": "站里有测试 grok5 的老哥吗，实际写代码到底能不能打？",
+      "url": "https://www.v2ex.com/t/1269279",
+      "source": "v2ex",
+      "publishedAt": "2027-01-01T09:04:46.000Z",
+      "score": 2,
+      "author": "lyl123321",
+      "excerpt": "看今天出来的第三方跑分在 60 分上下，离 opus5.6 和 astra 还差一点，有上手实测的老哥说说写代码怎么样？",
+      "section": "cn-tech",
+      "rankScore": 0.557631
+    },
+    {
+      "id": "508f0fb47b52f9b7",
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "author": "作者：Matt Saunders",
+      "section": "cn-tech",
+      "rankScore": 0.478034
+    },
+    {
+      "id": "03cd01846bc10b26",
+      "title": "20 个直接复制的系统提示词：开发、写作、 分析全覆盖",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tN003MEc4Q2o1R0VOS1d5R2haWWxNQkgzVTR2Y0FmckpvXzlMTFVOZ0tUTFhvcElXNldxNEZqOXZMN1RkTzJhUlFBNlQwWjBxcjhyQQ?oc=5",
+      "source": "juejin",
+      "publishedAt": "2027-01-01T15:35:58.000Z",
+      "excerpt": "20 个直接复制的系统提示词：开发、写作、 分析全覆盖 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.406613
+    },
+    {
+      "id": "0527f7e3ac273c62",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "url": "https://sspai.com/post/122079",
+      "source": "sspai",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
+      "author": "少数派编辑部",
+      "excerpt": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...",
+      "section": "cn-tech",
+      "rankScore": 0.313856
+    },
+    {
+      "id": "1ec535f0d009fb32",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2027-01-01T11:30:00.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies.",
+      "section": "security",
+      "rankScore": 0.463748
+    },
+    {
+      "id": "61bb92e600d7ab06",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2027-01-01T11:20:28.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into…",
+      "section": "security",
+      "rankScore": 0.459209
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
