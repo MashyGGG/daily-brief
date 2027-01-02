@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-02",
+  "slot": "evening",
+  "scheduleId": "evening",
+  "generatedAt": "2027-01-02T18:17:33.370Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 14,
+  "itemCount": 13,
+  "items": [
+    {
+      "id": "06ce6d35a9d988d4",
+      "title": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "source": "gh-trending",
+      "publishedAt": "2027-01-02T18:17:33.370Z",
+      "score": 848,
+      "excerpt": "Craft Anything: understand how any software works, and craft your own.",
+      "section": "tech",
+      "rankScore": 1.16
+    },
+    {
+      "id": "b0c292795aff3fff",
+      "title": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "source": "gh-trending",
+      "publishedAt": "2027-01-02T18:17:33.370Z",
+      "score": 644,
+      "excerpt": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "section": "tech",
+      "rankScore": 1.08
+    },
+    {
+      "id": "f2504f7f0e84f27e",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "gh-trending",
+      "publishedAt": "2027-01-02T18:17:33.370Z",
+      "score": 616,
+      "excerpt": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "section": "tech",
+      "rankScore": 1
+    },
+    {
+      "id": "4df3095a28693da7",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "gh-trending",
+      "publishedAt": "2027-01-02T18:17:33.370Z",
+      "score": 454,
+      "excerpt": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "section": "tech",
+      "rankScore": 0.92
+    },
+    {
+      "id": "587f6b8573a1f2d5",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "source": "hn-front",
+      "publishedAt": "2027-01-02T15:42:35.000Z",
+      "score": 278,
+      "author": "g-b-r",
+      "excerpt": "278 points · 83 comments · https://news.ycombinator.com/item?id=51161166",
+      "section": "tech",
+      "rankScore": 0.886444
+    },
+    {
+      "id": "ff875cc672659735",
+      "title": "Please reconsider allowing bare repo links",
+      "url": "https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo",
+      "source": "lobsters",
+      "publishedAt": "2027-01-02T17:25:34.000Z",
+      "author": "by lorddimwit",
+      "excerpt": "Lobste.rs is for programming and hackers. I get that we want to generate discussion, that’s important! But posting a repo link and saying “look at this cool thing” is about as hackery as it gets. A bare repo with no explanation in the README or anything? Sure, downvote to oblivion.",
+      "section": "tech",
+      "rankScore": 0.658362
+    },
+    {
+      "id": "9524897d30176285",
+      "title": "AI 泡沫会在 2027 年破裂吗？",
+      "url": "https://www.solidot.org/story?sid=86323",
+      "source": "solidot",
+      "publishedAt": "2027-01-02T14:38:23.000Z",
+      "excerpt": "美国 SEC 前主席 Gary Gensler 与诺贝尔经济学奖得主 Paul Krugman 讨论了 AI 泡沫以及其何时破裂。Gensler 认为到 2027 年底 AI 资本支出热潮将达到顶峰，随后开始回落。他说 AI 是我们这个时代最具变革性的技术，但人类历史上经历过多次类似的变革技术，从 1830 年代的运河到铁路、电气化、计算机时代、互联网等等。所有这些案例中都发生了类似的情况：预期营收实现的时间点往往滞后于投资热潮所设定的回报周期。1990 年代末铺设了大量光纤，结果发现其实际应用的速度和范围远未达到最初的预期。AI 投资所带来的回报，根本无法在合理时间内支撑起如此巨大的投入。",
+      "section": "cn-tech",
+      "rankScore": 0.655195
+    },
+    {
+      "id": "bbdd53ba9c3f6969",
+      "title": "不工作以后太无聊了怎么办",
+      "url": "https://www.v2ex.com/t/1269422",
+      "source": "v2ex",
+      "publishedAt": "2027-01-02T07:59:46.000Z",
+      "score": 35,
+      "author": "t0m1sacat",
+      "excerpt": "做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。",
+      "section": "cn-tech",
+      "rankScore": 0.601483
+    },
+    {
+      "id": "0d8ba52068dc4c89",
+      "title": "AI 系统测试：新场景下的同源技术",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+      "source": "infoq-cn",
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "author": "Ben Linders",
+      "section": "cn-tech",
+      "rankScore": 0.49164
+    },
+    {
+      "id": "740a0a94909cff3f",
+      "title": "我用了这个方法，没花一分钱完成了5 部 AI 漫剧：2027 官方免费API 额度 + 估喵BYOK 实操清单",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RRHIwVkY5ZDRaS3p0RWRLMkh1Wkdva3FKblVoNW52Wng3TkxvLU56V29ickI4MEViYTNMV2lxNzJIZFhpNnVFTjcyYlRIZ1RfVFd6dg?oc=5",
+      "source": "juejin",
+      "publishedAt": "2027-01-02T16:19:28.000Z",
+      "excerpt": "我用了这个方法，没花一分钱完成了5 部 AI 漫剧：2027 官方免费API 额度 + 估喵BYOK 实操清单 稀土掘金",
+      "section": "cn-tech",
+      "rankScore": 0.450637
+    },
+    {
+      "id": "fd83bc9ce9001990",
+      "title": "AI「狂卷」，人类真的能「大睡」吗？",
+      "url": "https://www.36kr.com/p/4138428213995270",
+      "source": "36kr-ai",
+      "publishedAt": "2027-01-02T09:00:00.000Z",
+      "author": "豹变",
+      "section": "cn-tech",
+      "rankScore": 0.391047
+    },
+    {
+      "id": "ba765fb1b8cde8ab",
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2027-01-02T15:34:53.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console.",
+      "section": "security",
+      "rankScore": 0.622537
+    },
+    {
+      "id": "29212af0d31e27c2",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "source": "hacker-news-sec",
+      "publishedAt": "2027-01-02T12:30:52.000Z",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "excerpt": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.",
+      "section": "security",
+      "rankScore": 0.53491
+    }
+  ],
+  "warnings": [
+    "source \"meituan-tech\" ships no per-item dates: all items were stamped with the run clock, so the staleness check is blind to it"
+  ]
+}
