@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-02",
+  "slot": "ai-drama",
+  "scheduleId": "ai-drama",
+  "generatedAt": "2027-01-02T16:14:31.152Z",
+  "configHash": "524e398ebaad",
+  "timezone": "Asia/Shanghai",
+  "lookbackHours": 48,
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "676fa36a9899313b",
+      "title": "金铭解密AI短剧卿本红尘却相宜创作历程",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWYTNHcmRYY2IwZlJDQVkwSkZfem4ydncycTVQWWhkUTNqVnRRczczM3JDWUIxZVluYnQzVUU5TlFmYklTXzJTRzdDRm5ZdURqc0xCUUMtSXoweDhtZlNha2FINmU2S1FJaDNsNUpQQ1lEMFFwX0MtVUI3eTQwQQ?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2027-01-02T15:25:43.000Z",
+      "excerpt": "金铭解密AI短剧卿本红尘却相宜创作历程 新浪网",
+      "section": "drama-news",
+      "rankScore": 0.693222,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "d84d7187a796aff5",
+      "title": "戚薇授权AI短剧，观众坐不住了",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4SHNwTExqUmdrQTktTmFyeW1UMXN0bUlpSFpicmhISlN4YU5Hc1FZXzZ4RkJLVDBMa1VmaF83bFRwbFVGN1NoQWE2d2E1Q1NEZFIw?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2027-01-02T10:37:37.000Z",
+      "excerpt": "戚薇授权AI短剧，观众坐不住了 搜狐网",
+      "section": "drama-news",
+      "rankScore": 0.653208,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "dc8c99000907b154",
+      "title": "Seko上线了几个Skill，把AI短剧出海玩明白了！",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55bE1zbHM1NndPNlZONVVjSXd0VEowaVJoekVyU2ozOEdnRWRXeWs5Z3huS1ZuVENoRGtHd3FLZkNobnBia19fSTFXbUhxUklfZERR?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2027-01-02T10:16:18.000Z",
+      "excerpt": "Seko上线了几个Skill，把AI短剧出海玩明白了！ 搜狐网",
+      "section": "drama-news",
+      "rankScore": 0.650247,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "e72cacb7d166f92d",
+      "title": "Jeju Hosts First AI Cinema Awards, Opens Island to AI Filmmaking - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kblpPa0llN1VONjFDa29tSkNSMDVtZDhSeGxOOW93SlhDVjJ4RkhhdkxiZnhNOC1xVzktU00xQkVPUHRMZGVXc0t1dEpTNnR5M1VIZFNtUnI?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2027-01-02T03:49:56.000Z",
+      "excerpt": "Jeju Hosts First AI Cinema Awards, Opens Island to AI Filmmaking 파이낸셜뉴스",
+      "section": "drama-news",
+      "rankScore": 0.596585,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "0185d6d5100e0cd4",
+      "title": "James Cameron Plans Two New Blockbusters As His Company Develops AI Filmmaking Tools - SoaplandTV",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGpLOEpGQmJxVG96Wm5ZZzBMQUdNTHJHY3RFOXREb0NKSkR4dzJyQUVJR3JJNHNhVVNVZlp6LVNvNlBnWDRRcWNRS0tTQ1NFTDVpZkVya2dtVWhZZWNiMW5jMEZtUUIyZFd6bFlDUUlOOEtLNVFfWnlTWk9ZbGxmOVAya3B1clZ3bENyN1F5aG1NZWtES1NBXzRGVXJqUi1HUnFfMHh0ckk3aTJoX3hfREkzOVc0UjFT?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2027-01-01T17:05:22.000Z",
+      "excerpt": "James Cameron Plans Two New Blockbusters As His Company Develops AI Filmmaking Tools SoaplandTV",
+      "section": "drama-news",
+      "rankScore": 0.507062,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "118152e2dc918e83",
+      "title": "Broly vs Beerus It’s incredible how Kling 4.5 Preview maintains fluid motion and character consistency even during such fast-paced, intense spinning sequences. AI filmmaking is on a whole new level!#ai #anime #dragonball - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQczBhSFRMYm5mWnNSSTQwQTZ6SHV6TElBOGpmcUdvS25NZTVkZC0tOS12eW4wV3k0RU4xSnEzcmRPTFN6d2NURW5LNzZpODRCTjFwZEVMU2ZEanRfUVE1Z2lwUnI1bEFyMVRMdFFaaTZoSHFqUmVtTnp6NFpGUkN6d0JYUXhGNVdta3ZXZHdLanBLRXgwMFBUYlRYMDFzbzk0Q2pnX3Y1bmhPLUtqanZoRzBmNFUta29MNjVhcHZ5OWtaN2lhbWdlcXpFcTZ5VldKQUJIUW1ZRUExVEV4VGZjdUhHS1d0MFo5X19jblUyZWNST1lyYlJ5T0ZHN3NiVHVSQi0zZTBBc0lFWWhXbmRyT210UEE2bkNJWjVzUDlKU2V1QlN4a255VHdQRmlsZGQ1S0d1dGdpbXcxd0UzamxFdDlaSjFacjJOQlptZWU4NkdrTWloQ0E0amhxWVlYWDl0UGc5ZmxKLWtLUTY3QjVkSUNkcENSR2hRQnBRdGpRakluREdWWE5XS3V2bHlPczZu?oc=5",
+      "source": "drama-en-news",
+      "publishedAt": "2027-01-01T16:50:17.000Z",
+      "excerpt": "Broly vs Beerus It’s incredible how Kling 4.5 Preview maintains fluid motion and character consistency even during such fast-paced, intense spinning sequences. AI filmmaking is on a whole new level!#ai #anime #dragonball NewsBreak: Local News & Alerts",
+      "section": "drama-news",
+      "rankScore": 0.504967,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "61d7e94cae7fc159",
+      "title": "AI短剧荒诞情节引发网友吐槽 AI创作不能突破底线",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkZkdEWDdpU2EyVGIyM3dEeW1DQVdjQ1VlNTJkNzdsa2hoeElNN0FUOTlhTDRNazEySDVTM3U0aC1zTlJ1eElrQW1yS0lDaklIal84?oc=5",
+      "source": "drama-cn-news",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "excerpt": "AI短剧荒诞情节引发网友吐槽 AI创作不能突破底线 搜狐网",
+      "section": "drama-news",
+      "rankScore": 0.431317,
+      "editorial": {
+        "kind": "news",
+        "evidence": "excerpt",
+        "reason": "与制作、作品案例或发布环节有关。",
+        "action": "阅读原文，记录对选题、制作或发布的一项影响。"
+      }
+    },
+    {
+      "id": "7132b77a298e5dd3",
+      "title": "AI漫剧批量生产链路拆解：ComfyUI工作流与TTS配音实践 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hMWxNMU1kTWFXSnU1R0l6VVBMMkNPMVRsaE45WFJxaHNQaVdwMHRTd2NXbTRSWmVqQklpNlNONEoxX085VmNMYW5za2o0QVJXaXRrYnVSR0dRSTdTd0ZB?oc=5",
+      "source": "drama-cn-tutorial",
+      "publishedAt": "2026-12-24T06:58:59.000Z",
+      "excerpt": "AI漫剧批量生产链路拆解：ComfyUI工作流与TTS配音实践 CSDN",
+      "section": "drama-tutorials",
+      "rankScore": 0.5173704,
+      "editorial": {
+        "kind": "tutorial",
+        "evidence": "excerpt",
+        "difficulty": "进阶",
+        "reason": "包含具体操作与制作素材、参数或工作流线索。",
+        "action": "打开原文，按步骤完成一个最小示例并保存结果。"
+      }
+    },
+    {
+      "id": "960c84c0bece2784",
+      "title": "豆包工作接入即梦插件，支持对话创作视频 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhbV9NWmxoRzI3UDRIM0M2WW1KUXdUcU5vLUNDQnFvcTRUTkRpeDhRYmttUjdSZVljRHkxbUhhTk9yVXFoRjlfdWFaaHJTcm51bXZadTRJY1c?oc=5",
+      "source": "drama-cn-models",
+      "publishedAt": "2027-01-01T06:14:27.000Z",
+      "excerpt": "豆包工作接入即梦插件，支持对话创作视频 CryptoRank",
+      "section": "drama-tools",
+      "rankScore": 0.416657,
+      "editorial": {
+        "kind": "release",
+        "evidence": "excerpt",
+        "reason": "包含更新说明或测试依据。",
+        "action": "核对版本、使用条件和授权，再判断是否用于当前练习。"
+      }
+    }
+  ],
+  "warnings": [
+    "source \"drama-ltx\" looks stale: newest item is 39 days old (budget 30d)",
+    "AI短剧漫剧 · 国内外资讯与案例：本期 7/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 教程与制作方法（近30天）：本期 1/6 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI短剧漫剧 · 开源与技术更新：本期 1/10 条；经时间窗口、去重、相关性和内容证据筛选后不足，不以低质量内容补足。",
+    "AI 制作笔记未启用：本期保留来源原始摘要和语言，详细步骤请阅读原文与末尾常青教材。"
+  ],
+  "dedupeGroup": "ai-drama",
+  "learningReminder": {
+    "stage": "了解与选方向",
+    "steps": [
+      "1. 了解与选方向【当前】：今天只精读 1 篇教程，拆解 1 个镜头，记录 1 个可验证的问题；本周完成 5–10 秒练习。",
+      "2. 单镜头练习：固定角色参考图，完成 3 个可剪辑的镜头；记录提示词、版本、失败原因和费用。",
+      "3. 完整样片：按分镜完成 30–60 秒单角色单场景动态漫，补齐配音、字幕和结尾，并请人盲看复述故事。",
+      "4. 发布与复盘：核查素材授权与平台最新规则，主动声明 AI 生成；发布后记录 24/72 小时表现，每轮只改一个变量。",
+      "5. 技术复现与开发：复现一个官方工作流；用同一分镜比较云端与开源路线，再自动化一个已稳定的制作环节。"
+    ],
+    "guideUrl": "https://github.com/MashyGGG/daily-brief/blob/main/docs/ai-drama/PLAYBOOK.md",
+    "lesson": {
+      "title": "从短镜头拼成完整故事",
+      "url": "https://help.runwayml.com/hc/en-us/articles/26871350018835-How-to-create-longer-videos-and-films",
+      "task": "拆解一条喜欢的 30–60 秒作品，记录开头、变化、结尾和每镜时长。",
+      "doneWhen": "有一张至少 6 镜头的拆解表。"
+    }
+  }
+}
